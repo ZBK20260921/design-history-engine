@@ -1,0 +1,162 @@
+{
+  "id": "gerrit-rietveld",
+  "name": "赫里特·里特维尔德",
+  "english_name": "Gerrit Rietveld",
+  "aliases": [
+    "里特维尔德",
+    "格里特·里特维尔德",
+    "赫里特·托马斯·里特维尔德"
+  ],
+  "tier": "S",
+  "chapter": "第05章 现代主义设计的萌起",
+  "movement": "荷兰风格派（De Stijl）",
+  "era": "1888-1964（巅峰期 1918-1934）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1964年逝世，版权保护期延续至2034年底，由里特维尔德版权基金会及Cassina严格管控；商单、产品开发与AI生图绝对严禁复刻《红蓝椅》《之字椅》《施罗德住宅》原貌造型，仅允许纯抽象调用其三维错位搭接节点逻辑、线面分离悬浮感及滑动空间哲学",
+  "one_liner": "将蒙德里安二维红黄蓝网格推入三维实体家具与可变形开放住宅的风格派“魔术木匠”，以错位节点和无角柱滑墙重构现代空间自由",
+  "mood_tags": [
+    "三维新造型",
+    "悬浮线面",
+    "错位节点",
+    "机械自由空间",
+    "乌得勒支几何诗"
+  ],
+  "form_tags": [
+    "三向正交错位搭接杆",
+    "彩色端头延长线",
+    "无角柱悬挑转角窗",
+    "可滑动变形隔断墙"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "错位交接节点（Rietveld Joint）：三轴木方或线条交汇时不掏孔镶嵌，而是贴面错开搭接并略微伸出交叉点",
+    "结构骨架与功能面板彻底解耦：深黑线框负责空间受力，红蓝白独立薄平板悬浮其间承担功能与情绪",
+    "端头铬黄跳色点睛：黑色骨架外露切口截面故意涂抹亮铬黄，暗示结构向宇宙三维无限延长",
+    "无角柱转角开放（Cornerless Void）：消除笨重墙角承重立柱，以悬挑无框转角窗彻底打通室内外空气与光",
+    "动态推拉变形模块化：以轨道滑墙取代固定死板的盒状隔断，实现空间功能的实时切换"
+  ],
+  "color_palette": [
+    {
+      "name": "建筑灰白",
+      "hex": "#EAECE9",
+      "role": "底色",
+      "usage": "占40%，分阶灰白墙体、明亮基底与空气通透留白"
+    },
+    {
+      "name": "结构哑光黑",
+      "hex": "#18191B",
+      "role": "主色",
+      "usage": "占25%，细方木骨架、转角窗框与错位搭接坐标细线"
+    },
+    {
+      "name": "风格派镉红",
+      "hex": "#C82822",
+      "role": "辅色",
+      "usage": "占15%，主独立悬浮面板与可滑动空间焦点色"
+    },
+    {
+      "name": "风格派钴蓝",
+      "hex": "#1D4B8F",
+      "role": "辅色",
+      "usage": "占12%，垂直或水平正交对应的冷色平衡平面"
+    },
+    {
+      "name": "端点铬黄",
+      "hex": "#E8C12A",
+      "role": "点缀",
+      "usage": "占8%，专涂于黑杆截面端头、滑轨标记与UI端点高亮方标"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Regular",
+      "汉仪旗黑 45S"
+    ],
+    "latin": [
+      "Futura",
+      "Univers",
+      "Helvetica Neue Light"
+    ],
+    "notes": "保持适度字距与建筑制图标尺感，文字附着于空间结构线旁侧，切勿用厚重油腻阴影字压垮画面轻盈度"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "平稳水平轨道横移穿行无角柱敞开转角窗，追拍彩色薄板滑动隔断墙如机关般推拉重组空间布局",
+      "lighting_mood": "5400K荷兰清晨清冽通透自然日光，零阴沉暗角，彩色平板间柔和漫反射交互辉映",
+      "motion_texture": "滑动木壁板精准轻快的轨道滑动阻尼、阳光穿过错位黑杆网在地面投出的几何光影",
+      "pacing": "明快干净（每镜2-3秒），用滑动隔断板遮罩实现空间状态瞬间切换的擦除转场（Sliding Wipe）",
+      "prompt_zh": "赫里特·里特维尔德三维风格派与空间构造美学现代原创演绎分镜（绝对避开红蓝椅与施罗德住宅原作外貌），5400K明朗清冽的现代通透建筑室内，两面无角柱L型转角玻璃同时敞开引入阳光与空气，深哑光黑木方框架采用“错位搭接节点”向四周微伸出并点涂明亮铬黄(#E8C12A)端头，数片独立悬浮的镉红(#C82822)、钴蓝(#1D4B8F)与建筑灰白(#EAECE9)轻质推拉滑动隔断板沿轨道平滑展开重组空间布局，轻盈透明、线面分离的现代三维几何诗歌。",
+      "prompt_en": "Original contemporary spatial architecture cinema inspired by Gerrit Rietveld De Stijl construction principles (strictly NO Red Blue Chair, NO Zig-Zag chair, NO Schroder House replica), bright 5400K clear Dutch daylight flooding through an open cornerless cantilevered glass window, interlocking matte black #18191B orthogonal beams joined via offset overlapping Rietveld joints with Chrome Yellow #E8C12A end-caps, flat Cadmium Red #C82822, Cobalt Blue #1D4B8F, and gray-white #EAECE9 sliding architectural partition panels smoothly gliding along tracks, crisp horizontal dolly tracking."
+    },
+    "ui_web": {
+      "aesthetic_direction": "错位交叉延伸边框 + 线面分离多态可折叠 SaaS 工作台美学",
+      "layout_rules": "0px 锐利直角，卡片细黑边线故意在交点处错位向外延伸 8-12px 并在端头挂上 4px 铬黄标点；多层悬浮面板支持推拉展开",
+      "micro_interaction": "滑轨感曲线 cubic-bezier(0.16, 1, 0.3, 1)，悬停触发交叉结构线微伸出并滑开隐藏的红/蓝功能面板层",
+      "css_tokens": ":root { --gr-bg: #EAECE9; --gr-surface: #FFFFFF; --gr-black: #18191B; --gr-red: #C82822; --gr-blue: #1D4B8F; --gr-yellow: #E8C12A; --gr-radius: 0px; }",
+      "best_for": [
+        "多态可分屏创意SaaS工作台",
+        "当代建筑与工业设计事务所官网",
+        "模块化空间交互导览端",
+        "数字艺术展览网站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "平面海报使用延展交叉的细黑坐标线将文字轻巧悬吊在空气中；包装设计化作微型可滑动抽拉结构建筑",
+      "craft_finish": "建筑哑光灰白特种硬卡与红蓝专色层叠，采用无胶水“十字错位卡槽模切插接工艺”，并在纸卡端面边缘刷涂铬黄边漆",
+      "brand_fit": [
+        "模块化桌面文具与建筑感潮玩",
+        "先锋设计出版礼盒",
+        "现代艺术博物馆官方原创衍生品（非家具仿款）"
+      ],
+      "brief_template": "抽象提取里特维尔德“Rietveld Joint错位节点与线面分离”思想设计全新包装（绝对严禁复制经典椅子及住宅外形）：以建筑灰白（#EAECE9）无胶水十字卡槽结构盒包裹可抽出式镉红/钴蓝插页，并在纸板切口端面刷涂铬黄（#E8C12A）点睛。"
+    },
+    "ai_image": {
+      "prompt_zh": "赫里特·里特维尔德三维风格派几何构造逻辑启发（绝对禁止出现红蓝椅、之字椅与施罗德住宅原貌），纯正原创当代极简建筑装置或立体抽象空间：深哑光黑正交方木梁以错位搭接节点互相十字交叠并微伸出端头，端头截面点涂明亮铬黄#E8C12A，骨架间轻盈悬浮着互相分离的镉红#C82822、钴蓝#1D4B8F与建筑灰白#EAECE9薄几何矩形板片，取消封闭墙角柱的无框L型转角阳光透入，5400K荷兰清澈通透白昼光线，线面分离极简空间摄影",
+      "prompt_en": "Original contemporary architectural spatial sculpture inspired by Gerrit Rietveld De Stijl three-dimensional constructive logic (strictly NO Red Blue Chair, NO Zig-Zag chair, NO Schroder House replica), matte black #18191B orthogonal wood beams intersecting via offset overlapping Rietveld joints with protruding Chrome Yellow #E8C12A end-caps, separated floating planar boards in flat Cadmium Red #C82822, Cobalt Blue #1D4B8F, and gray-white #EAECE9, cornerless open glass junction admitting bright 5400K Dutch natural daylight, airy transparent line-and-plane lightness",
+      "negative_prompt": "Red Blue Chair, Rood-blauwe stoel, Zig-Zag chair, Rietveld Schroder House facade, copyrighted designer chair, heavy baroque carving, stuffed velvet sofa, curved organic blobs, glossy neon lights, murky dark shadows, cluttered furniture"
+    },
+    "spatial_product": {
+      "form_language": "彻底告别厚实闷堵盒状外壳，采用正交错位细方杆骨架搭配独立悬挑滑动的轻薄平板，并取消封闭墙角柱（全部为纯抽象原创形式）",
+      "materials": "哑光封闭黑漆直纹榉木/白蜡木方材、纯红/纯蓝哑光金属烤漆或生态板片、极简不锈钢滑轨与超白低铁无框平板玻璃",
+      "lighting_atmosphere": "极度通透轻盈、阳光与空气在杆件板片缝隙间自由穿越的灵活开放现代居所感"
+    }
+  },
+  "anti_patterns": [
+    "在商业设计或AI生图中直接仿制或还原《红蓝椅》《之字椅》《施罗德住宅》受严格版权保护的具名造型",
+    "让边框线死板地在角落齐平截断，丢失错位搭接延展感与端头跳色精髓",
+    "粗笨厚重的型材与沉闷压抑暗调灯光，彻底杀死了“线面分离轻盈感”",
+    "大面积滥用刺眼铬黄色涂满墙壁或背景，违背只做端头点睛与窄线平衡铁律"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "皮特·蒙德里安",
+      "role_split": "里特维尔德三维错位节点与滑板透空逻辑 65% / 蒙德里安二维网格比例法典 35%",
+      "use_case": "100%原创无版权隐患的现代模块化空间、展陈与多态UI系统"
+    },
+    {
+      "partner": "赫尔曼·穆特修斯",
+      "role_split": "里特维尔德无角柱通透可滑动空间机关 55% / 穆特修斯德意志标准化诚实居家实用度 45%",
+      "use_case": "现代可变形中小户型人居建筑与自由灵活办公空间"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "乌得勒支中央博物馆里特维尔德馆藏",
+      "institution": "Centraal Museum Utrecht",
+      "url": "https://www.centraalmuseum.nl/en"
+    },
+    {
+      "title": "施罗德住宅世界遗产官网",
+      "institution": "Rietveld Schröder House",
+      "url": "https://www.rietveldschroderhuis.nl/en"
+    }
+  ],
+  "char_count": 6236,
+  "markdown_rel_path": "艺术家/05-现代主义萌起/赫里特·里特维尔德.md"
+}

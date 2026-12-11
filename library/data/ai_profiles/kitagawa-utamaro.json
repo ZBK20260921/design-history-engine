@@ -1,0 +1,169 @@
+{
+  "id": "kitagawa-utamaro",
+  "name": "喜多川歌麿",
+  "english_name": "Kitagawa Utamaro",
+  "aliases": [
+    "喜多川勇助",
+    "紫屋",
+    "江户浮世绘美人画巅峰宗师",
+    "大首绘与云母摺巨匠"
+  ],
+  "tier": "S",
+  "chapter": "第98章 纯艺视觉源头扩展",
+  "movement": "日本江户浮世绘美人画巅峰 (Bijin-ga) / 大首绘特写肖像与云母摺版画革新 / 日本主义平面美学源头",
+  "era": "约 1753–1806（活跃期 1780–1806）",
+  "copyright_level": "green",
+  "copyright_guardrail": "喜多川歌麿逝世于1806年（距今已逾220年），其大首绘半身裁切构图、云母摺珠光底色美学、无阴影胡粉素肌线描及《画本虫撰》等自然绘本规则全面进入国际公有领域（Public Domain），可安心进行商业设计、美妆产品赋能与AI衍生；仅避免直接商用各大博物馆官网带独立摄影版权的馆藏实物高清扫描底片原图。",
+  "one_liner": "将镜头推至肩颈与耳畔细发之间：以撒入云母粉的冷银微光底色，衬出一张绝无西方立体阴影的胡粉清丽东方面容。",
+  "mood_tags": [
+    "幽微婉约",
+    "珠光素净",
+    "私密凝视",
+    "高华清丽",
+    "线韵绝伦"
+  ],
+  "form_tags": [
+    "大首绘半身近景裁切",
+    "云母摺珠光银灰单色底",
+    "毛割发丝微雕生漆墨线",
+    "无阴影胡粉素肌扁平造型",
+    "非对称高机位俯仰视点"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "大首绘半身近景心理裁切（Ōkubi-e Bust Cropping）：敢于砍掉多余建筑街景背景，将镜头推至人物肩胸以上非对称裁切，凭微弱眼波与肩颈弧线定格心理幽微瞬间",
+    "云母摺微闪单色冷底（Kira-zuri Pearl Sheen）：大面积留出撒有云母矿石粉的冷银灰纯净空间，在视角变换下透出含蓄丝绒珍珠微光",
+    "零阴影胡粉素肌配游丝发线（Shadowless Gofun & Hairline Carving）：面庞拒绝灰暗立体鼻影，仅以贝壳白平涂，全靠极细精准生漆墨线与耳畔碎发质感定魂"
+  ],
+  "color_palette": [
+    {
+      "name": "云母摺闪光银灰底",
+      "hex": "#D6D2C9",
+      "role": "灵魂珍珠微光底",
+      "usage": "撒有细云母粉冷银灰和纸背景，斜光下泛出柔和高级丝绒微闪"
+    },
+    {
+      "name": "胡粉白皙素肌米白",
+      "hex": "#F5EDE0",
+      "role": "主体纯洁温润肤",
+      "usage": "贝壳胡粉平涂无阴影素净温润底色，高雅清丽毫不僵白"
+    },
+    {
+      "name": "江户脂粉珊瑚绯红",
+      "hex": "#C94B5A",
+      "role": "点睛灵魂绯红",
+      "usage": "一点唇脂绯红、内衬衣襟角与细微珊瑚发簪印章点睛色"
+    },
+    {
+      "name": "乌黑发髻生漆墨",
+      "hex": "#1E1D21",
+      "role": "锐利雕塑感轮廓",
+      "usage": "如漆般发亮发髻色与耳畔丝丝分明发丝轮廓细线"
+    },
+    {
+      "name": "和服素雅若竹灰绿",
+      "hex": "#7D8C75",
+      "role": "文雅中和草木调",
+      "usage": "丝绸外衣淡雅若竹苔绿色，稳稳平衡红黑张力"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正清刻本悦宋",
+      "方正仿宋搭配思源宋体 Light",
+      "再现瘦劲修长游丝线条骨力与宽政年竖排题签美感"
+    ],
+    "latin": [
+      "Didot Light",
+      "Bodoni Hairline",
+      "Optima",
+      "Neue Haas Grotesk Thin"
+    ],
+    "notes": "采用大首绘侧边偏置裁切留白，于另一侧大片云母空间顶部悬垂极细竖排标题柱并盖微小珊瑚红闲章，底纹叠印空摺低对比凹凸暗花"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极近非对称大首绘侧颜缓慢微推镜头，搭配一缕斜射柔光缓缓掠过云母银灰背景激发丝绒珍珠微光",
+      "lighting_mood": "极其素净的柔光无阴影胡粉平光（拒绝面部黑死硬影），全靠高光泽黑发与极点绯红唇色定调神韵",
+      "motion_texture": "云母矿石粉背景随光线角度泛起星点柔光涟漪、耳畔极微细碎发丝随空气轻颤、丝绸暗纹隐约流转",
+      "pacing": "克制高冷、仿佛屏息凝神定格呼吸的 4–6 秒慢速诗意特写镜头",
+      "prompt_zh": "日本江户浮世绘美人画大首绘与云母摺美学风格高级电影广告短片，极近半身非对称特写微推镜头。完全清空繁琐环境背景，大片留白为撒有天然珍珠云母微粉的冷银灰微闪底色（#D6D2C9），随灯光略掠而泛起细腻珍珠微光。画面侧边定格优雅东方女子肩颈以上近景侧颜：脸庞如无阴影胡粉般温润素净（#F5EDE0），乌黑高耸发髻（#1E1D21）耳畔飘起数缕丝丝分明的微风碎发，披淡雅若竹灰绿丝绸和服领口（#7D8C75），唇畔仅点一抹江户珊瑚绯红（#C94B5A），4K 诗意微距电影美学。",
+      "prompt_en": "High-fashion cinema and Japanese Edo bijin-ga ōkubi-e aesthetic film, intimate off-center extreme close-up slow push-in. Eliminating busy background clutter, a luminous pearl-silver mica-dusted backdrop (#D6D2C9) shimmers softly with delicate mineral sheen as gentle light sweeps across. Asymmetrical bust framing reveals an East Asian woman's graceful neck and profile with shadowless porcelain cream skin (#F5EDE0), glossy lacquer-black hair (#1E1D21) with whisper-fine stray wisps, muted bamboo sage-green silk kimono lapels (#7D8C75), and a singular coral-crimson lip accent (#C94B5A), 4k poetic cinema."
+    },
+    "ui_web": {
+      "aesthetic_direction": "云母微闪银灰与胡粉极简雅致 UI（Kira-zuri Pearl Editorial UI）：云母冷银底配胡粉米白卡片与 1px 极细生漆墨线边框",
+      "layout_rules": "大首绘近景侧切 Hero 图（留白逾半）、极细竖排古典目录索引柱、空摺凹凸暗花低对比分区背景",
+      "micro_interaction": "鼠标移动触发背景层模拟云母纸倾斜光泽斜向缓动闪光（Pointer Pearl Sheen），按钮激活微现珊瑚绯红边界",
+      "css_tokens": "--ku-mica-bg: #D6D2C9; --ku-gofun-white: #F5EDE0; --ku-coral-rouge: #C94B5A; --ku-lacquer-ink: #1E1D21; --ku-bamboo-silk: #7D8C75; --ku-font-serif: 'Didot', 'FZQingKeBenYueSongS-R-GB', 'Source Han Serif CN', serif;",
+      "best_for": [
+        "东方高端美妆护肤、底妆与唇釉品牌官网",
+        "独立小众沙龙香氛与天然山茶花洗护电商",
+        "高定时尚摄影师/自由插画师精装作品集",
+        "东方诗意茶叶、花艺与文化艺廊预约站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "将产品轮廓或局部侧影按大首绘特写裁切法偏置盒子一隅，另一侧阔朗云母留白排细长竖排书标配小珊瑚闲章",
+      "craft_finish": "自带细腻天然云母珠光散射的冷银灰特种无涂布艺术纸（#D6D2C9），施零油墨‘空摺’盲凹凸压花出暗纹，配极细生漆墨线条与一抹珊瑚红（#C94B5A）专色封签",
+      "brand_fit": [
+        "贵妇级养肤粉饼与丝绒唇釉礼盒",
+        "东方白茶调独立香氛盒",
+        "文艺精品诗集及高端线香礼盒"
+      ],
+      "brief_template": "为[品牌/产品]定制‘云母摺与胡粉大首绘’高奢极简包装（严禁直接印制歌麿古画原作贴图或馆藏扫描原片）：采用自带含蓄珍珠微光的冷银灰云母无涂布艺术纸（#D6D2C9），盒面大面积运用零油墨空摺暗纹盲压印；仅在一隅用 razor-fine 生漆墨线（#1E1D21）勾勒半截侧影留给胡粉素白衬托（#F5EDE0），点染一抹精炼珊瑚绯红（#C94B5A）封条，绝尘高华。"
+    },
+    "ai_image": {
+      "prompt_zh": "18世纪末日本江户浮世绘‘大首绘’美人画至高美学原创插画，喜多川歌麿平面线描与云母摺工艺重塑（绝不临摹现存古画原图人物面孔与原构图）。非对称极近半身大首绘肖像，镜头只切出肩颈与头脸侧影，大幅清空背景杂物：身后是一片散发出含蓄细腻珍珠母贝微光的云母浅银灰（#D6D2C9）手漉和纸肌理。画中东方女性采用绝无西洋黑灰明暗鼻影、如同贝壳胡粉般极其清丽温润的平涂素净米白肤色（#F5EDE0），只凭几笔粗细顿挫极其优雅精准的生漆墨线（#1E1D21）勾出清冷眼梢与耳畔丝丝分明的蓬松乌发微雕细节，穿淡雅若竹灰绿丝绸暗纹和服（#7D8C75），唇畔轻点江户珊瑚绯红（#C94B5A），纯正二维木版平面雅致美学。",
+      "prompt_en": "Original late-18th-century Japanese Edo bijin-ga ōkubi-e woodblock print artwork in Kitagawa Utamaro's refined spirit (never copying historical prints verbatim). Asymmetric intimate bust close-up framing shoulders and profile against an uncluttered backdrop of handmade washi paper dusted with softly shimmering pearl-silver mica (#D6D2C9). The East Asian woman's face is rendered in luminous shadowless flat shell-powder porcelain cream (#F5EDE0) defined solely by razor-fine calligraphic lacquer-black ink outlines (#1E1D21), revealing extraordinarily delicate individual stray hair wisps. Dressed in muted bamboo sage-green silk kimono lapels (#7D8C75) with blind-embossed texture and a restrained coral-crimson lip accent (#C94B5A), zero Western chiaroscuro.",
+      "negative_prompt": "exact Utamaro Three Beauties replica, Western oil painting nose shadows and cheekbone shading, 3d realistic render, giant modern anime eyes, flashy neon colors, cluttered indoor interior background, glossy plastic coating"
+    },
+    "spatial_product": {
+      "form_language": "微闪夹绢云母半透光金属细框隔断屏风（营造半隐秘大首绘构图透视感）、极致光洁盒瓶表面饰零上色细微模压织物暗纹并点一点珊瑚生漆",
+      "materials": "冷银灰含天然云母微粉抹灰微水泥墙 + 夹绢云母微光夹胶玻璃 + 哑光极细黑色金属或黑胡桃木线框 + 贝壳胡粉白哑光瓷器配珊瑚红漆细节",
+      "lighting_atmosphere": "全面使用 3200K–3800K 大面积柔光发光膜墙漫射照明模拟零硬影胡粉柔光，辅以极弱掠墙斜光扫过云母砂浆激发细腻珍珠微闪"
+    }
+  },
+  "anti_patterns": [
+    "严禁在人物面庞上涂出西洋油画式的深灰立体鼻梁投影与下巴重暗影，务必保留歌麿无阴影胡粉素面精髓",
+    "严禁画成大红大绿艳俗旅游纪念和服风或大眼睛现代二次元动漫风格，需极高冷克制的细眉凤眼幽微情绪",
+    "严禁重新塞满凌乱繁琐的房间摆设背景，需大胆裁切留出纯洁微闪的云母空间",
+    "严禁直接商用各大博物馆网站声明摄影版权的高精度扫描实物原照直接印制商品"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "亨利·德·图卢兹-劳特累克",
+      "role_split": "歌麿注入大首绘半身裁切、云母冷灰大留白与幽微线描风骨；劳特累克嫁接巴黎夜色剧场炭笔速写动态与率性人文观察",
+      "use_case": "当代高奢东方感时尚剧院特刊海报、城市文艺微醺酒吧插画视觉全案"
+    },
+    {
+      "partner": "郑曼陀",
+      "role_split": "歌麿定下极简平面构图裁切、冷高云母留白与丝丝精确发丝骨线；郑曼陀叠加如薄雾晕润般的细腻擦笔淡彩肌肤光泽",
+      "use_case": "顶级新中式/新东方高端护肤粉底品牌全案包装与视觉大片"
+    },
+    {
+      "partner": "奥布里·比亚兹莱",
+      "role_split": "歌麿献出含蓄银灰珍珠留白、幽微东方面容及和服压花纹理；比亚兹莱将乌黑发丝与袖口边纹推至极高反差的黑漆唯美几何奇观",
+      "use_case": "高端暗夜东方玄幻典藏插画装帧书系、高定黑胶概念封套与沙龙香氛礼盒"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "The Metropolitan Museum of Art — Kitagawa Utamaro & Ukiyo-e Prints",
+      "institution": "The Met",
+      "url": "https://www.metmuseum.org/art/collection"
+    },
+    {
+      "title": "The British Museum — Utamaro Collection Archive",
+      "institution": "The British Museum",
+      "url": "https://www.britishmuseum.org/collection"
+    }
+  ],
+  "char_count": 6567,
+  "markdown_rel_path": "艺术家/98-纯艺视觉源头扩展/喜多川歌麿.md"
+}

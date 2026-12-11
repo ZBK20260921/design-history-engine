@@ -1,0 +1,161 @@
+{
+  "id": "oskar-schlemmer",
+  "name": "奥斯卡·施莱默",
+  "english_name": "Oskar Schlemmer",
+  "aliases": [
+    "施莱默",
+    "奥斯卡·施勒默"
+  ],
+  "tier": "S",
+  "chapter": "第06章 包豪斯",
+  "movement": "包豪斯舞台剧场工坊主任 / 几何人体动力学大师",
+  "era": "1888-1943（巅峰期 1922-1932）",
+  "copyright_level": "green",
+  "copyright_guardrail": "1943年逝世已逾80年进入全球公有领域，其《三人芭蕾》三幕色域体系、艺术偶人几何服装概念与空间网格美学均可自由安全商用；唯一须注意避开将1922年包豪斯官方校徽印章原图直接挪用为商业注册Logo",
+  "one_liner": "包豪斯舞台工坊灵魂人物与“人体几何建筑师”；借《三人芭蕾》将舞者重塑为球锥装甲偶人，开启先锋解构高定时装、电音机械舞台与虚拟角色动画美学先河",
+  "mood_tags": [
+    "三人芭蕾偶人",
+    "几何人体建筑",
+    "三幕色域戏剧",
+    "机械优雅滑行",
+    "舞台空间标尺"
+  ],
+  "form_tags": [
+    "球锥圆柱装甲偶人",
+    "极简无五官侧脸剪影",
+    "空间透视网格与金属长杆",
+    "黄粉黑三幕递进剧场"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "服装即建筑（艺术偶人 Kunstfigur）：用硬质球体、圆盘、锥体与螺旋金属外壳强制重构人体并反向决定机械舞姿",
+    "三幕色彩戏剧递增（黄→粉→黑）：第一幕喜剧柠檬黄、第二幕仪式蔷薇粉、第三幕宏大舞台黑配金属银形成清晰情绪起承转合",
+    "无五官光滑雕塑侧影：彻底剔除琐碎面部表情细节，将人头高度提纯为古典雕塑般冷静永恒的卵形弧线轮廓",
+    "空间坐标线与长杆外显：利用舞台透视网格线与舞者手持金属杆，将无形空间几何坐标系可视化呈现",
+    "包豪斯楼梯群像透视：借斜向简洁楼梯栏杆引导极简几何人群背影，制造稳健优雅的动态秩序纵深"
+  ],
+  "color_palette": [
+    {
+      "name": "神秘舞台黑",
+      "hex": "#16171A",
+      "role": "第三幕与主黑",
+      "usage": "占30%，吸光黑天鹅绒剧场背景与主体深墨构图框架"
+    },
+    {
+      "name": "喜剧柠檬黄",
+      "hex": "#EFC630",
+      "role": "第一幕主色",
+      "usage": "占25%，明快诙谐的开场喜剧主题色与视觉活力焦"
+    },
+    {
+      "name": "欢庆蔷薇粉",
+      "hex": "#D67B88",
+      "role": "第二幕主色",
+      "usage": "占20%，温润带灰调的包豪斯高阶玫瑰粉，极具仪式优雅感"
+    },
+    {
+      "name": "金属圆盘银",
+      "hex": "#C4C8CC",
+      "role": "盔甲亮银",
+      "usage": "占15%，铝制圆盘服装高光反光、舞台网格坐标线与冷金属质感"
+    },
+    {
+      "name": "楼梯砖红",
+      "hex": "#B9392E",
+      "role": "建筑点缀",
+      "usage": "占10%，源自《包豪斯楼梯》及人物画的建筑暖砖红人性核心"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Bold",
+      "汉仪玄宋"
+    ],
+    "latin": [
+      "Futura",
+      "Kabel",
+      "DIN Medium"
+    ],
+    "notes": "几何正圆感无衬线字配清晰网格数字编号，最能呼应偶人头盔与金属圆盘的剧场几何节奏"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "平稳极净舞台正交全景或水平匀速滑轨跟拍，追随机械偶人舞者走直线做定点90度轴心旋转滑行",
+      "lighting_mood": "5000K硬质剧场顶侧聚光灯，在柠檬黄、蔷薇粉与深邃舞台黑幕上投射清晰圆锥舞台光斑及锐利人体几何长影",
+      "motion_texture": "硬质烤漆木球与螺旋铁丝裙摆随转向规律弹性晃动、冲压金属圆盘周期性扫过锋利冷白反光",
+      "pacing": "八音盒机械卡点节奏（2-3秒/镜），强力使用黄→粉→黑三幕主题色硬切递进与细杆划屏转场",
+      "prompt_zh": "奥斯卡·施莱默《三人芭蕾》包豪斯舞台剧场与“艺术偶人（Kunstfigur）”先锋电影分镜，极简立体舞台网格空间中，三位身着坚硬雕塑感几何装甲舞服的优雅机械偶人舞者正在精准滑行旋转——由填充纯圆球体、亮金属圆盘(#C4C8CC)、漆木圆锥裙与螺旋铁丝网构建的抽象服装完全包裹重构了人体轮廓，面部简化为极度纯净的无五官光滑雕塑面具，舞台背景伴随着戏剧章法从明快喜剧柠檬黄(#EFC630)渐变转场至仪式欢庆蔷薇粉(#D67B88)，最终潜入深邃宏大的神秘舞台纯黑(#16171A)星空射灯之中，5000K硬质剧场追光拉出戏剧地面长影，机械八音盒般精准卡点滑轨，超现实高定时装秀场质感。",
+      "prompt_en": "Oskar Schlemmer Bauhaus Triadic Ballet (Das Triadische Ballett) and stage workshop avant-garde cinema, inside a crisp modernist geometric grid stage, stylized robotic art-figure dancers (Kunstfigur) encased in rigid sculptural architectural costumes composed of polished metallic silver discs #C4C8CC, painted spheres, lacquer wood cones, and spiral wire hoops glide smoothly in mechanical precision, smooth featureless mannequin heads, theatrical lighting shifting cleanly across the iconic three-act color progression from bright lemon yellow #EFC630 to festive rose pink #D67B88 to deep abyssal stage black #16171A with sharp 5000K spotlights casting crisp graphic shadows, surrealist couture runway aesthetic."
+    },
+    "ui_web": {
+      "aesthetic_direction": "黄/粉/黑三幕剧场主题无缝切换 × 几何偶人坐标透视界面",
+      "layout_rules": "内置“Act I 黄 / Act II 粉 / Act III 黑”一键情绪主题皮肤切换，配《包豪斯楼梯》斜向列表导引与原创无五官极简侧影导航图标（禁直接盗用包豪斯官方原校徽）",
+      "micro_interaction": "机械八音盒停泊曲线 cubic-bezier(0.22, 1, 0.36, 1)，悬停触发几何图标 90°/180° 轴心优雅机械旋转及背景舞台网格坐标显影",
+      "css_tokens": ":root { --os-yellow: #EFC630; --os-rose: #D67B88; --os-black: #16171A; --os-silver: #C4C8CC; --os-red: #B9392E; --os-ivory: #F3EEE6; --os-radius-doll: 9999px; }",
+      "best_for": [
+        "先锋高定时装品牌官网",
+        "潮玩盲盒与3D虚拟角色平台",
+        "当代剧场艺术节与电子音乐节站",
+        "人体工学与动作捕捉应用"
+      ]
+    },
+    "poster_brand": {
+      "composition": "以纯正无五官几何偶人侧影或球锥金属偶人形态居于剧场透视中心，用纯粹柠檬黄、蔷薇粉或深舞台黑块面霸气统领视觉",
+      "craft_finish": "分推黄/粉/黑三款350g高纯着色艺术纸系列包装，盒面施以亮银铝合金圆盘热烫印与球体圆弧局部UV凸起，套印舞台斜线网格腰封",
+      "brand_fit": [
+        "潮玩盲盒与设计师雕塑手办",
+        "先锋时装联名礼盒与香氛",
+        "黑胶唱片、剧场演出节目单与艺术周边"
+      ],
+      "brief_template": "运用奥斯卡·施莱默《三人芭蕾》三幕剧场美学设计系列包装（禁用1922包豪斯官方校徽印章作为Logo）：推出柠檬黄（#EFC630）、蔷薇粉（#D67B88）与舞台黑（#16171A）三联戏剧色盒，盒面烫银呈现球锥偶人或金属圆盘几何符号，搭配透视网格压凹腰封，充满超现实戏剧先锋张力。"
+    },
+    "ai_image": {
+      "prompt_zh": "奥斯卡·施莱默《三人芭蕾》与包豪斯舞台工坊艺术风格，三位优雅而超现实的几何“艺术偶人（Kunstfigur）”舞者，身着由光滑金属圆盘#C4C8CC、硬质涂漆圆球、圆锥体长裙与螺旋铁丝圈构成的前卫立体雕塑化几何舞衣，头部如没有五官的光滑卵形面具剪影，置身于画满细腻透视网格坐标线与楼梯栏杆的极简包豪斯舞台空间，极具戏剧性的三幕纯色背景氛围——柠檬黄#EFC630、蔷薇粉#D67B88、神秘舞台黑#16171A配楼梯砖红#B9392E点缀，5000K硬质剧场聚光灯拉出锐利长影，高定时装先锋艺术画作质感",
+      "prompt_en": "Oskar Schlemmer Bauhaus Triadic Ballet (Das Triadische Ballett) and stage workshop aesthetic, avant-garde geometric human figure (Kunstfigur) encased in sculptural rigid costume built from polished metallic silver discs #C4C8CC, padded spheres, geometric cones, and spiral wire hoops, smooth featureless stylized mannequin profile head, navigating a clean modernist architectural stage grid with extended linear spatial guide rods, dramatic three-act palette featuring vibrant lemon yellow #EFC630, festive rose pink #D67B88, and deep theatrical black #16171A with brick red #B9392E architectural accents, sharp theatrical spotlighting casting crisp stage shadows",
+      "negative_prompt": "Bauhaus official logo seal stamp, realistic photographic skin faces, detailed anime eyes and mouth, messy frilly Victorian ballet tutu, soft romantic watercolor flowers, chaotic fantasy dragons, dark horror gore, blurry neon street"
+    },
+    "spatial_product": {
+      "form_language": "《包豪斯楼梯》斜向多层穿插阶梯连廊动线 + 球体圆柱圆盘几何人体比例尺陈列雕塑",
+      "materials": "亮面冲压铝合金圆盘、烤漆硬木球体与锥体展台、吸光深黑天鹅绒舞台幕墙、黑白细金属引导杆及水磨石嵌铜坐标轴地面",
+      "lighting_atmosphere": "富有剧场聚光仪式感、超现实幽默与机械优雅韵律的高定秀场与先锋艺术体验空间"
+    }
+  },
+  "anti_patterns": [
+    "把《三人芭蕾》画成阴森脏乱、恐怖谷吓人的破铜烂铁怪物，丢失雕塑光滑皮肤与音乐优雅幽默感",
+    "给偶人添上写实漫画大眼大嘴破坏无五官极简神性",
+    "将第二幕高雅灰调蔷薇粉（#D67B88）调成刺眼俗气的亮光荧光芭比粉",
+    "直接把1922年包豪斯官方几何人头印章原图套用作商业品牌Logo"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "瓦西里·康定斯基",
+      "role_split": "施莱默三幕黄粉黑色域与偶人雕塑形体 65% / 康定斯基点线面交响轨迹动效 35%",
+      "use_case": "顶奢高定时装大秀、电子音乐视觉专辑与虚拟数字人大片"
+    },
+    {
+      "partner": "赫伯特·拜耶",
+      "role_split": "施莱默舞台坐标空间人偶美学 60% / 拜耶全小写排印与扩展视觉倾角展板 40%",
+      "use_case": "潮流盲盒大展陈列空间、现代艺术剧场与先锋时尚杂志设计"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "斯图加特国立美术馆《三人芭蕾》典藏",
+      "institution": "Staatsgalerie Stuttgart",
+      "url": "https://www.staatsgalerie.de/en/"
+    },
+    {
+      "title": "MoMA《包豪斯楼梯》与施莱默馆藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6775,
+  "markdown_rel_path": "艺术家/06-包豪斯/奥斯卡·施莱默.md"
+}

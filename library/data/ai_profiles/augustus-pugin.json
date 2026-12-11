@@ -1,0 +1,170 @@
+{
+  "id": "augustus-pugin",
+  "name": "奥古斯都·普金",
+  "english_name": "Augustus Welby Northmore Pugin",
+  "aliases": [
+    "A. W. N. Pugin",
+    "英国哥特复兴运动灵魂导师",
+    "英国议会大厦室内与大本钟总设计师",
+    "现代结构诚实论先行理论家"
+  ],
+  "tier": "S",
+  "chapter": "第02章 工艺美术运动",
+  "movement": "哥特复兴运动 (Gothic Revival) / 建筑真实原则与结构诚实论 / 英国维多利亚时代改革设计",
+  "era": "1812–1852（活跃期 1831–1852）",
+  "copyright_level": "green",
+  "copyright_guardrail": "奥古斯都·普金逝于1852年（距今已逾170年），其建筑真实原则理论著述、结构显露家具语法、平面化二维植物砖面纹样及议会大厦室内美学均已全面进入国际公有领域（Public Domain），可安心用于商业设计、产品造型与AI衍生；仅注意避免直接商用英国议会官网或V&A博物馆带有独立摄影版权的高精度当代商业实景照片。",
+  "one_liner": "比包豪斯早八十年写出功能主义铁律：“建筑中绝不应出现任何非便利或非结构的冗余物；墙纸地砖绝不能假装立体阴影。”",
+  "mood_tags": [
+    "庄严崇高",
+    "忠实虔诚",
+    "锐利升腾",
+    "繁密有序",
+    "道德克制"
+  ],
+  "form_tags": [
+    "诚实显露结构铆钉榫卯",
+    "平面化二维植物草叶纹样",
+    "锐利哥特尖拱与垂直线脚",
+    "上院绯红与镀金黄铜仪礼",
+    "彩釉地砖与对称花窗几何"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "结构零冗余铁律（True Principles Rule 1）：绝不添加任何不服务于便利、结构稳固或得体礼仪的多余伪饰，严禁仿石漆、假柱头等材料欺诈",
+    "装饰即结构升华（Ornament Enriches Construction）：锻铁门合页顺木纹延伸加固、木销榫头与铆钉直接外露成为审美主体，美观源自结构真实需求",
+    "二维平面诚实装饰（Flat 2D Ornament Truth）：壁纸、织物与瓷砖必须彻底消除虚假立体三维透视阴影，采用高度抽象平涂的重复草叶几何纹章纹样"
+  ],
+  "color_palette": [
+    {
+      "name": "威斯敏斯特上院绯红",
+      "hex": "#8B2323",
+      "role": "庄严主权核心色",
+      "usage": "上议院礼仪坐垫、皇家丝绒饰带与红底彩釉砖的沉毅正红"
+    },
+    {
+      "name": "哥特尖塔镀金黄铜",
+      "hex": "#C59B27",
+      "role": "结构点亮辉煌金",
+      "usage": "拉丝或磨砂镀金黄铜灯具、锁扣五金与精致线脚荣耀点睛"
+    },
+    {
+      "name": "尖拱彩窗石板蓝灰",
+      "hex": "#2E3A46",
+      "role": "钢铁骨架冷结构",
+      "usage": "锻黑熟铁合页加强带、花窗铅条与高窗冷峻架构色"
+    },
+    {
+      "name": "中世纪草叶织锦深绿",
+      "hex": "#2E4A36",
+      "role": "二维纹样典雅绿",
+      "usage": "平面化双色壁纸、织锦与地砖中沉静克制的植物叶纹绿"
+    },
+    {
+      "name": "议会石灰石暖米",
+      "hex": "#EAE2D3",
+      "role": "石砌建筑温和衬底",
+      "usage": "天然石灰岩石砌墙体与羊皮典籍内页的端庄暖白底色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正魏碑",
+      "方正大标宋与华康金文体作为正统庄严大标",
+      "搭配思源宋体 Medium 排印清晰典籍文本"
+    ],
+    "latin": [
+      "Pugin Display",
+      "Caslon Antique",
+      "Cloister Black",
+      "Baskerville"
+    ],
+    "notes": "采用哥特三联垂直栏框（Lancet Tri-Grid）配以平面零阴影四叶草几何双线边框及《对比》式左右镜像专栏"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "迷雾笼罩哥特石灰岩尖塔垂拍切入庄严绯红镀金木梁殿堂，微距滑轨掠过诚实外露黑色锻铁长铰链与明榫接头",
+      "lighting_mood": "高大三联尖拱彩窗斜洒冷蓝光柱撞击暖金黄铜灯盏与绯红绒面，极具教堂式神圣结构秩序光影",
+      "motion_texture": "彩窗尘埃在日光柱内缓慢闪烁、礼仪深红丝绒挂帘微动、黄铜合页与钟表刻度在掠光中精准泛金",
+      "pacing": "庄重肃穆、带有管风琴和弦般严谨推进感与厚重仪式感（4–6 秒稳健镜头）",
+      "prompt_zh": "19世纪英国哥特复兴建筑与结构诚实主义史诗短片，极缓庄重滑轨推进。微蓝清晨河雾中，全新原创设计的威严石灰岩（#EAE2D3）高耸尖顶塔楼刺破天际。镜头切入极其庄严的英国议政橡木大殿：头顶全是不加遮掩、外露粗壮木楔榫卯与黑色熟铁加强带（#2E3A46）的高大尖拱屋架；墙面铺展绝对零透视阴影的二维平面草叶织锦深绿（#2E4A36）与威斯敏斯特上院绯红（#8B2323）礼仪绒面，高窗圣光斜洒在精工哥特镀金黄铜（#C59B27）灯盏与诚实锻造长门合页上，8K 胶片质感，无大本钟复刻。",
+      "prompt_en": "Historical epic architectural film embodying A. W. N. Pugin's 19th-century Gothic Revival and structural honesty, slow stately dolly shot. Through crisp morning river mist rises an original soaring limestone (#EAE2D3) Gothic tower. Cut inside a majestic oak council hall: exposed pointed-arch timber trusses reveal wedged wooden pegs and hand-forged black iron straps (#2E3A46). Walls display strictly flat two-dimensional botanical diaper patterns (#2E4A36) alongside regal crimson velvet (#8B2323). Dramatic window shafts illuminate gilded brass lamps (#C59B27) and sculptural iron door strap hinges, 8k film, original composition."
+    },
+    "ui_web": {
+      "aesthetic_direction": "英伦庄严纹章线框与羊皮典籍官网（Gothic Heraldic Charter UI）：石灰石暖米底配议院绯红、平面几何边框与结构双线",
+      "layout_rules": "三联竖窗垂直栅格（Lancet Tri-Grid）、3px 双线石刻方框、`Contrasts` 式左右镜像对比区配绝对平面双色 SVG 纹章",
+      "micro_interaction": "切换视图模拟羊皮纸宪章合页咬合开合，选中态边缘弹出零阴影尖拱四叶草金铜边框",
+      "css_tokens": "--ap-limestone-bg: #EAE2D3; --ap-lords-crimson: #8B2323; --ap-brass-gilt: #C59B27; --ap-slate-iron: #2E3A46; --ap-diaper-green: #2E4A36; --ap-font-serif: 'Caslon', 'Baskerville', 'Source Han Serif CN', serif;",
+      "best_for": [
+        "大学法政人文档案馆与国家古籍数字图书馆",
+        "高端精装书籍出版社与经典戏剧歌剧院官站",
+        "皇家礼仪背书感的红茶/威士忌/高端定制官网",
+        "历史保护与社会深度对照分析数据刊物"
+      ]
+    },
+    "poster_brand": {
+      "composition": "以严谨平板几何菱格与四叶草线框严密框定主体徽章，辅以古典碑刻大标与左右《对比》式诚实物料信息栏",
+      "craft_finish": "无塑膜高磅上院绯红染浆卡纸（#8B2323）配石灰石棉纸腰封（#EAE2D3），表面平烫金属感十足的二维哥特细线铜金箔（#C59B27）并搭配外露锻黑铁实心扣件",
+      "brand_fit": [
+        "皇室风范大吉岭/锡兰散茶礼盒",
+        "精装法律哲学烫金全集",
+        "单一麦芽苏格兰威士忌藏盒",
+        "古典木质熏香蜡烛与钢笔墨水"
+      ],
+      "brief_template": "为[品牌/产品]定制‘哥特真实原则’尊贵礼盒（禁止直接使用英国议会建筑真实照片）：严禁高光亮膜与假立体浮雕，采用无涂布厚重上院绯红卡纸（#8B2323）搭配石灰石暖米棉纸（#EAE2D3）腰封，表面烫印零立体投影的二维平面四叶草几何草叶纹（#C59B27 与 #2E4A36），盒盖配真材外露冷黑铁（#2E3A46）卡扣件，端庄坦荡。"
+    },
+    "ai_image": {
+      "prompt_zh": "19世纪中叶英国哥特复兴运动大师级建筑与室内摄影重塑，奥古斯都·普金‘真实原则与结构诚实论’精神原创呈现（绝不照搬威斯敏斯特宫或大本钟现有实景）。在极其庄严正派的原创古典橡木与天然石灰岩（#EAE2D3）议事大厅中：高耸尖拱屋顶桁架坦诚外露真橡木楔形榫卯与手锻黑色熟铁加强支铁（#2E3A46）；墙布与彩釉方砖表面铺满零透视投影的平面二维几何鸢尾草叶纹样（#2E4A36），与上院庄严绯红皮革长凳（#8B2323）完美交融。高细三联铅条尖窗倾泻金色光束，映亮工艺考究诚实的镀金黄铜（#C59B27）大烛台及带外露铆钉铰链的实木门扉，8K 建筑摄影质感。",
+      "prompt_en": "Masterpiece of mid-19th-century British Gothic Revival interior architecture and furniture embodying A. W. N. Pugin's True Principles of structural honesty (never copying Palace of Westminster or Big Ben verbatim). Inside an original soaring limestone (#EAE2D3) and English oak ceremonial hall, pointed-arch timber trusses expose genuine wedged wooden tenons and hand-forged black iron straps (#2E3A46). Walls and encaustic floor tiles display strictly flat, shadowless two-dimensional botanical patterns (#2E4A36), anchored by regal crimson leather seating (#8B2323). Slender lancet stained-glass windows cast golden sunbeams onto finely crafted gilded brass candlesticks (#C59B27) and honest oak doors with visible iron strap hinges, 8k.",
+      "negative_prompt": "exact Big Ben clock tower or Palace of Westminster replica, fake painted plaster imitating marble, 3d realistic flowers on carpet or wallpaper, cheap plastic gloss, gothic vampire horror dark dungeon, neon glow, blurry smooth shapes"
+    },
+    "spatial_product": {
+      "form_language": "消除一切掩盖式暗钉与假贴皮！家具采用大方美观的外露楔形明榫，门窗与箱体采用顺延为叶片/尖矛状的外露锻黑铁加强合页与显露铆钉，地面铺装哑光双色三色平面彩釉几何砖",
+      "materials": "顺纹素面未重漆英国白橡木 + 手锻防锈黑熟铁五金件 + 磨砂镀金实心黄铜拉手 + 哑光无高光两至三色镶嵌花纹陶土方砖 + 天然暖米石灰岩",
+      "lighting_atmosphere": "拒绝大白平光，采用 2700K–3000K 洗墙镀金黄铜壁灯与多头几何铁艺悬垂枝形吊灯，顺着尖拱木架向上凝聚神圣庄严光影"
+    }
+  },
+  "anti_patterns": [
+    "严禁画成贴满廉价石膏假罗马线、假大理石贴纸或阴森鬼屋风的暗黑伪哥特，普金精神是阳光光明与诚实结构道德",
+    "严禁在墙纸、地毯和地砖纹样中画成带高光阴影的 3D 写实立体大花，必须死守二维平面几何抽象铁律",
+    "不可抹去螺栓、铆钉、合页及榫卯等紧固结构细节——功能接点即造型之美",
+    "严禁直接挪用英国议会官网或V&A带有独立摄影版权的高清当代实景照片"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约翰·拉斯金",
+      "role_split": "普金确立功能零冗余、装饰服务骨架、平面不作假的建筑立法核心；拉斯金为之添上劳动美学、时间金斑包浆与浪漫道德精神温度",
+      "use_case": "百年人文书院建筑纪念馆、古建修复理论出版书系与文化策展全案"
+    },
+    {
+      "partner": "威廉·莫里斯",
+      "role_split": "普金打下严格二维平涂几何平面装饰规矩与庄严红金绿礼仪骨气；莫里斯在平面规范内挥洒自由茂密的英伦田园植物卷草与诗意手工艺温度",
+      "use_case": "高档英伦书房与皇家图书馆文创、典藏精装文学全套包装与室内家居联名"
+    },
+    {
+      "partner": "安东尼·高迪",
+      "role_split": "普金献上刚毅诚实的中世纪哥特尖拱承重原理与手造工艺信仰；高迪将笔直石肋进一步释放成会呼吸旋转的彩色碎瓷有机生命曲拱",
+      "use_case": "当代先锋宗教音乐厅、幻想史诗剧院沉浸空间与奇观概念视觉设计"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Victoria and Albert Museum (V&A) — A. W. N. Pugin Archive",
+      "institution": "V&A Museum",
+      "url": "https://www.vam.ac.uk/collections"
+    },
+    {
+      "title": "UK Parliament Heritage — Palace of Westminster & Pugin Interiors",
+      "institution": "UK Parliament Heritage",
+      "url": "https://www.parliament.uk/"
+    }
+  ],
+  "char_count": 6294,
+  "markdown_rel_path": "艺术家/02-工艺美术运动/奥古斯都·普金.md"
+}

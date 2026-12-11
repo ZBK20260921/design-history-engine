@@ -1,0 +1,169 @@
+{
+  "id": "louis-sullivan",
+  "name": "路易斯·沙利文",
+  "english_name": "Louis Sullivan",
+  "aliases": [
+    "沙利文",
+    "路易斯·亨利·沙利文",
+    "芝加哥学派",
+    "Louis Henry Sullivan"
+  ],
+  "tier": "S",
+  "chapter": "第05章 现代主义设计的萌起",
+  "movement": "美国芝加哥学派（Chicago School）/ 有机摩天大楼先驱",
+  "era": "1856-1924（巅峰期 1890-1910）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1924年逝世已逾百年），芝加哥三段式结构、形式追随功能设计原则与赤陶植物几何浮雕均可安全商用再创作。",
+  "one_liner": "美国摩天大楼之父与芝加哥学派灵魂，提出“形式追随功能”，用垂直钢骨架网格碰撞入口与檐口爆发的有机赤陶种子浮雕。",
+  "mood_tags": [
+    "雄伟挺拔",
+    "大都会秩序",
+    "生命爆发力",
+    "赤陶暖重",
+    "工业浪漫"
+  ],
+  "form_tags": [
+    "三段式摩天楼划分",
+    "芝加哥宽格栅大窗",
+    "理性钢骨×有机种子浮雕",
+    "拱门繁花入口"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "形式追随功能（Form ever follows function）三段式清晰分区：开放底层、重复垂直中段、厚重收尾顶檐",
+    "垂直高耸冲天动势：以连续竖向柱肋拉升体量崇高感，拒绝生硬横向切碎",
+    "85%理性工业网格×15%入口/檐口有机繁花爆发：绝不将浮雕乱撒，只在入口与边缘点睛引爆",
+    "赤陶砖红×氧化墨绿铸铁暖厚材质：告别冷漠全玻璃盒子，彰显防火耐久的大都会庄严",
+    "几何种子发芽装饰法则：繁密花纹必须从方形或八角核心向外对称分裂生长，富含肌肉张力"
+  ],
+  "color_palette": [
+    {
+      "name": "芝加哥赤陶红",
+      "hex": "#A8543B",
+      "role": "标志建筑主色",
+      "usage": "用于烧制赤陶砖墙、立面浮雕板与温暖厚重的主视觉基底，占约35%"
+    },
+    {
+      "name": "氧化铸铁墨绿",
+      "hex": "#3E4A44",
+      "role": "门面铸铁对比色",
+      "usage": "用于底层橱窗金属框架、繁花铸铁大门，与赤陶红完美冷暖互补"
+    },
+    {
+      "name": "温暖石灰砂",
+      "hex": "#D9CDB8",
+      "role": "透气基底与白陶",
+      "usage": "用于砂岩基座、卡森百货上层洁净白陶及UI呼吸背景"
+    },
+    {
+      "name": "镀金浮雕铜",
+      "hex": "#C89B54",
+      "role": "交易所殿堂高光",
+      "usage": "用于室内穹顶花纹、精致线框点缀与徽章高亮"
+    },
+    {
+      "name": "焦煤钢黑",
+      "hex": "#1E1D1B",
+      "role": "大都会深阴影",
+      "usage": "用于深拱门阴影、窗洞暗部与正文权威墨色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪玄宋",
+      "方正粗雅宋",
+      "汉仪旗黑竖长体"
+    ],
+    "latin": [
+      "Cinzel",
+      "Montserrat",
+      "American Architectural Serif"
+    ],
+    "notes": "中段功能信息采用清晰严谨无衬线体，主标与拱门标题配稳重雄浑衬线体加精细几何边框。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极低机位仰拍垂直冲天网格，随后平稳垂直降落（Crane Tilt-Down）直抵繁丽铸铁植物拱门入口",
+      "lighting_mood": "3000K 黄金夕阳侧切硬光（Golden Hour Grazing Light）深刻刻画出赤陶与铸铁植物浮雕的立体暗影",
+      "motion_texture": "多孔赤陶砖质感、墨绿铸铁铜光、大块芝加哥宽窗城市流光倒影，偶见都市微蒸汽",
+      "pacing": "雄浑稳重的大都会交响节奏（3-5秒/镜），擅用芝加哥方窗网格推入转场",
+      "prompt_zh": "芝加哥学派路易斯·沙利文摩天楼美学分镜，垂直冲天的赤陶红砖钢骨大厦立面遵循严格三段式秩序，中段为极度克制整齐的芝加哥宽格栅方窗，镜头缓慢垂直降落至底层街角圆角大橱窗与半圆拱门入口——门框瞬间爆发极其精密对称的氧化墨绿铸铁与赤陶种子植物浮雕花纹，3000K夕阳侧光刻画出浮雕深邃立体阴影，雄伟理智而又涌动着自然生命的都市浪漫史诗感。",
+      "prompt_en": "Louis Sullivan Chicago School architectural cinematography, lofty burnt terracotta brick skyscraper facade showing strict tripartite division, rhythmic upper grid of clean Chicago horizontal windows descending via crane shot to ground-level curved storefront where oxidized dark green cast-iron and terracotta botanical seed-germ ornaments explode in crisp intricate relief around a grand Romanesque arch, 3000K golden hour grazing sunlight, monumental metropolitan dignity."
+    },
+    "ui_web": {
+      "aesthetic_direction": "芝加哥三段式秩序 UI：暖石灰砂与铸铁墨绿底色、极高可读性的中段宽窗三联格栅、首尾拱门/页脚对称种子纹章",
+      "layout_rules": "严格执行顶-中-底三段式功能分界，中部功能区绝对干净克制，仅在入口Hero和页脚使用精致赤陶SVG花纹压阵",
+      "micro_interaction": "沉稳有序的结构级响应 cubic-bezier(0.22, 1, 0.36, 1)，悬停微亮赤陶古铜高光",
+      "css_tokens": ":root { --bg-sandstone: #EFE9DE; --bg-terracotta-warm: #D9CDB8; --surface-iron: #3E4A44; --ink-coal: #1E1D1B; --accent-terracotta: #A8543B; --accent-bronze: #C89B54; --border-chicago: 1px solid rgba(30, 29, 27, 0.18); --border-cornice: 4px solid #A8543B; --radius-arch: 999px 999px 4px 4px; --ease-struct: cubic-bezier(0.22, 1, 0.36, 1); }",
+      "best_for": [
+        "高端金融与券商机构门户",
+        "建筑与城市规划设计院官网",
+        "高端精品男装与复古百货电商",
+        "大型企业级SaaS品牌门户"
+      ]
+    },
+    "poster_brand": {
+      "composition": "三段式瓶标/礼盒骨架：顶檐品牌年份 + 中段极简清晰等宽风味数据表格 + 底部半圆拱门精致种子植物压花徽章",
+      "craft_finish": "350g+ 赤陶红纹理卡纸或砂岩米棉纸，重点采用高精度多阶雕刻深压凹（模拟赤陶模压）配局部暗绿专色与古铜烫金",
+      "brand_fit": [
+        "高端威士忌/波本烈酒",
+        "精品咖啡烘焙豆与复古男装",
+        "城市建筑出版画册",
+        "高奢男士护理礼盒"
+      ],
+      "brief_template": "以芝加哥学派沙利文“形式追随功能 × 有机赤陶装饰”语法设计包装：严格采用三段式版式分层，中段功能信息极度清晰简练，仅在顶部檐口和底部拱门入口处爆发高精对称几何植物徽章，色域锁定赤陶红、铸铁墨绿、砂岩米与古铜金。"
+    },
+    "ai_image": {
+      "prompt_zh": "路易斯·沙利文芝加哥学派建筑与装饰美学，垂直高耸挺拔的早期美国摩天大楼立面，清晰呈现三段式功能分区（开放玻璃橱窗底层、规整重复垂直网格中段、厚重外挑檐口顶层），温润赤陶砖红建筑表皮结合氧化墨绿铸铁窗框，在半圆拱门入口与顶部檐口处集中爆发精密对称、富有生命发芽爆发力的有机种子几何植物浮雕（Terracotta Ornament），夕阳暖光深刻勾勒出浮雕立体阴影。",
+      "prompt_en": "In the style of Louis Sullivan, Chicago School architectural masterpiece, soaring early American skyscraper with clear tripartite division, crisp repetitive upper steel-frame grid of horizontal Chicago windows contrasting sharply with dense symmetrical organic terracotta and dark patina cast-iron botanical seed-germ ornaments exploding around a grand Romanesque arched entrance and overhanging cornice, rich burnt terracotta red, dark olive iron and warm sandstone hues, dramatic golden hour grazing shadows.",
+      "negative_prompt": "all-glass modern mirror skyscraper, boring plain concrete slab without ornament, messy asymmetrical French whiplash curves, bright pastel pink neon, cheap plastic 3d render"
+    },
+    "spatial_product": {
+      "form_language": "极简方正工业骨架包裹局部入口或操控面板处的对称生物种子几何精密浮雕",
+      "materials": "哑光烧制赤陶砖、氧化墨绿喷砂铸铁/铸铝、抛光古铜金属配件、温暖砂岩与钢框全景大玻璃",
+      "lighting_atmosphere": "大都会黄金时代旗舰百货与绅士俱乐部氛围，街头明亮大橱窗与厚重暖光照亮雕花门廊"
+    }
+  },
+  "anti_patterns": [
+    "误记成“功能追随功能”且画成冷漠全玻璃幕墙大厦（丢失赤陶温度与局部繁花灵魂）",
+    "把植物浮雕铺满整栋大楼或全屏页面，破坏中段重复网格的对比克制",
+    "花纹画成歪扭柔弱的面条，失去沙利文从中心几何种子向外对称分裂的力度"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约瑟夫·霍夫曼",
+      "role_split": "沙利文控三段式高耸秩序与赤陶局部繁花 70% / 霍夫曼控黑白方格与青铜包边精密收口 30%",
+      "use_case": "大都会高定男装百货品牌、烈酒包装与高级建筑官网"
+    },
+    {
+      "partner": "安东尼·高迪",
+      "role_split": "沙利文控钢骨摩天楼垂直网格 70% / 高迪控奇幻悬链拱门与碎瓷质感 30%",
+      "use_case": "奇幻蒸汽大都会概念建筑、影视世界观城市设计"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "芝加哥艺术学院沙利文交易大厅与碎件特藏",
+      "institution": "Art Institute of Chicago",
+      "url": "https://www.artic.edu"
+    },
+    {
+      "title": "纽约 MoMA 路易斯·沙利文建筑档案",
+      "institution": "MoMA",
+      "url": "https://www.moma.org"
+    },
+    {
+      "title": "大都会艺术博物馆沙利文铸铁与赤陶藏品",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org"
+    }
+  ],
+  "char_count": 5847,
+  "markdown_rel_path": "艺术家/05-现代主义萌起/路易斯·沙利文.md"
+}

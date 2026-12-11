@@ -1,0 +1,162 @@
+{
+  "id": "philippe-starck",
+  "name": "菲利普·斯塔克",
+  "english_name": "Philippe Starck",
+  "aliases": [
+    "菲利普·斯塔克",
+    "斯塔克",
+    "菲利普·史塔克"
+  ],
+  "tier": "S",
+  "chapter": "第10章 后现代主义与多元化设计",
+  "movement": "法国当代“设计顽童” / 民主化塑料流体与非物质幽灵美学宗师",
+  "era": "1949-在世（巅峰期 1982-至今）",
+  "copyright_level": "red",
+  "copyright_guardrail": "在世传奇大师（版权延续至逝世后70年），Starck Network联合Kartell(Louis Ghost幽灵椅/Victoria Ghost/Bourgie透明灯)、Alessi(Juicy Salif外星榨汁机)与Flos在全球执行极严商业外观及商标维权；商用家居打样、软装及AI生图绝对严禁复刻上述具名单品造型及商标，仅安全抽象提取“全透明聚碳酸酯消隐材质与冰蓝折射边缘+超细三足仿生镀铝雕塑感+民主轻奢暗场巴黎沙龙哲学”进行100%原创",
+  "one_liner": "在餐巾纸上勾出外星榨汁机、把皇室椅化成全透明空气塑料的法国在世鬼才；用“非物质幽灵透明化”与社交话题幽默践行民主化现代设计",
+  "mood_tags": [
+    "透明幽灵消隐",
+    "外星蜘蛛幽默",
+    "民主注塑奢华",
+    "古典巴洛克幽光",
+    "法国顽童哲思"
+  ],
+  "form_tags": [
+    "全透明聚碳酸酯古典剪影",
+    "超细仿生三足抛光铝腿",
+    "一次性注塑无缝流畅曲面",
+    "水晶般空气感折射光边"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "非物质化透明幽灵法则：用高透光学聚碳酸酯把厚重实体消融进空气，凭冰蓝水波折射边缘显形",
+    "古典剪影×未来民主注塑：将巴洛克微弧记忆压进一次性无缝高聚物模具形成时代反差萌",
+    "客厅话题雕塑大于枯燥指标：敢用超细仿生三足铸铝水滴激发令人会心惊叹的社交对话",
+    "暗背景引爆透明钻石折射边：用丝绒暗影曜黑作舞台，才能令透明空气体绽放水晶般璀璨高光",
+    "严守在世宗师及Kartell/Alessi红色红线：绝不复刻Louis Ghost椅、Bourgie灯及Juicy Salif榨汁机原形"
+  ],
+  "color_palette": [
+    {
+      "name": "幽灵水晶透白",
+      "hex": "#F2F6FA",
+      "role": "非物质透明主调",
+      "usage": "占35%，高透光学级聚碳酸酯与空气水晶般通透高光呼吸主底"
+    },
+    {
+      "name": "外星抛光铝银",
+      "hex": "#C8CFD6",
+      "role": "科幻雕塑银光",
+      "usage": "占25%，极限镜面手抛铸铝仿生水滴流线件散发的科幻金属亮银"
+    },
+    {
+      "name": "丝绒暗影曜黑",
+      "hex": "#1B1D21",
+      "role": "暗场聚光舞台",
+      "usage": "占20%，引爆透明折射轮廓线与法式神秘剧场氛围的深沉吸光暗底"
+    },
+    {
+      "name": "聚碳酸酯冰蓝",
+      "hex": "#88C0D0",
+      "role": "切面光学折射光",
+      "usage": "占12%，厚聚碳酸酯侧边切面在暗场下自然散射出的幽幽清冷冰蓝"
+    },
+    {
+      "name": "巴黎戏谑洋粉",
+      "hex": "#D9468F",
+      "role": "巴黎顽童点睛色",
+      "usage": "占8%，法式先锋酒店廊道深处突然亮起的俏皮霓虹玫瑰洋粉焦点"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Light",
+      "汉仪细等线"
+    ],
+    "latin": [
+      "Didot",
+      "Bodoni",
+      "Helvetica Neue UltraLight"
+    ],
+    "notes": "高定巴黎衬线Didot碰撞空气般极轻极细的无衬线字体，营造透明失重沙龙气质"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "暗场丝绒曜黑背景前绕镜旋转推拉，用5600K冷冽侧逆光照亮纯原创透明聚碳酸酯流体曲面装置折射冰蓝焦散水光及超细仿生铸铝水滴雕塑（禁幽灵椅/Bourgie灯/外星榨汁机）",
+      "lighting_mood": "暗背景强侧逆轮廓聚光（Dark-Field Rim & Caustic Lighting），专攻透明材料切面水波焦散亮线",
+      "motion_texture": "透明棱角缓慢游移的绚丽冰蓝焦散水纹、抛光银曲面滑过巴黎粉红流光、失重空气轻盈感",
+      "pacing": "如塞纳河午夜香颂般慵懒优雅（每镜2.5-4.5秒），采用透明棱镜焦散融化转场",
+      "prompt_zh": "菲利普·斯塔克法国当代“非物质透明幽灵”与外星仿生雕塑幽默美学原创概念分镜（绝对严禁出现 Kartell Louis Ghost 路易幽灵椅、Bourgie 台灯以及 Alessi Juicy Salif 外星蜘蛛榨汁机原产品造型及商标），在极度优雅神秘的丝绒暗影曜黑(#1B1D21)巴黎当代时尚展示空间内，一束 5600K 冷冽精准的暗场侧逆轮廓光照亮一台纯原创由高纯度透明聚碳酸酯注塑打造的流畅有机“幽灵曲面”展台装置(幽灵水晶透白 #F2F6FA)，通体如纯净空气般透明消隐却在弧边折射出璀璨的聚碳酸酯冰蓝(#88C0D0)水波光斑，一旁黑色哑光台面上静立着一件纯原创由三根超细仿生流线金属支撑的镜面外星抛光铝银(#C8CFD6)水滴形抽象桌面雕塑，远处暗影悄然晕开一抹调皮的巴黎戏谑洋粉(#D9468F)微光，优雅失重绕镜旋转推拉，尽显透明轻奢诗意。",
+      "prompt_en": "Original contemporary French ghost-transparency and bionic aluminum sculpture cinematography inspired by Philippe Starck dematerialization philosophy (strictly NO Louis Ghost chair, NO Victoria Ghost, NO Bourgie lamp and NO Alessi Juicy Salif lemon squeezer replicas), inside a seductive Parisian matte velvet charcoal #1B1D21 gallery space, a stark 5600K dark-field rim spotlight illuminates a 100% original transparent optical-grade injection-molded polycarbonate fluid architectural console #F2F6FA carrying subtle curved memory while vanishing effortlessly into thin air with sparkling icy-cyan #88C0D0 edge caustics, flanked beside an original mirror-polished cast aluminum #C8CFD6 sleek liquid drop abstract sculpture on ultra-slender bionic stems touched by a whisper of Paris neon magenta #D9468F ambient glow, velvety floating orbital glide."
+    },
+    "ui_web": {
+      "aesthetic_direction": "丝绒暗影画布 × 真·玻璃拟态水晶折射内描边与法式戏谑洋粉微交互 UI",
+      "layout_rules": "以丝绒暗影曜黑 #1B1D21 引爆前景透明度，卡片运用高透幽灵白半透明层加 backdrop-filter 与聚碳酸酯冰蓝 #88C0D0 1px 光学折射高光边，辅以抛光银 #C8CFD6 极细线与巴黎洋粉 #D9468F 彩蛋点",
+      "micro_interaction": "空气气泡轻飘失重缓动 cubic-bezier(0.2, 0.9, 0.3, 1) (380ms)，悬停跟随光标产生玻璃边折射高光移动",
+      "css_tokens": ":root { --ps-velvet: #1B1D21; --ps-crystal: #F2F6FA; --ps-silver: #C8CFD6; --ps-ice: #88C0D0; --ps-pink: #D9468F; --ps-glass: rgba(242, 246, 250, 0.09); --ps-font: 'Didot', 'Bodoni MT', serif; }",
+      "best_for": [
+        "透明工业设计消费硬件官网",
+        "高定法式沙龙香氛与美妆品牌站",
+        "当代Boutique创意设计酒店门户",
+        "真玻璃拟态轻盈交互数字产品"
+      ]
+    },
+    "poster_brand": {
+      "composition": "彻底弃绝沉闷大实心厚盒！采取高透硬质聚碳酸酯外护套套住丝绒曜黑卡内托的双层虚实视觉，透过极细白线弧纹隐约看见内嵌镜面银产品（禁幽灵椅/台灯/榨汁机原形）",
+      "craft_finish": "高透光学级PET或哑光亚克力外护壳配丝绒触感哑黑内托与拉丝银托盘，透明壳面直接以超细遮盖纯白丝网油墨及冷冰蓝透明全息烫印极简曲线与Didot字标",
+      "brand_fit": [
+        "高奢沙龙香水与透明精华护肤礼盒",
+        "透明外壳音频蓝牙硬件与潮流数码",
+        "法式轻奢设计师概念酒店伴手礼"
+      ],
+      "brief_template": "抽象提炼菲利普·斯塔克“非物质透明幽灵消隐、玻璃折射边与法式轻奢幽默”设计本款包装（绝对严禁复刻Louis Ghost椅、Bourgie灯、Juicy Salif榨汁机及使用Kartell/Alessi商标）：外层采用幽灵水晶透白（#F2F6FA）透明硬壳并在表面以聚碳酸酯冰蓝（#88C0D0）极细烫印轻盈流线微弧，内衬为丝绒暗影曜黑（#1B1D21）与外星抛光铝银（#C8CFD6）金属托盘，扣位悄藏一点巴黎戏谑洋粉（#D9468F）巧思标签，宛如悬浮透明空气盒。"
+    },
+    "ai_image": {
+      "prompt_zh": "菲利普·斯塔克法国当代工业设计与“非物质透明幽灵美学（Ghost Dematerialization）”哲学启发（绝对严禁生成 Kartell Louis Ghost 路易幽灵椅、Victoria Ghost、Bourgie 透明巴洛克台灯以及 Alessi Juicy Salif 外星蜘蛛柠檬榨汁机任何原产品轮廓造型及商标），纯原创巴黎法式前卫极简家居与透明物体艺术摄影：深邃细腻的丝绒暗影曜黑#1B1D21暗调优雅沙龙展厅之内，一束 5600K 凌厉干净的暗场侧逆轮廓光照亮中心一台 100% 原创由光学级全透明聚碳酸酯注塑而成的流线型透明艺术边桌/雕塑装置(幽灵水晶透白 #F2F6FA)，通体宛如水晶空气般透明无重量、只在曲面切面边缘闪烁冰冷清澈的聚碳酸酯冰蓝#88C0D0折射亮线与地面水波焦散光斑；一旁黑石台面上陈列着一件纯原创充满流线科幻幽默感的外星抛光铝银#C8CFD6水滴状桌面小雕塑，背景墙角隐约泛出一缕巴黎戏谑洋粉#D9468F氛围柔晕",
+      "prompt_en": "Original contemporary French ghost-transparency and bionic sculptural object photography inspired by Philippe Starck democratic design philosophy (strictly NO Louis Ghost chair, NO Victoria Ghost, NO Bourgie lamp and NO Alessi Juicy Salif lemon squeezer replicas), inside a moody sophisticated Parisian velvet charcoal #1B1D21 gallery space featuring an original 100% transparent injection-molded crystal polycarbonate sculptural console #F2F6FA echoing subtle fluid organic classical arches while vanishing effortlessly like pure air with luminous icy-cyan edge refractions #88C0D0, juxtaposed beside an original sleek alien-organic mirror-polished cast aluminum #C8CFD6 sculptural vessel and a playful touch of Paris neon magenta #D9468F ambient reflection, sleek dramatic studio rim lighting",
+      "negative_prompt": "Louis Ghost chair replica, Victoria Ghost chair, Bourgie lamp replica, Juicy Salif lemon squeezer, Kartell logo, Alessi logo, heavy opaque oak wooden rustic table, thick dull muddy concrete bunker, ugly messy cheap foggy scratched cloudy plastic, chaotic cluttered colorful country kitchen"
+    },
+    "spatial_product": {
+      "form_language": "高透透明曲面隔断消除拥堵体积 + 超细仿生铸铝三足悬浮底座 + 深邃暗背景聚光折射陈列（全原创形态）",
+      "materials": "零气泡光学级高透注塑聚碳酸酯、超白高透夹胶玻璃、镜面手抛精铸铝饰件、深邃吸光黑丝绒墙布及微磨砂彩色透光灯带",
+      "lighting_atmosphere": "宛如塞纳河畔午夜巴黎设计顽童私人沙龙——如空气般轻盈透明却激发整夜浪漫对话灵感"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目、软装建模或AI生图中违规复刻Kartell Louis Ghost椅、Bourgie灯及Alessi Juicy Salif榨汁机原产品轮廓",
+    "把透明物体放在杂乱惨白亮墙前面完全淹没了最迷人的水晶折射边缘光斑",
+    "使用廉价浑浊刮花的劣质亚克力与笨重粗短铁柱彻底毁掉非物质失重优雅",
+    "做成彻底无聊毫无幽默隐喻曲线的普通四方玻璃水族箱"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "阿恩·雅各布森",
+      "role_split": "斯塔克全透明聚碳酸酯消隐与暗场折射光斑 60% / 雅各布森海雾建筑幕墙冷静总体控制 40%",
+      "use_case": "双红去原型：顶奢法式精品概念酒店官网、高定透明香氛旗舰站与透明消费电子产品全案"
+    },
+    {
+      "partner": "扎哈·哈迪德",
+      "role_split": "斯塔克非物质透明轻盈幽灵与巴黎洋粉戏谑 55% / 哈迪德无直角连续流体雕塑曲线 45%",
+      "use_case": "双红去原型未来王炸：先锋科技硬件发布会视觉、元宇宙艺术展空间与前卫穿戴产品"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 菲利普·斯塔克馆藏索引",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "V&A 博物馆 菲利普·斯塔克专题收藏",
+      "institution": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/"
+    }
+  ],
+  "char_count": 7556,
+  "markdown_rel_path": "艺术家/10-后现代与多元化设计/菲利普·斯塔克.md"
+}

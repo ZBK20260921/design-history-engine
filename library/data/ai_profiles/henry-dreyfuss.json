@@ -1,0 +1,161 @@
+{
+  "id": "henry-dreyfuss",
+  "name": "亨利·德雷夫斯",
+  "english_name": "Henry Dreyfuss",
+  "aliases": [
+    "德雷夫斯",
+    "亨利·德雷福斯"
+  ],
+  "tier": "S",
+  "chapter": "第07章 工业设计的兴起与美国流线型",
+  "movement": "美国人机工程学之父 / 功能工业设计宗师（Ergonomics / Human Factors）",
+  "era": "1904-1972（巅峰期 1930-1972）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1972年逝世，70年版权延至2042年底，《为人类设计》《人类的尺度》图文原版及贝尔500电话、霍尼韦尔T87恒温器、宝丽来SX-70等品牌外观与商标受原企业及出版方严格保护；商单与AI生图严禁直接复刻上述经典商品原貌或LOGO，仅可安全提取人机尺度数据线稿、倾斜易读表盘、圆盘防呆交互及电木暖白视觉语言做全新原创设计",
+  "one_liner": "美国人机工程学与现代UX交互鼻祖；在《为人类设计》立下“乔与约瑟芬”人体尺度法典，坚持一切造型必须由内而外敬畏人类的双手与双眼",
+  "mood_tags": [
+    "为人而设计",
+    "人机工程之父",
+    "零学习直觉",
+    "电木温润贴合",
+    "数据尺度小人"
+  ],
+  "form_tags": [
+    "贴合手掌防滑曲面",
+    "倾斜45度易读表盘",
+    "极简高触觉圆盘旋钮",
+    "人机尺度测量线图"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "Joe & Josephine 人因校验法：由内而外从人体手掌虎口、视距角度与肩颈力学长出造型，决不做不舒服的炫技怪壳",
+    "零学习直觉防呆交互：核心操作钮做大做好摸（如数字外置透明拨盘或单一大型圆盘旋钮），消除阅读说明书门槛",
+    "五项黄金平衡法则：兼顾实用安全、易清洁维护、低制造成本、销售吸引力与外观优雅",
+    "防滑温润大倒角与45度易读斜坡：消除割手锋利直角与眩光玻璃反光，倾斜面板迎合人类自然低头视线",
+    "国际清晰图形符号导视（Symbol Sourcebook）：用高反差、跨语言一目了然的等线象形图标取代晦涩文本"
+  ],
+  "color_palette": [
+    {
+      "name": "电木经典炭黑",
+      "hex": "#1B1C1E",
+      "role": "主材外壳",
+      "usage": "占35%，温润微哑光电木塑料质感与极高可读性主体文字/外壳"
+    },
+    {
+      "name": "人机蓝图暖白",
+      "hex": "#EFECE4",
+      "role": "护眼底色",
+      "usage": "占30%，无眩光去刺眼蓝光的柔和仪器表盘与界面背景基底"
+    },
+    {
+      "name": "工业机械灰",
+      "hex": "#5A626A",
+      "role": "缓冲灰阶",
+      "usage": "占15%，精密仪器工程机箱与辅助刻度标尺线条色"
+    },
+    {
+      "name": "工程标尺蓝",
+      "hex": "#2F5D8A",
+      "role": "专业蓝图色",
+      "usage": "占12%，源自人机尺寸测量图纸的冷静信赖交互核心色"
+    },
+    {
+      "name": "刻度警示琥珀",
+      "hex": "#D9822B",
+      "role": "高敏感焦点",
+      "usage": "占8%，遵循视觉生理学高敏感度的关键指针、安全止动与第一操作按钮"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Regular",
+      "方正兰亭黑 Medium"
+    ],
+    "latin": [
+      "DIN Next",
+      "Univers",
+      "Akzidenz-Grotesk"
+    ],
+    "notes": "要求极高易读性及字母数字区分度（如0/O、1/l不可混淆），适合快速瞄视与长者友好界面"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "先用工程标尺蓝人因测量全息虚线优雅勾勒人手与肩颈动态线，紧接极微距特写人手顺滑贴合并精准旋拧原创电木旋钮控制器的舒畅操作实拍（禁原机原型）",
+      "lighting_mood": "5000K柔和洁净不刺眼的工作室自然光配4200K温润侧逆光，细腻刻画电木防滑弧面与滚花金属纹理",
+      "motion_texture": "手指指腹自然顺滑贴合弧面、大型圆形阻尼旋钮精准棘轮咔哒回馈微震动、工程尺寸线微光跟随",
+      "pacing": "踏实稳重又顺畅无比（2-3.5秒/镜），以手指自然旋转操作动作无缝匹配接镜（Action Match Cut）",
+      "prompt_zh": "亨利·德雷夫斯人机工程学（Ergonomics）与“为人类设计”工业温暖美学原创分镜（严禁出现贝尔电话、霍尼韦尔恒温器与宝丽来相机具名原型），清晨5000K洁净工业设计实验室自然光下，先以极具艺术感的工程尺标蓝(#2F5D8A)半透明全息比例测量网格掠过一双真人的手掌与肩颈动态线，紧接着微距特写切入一款完全原创的极简温润电木炭黑(#1B1C1E)与暖白金属(#EFECE4)精密工业桌面控制器——手指轻轻一触顺滑贴合掌心的防滑圆润哑光弧背，旋转一只带有清晰醒目琥珀色(#D9822B)大刻度标尺的45度倾斜高精度圆形阻尼旋钮，展现机器悄然迁就人类的顶级人因商业片质感。",
+      "prompt_en": "Original human-centered ergonomic industrial design cinema inspired by Henry Dreyfuss Designing for People philosophy (strictly NO Bell 500 phone, NO Honeywell round thermostat, NO Polaroid SX-70 replicas), soft 5000K architectural workshop daylight, subtle blueprint blue #2F5D8A anthropometric measurement callout lines briefly tracing natural human hand and posture angles before cutting to extreme macro of a human hand effortlessly gripping an original matte black Bakelite #1B1C1E and warm ivory #EFECE4 precision desktop controller angled at 45 degrees, fingers turning a large tactile knurled rotary dial with ultra-legible amber #D9822B calibration markings."
+    },
+    "ui_web": {
+      "aesthetic_direction": "防眩光高对比无障碍人因设计 × 大热区圆形旋钮直觉交互 UI",
+      "layout_rules": "严格执行最低 48px 易触热区（Fitts Law）与合理阅读行宽，采用柔和护眼人机暖白底 #EFECE4，植入清晰圆形刻度调节控件及高辨识等线图标体系",
+      "micro_interaction": "零延迟即刻精准响应缓动 cubic-bezier(0.2, 0.9, 0.3, 1) (120-160ms)，禁止无意义华而不实耗时动画",
+      "css_tokens": ":root { --hd-bg: #EFECE4; --hd-surface: #FAF9F5; --hd-black: #1B1C1E; --hd-gray: #5A626A; --hd-blue: #2F5D8A; --hd-amber: #D9822B; --hd-radius: 12px; --hd-touch: 48px; }",
+      "best_for": [
+        "智能家居中控与温控面板",
+        "车载安全人机交互HMI",
+        "医疗健康大屏与无障碍适老应用",
+        "精密桌面软硬件控制台"
+      ]
+    },
+    "poster_brand": {
+      "composition": "说明书级清晰导视视觉：以极易辨认的等线象形图标、尺标尺寸引导箭头与45度易读大数字构建极具专业信赖感的工程图录版式",
+      "craft_finish": "350g微防滑质感哑光电木黑或人机暖白特种棉卡纸，开盒扣手位特别做“贴合拇指指腹的半圆指槽模切（Ergonomic Thumb Notch）”并用警示琥珀专色明确指示开合方向",
+      "brand_fit": [
+        "智能家居中控与温控硬件",
+        "高端精密工具与专业相机外设",
+        "健康医疗与适老友好生活器物"
+      ],
+      "brief_template": "运用德雷夫斯“为人设计”人机工程法则打造包装（禁用Bell/Honeywell/Polaroid原型及商标）：以护眼人机暖白（#EFECE4）与哑光电木炭黑（#1B1C1E）微防滑卡纸为主，正面印制标尺蓝（#2F5D8A）尺标指示线与清晰图标，特别在开启处模切贴合拇指大小的轻松指槽并配琥珀色（#D9822B）明确操作箭头。"
+    },
+    "ai_image": {
+      "prompt_zh": "亨利·德雷夫斯人机工程学（Ergonomics）与《为人类设计》工业设计哲学启发（绝对禁止生成贝尔500型电话、霍尼韦尔圆形恒温器、宝丽来SX-70相机或约翰迪尔拖拉机原型），纯原创以人为中心的人因精密工业控制硬件概念：温和顺滑贴合人类手掌虎口曲率的哑光酚醛电木炭黑#1B1C1E与人机暖白#EFECE4机身，控制面呈45度人体自然视距倾斜，居中安放一只极其顺手直觉的微滚花防滑大圆形阻尼旋钮配高对比工程标尺蓝#2F5D8A和醒目琥珀#D9822B大刻度指示，画面侧旁优雅叠加极简干净的“乔与约瑟芬”人体手握尺度工程测绘线稿标注，5000K洁净工业设计实验室自然光",
+      "prompt_en": "Original human-centered ergonomic industrial hardware concept inspired by Henry Dreyfuss Designing for People and Measure of Man philosophy (strictly NO Bell 500 telephone, NO Honeywell round thermostat, NO Polaroid SX-70 camera replicas), softly sculpted matte black phenolic Bakelite #1B1C1E and warm architectural cream #EFECE4 precision desktop dial device angled at an ergonomic 45-degree viewing slope, large intuitive knurled rotary ring with ultra-legible high-contrast blueprint blue #2F5D8A and amber #D9822B indicator markings, overlaid subtly with clean anthropometric hand-grip measurement blueprint callouts, soft 5000K natural workshop daylight",
+      "negative_prompt": "Bell 500 rotary phone, Honeywell round thermostat, Polaroid SX-70 camera, John Deere green tractor, razor-sharp painful corners, unreadable tiny cryptic icons, glossy slippery plastic glare, cluttered chaotic cyberpunk wires, baroque ornaments, surreal non-functional sculpture"
+    },
+    "spatial_product": {
+      "form_language": "100%顺应人体尺度（Joe & Josephine）防撞温润曲面、无割手锋利边角、大热区盲操按键以及贴合自然垂眸视线的45度倾角界面",
+      "materials": "哑光微防滑热固性电木/工程塑料、精细防滑滚花金属控制环、防眩磨砂透明刻度表盘玻璃与柔软耐磨硅胶触区",
+      "lighting_atmosphere": "无刺眼眩光疲劳、极其舒心体贴、令人瞬间产生深厚信赖与轻松幸福感的专业人因友好空间"
+    }
+  },
+  "anti_patterns": [
+    "为了外形酷炫做出割手锋利0度直棱角与大面积易打滑、反光刺眼的高亮塑料面板",
+    "摆出一排十几个必须看说明书才能猜中功能的微缩文字暗色小按钮",
+    "忽视老人、左撇子及弱视人群使用感受，使用低对比微弱灰字虐待视觉",
+    "直接仿制或商业使用贝尔500型电话、霍尼韦尔圆形恒温器、宝丽来SX-70等现存注册商标产品外观"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "雷蒙德·罗维",
+      "role_split": "德雷夫斯人机手握尺度与直觉防呆逻辑 65% / 罗维MAYA亲和圆角与高光商业魅力 35%",
+      "use_case": "消费级爆款智能家居硬件、新能源汽车座舱与国民效率电商App"
+    },
+    {
+      "partner": "瓦尔特·格罗皮乌斯",
+      "role_split": "德雷夫斯高对比图标热区与护眼色域 60% / 格罗皮乌斯极净白灰功能分区秩序 40%",
+      "use_case": "专业医疗健康大屏、智慧楼宇中控台与精密制造SaaS软件"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Cooper Hewitt 亨利·德雷夫斯档案与产品典藏",
+      "institution": "Cooper Hewitt, Smithsonian Design Museum",
+      "url": "https://collection.cooperhewitt.org/"
+    },
+    {
+      "title": "MoMA 德雷夫斯经典工业设计收藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6828,
+  "markdown_rel_path": "艺术家/07-美国工业设计与流线型/亨利·德雷夫斯.md"
+}

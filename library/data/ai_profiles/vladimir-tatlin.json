@@ -1,0 +1,162 @@
+{
+  "id": "vladimir-tatlin",
+  "name": "弗拉基米尔·塔特林",
+  "english_name": "Vladimir Tatlin",
+  "aliases": [
+    "塔特林",
+    "弗拉基米尔·叶夫格拉福维奇·塔特林"
+  ],
+  "tier": "S",
+  "chapter": "第05章 现代主义设计的萌起",
+  "movement": "俄国构成主义（Constructivism）",
+  "era": "1885-1953（巅峰期 1914-1932）",
+  "copyright_level": "green",
+  "copyright_guardrail": "1953年逝世已逾70年进入公有领域，可自由调用其真实材质组合（Faktura）、角隅悬吊张力与双螺旋动态斜轴结构语法；仅须避免直接盗用现代博物馆重建模型的第三方版权摄影照片",
+  "one_liner": "俄国构成主义第一奠基人，提出“真实材料置于真实空间（Faktura）”信条，以未建成的《第三国际纪念塔》开创20世纪动态钢铁巨构与外骨骼设计美学",
+  "mood_tags": [
+    "工程师美学",
+    "动态乌托邦",
+    "材料真实性",
+    "空间张力",
+    "先锋结构狂飙"
+  ],
+  "form_tags": [
+    "倾斜双螺旋钢桁架",
+    "悬吊角隅反浮雕",
+    "自转几何玻璃内胆",
+    "裸露铆接与钢丝拉索"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "材料真实性（Faktura）：暴露生铁、原木、玻璃与钢丝的物理重量与肌理，拒绝任何虚假贴皮或饰面伪装",
+    "角隅破壁悬吊（Counter-Relief）：利用钢丝拉索切入垂直角落，把边界死角激活为真实力学张力场",
+    "倾斜双螺旋动势：用15-30度前倾主轴与向上交织的双螺旋桁架彻底反抗静态垂直重力",
+    "开放骨骼嵌套纯几何体：以狂放外露的钢铁桁架包裹内部稳定自转的立方体、金字塔、圆柱体玻璃空间",
+    "结构节点零隐藏：螺丝、焊疤、锚点与支撑拉杆直接外露为视觉主语法"
+  ],
+  "color_palette": [
+    {
+      "name": "冷轧锻铁灰",
+      "hex": "#3E4347",
+      "role": "主色",
+      "usage": "占40%，呈现锻铁钢架、铆接角铁与重型外骨骼底色"
+    },
+    {
+      "name": "工业焊锡银",
+      "hex": "#A6ACB2",
+      "role": "辅色",
+      "usage": "占20%，用于绷紧钢丝拉索、磨亮金属紧固件与玻璃冷反光"
+    },
+    {
+      "name": "革命铁锈红",
+      "hex": "#B32E24",
+      "role": "点缀",
+      "usage": "占15%，源自红丹防锈底漆、警戒刻度与视觉焦点激发色"
+    },
+    {
+      "name": "工程蓝图米",
+      "hex": "#E3DDD1",
+      "role": "底色",
+      "usage": "占15%，原木白蜡、工程底纸与浅色UI背景基底"
+    },
+    {
+      "name": "机油炭黑",
+      "hex": "#191B1D",
+      "role": "深墨",
+      "usage": "占10%，深槽结构暗影、机械墨线与深色模式基底"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正大黑",
+      "汉仪机械体",
+      "思源黑体 Heavy"
+    ],
+    "latin": [
+      "DIN 1451 Engschrift",
+      "Eurostile Bold Extended",
+      "JetBrains Mono"
+    ],
+    "notes": "主标追求粗重硬核机械压迫感，数据与规格部分搭配等宽字体模仿工厂钢印铭牌"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极低机位超广角螺旋仰拍（Worm-eye Orbital），高速穿越前景外露斜向钢梁并推入内部旋转玻璃体",
+      "lighting_mood": "4800K 北方寒冬微雾天光勾勒冰冷铁青金属轮廓，碰撞仓内 2600K 暖橙信标微光或焊弧亮点",
+      "motion_texture": "沉重齿轮缓慢咬合、玻璃仓按年/月/日不同角速度独立旋转、寒雾穿流开放钢桁架",
+      "pacing": "深沉重工节奏，前景斜钢梁高速划屏遮挡硬切（Whip Wipe Cut），辅以钢丝嗡鸣与机械共振",
+      "prompt_zh": "弗拉基米尔·塔特林俄国构成主义机械巨构科幻电影分镜，极低机位超广角螺旋仰拍穿越400米斜轴双螺旋生铁与铁锈红钢桁架巨塔，钢架间绷紧锐利钢丝拉索并裸露粗粝铆钉接缝，桁架内部悬浮缓缓自转的透明玻璃立方体与金字塔控制舱，4800K北方寒冬微雾天光碰撞仓内暖橙工业微光，真实Faktura材质肌理。",
+      "prompt_en": "Vladimir Tatlin Constructivist monumental cinema, extreme low-angle wide orbital camera rising through a colossal 400-meter tilted double-helix iron and rust-red steel lattice tower, tensioned steel cables and exposed industrial rivets cutting across foreground, suspended transparent glass cube and pyramid chambers slowly rotating inside open metal skeleton, 4800K cold misty northern light contrasting with warm amber signal glows, raw Faktura iron, wood, and glass materiality."
+    },
+    "ui_web": {
+      "aesthetic_direction": "外骨骼网格裸露式工业 HUD 与重型数字工程界面",
+      "layout_rules": "零圆角（0px），显式展示栅格坐标线、角落十字铆钉锚点与15-20度斜向导轨线，善用透明叠加面板模拟旋转玻璃舱",
+      "micro_interaction": "机械棘轮顿挫感缓动 cubic-bezier(0.16, 1, 0.3, 1)，悬停触发坐标准星对齐与铁锈红 #B32E24 警戒线展开",
+      "css_tokens": ":root { --vt-bg-light: #E3DDD1; --vt-bg-dark: #191B1D; --vt-iron: #3E4347; --vt-silver: #A6ACB2; --vt-rust: #B32E24; --vt-glass: rgba(255,255,255,0.14); --vt-radius: 0px; }",
+      "best_for": [
+        "航空航天与重工监控平台",
+        "3D参数化工业软件",
+        "先锋电子音乐厂牌官网",
+        "硬核科幻游戏HUD"
+      ]
+    },
+    "poster_brand": {
+      "composition": "破除传统横平竖直，以 20-30 度倾斜受力中轴斜刺全版，利用角隅悬吊定位聚焦主标题与数字铭牌",
+      "craft_finish": "粗粝工业灰板卡纸、原浆牛皮纸或铝箔贴面卡，采用真实金属铆钉/螺钉装订、裸露书脊及粗厚丝网油墨印制",
+      "brand_fit": [
+        "硬核声学与极客硬件设备",
+        "先锋机械腕表与潮牌外盒",
+        "建筑与雕塑当代艺术大展"
+      ],
+      "brief_template": "以塔特林“真实材料Faktura”法则重构产品包装：采用外露式工业灰卡盒配真实金属紧固铆钉与局部高透玻璃/亚克力视窗，字距粗犷且沿斜轴构成，只使用冷锻铁灰（#3E4347）与铁锈红（#B32E24）传达硬核工程机械魅力。"
+    },
+    "ai_image": {
+      "prompt_zh": "弗拉基米尔·塔特林俄国构成主义艺术风格，真实工业材料肌理（Faktura），倾斜双螺旋生铁与钢架桁架，悬吊于90度房间墙角的角隅反浮雕空间张力，拉紧细钢丝拉索与粗粝原木、弯折铁皮、透明平板玻璃穿插交织，内部嵌套几何玻璃立方体与金字塔，23度动态斜轴冲破重力，裸露铆钉与焊接节点，冷轧锻铁灰#3E4347撞铁锈红#B32E24，北方冷冽自然光，戏剧性大广角仰拍",
+      "prompt_en": "Vladimir Tatlin Russian Constructivism art and sculptural architecture, authentic Faktura truth-to-materials combining raw cold-rolled sheet iron, rough natural wood, plate glass, and taut tensioned steel wires, Counter-Relief dynamic corner suspension or Monument to the Third International tilted double-helix metal truss lattice enclosing suspended geometric glass cube and pyramid, exposed rivets and joints, 23-degree diagonal axis, forge iron gray #3E4347 and rust red #B32E24, dramatic worm-eye perspective, crisp northern light",
+      "negative_prompt": "smooth glossy plastic, polished chrome sci-fi luxury, ornamental floral scrolls, classical marble statues, decorative baroque frames, soft pastel watercolor, symmetrical static pyramid, fake wood-grain sticker, blurry soft glow, neat hidden joints"
+    },
+    "spatial_product": {
+      "form_language": "外骨骼支撑式裸露架构（Exoskeleton），产品零件连杆诚实外显；展陈空间善用直角拐角斜拉悬吊构筑与透明中空几何仓",
+      "materials": "红丹防锈漆角钢、喷砂冷轧黑铁板、无涂装不锈钢拉索与花篮螺丝、原木自然纹白蜡木、高透夹胶工业玻璃",
+      "lighting_atmosphere": "北方天光照透多层斜向交错桁架投下强烈力学网影，呈现刚毅、透明、充满未来乌托邦工程热血的空间场域"
+    }
+  },
+  "anti_patterns": [
+    "缺乏精确几何与张力力学，把材料胡乱堆叠成廉价废品回收站",
+    "在光滑塑料件表面人工绘制假铁锈漆，严重背叛真实材料（Faktura）信条",
+    "只知堆砌苏联政治红旗宣传符号，丢失三维空间骨骼与斜轴动力学精髓",
+    "未在狂放钢桁架内部加入纯净克制的透明几何体做视觉平衡"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "埃尔·利西茨基",
+      "role_split": "塔特林三维力学钢骨与真实材色 70% / 利西茨基轴测几何与红黑先锋排版 30%",
+      "use_case": "硬核科幻电影片头、精密科技硬件发布会、建筑空间数字大展"
+    },
+    {
+      "partner": "彼得·贝伦斯",
+      "role_split": "塔特林外露桁架斜轴空间 60% / 贝伦斯德系企业VI秩序与黄铜精密尺度 40%",
+      "use_case": "能源重工企业展厅、旗舰机械硬件工业设计"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "泰特现代美术馆塔特林档案",
+      "institution": "Tate",
+      "url": "https://www.tate.org.uk/art"
+    },
+    {
+      "title": "MoMA 俄国构成主义馆藏检索",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6527,
+  "markdown_rel_path": "艺术家/05-现代主义萌起/弗拉基米尔·塔特林.md"
+}

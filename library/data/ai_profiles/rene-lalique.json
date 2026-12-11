@@ -1,0 +1,169 @@
+{
+  "id": "rene-lalique",
+  "name": "勒内·拉利克",
+  "english_name": "René Lalique",
+  "aliases": [
+    "拉里克",
+    "拉利克",
+    "Rene Lalique"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "新艺术运动珠宝（Art Nouveau） × 装饰艺术运动玻璃（Art Deco）",
+  "era": "1860-1945（新艺术珠宝 1895-1912 / 玻璃巅峰 1912-1940）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "谨慎衍生（1945年逝世已逾80年，但现代奢侈品品牌 Lalique S.A. 仍在持续商业运营复刻其部分经典器型与商标）；仅调用其透光工艺语法、蛋白石光学质感与自然造型理念进行原创创作，严禁抄袭现售经典瓶型与品牌字标。",
+  "one_liner": "唯一横跨新艺术妖冶珠宝与Art Deco工业水晶的双巅峰巨匠，以无胎透明珐琅与乳白磨砂蛋白石玻璃颠覆“宝石克重决定奢华”陈规。",
+  "mood_tags": [
+    "精灵空灵",
+    "冰晶奢华",
+    "奇幻魅惑",
+    "精密冷艳",
+    "神圣透光"
+  ],
+  "form_tags": [
+    "无胎透明珐琅翼膜",
+    "乳白浮雕压铸水晶",
+    "生物变形混合体",
+    "对称节律羽翼"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "造型与透光诗意高于材料原价：拒绝对钻石黄金做庸俗堆砌，善用玻璃、牛角与半宝石营造灵气",
+    "无胎透明珐琅（Plique-a-jour）翼膜光影：金属细丝分隔半透釉面，让光线穿透如微型彩窗",
+    "蛋白石乳白磨砂玻璃质感（Opalescence）：靠厚度差与磨砂对比折射冷蓝微暖虹光，不涂俗气油漆",
+    "自然神性与妖冶变形母题：偏好蜻蜓、蝉、天鹅、羽毛与水波，兼具奇幻魅惑与圣洁冷冽",
+    "从有机奇幻向精密对称演进：自由切换新艺术曲线薄翼与Art Deco平行辐射几何浮雕"
+  ],
+  "color_palette": [
+    {
+      "name": "蛋白乳光玻璃",
+      "hex": "#DCE8E6",
+      "role": "核心材质主色",
+      "usage": "模拟拉利克磨砂蛋白石玻璃受光后泛出的冰白微蓝乳光，占约35%"
+    },
+    {
+      "name": "翠玉绿玉髓",
+      "hex": "#5E9B8A",
+      "role": "精灵宝石色",
+      "usage": "用于无胎珐琅翅膀、玉髓雕塑主视觉点缀，清冷妖冶"
+    },
+    {
+      "name": "冰晶天蓝珐琅",
+      "hex": "#7C9BB5",
+      "role": "透光渐变辅色",
+      "usage": "用于透明翅脉渐变、玻璃凹槽透光阴影与UI冷调呼吸框"
+    },
+    {
+      "name": "哑光锻金",
+      "hex": "#C7A652",
+      "role": "极细线框金",
+      "usage": "用于极细金属丝网格分隔（Filigree），切忌大片亮闪土豪金"
+    },
+    {
+      "name": "深夜黑丝绒",
+      "hex": "#14181D",
+      "role": "展陈衬底色",
+      "usage": "为透光玻璃与宝石提供绝佳暗黑托底，点亮蛋白石光晕"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪玄宋 Light",
+      "方正风雅宋",
+      "瘦高精致无衬线体"
+    ],
+    "latin": [
+      "Cinzel",
+      "Bodoni Moda",
+      "Futura Light"
+    ],
+    "notes": "字形需极度纤细精准并保持高字距，像刻在玻璃瓶肩的徽记一样克制冷艳。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极稳重微距环绕滑轨推镜（Macro Orbital Slider），随视角旋转展现蛋白石玻璃随角度变幻的折射虹彩",
+      "lighting_mood": "暗夜黑盒环境配底部及背面强聚光穿透（Dark Void + Back/Bottom Rim Light），激发冰晶蛋白石泛光",
+      "motion_texture": "玻璃折射焦散光波（Caustics）在暗面上游走，薄脆半透珐琅羽翼微震，细微冷银冰晶光尘",
+      "pacing": "精密腕表或顶级香水大片节奏（3-5秒/镜），适配焦散光斑叠化与镜面折射转场",
+      "prompt_zh": "勒内·拉利克新艺术与冰晶玻璃美学分镜，深邃暗夜黑丝绒极简空间，中心主体由磨砂蛋白石乳白水晶玻璃与无胎透明翠蓝珐琅羽翼构筑，精细哑光金丝脉络分隔如微型彩窗，冷冽聚光从底部与背面穿透材质发出冰晶蛋白石虹光（Opalescence）与柔和焦散光波，微距环绕滑轨缓慢推镜，冷艳、空灵、宛如高定珠宝与精灵圣物级的精密奢侈品电影质感。",
+      "prompt_en": "Rene Lalique luxury cinematography, deep dark velvet void studio backdrop, central subject crafted from frosted opalescent molded crystal glass and translucent plique-a-jour enamel wings in celadon emerald and ice blue with fine matte gold filigree veins, intense bottom-and-back rim light creating luminous opalescent glow and delicate glass caustics, ultra-smooth macro orbital dolly shot, ethereal precision luxury film aesthetic."
+    },
+    "ui_web": {
+      "aesthetic_direction": "深夜丝绒蛋白石玻璃 UI：极暗背景上悬浮高精磨砂乳光卡片、细哑金线框与翡翠冰蓝微透流光",
+      "layout_rules": "对称或放射节律排列，利用极细1px分割线与 SVG 羽翼/折射线框替代笨重阴影色块",
+      "micro_interaction": "精密平滑减速 cubic-bezier(0.19, 1, 0.22, 1)，悬停触发斜向蛋白石冷光扫过卡片表面",
+      "css_tokens": ":root { --bg-velvet: #14181D; --glass-opal: rgba(220, 232, 230, 0.08); --text-opal: #DCE8E6; --accent-chrysoprase: #5E9B8A; --accent-ice: #7C9BB5; --accent-gold: #C7A652; --border-filigree: 1px solid rgba(199, 166, 82, 0.32); --backdrop-opal: blur(20px) saturate(130%); --ease-crystal: cubic-bezier(0.19, 1, 0.22, 1); }",
+      "best_for": [
+        "高定珠宝与腕表品牌官网",
+        "高端沙龙香水电商站",
+        "精密声学/光学硬件发布页",
+        "奇幻数字艺术藏品馆"
+      ]
+    },
+    "poster_brand": {
+      "composition": "深夜黑丝绒底托起唯一发光透亮玻璃或珠宝容器主体，周边保持绝对克制，品牌标题极简置顶或底置",
+      "craft_finish": "容器主推“局部抛光亮面 × 酸蚀磨砂蛋白石玻璃”厚度差浮雕；外盒选用深黑特种纸配极细哑金线条与多阶无色精雕压纹",
+      "brand_fit": [
+        "高端香水与精华瓶身",
+        "顶奢金酒/冰酒玻璃瓶",
+        "高定珠宝礼盒",
+        "精密美妆工具"
+      ],
+      "brief_template": "调用拉利克材质诗学做原创设计（严禁复刻现售经典款瓶型）：利用局部磨砂蛋白石玻璃、透明镂空珐琅色域与极细哑金分割线构造主视觉，强调背光穿透下的光影层次感，图案原创演绎羽毛、水波或昆虫翅脉节律，配高冷细衬线或极简几何字母。"
+    },
+    "ai_image": {
+      "prompt_zh": "勒内·拉利克高级艺术美学视觉，融合无胎透明珐琅（Plique-a-jour）精灵翼膜与Art Deco乳白磨砂蛋白石压铸水晶浮雕，极细哑光金丝脉络分隔出翡翠绿玉髓与冰晶天蓝的透光色彩渐变，平行节律雕刻的羽毛、蜻蜓薄翼或流动水波纹样，置于深邃深夜黑丝绒背景上，强烈的底部与背部冷光穿透材质产生梦幻蛋白石乳光折射与微弱焦散光斑，顶奢珠宝与艺术玻璃摄影级微距质感。",
+      "prompt_en": "In the style of Rene Lalique, museum-grade Art Nouveau plique-a-jour transparent enamel and Art Deco frosted opalescent molded crystal glass artwork, delicate matte gold filigree veins enclosing luminous celadon green and ice blue stained-glass wings, rhythmic sculptural relief of feathers, dragonflies and flowing water ripples, resting on deep midnight black velvet backdrop, dramatic backlit studio rim lighting revealing iridescent opalescence and delicate glass caustics, macro luxury photography.",
+      "negative_prompt": "cheap transparent plastic, harsh neon rainbow, chunky gaudy diamonds, flat opaque matte paint, muddy brown background, messy rough sketch, cluttered text, cartoon style"
+    },
+    "spatial_product": {
+      "form_language": "对称辐射状节律造型，将透光压花玻璃面板直接作为建筑发光界面或精巧工业外壳",
+      "materials": "乳白磨砂压花浮雕玻璃（内置侧导光灯带）、拉丝香槟镍金属、黑檀木或深夜大理石衬底",
+      "lighting_atmosphere": "冰清玉洁的顶奢沙龙与游轮头等舱艺术走廊，玻璃材质本身散发柔美冷暖双色晕光"
+    }
+  },
+  "anti_patterns": [
+    "用全透明硬反光塑料质感取代“半透磨砂蛋白石乳光”",
+    "堆砌大颗炫目钻石或亮闪黄金，违背以造型诗意取胜的设计哲学",
+    "使用亮色杂乱背景导致透光折射细节完全淹没失效",
+    "直接模仿或复刻现代 Lalique 公司仍在售卖的经典瓶型或注册商标"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "埃米尔·加莱",
+      "role_split": "拉利克控冰晶对称结构与精灵透光质感 70% / 加莱控深森苔藓暮紫幽微氛围 30%",
+      "use_case": "奇幻自然高奢香水大片、森林精灵题材美术"
+    },
+    {
+      "partner": "古斯塔夫·克里姆特",
+      "role_split": "拉利克控磨砂水晶透光三维体 70% / 克里姆特控局部金箔马赛克边框 30%",
+      "use_case": "顶奢节日限量珠宝/酒水包装与视觉片头"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "葡萄牙古尔本基安博物馆拉利克珠宝总库",
+      "institution": "Calouste Gulbenkian Museum",
+      "url": "https://gulbenkian.pt/museu"
+    },
+    {
+      "title": "法国拉利克博物馆",
+      "institution": "Musée Lalique",
+      "url": "https://www.musee-lalique.com"
+    },
+    {
+      "title": "大都会艺术博物馆拉利克特藏",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org"
+    }
+  ],
+  "char_count": 5487,
+  "markdown_rel_path": "艺术家/03-新艺术运动/勒内·拉利克.md"
+}

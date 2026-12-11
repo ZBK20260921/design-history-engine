@@ -1,0 +1,168 @@
+{
+  "id": "jony-ive",
+  "name": "乔纳森·艾夫",
+  "english_name": "Jony Ive",
+  "aliases": [
+    "Sir Jonathan Paul Ive",
+    "KBE",
+    "苹果前首席设计官",
+    "LoveFrom 联合创始人"
+  ],
+  "tier": "S",
+  "chapter": "第10章 后现代主义与多元化设计",
+  "movement": "当代精密消费电子极简主义 / CNC 一体成型金属艺 / 软硬融合设计",
+  "era": "1967–（活跃期 1992–至今）",
+  "copyright_level": "red",
+  "copyright_guardrail": "乔纳森·艾夫仍在世并主持LoveFrom，Apple及LoveFrom商业版权与外观专利受严格保护。严禁1:1复刻iPhone/iPad/MacBook/iPod/AirPods/Apple Watch/iMac或Apple Park具体轮廓，严禁出现苹果或LoveFrom商标；仅抽象调用CNC整体铝材铣削一体成型、G2连续曲率圆角、喷砂金属×黑曜石玻璃无接缝贴合及极净实验室棚拍美学。",
+  "one_liner": "以整块实心金属 CNC 切削雕琢无接缝的一体化精密曲面，用减法与 G2 连续弧角让冷硬科技升华为掌心丝缎。",
+  "mood_tags": [
+    "精密冷冽",
+    "完美主义",
+    "丝缎触感",
+    "极净未来",
+    "人性科技"
+  ],
+  "form_tags": [
+    "CNC 铝一体成型",
+    "G2 连续曲率圆角",
+    "微米级喷砂氧化金属",
+    "黑曜石玻璃全贴合",
+    "隐藏接缝无螺丝表面"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "一体成型工艺即造型（Unibody Honesty）：摒弃廉价拼装接缝与外露螺丝，展现整块金属切削后外皮与骨架合一的密度感",
+    "G2 连续曲率圆角（Squircle）：所有硬件与 UI 边界保证顺滑曲率过渡，让灯光沿弧边拉出无折痕的丝滑渐变高光",
+    "硬件消隐让渡给交互与人：消灭多余按键、散热孔与贴纸，借助喷砂氧化铝银与深黑玻璃的精细反差赋予绝对尊严"
+  ],
+  "color_palette": [
+    {
+      "name": "CNC 阳极氧化铝银",
+      "hex": "#D5D8DC",
+      "role": "标志基座金属色",
+      "usage": "微珠喷砂铝合金外壳主色调，呈现温润细腻的漫反射金属丝光"
+    },
+    {
+      "name": "深空黑曜石光学玻璃",
+      "hex": "#1D1D1F",
+      "role": "深度高端主色",
+      "usage": "全贴合光学玻璃黑面、暗调影棚无影背景与极致高级交互基底"
+    },
+    {
+      "name": "实验室极净柔光白",
+      "hex": "#F5F5F7",
+      "role": "洁净空间底色",
+      "usage": "非刺眼死白的纯净白纸包装、高信赖极简页面与展陈柔和底台"
+    },
+    {
+      "name": "微蚀刻钛灰",
+      "hex": "#86868B",
+      "role": "精密文字参数灰",
+      "usage": "背面激光蚀刻工程小字与界面中立次级辅助信息色"
+    },
+    {
+      "name": "纯净光学科技蓝",
+      "hex": "#4A90E2",
+      "role": "理性交互触发色",
+      "usage": "唯一高纯度系统指示点与核心操作高亮锚点蓝"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "苹方（PingFang SC）Light/Regular 或思源黑体 Normal",
+      "严丝合缝基线居中对齐"
+    ],
+    "latin": [
+      "SF Pro Display 体系思路",
+      "Helvetica Neue Light",
+      "LoveFrom Serif 精修衬线点缀"
+    ],
+    "notes": "文案不超过五个字的自信短句，绝不堆砌感叹号，依靠超大纯净留白彰显产品本身自信"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "超高帧率极净微距缓慢轨道环绕（Macro Orbit）与无缝线性顶光扫掠金属倒角边缘",
+      "lighting_mood": "深空黑曜石无影棚内一道极纯洁的柔光箱弧边扫光，令喷砂银铝泛出渐进丝缎高光",
+      "motion_texture": "金属微珠颗粒光感细腻流动、精密机械空气阻尼盖板 4 秒丝滑降落、液体切削高精度表面光泽",
+      "pacing": "极度沉稳从容的材质展示节拍，一个镜头专注阐明一种金属与玻璃的物理工艺魅力",
+      "prompt_zh": "顶级精密消费电子工业设计大片，极清微距缓慢轨道横移镜头。深空黑曜石纯黑无影棚中悬浮一件全新原创的极简金属计算器或桌面音响原型，整块微珠喷砂阳极氧化银铝一体成型，拥有丝滑连续 G2 曲率圆角与发丝般精细抛光倒角，正面全贴合深黑防眩光学玻璃，零螺丝与接缝，线性顶柔光掠过表面拉出绝美金属渐进高光，8K 商业级写实无商标。",
+      "prompt_en": "Flagship precision industrial design film, ultra-sharp slow macro orbit in an infinite obsidian-black studio. Showcasing an original minimalist modular audio object machined from a solid block of micro-bead blasted anodized silver aluminum (Unibody), featuring G2 continuous squircle corners, a razor-fine diamond-cut chamfer, and flush black anti-reflective glass with zero seams or logos. A linear softbox sweeps slowly across the edges producing silky specular roll-off, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "精密硬件叙事网页：柔光白与黑曜石极净画布上悬浮微距硬件局部，利用滚动视差与极简短句制造顶级科技信赖感",
+      "layout_rules": "12 列隐形栅格、宽阔呼吸留白、22px 连续平滑圆角（Squircle）与半透明毛玻璃吸顶栏",
+      "micro_interaction": "随鼠标与页面滚动实时驱动的光影高光偏移与物理阻尼缓动停顿，简洁零多余弹跳",
+      "css_tokens": "--ji-studio-white: #F5F5F7; --ji-obsidian-black: #1D1D1F; --ji-anodized-silver: #D5D8DC; --ji-etched-grey: #86868B; --ji-tech-blue: #4A90E2; --ji-font-sans: 'SF Pro Display', 'PingFang SC', 'Source Han Sans CN', sans-serif;",
+      "best_for": [
+        "消费级智能硬件发布官网",
+        "精密生产力创意桌面软件 UI",
+        "科技美学与高端声学设备门户",
+        "极简高效数字工作空间"
+      ]
+    },
+    "poster_brand": {
+      "composition": "70% 纯洁柔光白纸底正中仅保留极简精准的产品顶面微浮雕轮廓或净物正投影，文字克制居中排列且高度凝练",
+      "craft_finish": "高密度加厚雪白微磨砂触感硬纸天地盖，精确标定盒壁间隙实现 4 秒丝滑空气阻尼开合，内衬使用无缝纯白热压再生纸浆托替代塑料泡沫",
+      "brand_fit": [
+        "旗舰声学耳机与智能音箱",
+        "精密光学与理容电子电器",
+        "高端智能穿戴手表",
+        "奢华科技设计年鉴"
+      ],
+      "brief_template": "为[品牌/产品]打造精密一体极简包装（严禁模仿 iPhone/AirPods/MacBook 等苹果既有包装及商标）：采用高平整柔光白触感硬卡纸天地盖，借精准公差达成优雅缓慢空气阻尼滑开体验，内衬改用光洁无缝白纸浆模塑卡槽，盒盖仅作同色微浮雕轮廓压凹与克制细灰字体。"
+    },
+    "ai_image": {
+      "prompt_zh": "当代精密工业设计棚拍微距静物摄影，全新原创设计的极简桌面智能控制旋钮或便携高保真音频模块概念原型，整块微珠喷砂阳极氧化铝银一体成型外壳，边角呈现出无比顺滑柔和的 G2 连续曲率圆角与一丝微亮抛光倒角，无缝嵌入深黑镜面光学玻璃，机表毫无接缝、螺丝及商业标识。孤立陈列在柔和微弧的极净纯白实验室台面上，柔顺线性顶灯拉出丝缎般高光渐层，8K 商业级写实渲染。",
+      "prompt_en": "Contemporary precision industrial design studio photograph of an original minimalist smart audio module machined from a single block of micro-bead blasted anodized silver aluminum (Unibody), displaying ultra-smooth G2 continuous squircle corners, a razor-fine diamond-cut polished chamfer, and flush obsidian glass with zero visible seams, screws, or logos. Resting on an ultra-clean soft-white cyclorama under linear top studio light with silky specular roll-off, 8k.",
+      "negative_prompt": "iPhone, iPod, iMac, MacBook, iPad, Apple Watch, AirPods, Apple logo, LoveFrom, visible screws, messy plastic seams, RGB gaming LEDs, crowded buttons, cheap chrome gloss, stickers, low resolution"
+    },
+    "spatial_product": {
+      "form_language": "展示台隐藏一切下挂铁管线缆，依靠大悬挑整块喷砂铝板与厚实无节浅白橡木展台安静托起实体，空间边界由整块巨幅超白玻璃与无缝石材围合",
+      "materials": "微珠喷砂阳极氧化铝材、低铁高透超白夹胶玻璃、细腻实木浅白橡木、无缝可丽耐及哑光精细微水泥地面",
+      "lighting_atmosphere": "全面启用宛如阴天均质自然光的大尺度顶棚软膜均匀漫射（Seamless Luminous Ceiling），完全消除刺眼直射光斑"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻 iPhone、iPad、MacBook、iPod、AirPods、Apple Watch、iMac G3 原产品外观，严禁出现苹果或 LoveFrom 商标",
+    "严禁退化成毫无微米材质感、缺少 G2 连续光影过渡的廉价白塑料“圆角方砖块”",
+    "严禁强行堆砌参数贴纸、外露劣质自攻螺丝孔或高频闪烁的廉价 RGB 灯光",
+    "严禁为了表面光滑而彻底牺牲人体工学握持实用性及可维修持久度"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "迪特·拉姆斯",
+      "role_split": "拉姆斯定高度理性的功能按键逻辑与微弱色标导引；艾夫注入 CNC 一体成型金属材质精密度与 G2 曲线手感升级",
+      "use_case": "专业级桌面模块化合成器、高端极简专业相机与生产力设备"
+    },
+    {
+      "partner": "原研哉",
+      "role_split": "艾夫主导核心金属与光学玻璃硬件造型及极净棚拍视觉；原研哉负责东方和纸触觉包装文案与“空”之留白传播节奏",
+      "use_case": "高端数字健康/美容仪器全链路品牌打造、概念智能生活硬件"
+    },
+    {
+      "partner": "诺曼·福斯特",
+      "role_split": "艾夫掌管人手尺度消费设备、界面精密度与内饰金属触感；福斯特构筑大跨度斜网透光高技商业旗舰总部与空间",
+      "use_case": "未来主义科技企业旗舰店与数字智能体验园区"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "LoveFrom Official Website (Sir Jony Ive)",
+      "institution": "LoveFrom",
+      "url": "https://www.lovefrom.com/"
+    },
+    {
+      "title": "MoMA Collection — Industrial Design & Jonathan Ive",
+      "institution": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 5393,
+  "markdown_rel_path": "艺术家/10-后现代与多元化设计/乔纳森·艾夫.md"
+}

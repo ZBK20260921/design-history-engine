@@ -1,0 +1,161 @@
+{
+  "id": "wassily-kandinsky",
+  "name": "瓦西里·康定斯基",
+  "english_name": "Wassily Kandinsky",
+  "aliases": [
+    "康定斯基",
+    "瓦西里·瓦西里耶维奇·康定斯基"
+  ],
+  "tier": "S",
+  "chapter": "第06章 包豪斯",
+  "movement": "抽象艺术先驱 / 包豪斯形式理论大师（Der Blaue Reiter / Bauhaus）",
+  "era": "1866-1944（包豪斯几何抽象巅峰期 1922-1933）",
+  "copyright_level": "green",
+  "copyright_guardrail": "1944年逝世已逾80年进入全球公有领域，其《点、线、面》视觉力学法则、黄三角/红方/蓝圆公理与包豪斯几何交响构图均可自由安全商用",
+  "one_liner": "纯抽象艺术开创者与包豪斯《点、线、面》宗师；确立“黄三角、红正方、蓝圆形”经典通感公理，将视觉设计演绎成精密激昂的交响总谱",
+  "mood_tags": [
+    "视觉交响乐",
+    "几何动力学",
+    "精神通感",
+    "点线面原子",
+    "锐利碰撞"
+  ],
+  "form_tags": [
+    "黄三角红方蓝圆公理",
+    "交叉射线与棋盘格",
+    "漂浮半透明重合圆",
+    "波浪锐角力度轨迹"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "点线面物理重力法则：点为第一声落音，线是外力推动轨迹（直冷斜冲折线冲突），画幅上轻下重、左下至右上为升华动线",
+    "包豪斯三形三色公理（1923）：黄色配锐角三角（尖锐高音）、红色配正方（稳重中音）、蓝色配正圆（深邃和弦）",
+    "声画通感交响架构：用如琴弦般的细黑长直线交叉串联大小圆盘与锯齿波纹，使平面布局宛如可听的音乐总谱",
+    "天体暖米呼吸共鸣腔：几何集群须聚散有致地漂浮在充足暖米或深空虚空底色上，留足声波扩散余地",
+    "半透明圆环叠色晕轮：圆形边缘保留微弱大气层光晕，交叠时产生透明叠加混色共鸣"
+  ],
+  "color_palette": [
+    {
+      "name": "天体暖米",
+      "hex": "#EFE9DA",
+      "role": "底色",
+      "usage": "占45%，温润亚麻画布底与UI透气共鸣空间底色"
+    },
+    {
+      "name": "交响墨黑",
+      "hex": "#1A1B1E",
+      "role": "主骨架",
+      "usage": "占20%，决定性圆点、交叉长直线琴弦与黑白小棋盘格节奏"
+    },
+    {
+      "name": "尖锐柠檬黄",
+      "hex": "#EFC529",
+      "role": "三角形主色",
+      "usage": "占12%，专配锐角三角形、高频突破口与尖锐警示锚点"
+    },
+    {
+      "name": "沉稳朱砂红",
+      "hex": "#C9382B",
+      "role": "正方形主色",
+      "usage": "占12%，专配正方形稳固容器与炽热中音核心重心"
+    },
+    {
+      "name": "深邃群青蓝",
+      "hex": "#204A87",
+      "role": "圆形主色",
+      "usage": "占11%，专配深邃同心圆环、安静场域与声波共鸣中心"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Bold",
+      "汉仪玄宋"
+    ],
+    "latin": [
+      "Futura",
+      "Kabel",
+      "Century Gothic"
+    ],
+    "notes": "几何正圆感强的无衬线体（如Kabel/Futura）最能与圆、方、三角几何视觉语汇无缝融合"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "在天体暖米无限空间内平稳滑翔跟随细黑直线推进，撞击几何节点触发旋转拉远展现宏大交响全景",
+      "lighting_mood": "5300K纯净画廊平光呈现纯正色块，局部黑蓝圆形外缘伴随微弱光学星云光晕与画布纹理呼吸",
+      "motion_texture": "黑色琴弦直线受敲击后的高频微震动、半透明三原色圆盘交叠混色流动与小棋盘格闪烁",
+      "pacing": "严格踩点交响乐或电子乐节拍，采用向量直线划过转场（Vector Line Sweep）与圆形虹膜聚焦切镜",
+      "prompt_zh": "瓦西里·康定斯基包豪斯几何抽象交响与《点、线、面》动态视觉分镜，在温润天体暖米(#EFE9DA)无限画卷中，纯正几何元素伴随交响乐节奏物理性苏醒舞动——一点交响墨黑(#1A1B1E)落笔如定音鼓震响后拉出成束如琴弦般震颤的细长黑直线与波浪锯齿轨，尖锐柠檬黄(#EFC529)锐角三角形如高音小号般刺穿画幅，沉稳朱砂红(#C9382B)正方形与大小不一、半透明叠加混色的深邃群青(#204A87)圆形如大提琴和弦般漂浮共振扩散，5300K纯净平光，声画通感动态艺术。",
+      "prompt_en": "Wassily Kandinsky Bauhaus geometric abstraction and Point-Line-Plane synesthetic motion cinema, inside an infinite warm parchment cream #EFE9DA canvas where pure atomic geometric forms awaken to orchestral music—a crisp jet black #1A1B1E point strikes like timpani and extends into taut vibrating chord lines and jagged zigzag arcs, sharp lemon yellow #EFC529 acute triangles pierce diagonally like trumpet blasts while steady vermilion #C9382B squares and overlapping translucent deep ultramarine blue #204A87 concentric circles drift and resonate with luminous outer halos."
+    },
+    "ui_web": {
+      "aesthetic_direction": "三形三色符号学交互系统 × 音频可视化与弦线引导图谱 UI",
+      "layout_rules": "以天体暖米 #EFE9DA 留出大面积共鸣腔，将功能组件严格按圆形(#204A87安静/播放)、方形(#C9382B核心模块)、三角(#EFC529突破警示)性格赋形，并用1.5px斜交黑细线串联",
+      "micro_interaction": "微弹性共鸣曲线 cubic-bezier(0.34, 1.56, 0.64, 1)，悬停触发圆形星云外晕微扩张及半透明叠色混色效果（mix-blend-mode: multiply）",
+      "css_tokens": ":root { --wk-bg: #EFE9DA; --wk-surface: #F9F6EE; --wk-black: #1A1B1E; --wk-yellow: #EFC529; --wk-red: #C9382B; --wk-blue: #204A87; }",
+      "best_for": [
+        "音乐流媒体与合成器界面",
+        "互动数据可视化图谱",
+        "美术馆在线展览导览",
+        "先锋声学品牌官网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "按“左下升华至右上”动态对角线布局：斜穿细黑直线牵引核心标题，上方轻飘叠印彩圆，下方稳重红方压阵",
+      "craft_finish": "300g以上天体暖米天然棉纸，采用专色半透明叠印油墨工艺（Overprint Spot Ink，让黄蓝圆重叠自动生绿）配局部黑UV凸点线",
+      "brand_fit": [
+        "黑胶唱片与古典/电子音乐节",
+        "精密音频硬件与乐器品牌",
+        "创意咖啡、艺术联名文创与美术馆"
+      ],
+      "brief_template": "运用康定斯基《点、线、面》视觉交响法则设计包装：以天体暖米（#EFE9DA）棉纸留足空气共鸣，借柠檬黄三角、朱红方与群青蓝圆专色半透明叠印制造音乐和弦叠加感，贯穿如琴弦般的细黑斜线实现极具律动感的现代派艺术美学。"
+    },
+    "ai_image": {
+      "prompt_zh": "瓦西里·康定斯基包豪斯时期几何抽象艺术风格，《构图第八号》与《点、线、面》视觉交响乐，天体暖米色#EFE9DA无限透亮亚麻布底上漂浮着精密动态几何交响：尖锐柠檬黄#EFC529锐角三角形、沉稳朱砂红#C9382B正方形、带有柔和晕轮大气层的大小群青蓝#204A87半透明重叠圆形，交叉射出的锋利墨黑#1A1B1E细直线如琴弦贯穿画面，夹杂局部细小锯齿波浪线与黑白小棋盘格节拍点，不对称太空平衡，5300K平光纯正现代艺术画作",
+      "prompt_en": "Wassily Kandinsky Bauhaus geometric abstraction period (Composition VIII and Point and Line to Plane spirit), musical synesthesia of pure geometric atomic forms floating across a warm cream parchment void #EFE9DA: razor-sharp lemon yellow #EFC529 acute triangles intersecting slender jet black #1A1B1E straight and zigzag dynamic vectors, stable vermilion red #C9382B squares, and translucent overlapping deep ultramarine blue #204A87 and violet concentric circles with subtle atmospheric halos, small black-and-white checkerboard accents, crisp modernist oil-on-canvas flatness",
+      "negative_prompt": "realistic portrait figures, architectural buildings, Victorian ornate floral scrolls, thick chaotic muddy impasto, uniform dull 3x3 square grid, neon cyberpunk dark glow, glossy 3D plastic balls, symmetrical boring mandala"
+    },
+    "spatial_product": {
+      "form_language": "声学几何悬吊体块与极细黑色金属拉杆穿插构成的立体音乐节拍空间，消除呆板封闭柜体",
+      "materials": "哑光彩色涂装铝板与高密度吸音毛毡、精细黑色喷涂不锈钢细杆、磨砂微发光彩色亚克力圆盘与暖米灰泥墙面",
+      "lighting_atmosphere": "充满声画通感共鸣节奏的灵动明亮空间，使展厅或音箱体验室本身化为一座凝固的立体几何交响音乐厅"
+    }
+  },
+  "anti_patterns": [
+    "缺乏45%以上留白呼吸区，把圆方三角塞成拥挤嘈杂的廉价早教拼图",
+    "忘记放入几根贯穿连接全图的细黑直线琴弦，导致几何图形孤立散架",
+    "强行给平面几何圆加高光3D塑料反光质感，破坏平面叠加混色精髓",
+    "违背“尖锐黄三角/稳重红方/深远蓝圆”的包豪斯形式通感基础配对逻辑"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "瓦尔特·格罗皮乌斯",
+      "role_split": "康定斯基点线面动力学与三形三色灵魂 65% / 格罗皮乌斯透明白灰格栅理性秩序 35%",
+      "use_case": "现代音乐厅文化中心、高级音频软件UI与美术馆大展"
+    },
+    {
+      "partner": "埃尔·利西茨基",
+      "role_split": "康定斯基圆环叠加混色与弦线韵律 60% / 利西茨基2.5D轴测悬浮架构与锐利排版 40%",
+      "use_case": "科技发布会动态图形大片、数据可视化平台与黑胶厂牌"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "纽约古根海姆博物馆康定斯基典藏",
+      "institution": "Solomon R. Guggenheim Museum",
+      "url": "https://www.guggenheim.org/collection-online"
+    },
+    {
+      "title": "MoMA 康定斯基作品与《点、线、面》档案",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6415,
+  "markdown_rel_path": "艺术家/06-包豪斯/瓦西里·康定斯基.md"
+}

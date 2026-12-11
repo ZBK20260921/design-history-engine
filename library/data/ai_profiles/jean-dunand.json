@@ -1,0 +1,174 @@
+{
+  "id": "jean-dunand",
+  "name": "让·杜南",
+  "english_name": "Jean Dunand",
+  "aliases": [
+    "Jules-John Dunand",
+    "Art Deco 漆艺与金属锻打宗师",
+    "蛋壳漆器大师",
+    "诺曼底号邮轮壁画缔造者"
+  ],
+  "tier": "S",
+  "chapter": "第04章 装饰艺术运动",
+  "movement": "装饰艺术运动 (Art Deco) / 迪南金属锤打工艺 (Dinanderie) / 东方大漆现代重译",
+  "era": "1877–1942（活跃期 1900–1942）",
+  "copyright_level": "green",
+  "copyright_guardrail": "让·杜南逝世于1942年已逾80年，核心风格体系及独立历史原作已进入国际公有领域（Public Domain）。可自由调用黑朱大漆光学质感、碎蛋壳渐变镶嵌与锤打古铜造型语法；但严禁直接商用现代博物馆附带摄影版权的高清馆藏原照，建议进行原创几何重构与重绘。",
+  "one_liner": "将东方天然大漆（Urushi）施于欧洲锤打金属重器，并以碎蛋壳微米镶嵌出如光芒射线般流动的 Art Deco 金漆巅峰。",
+  "mood_tags": [
+    "奢华沉厚",
+    "东方幽玄",
+    "金漆流光",
+    "摩登贵气",
+    "工艺极致"
+  ],
+  "form_tags": [
+    "蛋壳碎片镶嵌裂纹",
+    "镜面黑朱生漆底",
+    "迪南锤打几何铜器",
+    "放射状梯级浮雕金线",
+    "远洋邮轮巨幅金漆壁板"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "蛋壳镶嵌光学渐变（Coquille d'Œuf）：用由密变疏的碎蛋壳白点取代平庸矢量渐变，在黑朱镜面漆底上制造星尘与射线流光",
+    "东方大漆的深邃镜面光学深度：黑漆带微暖底光（#131110），配以厚重朱砂红与酸化做旧古金箔，拒绝俗艳电镀土豪金",
+    "几何折线与迪南金属微锤面：严格遵守梯阶瀑布与放射楔形几何秩序，并在裸露金属处显露手工六角锤击浅坑肌理"
+  ],
+  "color_palette": [
+    {
+      "name": "镜面东方生漆曜黑",
+      "hex": "#131110",
+      "role": "绝对深邃基底",
+      "usage": "温润而有玻璃般光学深度的天然黑大漆底色"
+    },
+    {
+      "name": "深沉朱砂大漆红",
+      "hex": "#9E2A22",
+      "role": "灵魂东方暖红",
+      "usage": "天然矿石粉调制的高贵厚重皇家朱砂大漆色块"
+    },
+    {
+      "name": "远洋邮轮浮雕锻金",
+      "hex": "#C8A252",
+      "role": "奢华金属骨骼",
+      "usage": "带有微妙酸化包浆层次的浮雕金箔射线与 Deco 切角边框"
+    },
+    {
+      "name": "碎裂镶嵌蛋壳象牙白",
+      "hex": "#EAE3D2",
+      "role": "微距颗粒焦点",
+      "usage": "由鸭/鸡蛋壳镶嵌而成的渐进白点纹样与光芒高光肌理"
+    },
+    {
+      "name": "迪南锤打古铜氧化棕",
+      "hex": "#6D4C3D",
+      "role": "金属包浆过渡",
+      "usage": "紫铜手锤微面与化学氧化腐蚀后的古雅中间金属过渡色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "高对比粗细现代美术宋体（方正大标宋等）或民国摩登几何美术字",
+      "配纤细古金边框"
+    ],
+    "latin": [
+      "Bifur",
+      "Broadway",
+      "Peignot",
+      "Didot（极高粗细对比衬线体）"
+    ],
+    "notes": "采取三折/四折屏风竖栏对称构图与切角矩形细金线边框，字距微宽、尊贵克制"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴着黑生漆镜面屏风与锤打金属瓶的极缓侧逆光微距滑轨扫光（Grazing Light Macro Sweep）",
+      "lighting_mood": "1925 年巴黎高级沙龙与远洋邮轮头等舱的 2700K 暖金壁灯辉光映亮深邃黑漆液态光学深层",
+      "motion_texture": "漆面下万千碎裂蛋壳渐次闪烁如细碎星河、浮雕锻金梯阶锐角泛起流动金属光泽、手锤铜面六角反光微颤",
+      "pacing": "庄重华丽、宛若爵士低音萨克斯缓慢滑音般沉稳优雅的 3–5 秒长推进转场",
+      "prompt_zh": "1925年巴黎装饰艺术运动顶级奢华漆艺与金属锻造美学大片，超高清微距侧逆光缓慢滑轨横移。镜面东方黑生漆（#131110）四折屏风与锤打金属花瓶表面缓缓掠过暖金色沙龙光束，瞬间唤醒漆层下数万片象牙白碎蛋壳（#EAE3D2）手工镶嵌的渐变几何光芒射线，沿着酸化锻金（#C8A252）梯阶浮雕与深朱砂红（#9E2A22）区块拉出深邃温润镜面高光，8K 博物馆级写实质感。",
+      "prompt_en": "1925 Paris Art Deco luxury lacquerware and dinanderie metalwork cinematic film, grazing-light macro dolly sweep. Warm golden light glides slowly across mirror-deep urushi black lacquer (#131110) folding screens and hand-hammered metal vessels, illuminating geometric sunburst motifs hand-inlaid from crushed ivory eggshell mosaics (#EAE3D2), rich cinnabar red (#9E2A22), and patinated brushed gold leaf relief (#C8A252), 8k photorealistic macro cinematography."
+    },
+    "ui_web": {
+      "aesthetic_direction": "暗黑金漆沙龙高定界面（Urushi & Gold Luxury UI）：以微暖生漆曜黑（#131110）为底，用 Deco 切角古金细框与蛋壳微粒质感打造奢华贵气体验",
+      "layout_rules": "三联或四折屏风对称竖格划分、10px 45度切角矩形框（Cut-corner Frame）、朱砂红与古金箔克制点睛触发点",
+      "micro_interaction": "鼠标悬停卡片即触发一道温润斜向古金流光扫过镜面黑漆，背景隐约的碎蛋壳渐变纹理微亮浮现",
+      "css_tokens": "--jd-urushi-black: #131110; --jd-cinnabar-red: #9E2A22; --jd-normandie-gold: #C8A252; --jd-eggshell-ivory: #EAE3D2; --jd-bronze-patina: #6D4C3D; --jd-font-deco: 'Broadway', 'Didot', 'Source Han Serif CN', serif;",
+      "best_for": [
+        "顶奢腕表与高级珠宝旗舰店官网",
+        "限量珍藏版干邑与单一麦芽威士忌站",
+        "奢华邮轮与私人会员俱乐部官网",
+        "高端艺术与古董拍卖行界面"
+      ]
+    },
+    "poster_brand": {
+      "composition": "双开门屏风或阶梯拱门切角 Deco 构图，黑漆基底中央呈现由极密碎蛋壳白点向四周消散的放射光芒图纹",
+      "craft_finish": "深黑珠光厚卡纸配高隆起厚膜亮黑局部 UV 模拟大漆光学深镜，叠加仿蛋壳微凸白金微粒压纹及酸化古金热压烫金线框",
+      "brand_fit": [
+        "百年高年份典藏烈酒礼盒",
+        "高定漆艺钢笔与高级腕表盒",
+        "小众奢华东方木质调香氛",
+        "高定雪茄与茶礼盒"
+      ],
+      "brief_template": "为[品牌/产品]打造 Art Deco 黑金大漆典藏包装：做成双开门式屏风礼盒，采用深黑触感特种纸辅以高隆起高亮局部 UV 营造镜面生漆深镜感，正面用微立体白色压纹勾勒由密渐疏的碎蛋壳放射光芒，边框烫印酸化哑光古金（#C8A252）梯阶装饰线配朱砂红细绒内衬。"
+    },
+    "ai_image": {
+      "prompt_zh": "1925年巴黎装饰艺术运动（Art Deco）顶级奢华漆艺与迪南铜器静物摄影，温润沙龙侧逆光下展示一组精美的东方生漆曜黑（#131110）与深朱砂红（#9E2A22）几何屏风及手工锤打花瓶：表面以成千上万片微细象牙白碎蛋壳碎片（#EAE3D2）精致镶嵌出几何太阳射线与梯阶瀑布渐变图案，接缝平滑透亮；暴露金属部分显出细密六角小锤坑古铜包浆与酸化锻造古金（#C8A252）浮雕棱角，极致工艺奢华 8K。",
+      "prompt_en": "1925 Paris Art Deco luxury lacquerware and dinanderie metalwork museum still-life photography. An ornate geometric folding lacquer screen and hand-hammered copper vase finished in deep glossy urushi black (#131110) and cinnabar red (#9E2A22), inlaid with intricate sunburst and ziggurat gradients made of thousands of crushed ivory eggshell mosaics (#EAE3D2), beside exposed hand-hammered bronze facets and antique brushed gold leaf relief (#C8A252). Warm gallery spotlighting, 8k.",
+      "negative_prompt": "cheap glossy plastic, bright neon cyberpunk, messy graffiti splatter, baroque floral clutter, sloppy paint chipping, flat smooth digital vector gradient, cartoon characters"
+    },
+    "spatial_product": {
+      "form_language": "高端商业厅堂或私人会所采用切角梯阶浮雕涂漆护墙板与可开合黑红碎蛋壳镶嵌艺术大屏风，门把与吧台包边使用微锤纹氧化紫铜包角彰显爵士年代匠心",
+      "materials": "高光水磨黑/朱砂天然大漆或高定钢琴烤漆木板、碎贝/蛋壳微镶树脂饰板、手锤微坑氧化紫铜/黄铜件、酸化古金箔石膏浮雕带",
+      "lighting_atmosphere": "2400K–2700K 极温暖沙龙壁灯与窄角倾斜重点射灯，专注掠射浮雕金箔表面与大漆温润光学镜面深度"
+    }
+  },
+  "anti_patterns": [
+    "严禁把精致的碎蛋壳渐变画成脏乱粗糙、疙瘩突兀的劣质碎瓷片贴纸",
+    "严禁使用冷硬死黑（#000000）搭配俗艳亮黄土豪金涂漆，丢失天然生漆与古铜氧化包浆的温润贵族厚度",
+    "严禁直接商用未经授权的现代博物馆高分辨率馆藏摄影原片本身",
+    "严禁退化成柔弱蔓延的新艺术派植物藤蔓曲线，丧失 Art Deco 梯阶与放射几何棱线"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "卡桑德尔",
+      "role_split": "卡桑德尔提供气动雄伟的 1930s 邮轮透视大构图与平面排版骨感；杜南将油墨转化成实体大漆深度、浮雕金箔与蛋壳光影材质",
+      "use_case": "奢华品牌百年传奇动态大片、典藏旗舰烈酒主视觉与豪华空间"
+    },
+    {
+      "partner": "艾琳·格雷",
+      "role_split": "艾琳·格雷定极其克制的现代主义矩形砖块屏风结构与冷冽钢管比例；杜南注入深沉天然黑朱生漆与细微古铜金手造呼吸温度",
+      "use_case": "当代东方高奢极简大平层定制艺术家具、顶奢私密会所设计"
+    },
+    {
+      "partner": "古斯塔夫·克里姆特",
+      "role_split": "克里姆特注入浪漫神性的黄金涡卷与华贵生命诗意；杜南将其提炼收紧为现代摩登梯阶几何黑曜雕漆与镶嵌蛋壳光华",
+      "use_case": "顶奢高定香水与艺术高级珠宝大展海报与高定首饰匣"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "The Metropolitan Museum of Art — Jean Dunand Lacquer & Dinanderie",
+      "institution": "The Met",
+      "url": "https://www.metmuseum.org/art/collection"
+    },
+    {
+      "title": "Musée des Arts Décoratifs (MAD Paris) — Art Déco Collections",
+      "institution": "MAD Paris",
+      "url": "https://madparis.fr/en"
+    },
+    {
+      "title": "Victoria and Albert Museum (V&A) — Jean Dunand Works",
+      "institution": "V&A Museum",
+      "url": "https://www.vam.ac.uk/collections"
+    }
+  ],
+  "char_count": 5506,
+  "markdown_rel_path": "艺术家/04-装饰艺术运动/让·杜南.md"
+}

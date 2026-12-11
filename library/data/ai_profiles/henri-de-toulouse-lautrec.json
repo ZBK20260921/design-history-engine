@@ -1,0 +1,171 @@
+{
+  "id": "henri-de-toulouse-lautrec",
+  "name": "亨利·德·图卢兹-劳特累克",
+  "english_name": "Henri de Toulouse-Lautrec",
+  "aliases": [
+    "劳特累克",
+    "图卢兹-劳特累克",
+    "图卢兹·劳特累克",
+    "Lautrec",
+    "Toulouse-Lautrec"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "后印象派 / 现代平面海报奠基（浮世绘与蒙马特石版）",
+  "era": "1864-1901（石版海报巅峰期 1891-1899）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1901年逝世已逾120年），前景剪影裁切、斜切透视与四色平涂撞色语法可安全商用再创作。",
+  "one_liner": "将日本浮世绘斜切视点引入巴黎夜场海报，以侵略性的前景剪影遮挡、高俯视斜板与纯平撞色大块面奠定现代平面设计语法。",
+  "mood_tags": [
+    "冷峻纪实",
+    "戏剧剧场感",
+    "波西米亚叛逆",
+    "霓虹夜色",
+    "锐利现代"
+  ],
+  "form_tags": [
+    "前景大剪影裁切",
+    "扁平撞色大块面",
+    "高俯视斜切地板",
+    "极简夸张粗轮廓"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "前景暗剪影遮挡：在边缘大胆切入半个观众或乐器剪影，强制制造剧场偷窥纵深",
+    "纯平色块×留纸当白：取消柔美渐变阴影，大片高光直接留用原生米白纸底",
+    "高俯视斜切舞台地板：借用浮世绘视角拉高地平线，制造剧烈动态倾斜与失衡张力",
+    "人群压缩为纯黑轮廓带：后排群演彻底去细节化为连续锯齿黑影，突出唯一高光主角",
+    "剧场底光撞色：炭黑、烟草芥黄与蒙马特朱红碰撞舞台石灰冷绿，纪实而锋利"
+  ],
+  "color_palette": [
+    {
+      "name": "剧院深墨",
+      "hex": "#17181C",
+      "role": "主剪影骨架色",
+      "usage": "用于斗篷、后排人群连绵剪影与强轮廓锚点，占约30%"
+    },
+    {
+      "name": "煤气灯芥黄",
+      "hex": "#E5C14F",
+      "role": "舞台主暖色",
+      "usage": "用于斜切木地板、巨幅标语底色与暖光源区，占约25%"
+    },
+    {
+      "name": "蒙马特朱红",
+      "hex": "#D94E34",
+      "role": "视觉引爆点",
+      "usage": "用于长围巾、风车、红发或核心标题，瞬间抓住十米外视线"
+    },
+    {
+      "name": "舞台石灰绿",
+      "hex": "#657B5E",
+      "role": "剧场冷调光",
+      "usage": "还原19世纪剧场底光冷绿阴影，中和暖黄增加戏剧诡谲感"
+    },
+    {
+      "name": "版画米白",
+      "hex": "#EFE8D6",
+      "role": "留纸当白负空间",
+      "usage": "直接保留纸色充当舞裙与大块高光面，占约15%"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "锐字潮牌粗黑",
+      "站酷酷黑",
+      "汉仪粗圆简（微拙手写感）"
+    ],
+    "latin": [
+      "Oswald",
+      "Bebas Neue",
+      "Hand-brushed Poster Sans"
+    ],
+    "notes": "大字标题可紧贴顶边甚至被画框边缘局部裁断，搭配平涂大色块冲击感最强。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极度前景大黑影遮挡偷窥机位（占画框1/3），配合高俯视斜切舞台地板与干脆的剪影划屏转场",
+      "lighting_mood": "19世纪舞台底光冲突：下方打出冷石灰绿青光，后方逆射煤气灯暖黄与朱红光束",
+      "motion_texture": "前景纯黑剪影移动视差，背景群演化为剪影壁画，叠加轻微石版墨点喷溅颗粒与剧场烟雾",
+      "pacing": "紧促戏剧鼓点节奏，擅用人物走过镜头遮黑全屏的 Silhouette Wipe Cut 硬切",
+      "prompt_zh": "图卢兹-劳特累克巴黎蒙马特夜场石版美学分镜，极强的前景纯黑/深灰观众或乐手背影遮挡裁切（偷窥视角），高俯视倾斜木地板纵深，背景人群压缩为连绵纯黑扁平剪影，主体采用大块平涂暖芥黄、蒙马特朱红与舞台冷灰绿撞色，戏谑冷峻的舞台底光勾勒个性轮廓，微微炭墨喷点肌理叠加舞台烟雾光束，黑色剪影划屏转场。",
+      "prompt_en": "Henri de Toulouse-Lautrec Montmartre cabaret lithograph cinematography, bold foreground silhouette occlusion framing (cropped dark audience or cello neck occupying one-third of frame), steep high-angle tilted stage floor, background crowd flattened into solid black silhouettes, bold flat color blocks of mustard yellow, vermilion red and cold stage olive-green over warm cream tones, dramatic theatrical footlights with smoky light beams, silhouette wipe transitions, fine lithographic spatter grain."
+    },
+    "ui_web": {
+      "aesthetic_direction": "剧场撞色先锋排版：大面积米白与炭黑硬切，边缘裁切超大号无衬线标题，零模糊阴影",
+      "layout_rules": "不对称分屏布局，用2px纯黑粗线与焦红/芥黄实块分割功能区，标题允许溢出视口裁切",
+      "micro_interaction": "干脆帷幕式切换缓动 cubic-bezier(0.77, 0, 0.175, 1)，悬停导航整块色块平推切换",
+      "css_tokens": ":root { --bg-cream: #EFE8D6; --bg-ink: #17181C; --surface-olive: #657B5E; --accent-vermilion: #D94E34; --accent-mustard: #E5C14F; --border-bold: 2px solid #17181C; --radius-stage: 2px; --ease-curtain: cubic-bezier(0.77, 0, 0.175, 1); }",
+      "best_for": [
+        "独立音乐厂牌与Livehouse票务",
+        "先锋电影节官网",
+        "潮牌服饰与精酿酒吧站",
+        "态度鲜明的导演/设计师作品集"
+      ]
+    },
+    "poster_brand": {
+      "composition": "不对称前景暗剪影门框（30%）+ 高亮留白核心主体（45%）+ 超大号顶边裁切标题（25%）",
+      "craft_finish": "250-350g 糙面牛皮或米黄无涂布艺术纸，用专色实印炭黑/朱红/芥黄直接撞色，严禁亮膜烫金",
+      "brand_fit": [
+        "独立精酿与地下威士忌",
+        "音乐节与小剧场演出",
+        "潮牌包装",
+        "纪实/犯罪类型片海报"
+      ],
+      "brief_template": "调用劳特累克浮世绘海报语法：前景切入半个纯黑剪影形成偷窥纵深，地板采用高俯视斜切角度，全画锁定米白、炭黑、芥黄、朱红与冷橄榄绿五色平涂撞色，背景群像压缩成纯黑轮廓，标题大字做边缘裁切处理。"
+    },
+    "ai_image": {
+      "prompt_zh": "图卢兹-劳特累克风格1890年代巴黎彩色石版海报插画，日本浮世绘非对称斜切构图，前景一角切入巨大的深炭黑或深灰观众剪影形成强烈纵深遮挡，倾斜向上的剧场地板，背景人群简化为纯黑轮廓带，大块平涂的烟草芥黄、蒙马特朱红、舞台冷橄榄绿与大面积原始米白纸底留白，几笔干练夸张的粗线条勾勒独特人物神态，石版墨点喷溅肌理。",
+      "prompt_en": "In the style of Henri de Toulouse-Lautrec, 1890s Parisian lithograph poster, Japanese ukiyo-e asymmetrical composition with bold cropped dark silhouette in extreme foreground, steep tilted wooden floor perspective, background crowd compressed into flat solid black shapes, bold flat color blocks of mustard yellow, vermilion red, olive lime green and raw cream paper negative space, expressive minimalist contour lines, Montmartre cabaret atmosphere, fine lithographic spatter print texture.",
+      "negative_prompt": "pretty anime face, symmetrical centered portrait, soft airbrush gradients, intricate art nouveau floral borders, 3d cgi render, glowing neon laser, photographic bokeh"
+    },
+    "spatial_product": {
+      "form_language": "强戏剧舞台斜切平面与剪影镂空隔断，富有剧院幕布纵深感",
+      "materials": "炭黑做旧钢板、烟草色实木斜铺地板、橄榄绿复古漆面铁艺与朱红丝绒",
+      "lighting_atmosphere": "地下爵士酒吧或黑匣子剧场氛围，低位聚光与背景剪影墙形成剧烈反差"
+    }
+  },
+  "anti_patterns": [
+    "加满穆夏式对称植物花边，彻底破坏劳特累克的锐利边缘裁切美学",
+    "用柔焦磨皮把人物画成甜美网红脸，丢失幽默与尖锐人性真实",
+    "过度追求三维柔和渐变光影，抹掉四色石版平涂色块的视觉炸裂力",
+    "背景画出无数清晰路人脸孔分散重心，必须压缩成连续黑影"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "奥布里·比亚兹莱",
+      "role_split": "劳特累克控前景偷窥大剪影与斜切透视 70% / 比亚兹莱控极细线描与黑白反转 30%",
+      "use_case": "罪案悬疑电影片头、地下戏剧主视觉"
+    },
+    {
+      "partner": "朱尔斯·谢雷特",
+      "role_split": "劳特累克控构图剪影骨架 70% / 谢雷特控阳光三原色光晕 30%",
+      "use_case": "既有戏剧深度又不失明快节庆感的歌舞剧视觉"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "大都会艺术博物馆《红磨坊：拉·古吕》",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection"
+    },
+    {
+      "title": "纽约现代艺术博物馆 MoMA 劳特累克版画",
+      "institution": "MoMA",
+      "url": "https://www.moma.org"
+    },
+    {
+      "title": "阿尔比图卢兹-劳特累克博物馆",
+      "institution": "Musée Toulouse-Lautrec",
+      "url": "https://www.musee-toulouse-lautrec.com"
+    }
+  ],
+  "char_count": 5015,
+  "markdown_rel_path": "艺术家/03-新艺术运动/亨利·德·图卢兹-劳特累克.md"
+}

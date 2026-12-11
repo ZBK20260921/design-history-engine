@@ -1,0 +1,170 @@
+{
+  "id": "le-corbusier",
+  "name": "勒·柯布西耶",
+  "english_name": "Le Corbusier",
+  "aliases": [
+    "柯布西耶",
+    "柯布",
+    "夏尔-爱德华·让纳雷",
+    "Le Corbusier"
+  ],
+  "tier": "S",
+  "chapter": "第05章 现代主义设计的萌起",
+  "movement": "现代主义建筑（国际主义先声）/ 纯粹主义 / 粗野主义",
+  "era": "1887-1965（巅峰期 1922-1965）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "谨慎衍生（1965年逝世距今61年，Fondation Le Corbusier / ADAGP 与 Cassina 对 LC 系列家具单品及绘画原作版权管理极严）；仅调用其新建筑五点、横向长窗、建筑漫步坡道、清水混凝土圣光与模度比例等空间语法做原创设计，严禁1:1复刻 LC 系列家具外观及绘画。",
+  "one_liner": "20世纪最具统治力的现代建筑宗师，提出“住宅是居住的机器”与新建筑五点，以萨伏伊纯白机械诗意与朗香清水混凝土圣光重塑现代空间。",
+  "mood_tags": [
+    "纯净机器诗意",
+    "地中海阳光",
+    "建筑漫步",
+    "粗野神圣",
+    "几何崇高"
+  ],
+  "form_tags": [
+    "新建筑五点白盒子",
+    "底层架空细柱 Pilotis",
+    "横向连续长窗",
+    "清水混凝土朗香圣光洞窗"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "新建筑五点白立方法则：细圆柱架空主体脱离地面、自由平面与自由立面、屋顶花园",
+    "横向全景长窗（Ribbon Window）：水平连续切割立面的全景采光带，消除传统小格子竖窗",
+    "建筑漫步坡道（Architectural Promenade）：以连续斜坡道引导身体在烈日与阴影交错间游走",
+    "后期粗野清水混凝土（Beton Brut）×深洞圣光：保留木模印痕厚墙凿出彩色斜削光洞",
+    "模度（Modulor）黄金比例×建筑多色键盘：用人体黄金分割配普鲁士蓝、赤陶红调节空间纵深"
+  ],
+  "color_palette": [
+    {
+      "name": "纯粹白灰泥",
+      "hex": "#F2F0EC",
+      "role": "白盒子主墙面",
+      "usage": "用于《萨伏伊别墅》般纯净抹灰墙与UI明亮基底，占约40%"
+    },
+    {
+      "name": "粗野混凝土",
+      "hex": "#989A96",
+      "role": "晚期雕塑原材",
+      "usage": "保留模板印痕的未修饰混凝土灰，注入沉稳大地力量"
+    },
+    {
+      "name": "邮轮钢架黑",
+      "hex": "#232629",
+      "role": "细框与重阴影",
+      "usage": "用于横向长窗细金属框、机械护栏与烈日投影黑墨"
+    },
+    {
+      "name": "地中海普鲁士蓝",
+      "hex": "#28537A",
+      "role": "多色键盘空间冷调",
+      "usage": "源自柯布西耶建筑色彩系统，涂刷退后墙面制造静谧深远感"
+    },
+    {
+      "name": "朗香赤陶红",
+      "hex": "#B84A39",
+      "role": "多色键盘热力点睛",
+      "usage": "用于突出视觉焦点转角、坡道壁面与朗香彩色洞窗圣光"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪旗黑",
+      "思源黑体",
+      "方正兰亭黑"
+    ],
+    "latin": [
+      "Futura",
+      "Univers",
+      "Akzidenz-Grotesk"
+    ],
+    "notes": "字号层级严守 1.618 模度黄金比例递增，排版干脆利落像精密工程建筑说明。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "顺着白色斜坡道平稳漫步上升（Architectural Promenade Ramp Dolly），或低机位凝视粗野混凝土洞窗光柱",
+      "lighting_mood": "早期白屋用 5200K 地中海极烈直射日光切出刀锋级非黑即白投影；晚期用暗室 90% 深影配高光彩洞圣光",
+      "motion_texture": "纯净白墙烈日微粒、粗糙木模板混凝土孔洞凹凸触感，以及彩色光柱中极少量的悬浮微尘",
+      "pacing": "极具建筑节奏数学美（3-5秒/镜），擅用横向长窗视窗匹配切镜（Ribbon Window Match Cut）",
+      "prompt_zh": "勒·柯布西耶现代主义建筑美学分镜，融合萨伏伊白屋“新建筑五点”与朗香“粗野主义”光影张力：先呈现细圆柱架空托起的纯净白立方体，横向全景长窗切出地中海锐利晴朗光影对比，镜头沿室内白色斜坡道平稳漫步推进；随后转入保留木模板印痕的粗野清水混凝土厚重曲面神殿，深邃斜削方洞窗射出炽烈纯洁的日光与普鲁士蓝、赤陶红圣光光柱，极度纯粹、神圣、具有雕塑级光影体量震撼感。",
+      "prompt_en": "Le Corbusier modernist architectural cinematography, blending early Villa Savoye pure white machine minimalism (slender pilotis stilts, horizontal ribbon windows, sunlit ramp promenade) with late Ronchamp brutalist raw board-formed concrete (beton brut) and deep splayed colored light apertures piercing dramatic shadows, sharp Mediterranean sunlight sculpting pure geometric volumes, steady architectural promenade tracking shot, sublime monumental clarity."
+    },
+    "ui_web": {
+      "aesthetic_direction": "建筑漫步模度 UI：纯粹白灰泥与粗野混凝土基底、超级水平全景“横向长窗”滚动视窗、1.618黄金比例排版尺",
+      "layout_rules": "零圆角利落方正构图，采用极细黑线分割与克制的多色键盘点缀（普鲁士蓝/赤陶红），强调大面积日光呼吸留白",
+      "micro_interaction": "斜坡漫步般线性顺畅响应 cubic-bezier(0.25, 1, 0.5, 1)，支持横向长窗视差画廊漫游",
+      "css_tokens": ":root { --bg-purist: #F2F0EC; --bg-beton: #D8D7D2; --surface-concrete: #989A96; --ink-steel: #232629; --accent-prussian: #28537A; --accent-ronchamp: #B84A39; --border-ribbon: 1.5px solid #232629; --radius-machine: 0px; --ease-promenade: cubic-bezier(0.25, 1, 0.5, 1); }",
+      "best_for": [
+        "先锋建筑与空间设计官网",
+        "高端极简科技与现代出行品牌",
+        "现代美术馆与文化出版物",
+        "质感极简生活美学电商"
+      ]
+    },
+    "poster_brand": {
+      "composition": "极简纯白或粗混凝土纸面横贯一道细长全景镂空视窗（致敬横向长窗），辅以黄金模度比例对齐的无衬线文字",
+      "craft_finish": "粗糙矿物水泥灰特种纸拼合哑光白卡，采用深结构线无墨压凹配局部细长镂空开窗，绝对禁用亮金箔与花哨烫印",
+      "brand_fit": [
+        "高端水泥瓶/极简建筑感香氛",
+        "专业男士理容与极简护肤",
+        "建筑设计年鉴与独立书展",
+        "高端现代家居品牌"
+      ],
+      "brief_template": "以勒·柯布西耶现代主义建筑精神做原创视觉（严禁复制受保护 LC 系列家具造型与画作）：以“底层架空轻盈感+横向全景长窗切割+烈日刀锋投影”建立构图，色彩严格出自柯布西耶建筑多色键盘，遵循1.618黄金模度比例排版。"
+    },
+    "ai_image": {
+      "prompt_zh": "勒·柯布西耶现代主义建筑美学典范，完美呈现《萨伏伊别墅》新建筑五点精髓：纯白极简水平立方体被一排纤细白色圆柱（Pilotis）轻盈架空托起于绿色草坪之上，立面横贯一道长长的全景黑色细框横向长窗，屋顶设置流畅的白色邮轮弧形挡风墙与坡道漫步空间，在地中海极度明亮的阳光下切割出刀锋般纯洁锐利的明暗对比几何块面，点缀少量普鲁士蓝与赤陶红多色细节，永恒的现代建筑机器诗意。",
+      "prompt_en": "In the style of Le Corbusier early Purist modernist architecture inspired by Villa Savoye, crisp horizontal white plaster cubic volume gracefully elevated on slender cylindrical pilotis columns above a tranquil green lawn, continuous panoramic horizontal ribbon window with slim black steel frames, sculptural curved rooftop solarium windbreak and architectural ramp promenade, razor-sharp sun-drenched Mediterranean light and shadow geometry, subtle touches of Prussian blue and terracotta red polychromy.",
+      "negative_prompt": "ornate baroque moldings, Victorian brick clutter, messy organic Art Nouveau vines, warm cozy rustic cottage wood, neon cyberpunk glow, direct copy of copyrighted LC2 sofa"
+    },
+    "spatial_product": {
+      "form_language": "细柱架空悬浮白体与裸露板模清水混凝土厚体对话，讲究阳光斜切光缝与深度透光洞口",
+      "materials": "哑光白灰泥、裸露木模清水混凝土（Beton Brut）、细黑/镀铬钢框、高透横向长玻璃与矿物哑光色块",
+      "lighting_atmosphere": "现代美术馆清水混凝土展厅与冥想书院，利用严格计算的太阳斜角在一天中移动光线作画"
+    }
+  },
+  "anti_patterns": [
+    "做成脏乱敷衍、没有模板拼缝与光线引导的劣质烂尾毛坯水泥房",
+    "画面阴沉平淡没有地中海烈日切割出的锐利明暗投影",
+    "只保留灰白而忘记多色键盘里的普鲁士蓝或赤陶红，沦为乏味样板间",
+    "直接1:1复刻受基金会严格维权的 LC1/LC2/LC3/LC4 家具外形及画作原作"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "皮特·蒙德里安",
+      "role_split": "柯布西耶控底层架空白盒与烈日投影 70% / 蒙德里安控普鲁士蓝赤陶红比例色块分割 30%",
+      "use_case": "纯正1920s纯粹主义现代建筑视觉与极简设计官网"
+    },
+    {
+      "partner": "查尔斯·雷尼·麦金托什",
+      "role_split": "柯布西耶控后期清水混凝土厚墙与圣光裂缝 70% / 麦金托什控极细黑木格栅静谧禅意 30%",
+      "use_case": "精神朝圣级美术馆空间、高端禅意建筑概念大片"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "巴黎柯布西耶基金会官方总库",
+      "institution": "Fondation Le Corbusier",
+      "url": "https://www.fondationlecorbusier.fr"
+    },
+    {
+      "title": "法国国家古迹中心萨伏伊别墅",
+      "institution": "Villa Savoye",
+      "url": "https://www.villa-savoye.fr"
+    },
+    {
+      "title": "UNESCO 柯布西耶建筑世界遗产",
+      "institution": "UNESCO World Heritage",
+      "url": "https://whc.unesco.org"
+    }
+  ],
+  "char_count": 6254,
+  "markdown_rel_path": "艺术家/05-现代主义萌起/勒·柯布西耶.md"
+}

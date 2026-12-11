@@ -1,0 +1,166 @@
+{
+  "id": "paula-scher",
+  "name": "保拉·谢尔",
+  "english_name": "Paula Scher",
+  "aliases": [
+    "Pentagram 首位女性合伙人",
+    "纽约公共剧院视觉主脑",
+    "手绘文字地图艺术家",
+    "超级大字排狂人"
+  ],
+  "tier": "S",
+  "chapter": "第11章 当代与可持续数字设计",
+  "movement": "后现代折衷排版 / 都市环境超级平面 (Environmental Graphics) / 手绘数据地图艺术",
+  "era": "1948–（活跃期 1970–至今）",
+  "copyright_level": "red",
+  "copyright_guardrail": "保拉·谢尔仍在世并掌舵Pentagram纽约合伙席位，其作品集及Public Theater/Citi/Maps/Tiffany/Shake Shack等项目版权商标受严格保护。严禁1:1复刻《Bring in da Noise》原海报、Citi标志、经典手绘地图原画或任何客户商业设计；仅抽象调用撑破画框超大木活字混排声浪、字跨建筑墙角环境涂装及密集手写地名纹理美学。",
+  "one_liner": "将字母放大到撑破画框与建筑外墙，用高声浪木活字挤拼与手绘文字地图把文字直接变成发出都市声响的建筑与绘画。",
+  "mood_tags": [
+    "街头震耳",
+    "大字爆裂",
+    "活力都市",
+    "手绘密度",
+    "犀利直率"
+  ],
+  "form_tags": [
+    "撑破画框超大字体",
+    "多字宽活字错落挤拼",
+    "城市高对比斜切透视字",
+    "密布手绘文字地理图",
+    "字体化建筑空间界面"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "Make It Bigger 饱和挤满法则：大胆放大字体并让笔画越出裁切边缘，靠元素间的紧密卡位挤压力制造能量而非怯懦小留白",
+    "多字宽活字爵士碰撞：同一版面内强行交替极窄压缩体（Condensed）与超宽黑体（Extended），配 20°–45° 斜切轴发出声响",
+    "文字统治建筑与手绘主观数据：允许文字无缝折叠跨过墙角楼梯立面，或以海量手写地名织就抽象信息纹理地图"
+  ],
+  "color_palette": [
+    {
+      "name": "百老汇木活字粗墨黑",
+      "hex": "#111111",
+      "role": "绝对重量锚点",
+      "usage": "粗实重墨黑字块与高反差框架底条，撑起狂飙版面重心"
+    },
+    {
+      "name": "公共剧院紧急街头红",
+      "hex": "#E1251B",
+      "role": "情绪爆发焦点",
+      "usage": "令肾上腺素飙升的高饱和美式街头警示大红"
+    },
+    {
+      "name": "纽约出租车高能警报黄",
+      "hex": "#F5D000",
+      "role": "亮眼声浪色",
+      "usage": "刺眼明快的出租车黄底框，黑字压底具超强街头穿刺力"
+    },
+    {
+      "name": "粗糙招贴纸米白",
+      "hex": "#F4F1EA",
+      "role": "城市墙面底色",
+      "usage": "带着温和印刷吸收感与招贴壁面呼吸温度的暖白基底"
+    },
+    {
+      "name": "手绘文字地图海洋蓝",
+      "hex": "#1E4D8C",
+      "role": "数据密度主色",
+      "usage": "手绘地图手写词簇层次纹理与稳重文化底色主调"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪旗黑极粗（85S/95S）与高瘦型极窄黑体同屏强烈对撞混排"
+    ],
+    "latin": [
+      "Akzidenz-Grotesk",
+      "Knockout 木活字现代变体家族",
+      "Helvetica Condensed/Black"
+    ],
+    "notes": "把字母直接当作几何积木块填满画面间隙，字距紧凑斜插咬合"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴近都市混凝土展厅墙角与楼梯高速斜切横摇追踪，穿插画师疯狂涂写手绘文字地图的俯拍延时快切",
+      "lighting_mood": "午后纽约强阳光直照高对比街头招贴壁画与剧场硬切舞台强聚光，鲜明生猛无晦暗矫情滤镜",
+      "motion_texture": "大号木活字色块如爵士踢踏鼓点般撞击弹震卡位、丙烯刷笔极速刷出密密麻麻手绘词簇构成动态地形纹理",
+      "pacing": "紧贴打击乐节奏的强力硬切与字体字宽猛烈切跳律动",
+      "prompt_zh": "当代超级字体动力学与都市环境平面视觉大片，高能量强节奏追踪镜头。阳光明媚的都市混凝土展厅转角处，墙面、立柱与楼梯踏步被高饱和街头黑（#111111）、紧急红（#E1251B）与出租车明黄（#F5D000）超大无衬线字体涂装完全铺满，极窄压缩与极粗黑体沿35度斜角撑破边界折叠跨墙。随鼓点快切入画师手持画笔用海洋蓝（#1E4D8C）丙烯在巨大画布快速手写海量地名组成动态地图纹理，8K 生猛电影质感。",
+      "prompt_en": "High-energy urban typography and environmental graphics film, dynamic beat-synced tracking shot. Towering oversized condensed and ultra-bold sans-serif letters in Broadway black (#111111), urgent red (#E1251B), and taxi yellow (#F5D000) wrap seamlessly around concrete architectural corners and staircases at 35-degree diagonals. Intercuts rapidly with overhead timelapse of hand-painting dense geographic names in deep ocean blue (#1E4D8C) acrylic across a colossal canvas map, 8k photorealistic impact."
+    },
+    "ui_web": {
+      "aesthetic_direction": "超级大字街头编辑部交互站：用铺满视口的大尺度倾斜黑红黄文字替代含蓄导航，将排版直接变成可点击声浪按钮",
+      "layout_rules": "全出血无边距斜切色块交替长卷，辅以密布手绘词簇纹理暗纹与明黄高对比亮标交互带",
+      "micro_interaction": "鼠标悬停大字瞬间触发可变字体（Variable Font）从极窄压缩体猛然弹宽为极粗体的视觉爆破及反色高亮",
+      "css_tokens": "--ps-ink-black: #111111; --ps-theater-red: #E1251B; --ps-taxi-yellow: #F5D000; --ps-poster-paper: #F4F1EA; --ps-map-blue: #1E4D8C; --ps-font-display: 'Helvetica Condensed', 'Source Han Sans CN Heavy', sans-serif;",
+      "best_for": [
+        "当代剧院与城市艺术中心售票官网",
+        "大型潮流音乐节与文化市集发布页",
+        "高性格设计机构作品集站点",
+        "青年文化潮流刊物与联名快闪"
+      ]
+    },
+    "poster_brand": {
+      "composition": "把包装六面当成一张连续招贴：大号超窄与超宽黑红字体斜跨盒脊折面延伸到底，内衬背景布满海洋蓝手写词簇密度纹",
+      "craft_finish": "高韧性哑光招贴涂布厚卡纸配合高遮盖力专色丝网厚印油墨（街头红、出租车黄、粗墨黑），留出微弱手绘纸墨手感",
+      "brand_fit": [
+        "戏剧演出与文化周边礼盒",
+        "街头潮流精酿饮品与潮流零食盒",
+        "独立摇滚/爵士黑胶专辑封套"
+      ],
+      "brief_template": "为[品牌/产品]打造‘超级大字环境声浪’包装（严禁复刻《公共剧院》《Citi》《Maps》或任何 Pentagram 商用客户商标图案）：抛弃小巧含蓄商标，将品名以极窄与极粗黑体混搭 30° 斜切印满包装六面（字端跨过棱角折面），底衬海洋蓝手写城市微词簇密度肌理，严守黑红黄米白专色丝印高声浪冲击。"
+    },
+    "ai_image": {
+      "prompt_zh": "后现代超级排版与都市环境平面艺术海报设计，饱和到挤满整幅画面的高对比超大尺度无衬线与美式木活字风格排印，超窄瘦压缩粗体与超宽胖黑体单词沿着 30 度斜角紧密碰撞并裁切出画框边缘；强烈撞击百老汇墨黑（#111111）、街头大红（#E1251B）、出租车明黄（#F5D000）及粗糙招贴米白（#F4F1EA）色块，底纹叠加细腻手刷海洋蓝（#1E4D8C）手写城市地名密集纹理，厚实丝网印刷肌理 8K。",
+      "prompt_en": "Postmodern super-typography and urban graphic poster artwork, explosive edge-to-edge composition tightly packed with towering condensed and ultra-bold sans-serif display words intersecting along 30-degree diagonals cropping off-frame. Punchy high-contrast palette of Broadway black (#111111), urgent red (#E1251B), taxi yellow (#F5D000), and off-white paper (#F4F1EA), layered over densely hand-painted ocean-blue (#1E4D8C) handwritten cartographic labels. Thick screen-print ink texture, 8k.",
+      "negative_prompt": "Public Theater logo, Citibank logo, Citi, Paula Scher exact maps, Tiffany logo, Shake Shack, quiet empty minimalist margin, tiny delicate whisper font, pastel pink gradient, 3d glossy plastic bubbles, blurry ink"
+    },
+    "spatial_product": {
+      "form_language": "无需复杂贵重石材雕刻，直接将墙面、立柱与楼梯立面当作超级字体画布，令巨幅黑红黄斜切大字无视墙体阴角连续转折折叠，访客穿梭于字形立体包围之中",
+      "materials": "高饱和哑光丙烯墙体涂刷、金属烤漆丝印导视板、黑钢工业框架与高密度印字耐磨防滑环氧地坪",
+      "lighting_atmosphere": "明亮无压抑感的开放展厅漫射主光配合强力指向性洗墙导轨射灯，突出大字壁画色彩纯度与建筑拐角阴影"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻《纽约公共剧院》《Bring in da Noise》原海报、Citi 标志、经典手绘世界地图原作及 Tiffany/Shake Shack 等客户设计",
+    "严禁文字放大后却在周围留下大块空虚怯懦白边，丢失字间相互卡位挤压的体积声浪",
+    "严禁混入甜腻粉彩马卡龙渐层色或光滑 3D 塑料发光字体，失去街头油墨与木活字的硬朗血性",
+    "严禁通篇选用字宽、字重毫无差异的单调小字排版"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "亚历山大·罗德琴科",
+      "role_split": "罗德琴科定俄国构成主义黑白红锐角斜插结构骨架；谢尔注入超级美式木活字多字宽挤拼声浪与街头热烈张力",
+      "use_case": "先锋艺术剧场全季海报战役、跨界潮流文化展演视觉"
+    },
+    {
+      "partner": "米尔顿·格拉泽",
+      "role_split": "格拉泽负责暖心人文手绘插画叙事与明快流线彩带；谢尔担当震耳欲聋的大字标题阵脚与建筑墙面超级导视",
+      "use_case": "纽约/大都市公共艺术节嘉年华、城市创意美食市集视觉系统"
+    },
+    {
+      "partner": "弗兰克·盖里",
+      "role_split": "盖里构筑非正交金属与牛皮纸解构空间；谢尔把跨墙角折叠的大尺度字体直接泼洒上扭曲立面与楼梯台阶",
+      "use_case": "当代极限艺术空间展陈、实验音乐厂牌沉浸现场舞台"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Pentagram Official Portfolio — Paula Scher",
+      "institution": "Pentagram",
+      "url": "https://www.pentagram.com/"
+    },
+    {
+      "title": "MoMA Collection — Paula Scher Posters & Maps",
+      "institution": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 5237,
+  "markdown_rel_path": "艺术家/11-当代与可持续数字设计/保拉·谢尔.md"
+}

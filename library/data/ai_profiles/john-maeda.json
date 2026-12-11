@@ -1,0 +1,165 @@
+{
+  "id": "john-maeda",
+  "name": "约翰·前田",
+  "english_name": "John Maeda",
+  "aliases": [
+    "前田约翰",
+    "《简约法则》作者",
+    "计算设计先驱",
+    "前 RISD 校长"
+  ],
+  "tier": "S",
+  "chapter": "第11章 当代与可持续数字设计",
+  "movement": "计算设计 (Computational Design) / 简约法则 / 生成式数字交互",
+  "era": "1966–（活跃期 1995–至今）",
+  "copyright_level": "red",
+  "copyright_guardrail": "约翰·前田仍在世，其著作《Design by Numbers》《The Laws of Simplicity》及《Reactive Books》交互原作品版权受严格保护。严禁1:1复刻原书封面与原配图或特定商业作品画面；仅抽象调用算法生成的黑白离散像素网格、‘减明显增意义’十法则极端留白、单点交互焦点及人机 AI 简约交互美学。",
+  "one_liner": "将程序代码转化为感性画笔，以‘减去显而易见的、增加有意义的’十条简约法则重塑数字与 AI 时代的极简诗意。",
+  "mood_tags": [
+    "代码诗意",
+    "极简秩序",
+    "数字动态",
+    "敏捷智慧",
+    "理性人本"
+  ],
+  "form_tags": [
+    "算法像素网格",
+    "响应式动态字体",
+    "减明显增意义留白",
+    "几何单点触发",
+    "黑白对比计算矩阵"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "减去显而易见的，增加有意义的（Law 10）：利用组织归类藏起繁杂同时保留人性温度，绝不为了极简而删除关键意义",
+    "计算即艺术媒介：用离散点阵、极细数学正弦线网格及严密 X/Y 坐标约束，从纯算法约束中诞生像俳句般凝练的几何浪漫",
+    "差异对比呼应：以超过 75% 的纯粹留白纸白或终端墨黑衬托唯一像素红或数据青焦点，令简约充满瞬间冲击力"
+  ],
+  "color_palette": [
+    {
+      "name": "计算画布终端墨黑",
+      "hex": "#0E1014",
+      "role": "算法背景深底",
+      "usage": "微冷终端深空黑基底，用于突出高锐度白色数学坐标线与微光粒子"
+    },
+    {
+      "name": "极简简约留白纸",
+      "hex": "#F4F5F2",
+      "role": "论文与留白正底",
+      "usage": "干净耐看的高级道林纸白基底，承载十法则极简呼吸留白"
+    },
+    {
+      "name": "算法触发像素红",
+      "hex": "#FF3B30",
+      "role": "核心交互焦点",
+      "usage": "如同代码断点般的唯一精炼焦点红点与核心状态高亮标"
+    },
+    {
+      "name": "生成式节点数据青",
+      "hex": "#00A8E8",
+      "role": "计算流动亮色",
+      "usage": "表现实时算力脉冲、AI Agent 激活流动轨迹与交互导引青蓝"
+    },
+    {
+      "name": "代码网格中性灰",
+      "hex": "#8E9299",
+      "role": "辅助标尺层级",
+      "usage": "用于精细 X/Y 坐标参考线、灰度阶梯过渡点阵与等宽编号"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Light/Normal 配以极其规范清楚的等宽参数格式"
+    ],
+    "latin": [
+      "IBM Plex Mono / Space Mono（代码坐标刻度）+ Helvetica Neue / Inter（主标题）"
+    ],
+    "notes": "采用俳句般简短凝练的动词或短句宣言，并按 2 的幂次或斐波那契严密递进字号层级"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "零机械抖动的坐标原点定焦微观放大接流畅函数流形几何形态演变（Zero-Friction Geometric Morph）",
+      "lighting_mood": "深终端墨黑画布上纯净清晰的纯白数学线网精准发光，绝无油腻赛博光斑，间以极净白底黑线韵律切换",
+      "motion_texture": "随节拍如正弦曲线般呼吸流动的高密度离散像素点阵、极细坐标线旋转叠加产生的莫尔条纹与有序方块收敛",
+      "pacing": "清脆电子单音节拍器断奏与流畅算法插值交替的极简室内乐节奏",
+      "prompt_zh": "极简主义计算设计与创意编程抽象动效短片，高锐度几何定焦镜头。极其纯净的终端墨黑（#0E1014）无限画布中央，一颗精巧像素红（#FF3B30）单点脉冲闪烁并优雅分裂出数百条纤细纯白与数据青（#00A8E8）数学坐标细线及正弦曲线阵列。离散点阵微粒按数学规律流畅舞动并瞬间对齐为高度有序的简约网格方块后再度化作大片洁净留白，8K 锐利纯粹矢量动效。",
+      "prompt_en": "Minimalist computational design motion graphics short film, crisp locked geometric camera. At center of a clean deep terminal-black canvas (#0E1014), a single pixel-red (#FF3B30) square pulses and multiplies gracefully into ultra-thin white and data-cyan (#00A8E8) coordinate grids and sine-wave trajectories. Discrete dot-matrix particles dance fluidly via generative code and snap cleanly into ordered minimalist blocks before receding into generous negative space, 8k razor-sharp vector clarity."
+    },
+    "ui_web": {
+      "aesthetic_direction": "AI 时代简约与可编程控制台（Simplicity & AX Design UI）：以清晰极轻代码栅格与高留白组织复杂功能，让智能交互轻盈透明",
+      "layout_rules": "1px 微妙坐标栅格框架、紧凑 3 层以内的结构归类组织（Organize）、宽裕边距配等宽数字坐标索引",
+      "micro_interaction": "滑过时背景极其微弱的数学点阵产生丝滑细腻的磁吸波纹偏转，伴随线性精准的算法级过渡缓动",
+      "css_tokens": "--jm-terminal-black: #0E1014; --jm-paper-white: #F4F5F2; --jm-pixel-red: #FF3B30; --jm-data-cyan: #00A8E8; --jm-grid-grey: #8E9299; --jm-font-mono: 'IBM Plex Mono', monospace;",
+      "best_for": [
+        "AI Agent 协作面板与提示词工作台",
+        "开发者工具与创意编程沙盒官网",
+        "极简高效量化与数据分析 SaaS",
+        "数字艺术与设计教育平台"
+      ]
+    },
+    "poster_brand": {
+      "composition": "画面化为一页可执行的视觉算法图谱：从一侧微弱零散像素点经过逻辑过滤收敛为另侧绝对干净的像素红方块，角落印三行极简伪代码注释",
+      "craft_finish": "挺括雾面特种道林白卡或深黑特种纸，表面采用微精细烫印高饱和像素红与冰青点阵坐标网格，拒绝冗余塑封与花哨模切",
+      "brand_fit": [
+        "开源极客开发板与桌面工具",
+        "AI 科技公司品牌年鉴",
+        "生成式数字艺术大展",
+        "极简创意文房硬件"
+      ],
+      "brief_template": "为[品牌/产品]打造抽象计算极简包装（严禁复制《Design by Numbers》与《The Laws of Simplicity》原书封面插画）：采用挺括洁净白卡纸（#F4F5F2），表面印刷每批次按唯一序号坐标微移的离散点阵图案与伪代码刻度线，配以单颗精密烫印像素红（#FF3B30）正方形锚点，传达理性有序的数字极简诗意。"
+    },
+    "ai_image": {
+      "prompt_zh": "当代计算设计与极简主义数学美学平面艺术设计，在一张极大留白的纯净暖白道林纸平面（#F4F5F2）上，由精密算法代码生成的数千个离散微细黑色像素圆点与极细正交坐标参考线，沿着优雅的正弦波轨迹从左侧微妙的杂乱渐变收敛至右侧绝对严谨和谐的极简方块矩阵，正中点缀唯一一颗醒目锐利的像素红（#FF3B30）正方形单点，搭配简洁等宽坐标刻度编号，现代设计印刷大师质感 8K。",
+      "prompt_en": "Contemporary computational design and minimalist mathematical poster art on an expansive, ultra-clean warm-off-white paper surface (#F4F5F2). Thousands of razor-sharp generative black dot-matrix micro-particles and whisper-thin coordinate hairlines curve gracefully along a sine wave from scattered complexity on the left into a single harmonious minimalist square order on the right, punctuated by one crisp pixel-red (#FF3B30) square anchor. Monospace coordinate labels, Swiss-meets-MIT digital precision print, 8k.",
+      "negative_prompt": "Design by Numbers cover, The Laws of Simplicity cover, Reactive Books original screenshot, messy green matrix rain, blurry cyberpunk neon glitch, heavy drop shadows, baroque ornament, cheap chrome plastic, dense messy typography"
+    },
+    "spatial_product": {
+      "form_language": "展厅墙面内置极简高精单色可编程 LED 像素点阵，随访客走动脚步生出克制温和的几何波纹互动反馈；桌面硬件保持纯净阳极氧化方正比例与单点精准状态微光",
+      "materials": "哑光微喷砂深黑/冷银阳极氧化铝、高漫反射超薄雾面玻璃、定制微孔点阵灯板与高平整纯净白展台面板",
+      "lighting_atmosphere": "以克制清冽的可编程微观像素阵列点光结合均匀明亮的无影实验室白昼漫射光为主"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻《Design by Numbers》《The Laws of Simplicity》原书封面插画及《Reactive Books》互动原作画面",
+    "严禁将‘简约’曲解为删光所有必要引导线索和情感细节的偷懒空白页面",
+    "严禁退化成庸俗的黑客帝国绿色瀑布流乱码或廉价紫红赛博朋克故障噪声",
+    "严禁缺少 10% 差异对比焦点（Differences），导致画面死气沉沉毫无律动"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "保罗·兰德",
+      "role_split": "兰德提供高度凝练的人文几何符号隐喻与幽默智趣；前田赋予代码驱动的动态粒子与生成式响应式生命力",
+      "use_case": "AI 与前沿科技企业重塑级品牌视觉、设计创新年度大会主视觉动效"
+    },
+    {
+      "partner": "约瑟夫·米勒-布罗克曼",
+      "role_split": "布罗克曼搭建绝对严谨的瑞士数学栅格纪律；前田注入实时流动的数据微粒演算与温润的敏捷交互回响",
+      "use_case": "专业数据分析看板（BI）、下一代 AI 辅助编程 IDE 与金融终端 UI"
+    },
+    {
+      "partner": "原研哉",
+      "role_split": "原研哉定东方和纸纯白‘空容器’与极致触觉呼吸哲学；前田植入微小精致、会响应人声与动作的数字代码微粒",
+      "use_case": "东方先锋数字艺术美术馆沉浸交互体验展、顶奢智能美妆科技交互网站"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Maeda Studio — John Maeda Official Archive",
+      "institution": "Maeda Studio",
+      "url": "https://maedastudio.com/"
+    },
+    {
+      "title": "MoMA Collection — Computational & Digital Design",
+      "institution": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 5123,
+  "markdown_rel_path": "艺术家/11-当代与可持续数字设计/约翰·前田.md"
+}

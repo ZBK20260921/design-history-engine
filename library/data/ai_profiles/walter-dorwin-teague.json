@@ -1,0 +1,162 @@
+{
+  "id": "walter-dorwin-teague",
+  "name": "沃尔特·多温·提格",
+  "english_name": "Walter Dorwin Teague",
+  "aliases": [
+    "沃尔特·多温·提格",
+    "沃尔特·提格",
+    "蒂格"
+  ],
+  "tier": "S",
+  "chapter": "第07章 工业设计的兴起与美国流线型",
+  "movement": "美国第一代工业设计奠基人 / 经典理性流线型与企业全案系统设计先驱",
+  "era": "1883-1960（巅峰期 1927-1960）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1960年逝世，但所设计的Kodak、Texaco、Boeing、Sparton企业注册商标与经典商业外观仍受企业商标权及商业外观法严密保护；商用严禁出现上述商标或复刻Bantam Special相机、蓝鸟收音机全貌，安全调用古典比例+平行银铬线+钴蓝圆镜+白瓷模块系统",
+  "one_liner": "用古希腊黄金比例驯服机器的美国工业设计界元老；一手定调精密仪器平行银铬条纹、标准化白瓷商业空间与波音喷气客舱系统秩序",
+  "mood_tags": [
+    "古典比例理性",
+    "机器韵律线条",
+    "镜面蓝铬叠层",
+    "白瓷工业洁净",
+    "航空客舱秩序"
+  ],
+  "form_tags": [
+    "水平镀铬速度条带",
+    "同心圆镜面蓝玻盘",
+    "黑色烤漆配银亮饰边",
+    "标准化瓷砖建筑模块"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "帕拉第奥式机器黄金比例：所有长度、分舱与弧角遵循1:1.618古典轴线对称秩序，拒绝肥腻无骨涂鸦",
+    "平行镀铬速度凹槽线：用3-5道等距纤细拉丝银铬条纹环绕转角收边，既藏接缝又赋静止机器以流动律动",
+    "钴蓝镜面圆盘×黑曜烤漆底座：用通透冷冽蓝镜光学要素与沉稳哑黑金属碰撞出精密仪表贵气",
+    "模块化白色建筑瓷釉洁净系统：大面积标准洁白釉面墙板搭配一抹森林绿细线建立现代专业信任感",
+    "全链路系统统筹：从机器按钮人机触感到门店空间导视服从统一企业设计秩序规范"
+  ],
+  "color_palette": [
+    {
+      "name": "搪瓷洁白釉",
+      "hex": "#F3F4F0",
+      "role": "秩序主底色",
+      "usage": "占30%，标准化白瓷建筑面板与洁净设备壳体"
+    },
+    {
+      "name": "黑曜烤漆玄",
+      "hex": "#17191D",
+      "role": "精密沉稳底",
+      "usage": "占30%，压铸金属黑烤漆机身与高对比展示暗区"
+    },
+    {
+      "name": "精密拉丝银",
+      "hex": "#D5DCE2",
+      "role": "结构线骨架",
+      "usage": "占20%，平行速度金属条带、精密铣削倒角与细边框"
+    },
+    {
+      "name": "蓝鸟钴镜蓝",
+      "hex": "#28588A",
+      "role": "光学点睛色",
+      "usage": "占15%，冷冽镀膜蓝镜圆盘与高精密光学核心焦点"
+    },
+    {
+      "name": "驿站森林绿",
+      "hex": "#1D5B42",
+      "role": "系统徽线色",
+      "usage": "占5%，标准化服务空间建筑檐口细线与状态标识"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪旗黑",
+      "思源黑体 Medium"
+    ],
+    "latin": [
+      "Futura",
+      "Eurostile",
+      "Bodoni"
+    ],
+    "notes": "可利用几何无衬线Futura展现机器精准度，适度混合古典Bodoni重现早年书装比例优雅"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "数控机床般平稳准确的线性平移轨沿着平行银铬线划过，接同心圆光学镜头推进凝视钴蓝镜盘中心",
+      "lighting_mood": "4500K航空洁净顶棚柔光配合5600K长条形锐利廓光，沿金属细条游走勾勒精确加工倒角",
+      "motion_texture": "高精密机械阻尼翻盖微动、蓝色镜面玻璃内细微光圈折射呼吸、一尘不染的洁净实验室空气感",
+      "pacing": "古典工整的精密钟表节拍（每镜2.5-4秒），平行金属线条对齐匹配剪辑",
+      "prompt_zh": "沃尔特·多温·提格古典机器比例与精密流线型工业美学原创概念分镜（严禁出现柯达/德士古/波音商标及蓝鸟收音机原机复刻），深邃高精密实验室或现代航空展厅光影内，一只纯原创高精度桌面光学声学仪器静静安放在黑曜石磨砂台面(#17191D)上，洁白搪瓷釉外壳(#F3F4F0)两侧环绕三道精密拉丝银铬(#D5DCE2)平行速度凹槽线，中央镶嵌一块纯粹深邃的圆形钴蓝镜面玻璃光盘(#28588A)，4500K 冷锐长条形轮廓光沿银铬细条匀速流淌划过，镜头衔接模块化洁白墙板与一抹森林绿(#1D5B42)细线导视走廊，稳健平推微距轨道运动，散发出美式精密工业的至高秩序感。",
+      "prompt_en": "Original precision industrial design cinematography inspired by Walter Dorwin Teague golden-ratio machine order (strictly NO Kodak, Texaco, Boeing trademarks and NO Sparton Bluebird radio replica), inside a serene high-precision modern laboratory gallery, an original optical-acoustic tabletop instrument rests on obsidian matte dark slate #17191D, featuring a crisp porcelain-white shell #F3F4F0 wrapped by three razor-sharp horizontal brushed chrome striations #D5DCE2 framing a luminous deep cobalt mirror glass disc #28588A, sharp linear studio light gliding cleanly along metallic grooves before matching seamlessly into modular white ceramic corridors accented with a slim forest green #1D5B42 line, steady robotic dolly glide."
+    },
+    "ui_web": {
+      "aesthetic_direction": "帕拉第奥古典黄金分舱 × 平行拉丝银细线的精密光学仪表系统 UI",
+      "layout_rules": "以搪瓷洁白釉 #F3F4F0 为秩序基底，引入多道 1px 平行银色分割线模拟金属凹槽饰带，卡片结合黑曜玄 #17191D 与钴镜蓝 #28588A 高精仪表交互",
+      "micro_interaction": "机械精密阻尼缓动 cubic-bezier(0.22, 1, 0.36, 1) (260ms)，悬停泛起平行银铬线轮廓微扫光",
+      "css_tokens": ":root { --wdt-bg: #F3F4F0; --wdt-obsidian: #17191D; --wdt-chrome: #D5DCE2; --wdt-cobalt: #28588A; --wdt-green: #1D5B42; --wdt-font: 'Futura', 'Eurostile', sans-serif; }",
+      "best_for": [
+        "光学器材与高端音频硬件官网",
+        "现代航空头等舱服务应用",
+        "精密工业科技与数据SaaS仪表盘",
+        "企业级Design System官网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "严格古典轴线居中与三段黄金留白比例，由三道等距精细平行亮银细线构筑视框，居中点缀钴蓝镜面圆微标（禁用任何大牌商标）",
+      "craft_finish": "瓷白哑光超感涂布特种纸裱黑曜压纹内托，施以0.3mm极细三道平行亮银平烫线配局部高光钴蓝UV圆片",
+      "brand_fit": [
+        "高端光学与声学消费电子礼盒",
+        "精密腕表与男士理容硬件",
+        "现代航空精品联名礼盒"
+      ],
+      "brief_template": "依据沃尔特·多温·提格“古典黄金比例与精密平行银线”美学设计礼盒（严禁复刻Kodak/Texaco商标与蓝鸟原造型）：瓷釉白（#F3F4F0）外盒内衬黑曜黑（#17191D），腰封施以三道精密平行的亮银（#D5DCE2）平烫线，正面居中嵌入极简钴镜蓝（#28588A）局部UV圆徽与森林绿（#1D5B42）细线，彰显精密机器秩序美学。"
+    },
+    "ai_image": {
+      "prompt_zh": "沃尔特·多温·提格古典机器比例与精密流线型工业设计哲学启发（严禁出现柯达 Kodak 商标、德士古 Texaco 红星标志、波音标识或 Sparton 蓝鸟收音机原机外观），纯原创美式高精密桌面音频/光学原型机静物摄影：一只按照严格黄金分割比例打造的圆角矩形机器外壳，结合黑曜烤漆玄#17191D铝压铸底座与洁白光滑搪瓷釉面#F3F4F0外壳，机身侧面流畅环绕着三道清晰锐利的精密拉丝银铬#D5DCE2平行速度饰条，正面中央嵌入一面宛如高精密光学镜头的纯粹圆形钴蓝镜面玻璃#28588A；背景为模块化洁白瓷砖墙面配一条纤细典雅的森林绿#1D5B42建筑装饰线，专业摄影棚长条冷白轮廓光照亮每一条银亮倒角，极度精密理性秩序美",
+      "prompt_en": "Original American classic streamline moderne precision industrial design object and modular space inspired by Walter Dorwin Teague golden-ratio aesthetics (strictly NO Kodak, Texaco, Boeing logos and NO Sparton Bluebird radio replica), a sleek original optical-acoustic tabletop instrument crafted from obsidian black matte enamel #17191D and crisp porcelain white shell #F3F4F0 wrapped in three razor-sharp horizontal brushed chrome speed lines #D5DCE2 flanking a deep luminous cobalt mirror glass circular lens element #28588A, framed by clean architectural lines with a subtle forest green #1D5B42 accent stripe, dramatic studio rim lighting highlighting machined silver edges, crisp architectural order",
+      "negative_prompt": "Kodak logo, Texaco star, Sparton Bluebird replica, Boeing logo, cluttered steampunk gears, messy rusty junk, ornate Victorian floral carvings, sloppy asymmetrical melted blobs, cheap neon plastic, low resolution"
+    },
+    "spatial_product": {
+      "form_language": "大面理性平直 + 边角R15-R35微圆滑流线收边 + 模数化瓷釉墙板拼装，接缝全部归拢于平行拉丝银压条内",
+      "materials": "高密度白瓷搪瓷涂层钢板、阳极氧化拉丝铝与镜面亮铬条、半哑黑曜石金属及防炫目深蓝镀膜玻璃",
+      "lighting_atmosphere": "一尘不染、毫无混乱死角的现代航空客舱与精密实验室信任感氛围"
+    }
+  },
+  "anti_patterns": [
+    "把纤细精准的平行金属速度丝条做成粗俗肥大的劣质塑料亮铬大块",
+    "在商业项目中违规使用柯达/德士古/波音商标或照搬蓝鸟收音机原造型",
+    "打破古典黄金比例和平行线等距韵律导致工业感瞬间松散歪斜",
+    "胡乱堆砌高饱和荧光霓虹色彩破坏白瓷黑漆银铬的高级克制感"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "迪特·拉姆斯",
+      "role_split": "提格古典黄金比例与平行银铬精密凹槽 55% / 拉姆斯功能诚实冷灰模块网格 45%",
+      "use_case": "高精密桌面声学功放、光学专业软件 UI 与高端工业硬件王炸（拉姆斯红区仅抽象用原则）"
+    },
+    {
+      "partner": "马塞尔·布劳耶",
+      "role_split": "提格标准化白瓷模块化空间系统 60% / 布劳耶连续无缝电镀钢管支撑 40%",
+      "use_case": "极具专业信任感的极简科技零售旗舰店、精品航空贵宾室与展示装置"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "The Met 沃尔特·多温·提格工业设计藏品检索",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection"
+    },
+    {
+      "title": "MoMA 沃尔特·多温·提格馆藏检索",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6683,
+  "markdown_rel_path": "艺术家/07-美国工业设计与流线型/沃尔特·多温·提格.md"
+}

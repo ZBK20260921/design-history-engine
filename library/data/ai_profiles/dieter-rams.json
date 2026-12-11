@@ -1,0 +1,166 @@
+{
+  "id": "dieter-rams",
+  "name": "迪特·拉姆斯",
+  "english_name": "Dieter Rams",
+  "aliases": [
+    "迪特·拉姆斯",
+    "拉姆斯"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "德国新功能主义（New Functionalism）/ 乌尔姆-博朗功能极简宗师",
+  "era": "1932-在世（巅峰期 1955-1995）",
+  "copyright_level": "red",
+  "copyright_guardrail": "在世大师（版权保护持续至逝世后70年），Braun GmbH(P&G)与Vitsœ对SK4、T3、TP1、ET66、LE1及606搁架系统持有极严厉的商业外观与商标维权权；商用、硬件开模及AI生图绝对严禁复刻上述具名产品外观与Braun商标，仅可安全抽象调用“少即更好十项准则+信号暖灰白面板网格+微穿孔阵列+极少功能绿橙点睛”",
+  "one_liner": "德国新功能主义在世传奇与“少，但更好”立法者；以好设计十项原则、信号暖灰面板和一点克制绿橙功能开关重塑了整个现代消费电子审美",
+  "mood_tags": [
+    "少即更好哲学",
+    "功能诚实克制",
+    "博朗工业理性",
+    "高灰精密网格",
+    "极简点睛开关"
+  ],
+  "form_tags": [
+    "细密圆形穿孔声学阵",
+    "哑光浅灰折弯铝板壳",
+    "极少色彩功能小圆钮",
+    "零装饰直角微R倒角"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "少，但更好（Weniger, aber besser）：彻底删除没有明确功能用途的假线条、假材质与装饰噪音",
+    "设计应当尽可能隐身（Unobtrusive）：用信号暖灰白等温和中性灰静静退居幕后，成就内容与用户",
+    "色彩只做最高效功能指示（Functional Color Coding）：全界保持克制灰阶，仅对核心启动/重置开关保留纯绿或暖橙一点",
+    "精密穿孔阵列与严格网格对齐：横平竖直的微圆孔阵与数学模数间距散发令人愉悦的机械诚实感",
+    "严守在世红色版权绝对红线：绝不复刻SK4、ET66、T3、LE1、606原造型及Braun商标，只抽象用哲学准则"
+  ],
+  "color_palette": [
+    {
+      "name": "博朗信号暖灰白",
+      "hex": "#E8E8E5",
+      "role": "温和极简主底",
+      "usage": "占45%，不刺眼、耐老化的细腻信号暖灰白铝壳与视觉底色"
+    },
+    {
+      "name": "乌尔姆冷钢中灰",
+      "hex": "#8D9092",
+      "role": "结构次级分舱",
+      "usage": "占25%，拉丝铝面板、刻度分区底灰与严谨模块边框线"
+    },
+    {
+      "name": "精密炭墨黑",
+      "hex": "#222325",
+      "role": "清晰刻度主墨",
+      "usage": "占20%，哑光炭黑控件体与极度清晰可读的微缩丝印字墨"
+    },
+    {
+      "name": "功能开关绿",
+      "hex": "#2F9E44",
+      "role": "核心确认点睛",
+      "usage": "占5%，仅赋予主电源/确认/播放开关的极克制纯净绿圆点"
+    },
+    {
+      "name": "核心操作橙",
+      "hex": "#E8590C",
+      "role": "关键校准点睛",
+      "usage": "占5%，仅赋予清除/关键标记或指针的极少量高识别暖橙点"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Regular",
+      "苹方-简 Regular"
+    ],
+    "latin": [
+      "Akzidenz-Grotesk",
+      "Helvetica",
+      "Univers"
+    ],
+    "notes": "坚持极其客观、干净可读的瑞士-德国现代无衬线字体，严禁夸张装饰化排版"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "精密导轨般稳定的微距俯拍或45°平移，掠过等距微穿孔阵列并定格在一颗功能绿/橙圆形物理开关轻按瞬间（禁SK4/ET66等原品）",
+      "lighting_mood": "5000K克龙贝格北窗自然散射柔光均匀抚过雾面浅灰铝板与R2小倒角细边，零花哨霓虹",
+      "motion_texture": "物理微动开关干脆1px阻尼按压回弹、极其柔滑的浅灰漫反射金属光影位移",
+      "pacing": "精密钟表般干脆严谨（每镜2-3.5秒），网格像素点位对齐瞬间匹配切配合真实咔哒采音",
+      "prompt_zh": "迪特·拉姆斯德国新功能主义与“少即更好”工业哲学原创概念分镜（绝对严禁出现博朗 Braun 商标以及 SK4、ET66、T3、LE1、606 搁架等任何原机具名造型），极简纯净的德国克龙贝格现代建筑光影工作室内，一台纯原创当代桌面专业声学与控制仪器原型静静摆放在浅灰橡木与冷石台面之上，外壳采用细腻温和的博朗信号暖灰白(#E8E8E5)折弯雾面铝合金结合乌尔姆冷钢中灰(#8D9092)精密模块格网，面上排布着等距精密微穿孔阵列，整块面板毫无多余炫技花纹，只在角落干脆嵌入一颗极度克制的功能开关绿(#2F9E44)与一颗核心操作橙(#E8590C)微距圆形物理微动开关及精密炭黑(#222325)刻度丝印，5000K 柔和均匀的漫射北窗天光轻轻抚过微小的金属倒角边缘，稳如精密仪器导轨般的微距推镜，散发诚实克制、历久弥新的顶级工业质感。",
+      "prompt_en": "Original German New Functionalism precision desktop control object cinematography inspired by Dieter Rams Weniger-aber-besser philosophy (strictly NO Braun logo, NO SK4 turntable, NO ET66 calculator, NO T3 radio, NO Vitsoe 606 shelving replicas), inside a quiet sun-diffused German architectural studio, an original contemporary minimalist acoustic-control instrument rests on light oak and slate stone, sculpted from matte light warm gray bent anodized aluminum #E8E8E5 and cool slate gray #8D9092 panels with crisp subtle R2 chamfered edges, featuring an ultra-clean precision micro-perforated circular hole array and a single pure functional green #2F9E44 micro-switch beside one tactile accent orange #E8590C dial with tiny dark charcoal #222325 sans-serif markings, 5000K soft north-window overcast studio light, steady robotic macro rail tracking."
+    },
+    "ui_web": {
+      "aesthetic_direction": "谦逊隐退的信号暖灰白高精度画布 × 极少量绿橙功能编码的理性工具 UI",
+      "layout_rules": "以博朗信号暖灰白 #E8E8E5 为护眼主底，90%次级控制归入冷钢灰 #8D9092 严密数学网格对齐区，仅主确认钮用 #2F9E44、核心警告用 #E8590C",
+      "micro_interaction": "干脆无晃动开关触点缓动 cubic-bezier(0.25, 1, 0.5, 1) (160ms)，按压下沉1px带精确1px微框反馈",
+      "css_tokens": ":root { --dr-bg: #E8E8E5; --dr-midgray: #8D9092; --dr-ink: #222325; --dr-green: #2F9E44; --dr-orange: #E8590C; --dr-font: 'Helvetica Neue', 'Akzidenz-Grotesk', sans-serif; }",
+      "best_for": [
+        "专业音频宿主机/合成器UI",
+        "高精密极简硬件控制台App",
+        "注重专注零干扰的效率工具",
+        "现代工业设计系统文档"
+      ]
+    },
+    "poster_brand": {
+      "composition": "坚决删去任何废话修饰：信号暖灰白纸面上严格左对齐罗列干净微缩网格参数表，全版面唯一一个视觉重点是一枚正圆形绿色或橙色密封指示标（禁博朗原品）",
+      "craft_finish": "无覆膜高挺度环保再生本色暖灰白特种卡纸，配精准无墨小圆点微型矩阵压印肌理，只配单色炭墨文字与一枚专色功能圆贴",
+      "brand_fit": [
+        "高端科技硬件环保礼盒",
+        "桌面精密工具与音频配件",
+        "极简可持续生活方式单品"
+      ],
+      "brief_template": "依据迪特·拉姆斯“少即更好与环保诚实原则”打造本款无覆膜极简硬件礼盒（严禁出现Braun商标及SK4/ET66/T3原机造型）：通体选用未漂白环保博朗信号暖灰白（#E8E8E5）高挺度卡纸配精确微小盲压圆点矩阵，文字采用极简炭黑（#222325）严格网格左对齐排版，仅于封扣处点亮一颗极纯粹的功能开关绿（#2F9E44）或操作橙（#E8590C）指示圆贴，体现克制与持久。"
+    },
+    "ai_image": {
+      "prompt_zh": "迪特·拉姆斯德国新功能主义与“少即更好”哲学启发（绝对严禁生成博朗 Braun 商标以及 SK4 电唱机、ET66 计算器、T3 收音机、LE1 音箱及 Vitsœ 606 搁架等任何原机具名造型），纯原创当代极简专业桌面电子硬件静物摄影：一只造型克制温和的圆角方正桌面音频控制器原型，采用博朗信号暖灰白#E8E8E5细喷砂雾面折弯铝合金外壳配乌尔姆冷钢中灰#8D9092面板分仓，面板上方精密排布着横平竖直的等距圆形微穿孔声学阵列，下方仅保留三颗极克制的哑光圆形按键与旋钮，其中唯独一颗点亮纯粹功能开关绿#2F9E44，一颗点缀核心操作橙#E8590C，旁边印着极微细炭墨黑#222325清晰无衬线刻度字，静置在素净冷灰石台上，5000K柔和均匀北窗自然柔光，零多余装饰",
+      "prompt_en": "Original German New Functionalism precision desktop control object inspired by Dieter Rams Weniger-aber-besser philosophy (strictly NO Braun logo, NO SK4 turntable, NO ET66 calculator, NO T3 radio, NO Vitsoe 606 shelving replicas), an original minimalist tabletop acoustic control unit sculpted from matte light warm gray brushed anodized aluminum #E8E8E5 and cool slate gray #8D9092 chassis with crisp subtle chamfered corners, featuring a perfectly aligned precision micro-perforated circular hole array and a deeply restrained single circular tactile switch in functional green #2F9E44 beside one pure accent orange #E8590C dial on dark charcoal #222325, soft overcast studio daylight, ultra-clean timeless functional honesty",
+      "negative_prompt": "Braun logo, Braun SK4, Braun ET66, Braun T3, Vitsoe 606, Apple iPod replica, flashy RGB gaming LED, messy cyberpunk decals, glossy fingerprints shiny cheap plastic, baroque gold curls, chaotic excessive buttons, neon purple"
+    },
+    "spatial_product": {
+      "form_language": "克制理性方正体量 + R1.5-R3.0温和指腹微倒角 + 可单独拆卸维修的标准模数部件矩阵（全部原创形态）",
+      "materials": "细喷砂本色雾面阳极铝板、耐老化不反光ABS工程塑料、哑光丝印耐磨损清晰刻度字及环保清漆浅橡木",
+      "lighting_atmosphere": "冷静清醒、井然有序却温润护眼、绝不向人喧嚣推销的克龙贝格研发图书馆氛围"
+    }
+  },
+  "anti_patterns": [
+    "在商业硬件、软件UI或AI生图中违规复刻博朗SK4、ET66、T3、LE1或Vitsœ 606外观或硬贴Braun商标",
+    "忽视喷砂精度和网格对齐做出脏兮兮、歪斜廉价的粗糙水泥灰塑料感",
+    "违反功能编码原则在面板胡乱铺满几十个红绿蓝彩虹灯饰破坏克制美",
+    "使用过度反光收集指纹的镜面亮塑料或假仿木纹贴皮违背材料诚实铁律"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约瑟夫·米勒-布罗克曼",
+      "role_split": "拉姆斯信号暖灰功能编码面板与十原则 60% / 米勒-布罗克曼瑞士数学排版网格 40%",
+      "use_case": "专业声学控制软件UI、高端硬件设计规范官网与极致冷静德瑞海报包装"
+    },
+    {
+      "partner": "阿尔瓦·阿尔托",
+      "role_split": "拉姆斯诚实功能极简结构 55% / 阿尔托北欧温润天然白桦曲木人文温度 45%",
+      "use_case": "高格调居家健康仪器、极简生活美学硬件与温柔克制的现代办公生活空间"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Design Museum London 迪特·拉姆斯档案",
+      "institution": "Design Museum London",
+      "url": "https://designmuseum.org/"
+    },
+    {
+      "title": "Vitsœ Dieter Rams 好设计十原则原始档案",
+      "institution": "Vitsœ",
+      "url": "https://www.vitsoe.com/"
+    },
+    {
+      "title": "MoMA 迪特·拉姆斯馆藏索引",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 7152,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/迪特·拉姆斯.md"
+}

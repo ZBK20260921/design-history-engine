@@ -1,0 +1,163 @@
+{
+  "id": "theo-van-doesburg",
+  "name": "特奥·凡·杜斯伯格",
+  "english_name": "Theo van Doesburg",
+  "aliases": [
+    "杜斯伯格",
+    "凡·杜斯伯格",
+    "西奥·凡·杜斯伯格"
+  ],
+  "tier": "S",
+  "chapter": "第05章 现代主义设计的萌起",
+  "movement": "荷兰风格派创始人 & 元素主义（De Stijl / Elementarism）",
+  "era": "1883-1931（巅峰期 1917-1930）",
+  "copyright_level": "green",
+  "copyright_guardrail": "1931年逝世已逾95年进入全球公有领域，其元素主义45度斜角反构图法、全方形几何字体与奥贝特咖啡馆建筑色彩浅浮雕体系可完全自由商用",
+  "one_liner": "《风格派》杂志统帅与全欧现代主义催化人，以45度斜角反叛蒙德里安静态正交并开创元素主义（Elementarism），用三维彩色浅浮雕空间重塑公共娱乐建筑",
+  "mood_tags": [
+    "45度斜角反叛",
+    "元素主义动能",
+    "沉浸色彩建筑",
+    "理论狂飙手",
+    "失重运动感"
+  ],
+  "form_tags": [
+    "45度斜切网格平面",
+    "反构图斜倾色块",
+    "全方形模块几何字体",
+    "墙顶地连续包裹浮雕块"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "45度倾斜对角反构图（Counter-Composition）：色块内部保持90度直角关系却整体旋转45度斜劈画面，以对角线克服地心重力惰性",
+    "奥贝特建筑中灰托底平衡原色：以大面积中灰与暖灰白充当冷静缓冲层，精准托出朱红、钴蓝与铬黄的炸裂张力",
+    "墙顶地三维连续浅浮雕包覆：几何色块越过墙角爬上天花板与地面，用微凸平面与凹槽阴影打造全沉浸立体体验",
+    "全方形直角模块字母（De Stijl Alphabet）：消灭曲线弧度，由横竖直线矩形块直接硬拼构成极具像素力量的几何字体",
+    "跨媒介总设计协同（Gesamtkunstwerk）：建筑、照明灯带、排版字形与视觉标识严格执行同一斜角模数逻辑"
+  ],
+  "color_palette": [
+    {
+      "name": "奥贝特建筑中灰",
+      "hex": "#8D9094",
+      "role": "主平衡灰",
+      "usage": "占30%，冷静大跨度缓冲色块，稳住高饱和原色不致刺眼喧嚣"
+    },
+    {
+      "name": "暖灰白",
+      "hex": "#F1EFEA",
+      "role": "底色",
+      "usage": "占25%，主墙涂装基底与网页透气呼吸留白底色"
+    },
+    {
+      "name": "元素主义朱红",
+      "hex": "#CF3028",
+      "role": "主撞色",
+      "usage": "占18%，斜切能量冲锋色块，交界要害视觉焦点"
+    },
+    {
+      "name": "深钴蓝",
+      "hex": "#224E93",
+      "role": "辅撞色",
+      "usage": "占15%，稳重冷峻大块面，平衡斜向倾倒动态感"
+    },
+    {
+      "name": "明快铬黄",
+      "hex": "#EAB927",
+      "role": "点缀",
+      "usage": "占7%，发光能量几何片小块点睛（辅以5%架构深黑 #161719 凹槽缝线）"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪像素体",
+      "方正正黑",
+      "思源黑体 Bold"
+    ],
+    "latin": [
+      "Architype Van Doesburg",
+      "Futura Bold",
+      "Akzidenz-Grotesk"
+    ],
+    "notes": "大标题可采用直角方形模块切割设计致敬1919风格派字母，长文与UI交互文本保持清晰正交排布"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "沿45度倾斜空间轴线平稳滑行推进或大厅中央仰拍缓慢滚转横摇（Roll Pan），令斜块墙顶连续旋动重塑重力方向",
+      "lighting_mood": "5000K线性现代裸露管状白灯带沿斜线扫光，精细照亮浮雕块边缘3cm立体阴影槽，局部穿插3500K影院暖光束",
+      "motion_texture": "墙面浅浮雕几何声学板轻微错位呼吸微动、条形管灯按45度节拍顺次点亮",
+      "pacing": "动感节奏强切，核心使用45度对角线百叶擦除转场（Diagonal Geometric Wipe）",
+      "prompt_zh": "特奥·凡·杜斯伯格元素主义（Elementarism）与《奥贝特咖啡馆》建筑光影先锋分镜，镜头沿45度倾斜空间轴线缓缓旋转穿梭于一座被巨型斜切浅浮雕几何色块全包覆的电影舞厅内部，墙面与天花板无缝延展着带有凹槽阴影边框的朱红(#CF3028)、深钴蓝(#224E93)、明快铬黄(#EAB927)、建筑中灰(#8D9094)与暖灰白(#F1EFEA)45度斜角矩形矩阵，天花板嵌合条形暖白管状灯带沿斜线扫光，5000K建筑冷光碰撞微暖戏剧氛围光，失重动能澎湃。",
+      "prompt_en": "Theo van Doesburg Elementarism and Café Aubette spatial cinema, camera slowly rotating and gliding along a 45-degree diagonal axis inside a vast modern cinema-dance hall completely wrapped across walls and ceiling in oversized tilted geometric relief panels separated by crisp recessed shadow grooves, featuring flat vermilion #CF3028, deep cobalt #224E93, chrome yellow #EAB927, Aubette neutral gray #8D9094, and warm off-white #F1EFEA, linear exposed tubular architectural lighting sweeping across the inclined planes, kinetic diagonal wipe transitions, weightless modernist spatial energy."
+    },
+    "ui_web": {
+      "aesthetic_direction": "正交清晰阅读区 × 45度斜角元素主义动能背景与浮雕槽线 UI",
+      "layout_rules": "正文与表单保持稳定正交栅格确保可读性，Hero背景、章节过渡条与视觉角标使用45度斜切拼色与inset浅浮雕凹槽边框，零圆角",
+      "micro_interaction": "动能急加速曲线 cubic-bezier(0.25, 1, 0.5, 1)，悬停深化凹槽阴影并触发红蓝黄小色块沿45度角滑入高亮",
+      "css_tokens": ":root { --td-bg: #F1EFEA; --td-gray: #8D9094; --td-ink: #161719; --td-red: #CF3028; --td-blue: #224E93; --td-yellow: #EAB927; --td-groove: inset 0 2px 0 rgba(22,23,25,0.22); --td-radius: 0px; }",
+      "best_for": [
+        "电子音乐节与艺术俱乐部官网",
+        "先锋双年展与设计学院年鉴站",
+        "潮牌与运动大事件专题页",
+        "动态图形创意机构网站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "核心标题与红黄蓝灰块阵整体旋转45度对角线排版；盒身采用跨多折面无缝绕转的斜切包裹式构图",
+      "craft_finish": "350g哑光无机灰特种纸或暖灰厚卡，采用多层级裱卡微凸浮雕与深压凹槽框线模拟建筑浅浮雕厚度，禁用高亮覆膜",
+      "brand_fit": [
+        "电子音乐黑胶唱片与演出衍生品",
+        "先锋潮流酒饮与咖啡包装",
+        "现代美术馆与建筑展览画册"
+      ],
+      "brief_template": "运用杜斯伯格“元素主义”45度反构图设计本系包装：用奥贝特中灰（#8D9094）与暖灰白（#F1EFEA）托住朱红（#CF3028）、深钴蓝（#224E93），让斜角几何跨过盒棱连续绕转包裹，并以深压凹槽线和块状直角文字塑造建筑级现代动感。"
+    },
+    "ai_image": {
+      "prompt_zh": "特奥·凡·杜斯伯格元素主义（Elementarism）与风格派反构图艺术风格，打破水平垂直重力的45度斜角倾斜几何网格构图，带有深黑色浅浮雕凹槽分界阴影的纯粹平面几何矩形，由大量冷静奥贝特建筑中灰#8D9094与暖灰白#F1EFEA托底平衡，穿插高饱和元素主义朱红#CF3028、深钴蓝#224E93与明快铬黄#EAB927色块，色块无缝环绕包覆现代电影大厅墙壁与天花板，线性现代条形灯光，极简锐利硬边，建筑感十足",
+      "prompt_en": "Theo van Doesburg Elementarism and De Stijl Counter-Composition masterpiece, dynamic 45-degree diagonal geometric plane composition breaking horizontal gravity, thick black relief groove dividers separating bold flat planes of vermilion red #CF3028, deep cobalt blue #224E93, vibrant chrome yellow #EAB927, Aubette architectural neutral gray #8D9094, and warm off-white #F1EFEA wrapping seamlessly across interior walls and ceiling like Café Aubette cinema hall, sharp architectural recessed relief shadows, linear minimalist lighting, kinetic modernist spatial energy",
+      "negative_prompt": "strict horizontal vertical Mondrian grid only, soft curved Art Nouveau lines, watercolor texture, glossy 3D metallic sheen, baroque ornaments, cluttered small details, dark muddy shadows, soft gaussian blur, neon pink purple"
+    },
+    "spatial_product": {
+      "form_language": "斜向包覆墙顶地的浅浮雕声学几何模块 + 裸露直线管状现代照明阵列 + 极简斜切平齐材质嵌接产品面",
+      "materials": "哑光矿物喷涂石膏/纤维浅浮雕板块、拉丝金属槽缝嵌条、暖白线性磨砂灯管与灰色无机水磨石地面",
+      "lighting_atmosphere": "冷静高雅建筑灰中涌动着红黄蓝倾斜能量律动，赋予大型公共舞厅、展馆与鸡尾酒吧极强的视觉向心力"
+    }
+  },
+  "anti_patterns": [
+    "做成彻底静态垂直水平的蒙德里安格子，丢失最关键的45度对角动能与反构图性格",
+    "把UI长段正文字体也斜排45度，严重破坏信息可读性",
+    "舍弃30%奥贝特建筑中灰缓冲层直接满屋堆满高饱和三原色，沦为廉价儿童游乐场",
+    "在图形中偷加新艺术曲线或圆弧波浪，违背风格派纯直角方形单元信仰"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "亚历山大·罗德琴科",
+      "role_split": "杜斯伯格45度浅浮雕空间色域与块状字体 70% / 罗德琴科硬切黑白摄影与激情视角 30%",
+      "use_case": "潮流艺术节全案、音乐剧场视觉与极限运动潮牌推广"
+    },
+    {
+      "partner": "埃尔·利西茨基",
+      "role_split": "杜斯伯格斜角空间动力学与中灰平衡 60% / 利西茨基2.5D轴测穿刺与拇指索引排版 40%",
+      "use_case": "当代创意软件、数字出版专题与动态品牌识别系统"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 杜斯伯格反构图与奥贝特馆藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "阿姆斯特丹市立博物馆风格派收藏",
+      "institution": "Stedelijk Museum",
+      "url": "https://www.stedelijk.nl/en/collection"
+    }
+  ],
+  "char_count": 6568,
+  "markdown_rel_path": "艺术家/05-现代主义萌起/特奥·凡·杜斯伯格.md"
+}

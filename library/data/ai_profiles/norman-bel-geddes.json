@@ -1,0 +1,161 @@
+{
+  "id": "norman-bel-geddes",
+  "name": "诺曼·贝尔·盖迪斯",
+  "english_name": "Norman Bel Geddes",
+  "aliases": [
+    "盖迪斯",
+    "诺曼·贝尔·格迪斯"
+  ],
+  "tier": "S",
+  "chapter": "第07章 工业设计的兴起与美国流线型",
+  "movement": "美国流线型运动先知 / 复古未来主义之父（Streamline Moderne / Retrofuturism）",
+  "era": "1893-1958（巅峰期 1929-1945）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1958年逝世，70年保护期延至2028年底，原手稿、模型与Futurama档案藏品由德州大学哈里·兰瑟姆中心管护；商单须避开直接盗用馆藏高清照片底片及GM历史活动商标，可完全安全应用《地平线》水滴流体美学、剧场雾光视觉与立体未来都市视角进行全新创作",
+  "one_liner": "百老汇舞美巨擘转型的流线型运动第一先知；以《地平线》定鼎水滴空气动力学，更凭1939《未来世界》沙盘亲自开启全球复古未来主义科幻视觉宇宙",
+  "mood_tags": [
+    "复古未来主义",
+    "水滴流体美学",
+    "未来都市沙盘",
+    "柴油朋克先知",
+    "戏剧光影奇观"
+  ],
+  "form_tags": [
+    "水滴空气动力学剖面",
+    "翼展百米飞翼巨构",
+    "多层立体高架立交城",
+    "水平流线镀铬条"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "水滴空气动力学至上（Teardrop Supremacy）：前圆饱满、后收如针，抹平一切多余凸起阻挡与铆钉杂件",
+    "百老汇舞台戏剧打光：采用深空夜航钢蓝剧场逆光斜束与薄雾透视，赋予冰冷铝壳以史诗神圣感",
+    "未来都市沙盘上帝俯瞰视角：擅长高空移动廊道俯瞰多层弧形无红绿灯高架交织与微缩流线光流",
+    "连续水平包绕格栅肋条（Wrap-Around Louvers）：用3-5道绕过转角的平行银色凹槽线条勒紧并拉长横向动势",
+    "乌托邦洁净未来反赛博朋克：拒绝脏乱紫红废墟，始终保持航空铝、象牙白与暖琥珀光轨的高级秩序"
+  ],
+  "color_palette": [
+    {
+      "name": "深空夜航钢蓝",
+      "hex": "#1D2C3A",
+      "role": "舞台夜幕底",
+      "usage": "占35%，微缩都市穹顶与剧场深邃底色，极度反衬金属发光体"
+    },
+    {
+      "name": "抛光航空铝银",
+      "hex": "#D1D8DF",
+      "role": "主材高光银",
+      "usage": "占30%，无缝冷压航空铝蒙皮与连续包绕金属细筋条"
+    },
+    {
+      "name": "地平线天穹蓝",
+      "hex": "#3B6E8C",
+      "role": "透视缓冲蓝",
+      "usage": "占15%，薄雾笼罩下的远景高塔与天际线金属青灰过渡"
+    },
+    {
+      "name": "建筑模型象牙白",
+      "hex": "#ECE8DF",
+      "role": "微缩架构白",
+      "usage": "占12%，《未来世界》万栋流线塔楼与平滑立交石膏白模型色"
+    },
+    {
+      "name": "未来霓虹琥珀",
+      "hex": "#E59B38",
+      "role": "光轨点缀",
+      "usage": "占8%，高架高速隐藏灯带、驾驶舱暖光与UI黄金动线指示"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Heavy",
+      "汉仪机械体"
+    ],
+    "latin": [
+      "Eurostile Extended",
+      "Futura Display",
+      "Orbitron"
+    ],
+    "notes": "选择横向拉宽扩展感（Extended）的几何无衬线字体沿地平线拉满宽幅，完美传达航空速度视野"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "模仿1939世博会“空中移动观光长椅”上帝视角俯瞰穿行发光未来立体高架沙盘，接穿云跟拍百米水滴航空铝飞翼概念巨机",
+      "lighting_mood": "4500K百老汇舞台深邃暮色钢蓝逆光与空气薄雾，搭配2800K隐藏在高架弧边与窗槽内的未来暖琥珀线性灯带",
+      "motion_texture": "无红绿灯立交桥上流畅奔涌的微缩琥珀车灯光流、薄雾慢掠高塔顶冠、铝制机身边缘柔和金属扫光",
+      "pacing": "史诗科幻序幕宏大从容节奏（每镜3-5秒），采用云雾穿行平滑叠化（Mist Dissolve）及水平金属条擦除切",
+      "prompt_zh": "诺曼·贝尔·盖迪斯 1939 年《未来世界 Futurama》与《地平线》复古未来主义科幻美学分镜，在极富百老汇舞台戏剧感的宏观立体未来都市沙盘上空，镜头犹如悬停在静谧空中飞行观光轨道缓缓俯瞰平滑无红绿灯的14车道流线高架立体立交网、发光细长水滴形高速列车与直插薄雾的象牙白(#ECE8DF)流线玻璃铝壳摩天高塔，随后镜头穿云直上追随一架光滑抛光航空铝(#D1D8DF)水滴飞翼巨机划破深空夜航钢蓝(#1D2C3A)暮色云层，高架边缘闪烁温暖未来霓虹琥珀(#E59B38)隐藏灯带，史诗级柴油朋克电影质感。",
+      "prompt_en": "Norman Bel Geddes 1930s Horizons Streamline Moderne and 1939 Futurama retrofuturistic cinema, aerial conveyor-seat POV slowly gliding over a monumental illuminated future metropolis diorama featuring sweeping curved multi-tier superhighways without sharp corners, teardrop-shaped glowing transit pods, and sleek ivory plaster #ECE8DF aerodynamic towers piercing misty twilight, then ascending to track a colossal seamless brushed aircraft aluminum #D1D8DF teardrop flying-wing airliner slicing through deep aerospace steel navy #1D2C3A and sky slate blue #3B6E8C clouds, glowing amber neon track ribbons #E59B38, dramatic stage fog."
+    },
+    "ui_web": {
+      "aesthetic_direction": "深空夜航数字孪生大屏（City Twin） × 水平包绕金属肋条复古未来仪表 UI",
+      "layout_rules": "以深空钢蓝 #1D2C3A 与地平线蓝 #3B6E8C 构建全息俯瞰视域，卡片施以 24px 顺滑水滴弧边并在顶侧嵌入3道横向连续铝银细肋条，用霓虹琥珀线标出实时交通/数据动脉",
+      "micro_interaction": "流体巡航匀速缓动 cubic-bezier(0.3, 0, 0.2, 1)，悬停触发水平环绕铝银肋条掠过暖琥珀微光并流畅展开弧形航线轨迹",
+      "css_tokens": ":root { --nbg-bg: #1D2C3A; --nbg-horizon: #3B6E8C; --nbg-aluminum: #D1D8DF; --nbg-ivory: #ECE8DF; --nbg-amber: #E59B38; --nbg-radius: 24px; }",
+      "best_for": [
+        "智慧城市3D数字孪生与交通大屏",
+        "航空航天与无人机控制台",
+        "柴油朋克科幻影视游戏官网",
+        "前沿未来概念工业展平台"
+      ]
+    },
+    "poster_brand": {
+      "composition": "斜向俯冲的水滴流线铝银轮廓主导画面动能，宽扁展开型几何大字紧贴地平线拉满横幅宽度，配水平平行包绕细线条",
+      "craft_finish": "350g-400g 哑光深空钢蓝或银拉丝铝箔复合特种硬卡，施以水平平行半圆凸起肋条压纹（Horizontal Louver Ribbing）配亮银与琥珀金箔烫印",
+      "brand_fit": [
+        "桌面发烧音频与复古未来主义硬件",
+        "高端精酿黑啤与科幻联名酒盒",
+        "黑胶唱片、科幻影视典藏与航空品牌周边"
+      ],
+      "brief_template": "运用盖迪斯《地平线》与《未来世界》复古未来美学设计包装：严格避开廉价赛博紫粉，以深空钢蓝（#1D2C3A）配拉丝航空铝银（#D1D8DF）打造无缝水滴流线弧盒，表面压制水平连续环绕筋条并以霓虹琥珀（#E59B38）烫金点亮，配宽扁几何大字尽显1930年代宏伟未来派质感。"
+    },
+    "ai_image": {
+      "prompt_zh": "诺曼·贝尔·盖迪斯1930年代《地平线》流线型运动与1939《未来世界》复古未来主义柴油朋克美学概念艺术，前圆后尖的完美水滴空气动力学（Teardrop Form）巨型光滑航空铝银#D1D8DF概念飞翼或未来立体多层弧形高架城市全景沙盘，平滑无缝外壳缠绕着连续的水平镀铬细凹槽筋条，沐浴在百老汇舞台戏剧般的深空夜航钢蓝#1D2C3A与天穹蓝#3B6E8C暮色薄雾探照灯光柱中，象牙白#ECE8DF高塔建筑与隐藏在流线挑檐下的温暖霓虹琥珀#E59B38光轨，极度宏伟壮阔的乌托邦未来速度美学",
+      "prompt_en": "Norman Bel Geddes 1930s Horizons Streamline Moderne and 1939 Futurama retrofuturistic Dieselpunk concept art, colossal aerodynamic teardrop-shaped flying wing airliner or multi-level gleaming futuristic curved superhighway city diorama crafted in seamless brushed aircraft aluminum #D1D8DF and ivory model plaster #ECE8DF, smooth continuous wrap-around horizontal chrome louver bands, dramatic theatrical spotlights and misty horizon twilight in deep aerospace steel navy #1D2C3A and sky slate blue #3B6E8C accented by glowing warm amber neon track strips #E59B38, awe-inspiring monumental utopian speed aesthetic",
+      "negative_prompt": "cyberpunk purple pink neon rain, dirty decaying dystopian slums, sharp boxy brutalist bricks, rusty messy steampunk brass pipes, Victorian filigree scrolls, cluttered traffic signs, flat boring flat-lay lighting"
+    },
+    "spatial_product": {
+      "form_language": "水滴型渐窄光滑外壳包裹隐蔽式接缝 + 水平包绕拐角的细金属肋条结构 + 弧面穹顶与沙盘俯瞰导视廊道",
+      "materials": "拉丝航空铝复合饰面板、水磨石平滑象牙白弧墙、深空钢蓝哑光声学穹顶、嵌于水平暗槽内的 2800K 暖琥珀线性灯管",
+      "lighting_atmosphere": "充满百老汇剧场星光纵深感与未来乌托邦速度憧憬的宏阔沉浸空间"
+    }
+  },
+  "anti_patterns": [
+    "跑偏成脏乱潮湿紫粉霓虹灯牌的赛博朋克贫民窟，彻底破坏盖迪斯洁净乌托邦秩序",
+    "堆砌外露生锈黄铜齿轮与铆钉变成蒸汽朋克，背叛无缝水滴流体空气动力学铁律",
+    "把前肥后尖的流线水滴画成两头一般粗的死板香肠或椭圆形大馒头",
+    "直接盗用哈里·兰瑟姆中心版权馆藏照片底片或GM Futurama原商标图案"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "雷蒙德·罗维",
+      "role_split": "盖迪斯水滴科幻巨构与剧场深空雾光 65% / 罗维MAYA实用商业落地尺度 35%",
+      "use_case": "新能源汽车交互HMI、航空概念品牌与复古未来科技硬件"
+    },
+    {
+      "partner": "弗拉基米尔·塔特林",
+      "role_split": "盖迪斯全景未来立体沙盘与光滑铝壳 60% / 塔特林外露斜轴桁架动力学张力 40%",
+      "use_case": "重磅科幻影视世界观美术、大型航天科技展馆与硬核概念游戏"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "哈里·兰瑟姆中心盖迪斯完整文献库",
+      "institution": "Harry Ransom Center, UT Austin",
+      "url": "https://www.hrc.utexas.edu/"
+    },
+    {
+      "title": "MoMA 诺曼·贝尔·盖迪斯收藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6835,
+  "markdown_rel_path": "艺术家/07-美国工业设计与流线型/诺曼·贝尔·盖迪斯.md"
+}

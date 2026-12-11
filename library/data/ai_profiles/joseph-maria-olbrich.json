@@ -1,0 +1,169 @@
+{
+  "id": "joseph-maria-olbrich",
+  "name": "约瑟夫·马里亚·奥尔布里希",
+  "english_name": "Joseph Maria Olbrich",
+  "aliases": [
+    "奥尔布里希",
+    "约瑟夫·奥尔布里希",
+    "Olbrich",
+    "J. M. Olbrich"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "维也纳分离派 / 德国达姆施塔特艺术家村",
+  "era": "1867-1908（巅峰建筑与策展期 1897-1908）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1908年逝世已逾百年），90/10白金神殿构图、五指阶梯轮廓与分离派展览空间语法可安全商用再创作。",
+  "one_liner": "维也纳分离派建筑灵魂与达姆施塔特总设计师，以“90%纯白素体立方体×10%镂空镀金球冠”的绝对克制反差缔造现代神殿原型。",
+  "mood_tags": [
+    "神圣纯净",
+    "纪念碑感",
+    "太阳神殿",
+    "庄严优雅",
+    "现代前夜"
+  ],
+  "form_tags": [
+    "纯白几何立方体",
+    "局部镂空金球穹顶",
+    "阶梯五指山墙",
+    "对称祭坛门廊"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "90/10白金神殿比例：90%为毫无古典柱饰的厚重素白几何体，10%在顶部或入口集中爆发高密镀金焦点",
+    "中轴对称门楣宣言仪式感：深凹青铜入口上方置方正紧致宣言金字，确立精神朝圣气压",
+    "几何化的金色月桂球冠：自然叶片被锻造成规律数学球形镂空穹顶，日光穿过投射精细网影",
+    "连续转角长窗与五指阶梯塔：勇于打破古典封角束缚，开创现代横向长窗与阶梯天际线先河",
+    "极净空间容器哲学：用最安静的白色立方体与可变展墙衬托艺术主体，绝不喧宾夺主"
+  ],
+  "color_palette": [
+    {
+      "name": "维也纳圣白",
+      "hex": "#F4F1EA",
+      "role": "主墙体留白色",
+      "usage": "用于厚重哑光白抹灰墙面与90%净空基底，带微暖石膏呼吸感"
+    },
+    {
+      "name": "分离派镀金",
+      "hex": "#D4AF37",
+      "role": "顶部皇冠点睛色",
+      "usage": "仅限顶部镂空金球、门楣宣言字与局部徽章焦点，不超过15%"
+    },
+    {
+      "name": "灰绿月桂铜",
+      "hex": "#5C6858",
+      "role": "青铜过渡色",
+      "usage": "用于大门、门柱浮雕与氧化金属细部阴影"
+    },
+    {
+      "name": "达姆施塔特赤砖",
+      "hex": "#8C3F32",
+      "role": "后期暖砖点缀",
+      "usage": "呼应婚礼塔红砖暖调，配合白砂岩带平衡全白冷感"
+    },
+    {
+      "name": "暗铜墨黑",
+      "hex": "#1F1E1C",
+      "role": "深凹门洞锚点",
+      "usage": "用于入口门洞强对比阴影与排版主体墨色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪玄宋",
+      "方正风雅宋",
+      "现代干净几何黑体"
+    ],
+    "latin": [
+      "Cinzel",
+      "Montserrat",
+      "Secession Display"
+    ],
+    "notes": "模仿分离派门楣金字，偏爱居中排布、紧致方正且字距略收的纪念碑式块状大字。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "低机位绝对正交对称仰拍缓慢推镜（Monumental Symmetrical Low-angle Push-in），稳定如神殿祭祀推进",
+      "lighting_mood": "4500K-5200K 清晨明亮斜侧日光，照亮素白立方体并穿过镂空金球投下精细网状影子，门洞保留深沉阴影",
+      "motion_texture": "细微白石灰墙体颗粒、青铜门扉金属微光及镀金月桂叶随日光摇曳的清澈闪烁",
+      "pacing": "庄严凝重仪式感长镜（4-6秒），擅用白墙净空显影金色标题转场",
+      "prompt_zh": "维也纳分离派奥尔布里希神殿建筑美学分镜，极度纯净厚重的素白抹灰几何立方体立面，彻底去除繁复古典雕花，只在深凹门楣处点缀精美金色方正宣言文字，建筑屋顶制高点托起一颗在朝阳下闪烁的镂空镀金月桂叶球形穹顶，低机位绝对正交对称仰拍缓慢推镜，清晨明亮侧光在白墙上投出精密几何暗影，圣洁、庄严、充满现代乌托邦仪式感。",
+      "prompt_en": "Joseph Maria Olbrich Vienna Secession architectural cinematography, monumental pure white minimalist plaster cubic facade stripped of clutter, recessed bronze portal topped with crisp gilded lettering, crown featuring an intricate pierced golden laurel-leaf dome shimmering in crisp morning sunlight, symmetrical low-angle monumental push-in, sharp geometric architectural shadows across white walls, sacred modernist temple atmosphere."
+    },
+    "ui_web": {
+      "aesthetic_direction": "白金艺术神殿 UI：90% 温暖象牙白墙留白、方正直角容器、顶部/入口 10% 金色徽章与门楣宣言条",
+      "layout_rules": "全站采用对称展陈栅格与充足呼吸负空间，紧致居中大标题配 1px 浅铜分割线，极度克制使用金色",
+      "micro_interaction": "沉稳建筑升腾感 cubic-bezier(0.22, 1, 0.36, 1)，悬停金色徽章呈现细腻金属扫光",
+      "css_tokens": ":root { --bg-secession: #F4F1EA; --bg-plaster: #EAE5DA; --ink-bronze: #1F1E1C; --ink-laurel: #5C6858; --accent-gold: #D4AF37; --accent-brick: #8C3F32; --border-temple: 1px solid rgba(31, 30, 28, 0.14); --border-gold: 1.5px solid #D4AF37; --radius-monument: 0px; --ease-temple: cubic-bezier(0.22, 1, 0.36, 1); }",
+      "best_for": [
+        "当代美术馆与画廊官网",
+        "顶奢护肤与香氛品牌年度文化页",
+        "高端建筑与空间事务所",
+        "品牌概念白皮书数字展"
+      ]
+    },
+    "poster_brand": {
+      "composition": "90% 洁净厚实白底留白 + 居中对称紧致门楣字块 + 顶部/中央 10% 高密金色镂空徽章焦点",
+      "craft_finish": "400g+ 哑光凝雪或灰泥触感白卡，配深层无色击凸阶梯门框与极精微高亮真金烫印",
+      "brand_fit": [
+        "高端文化联名礼盒",
+        "顶奢护肤与白金抗衰精华",
+        "美术馆特展海报",
+        "仪式感白酒与香氛"
+      ],
+      "brief_template": "以奥尔布里希分离派展览馆美学主导设计：严守 90% 纯白素体留白 × 10% 局部镀金焦点比例，全面废除杂乱花边，文字模仿门楣宣言居中紧致排布，视觉中心聚焦一颗极精微的几何植物金冠意象，工艺追求超厚白卡深压凹配局部精烫真金。"
+    },
+    "ai_image": {
+      "prompt_zh": "约瑟夫·奥尔布里希维也纳分离派建筑与平面美学，绝对纯净厚重的象牙白石灰抹灰几何立方体神殿正立面，取消所有古典柱头与杂乱墙饰，仅在居中深凹青铜大门上方聚集精致金色宣言文字，建筑屋顶居中托起一颗由数千片镂空镀金月桂叶编织而成的太阳金球穹顶，清晨明亮阳光照耀下的锐利建筑阴影，灰绿氧化铜与少量达姆施塔特红砖点缀，庄严神圣的现代主义前夜气质。",
+      "prompt_en": "In the style of Joseph Maria Olbrich, Vienna Secession Building architectural aesthetic, pure stark ivory white plaster geometric cubic facade stripped of all classical ornamentation, symmetrical recessed dark bronze portal with crisp gilded inscription frieze, crowned by an iconic pierced golden laurel-leaf spherical filigree dome, sharp sunlit architectural shadows, subtle sage bronze and terracotta brick accents, sacred monumental modernist sanctuary.",
+      "negative_prompt": "overly busy baroque carvings, messy full-screen floral patterns, dirty weathered slums, dark gloomy gothic interior, neon cyberpunk glow, cheap shiny plastic"
+    },
+    "spatial_product": {
+      "form_language": "方正厚实且微带内收斜度的神庙体量，融入环抱转角条形窗与阶梯收口轮廓",
+      "materials": "哑光微水泥白墙、氧化灰绿青铜、拉丝黄铜细雕配件、达姆施塔特红砖与白砂岩",
+      "lighting_atmosphere": "洁净空旷的美术馆序厅光感，大面积素白墙面强制将视线推向顶部采光金顶或唯一核心展品"
+    }
+  },
+  "anti_patterns": [
+    "把白墙画成冰冷无厚度的平价瓷砖或全屏撒满金色花纹（金面积不可超15%）",
+    "在素白立面上加回巴洛克假罗马柱或繁琐欧式线条",
+    "放弃对称神庙秩序感导致结构散漫软弱"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "古斯塔夫·克里姆特",
+      "role_split": "奥尔布里希控90%纯白神殿体量与入口结构 70% / 克里姆特控入口门楣与内部真金箔饰带 30%",
+      "use_case": "顶奢品牌年度艺术展陈、高奢盛典开幕大片"
+    },
+    {
+      "partner": "约瑟夫·霍夫曼",
+      "role_split": "奥尔布里希控建筑神圣比例 70% / 霍夫曼控黑白方格网格与金属细节 30%",
+      "use_case": "现代美术馆网站 UI、极简奢侈品包装体系"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "维也纳分离派展览馆官网",
+      "institution": "Secession Building Vienna",
+      "url": "https://www.secession.at"
+    },
+    {
+      "title": "德国达姆施塔特艺术家村博物馆",
+      "institution": "Mathildenhöhe Darmstadt",
+      "url": "https://www.mathildenhoehe.de"
+    },
+    {
+      "title": "UNESCO 达姆施塔特世界遗产档案",
+      "institution": "UNESCO World Heritage",
+      "url": "https://whc.unesco.org"
+    }
+  ],
+  "char_count": 5364,
+  "markdown_rel_path": "艺术家/03-新艺术运动/约瑟夫·马里亚·奥尔布里希.md"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "paul-rand",
+  "name": "保罗·兰德",
+  "english_name": "Paul Rand",
+  "aliases": [
+    "保罗·兰德",
+    "保罗·朗德"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "美国现代平面设计与企业视觉识别（CI）之父",
+  "era": "1914-1996（巅峰期 1945-1992）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1996年逝世（版权延续至2066年底），且其设计的IBM八横条标/Eye-Bee-M、UPS盾牌、ABC圆标、Westinghouse及NeXT黑立方均受各自跨国企业长期注册商标严格维权；商用及AI生图绝对严禁出现上述任何商标文字与原徽标图形，安全提取“机智视觉双关谜语、等距水平条纹切分、欧洲纯几何撞儿童拼贴拙趣及倾斜立方构型”进行100%原创",
+  "one_liner": "将欧洲现代几何嫁接美国幽默机智与商业巨舰的平面设计之父；用八道横条驯服IBM，主张“不要试图标新立异，只要力求做到极好”",
+  "mood_tags": [
+    "视觉幽默双关",
+    "企业识别圣经",
+    "几何拼贴拙趣",
+    "横条纹节奏律",
+    "一锤定音智慧"
+  ],
+  "form_tags": [
+    "极简水平条纹切分",
+    "圆形几何配小字穿插",
+    "微倾黑色立方体构图",
+    "童真剪纸拼贴几何撞击"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "机智视觉谜语（Visual Rebus & Wit）：用双关几何拼图取代冗长说明照片，一眼让人心领神会微笑",
+    "欧洲严密几何×儿童拼贴拙趣：以冷峻圆方几何搭骨架，故意混入带剪纸微毛边的红黄积木块打破说教气",
+    "等距水平条纹切分法：用均匀平行水平条纹横切厚重图形，兼顾电子扫描呼吸感与跨尺度高识别度",
+    "徽标是空容器而非说明书：拒绝在标志里塞入繁琐行业小元素，追求绝对简洁有力的旗舰感",
+    "单刀直入置信留白：全版面只经营一个最强巧思视觉中心，用书纸米白大方托底且严格规避第三方注册商标"
+  ],
+  "color_palette": [
+    {
+      "name": "复古书纸米白",
+      "hex": "#F4EFE4",
+      "role": "书卷高雅底",
+      "usage": "占45%，企业年报与精装书封般温暖护眼的淡乳白纸画布"
+    },
+    {
+      "name": "印刷纯墨黑",
+      "hex": "#141517",
+      "role": "权威重骨架",
+      "usage": "占25%，厚重沉稳纯墨黑倾斜立方块与硬朗板衬线主文字"
+    },
+    {
+      "name": "兰德智识钴蓝",
+      "hex": "#1F5B9E",
+      "role": "企业信赖主色",
+      "usage": "占15%，极具科技智识与商业公信力的水平平行条纹主蓝"
+    },
+    {
+      "name": "趣味积木红",
+      "hex": "#D93829",
+      "role": "拙趣点睛色",
+      "usage": "占10%，如儿童木积木般鲜亮干脆的纯正朱红拼贴视觉中心"
+    },
+    {
+      "name": "拼贴暖赭黄",
+      "hex": "#E4B638",
+      "role": "机智幽默高光",
+      "usage": "占5%，带着狡黠暖意提亮双关拼图笑点的明黄点缀"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪铁线黑",
+      "方正粗宋"
+    ],
+    "latin": [
+      "Futura",
+      "Clarendon",
+      "City Medium"
+    ],
+    "notes": "硬朗有力的板衬线Clarendon/City碰撞极净几何Futura，可配合双关文字图形拆解混用"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "平视积木定格拼搭运动搭配平行水平条纹扫屏擦除切（绝对严禁出现IBM、UPS、ABC、NeXT等企业商标及原图）",
+      "lighting_mood": "4800K柔和书房自然日光均匀洒在书纸肌理之上，保留0.5mm拼贴彩纸薄微投影",
+      "motion_texture": "黑色几何方圆块随轻快木琴卡榫咔哒拼接、等距钴蓝水平条纹横扫重塑图形节奏、小红黄积木巧思换位",
+      "pacing": "宛如机智老顽童打响指般爽朗干脆（每镜1.5-3秒），采用水平条纹匹配切或视觉双关无缝变形",
+      "prompt_zh": "保罗·兰德美国现代平面设计之父与视觉幽默谜语美学原创概念分镜（绝对严禁出现 IBM、UPS、ABC、NeXT、Westinghouse 等企业商标字样及原标志造型），复古书纸米白(#F4EFE4)高质感哑光艺术纸画布舞台上，印刷纯墨黑(#141517)的干净正圆与微倾28°黑色立方块像聪明积木般伴随轻快木琴节奏咔哒拼装落位，紧接着一道兰德智识钴蓝(#1F5B9E)的精密等距水平扫描条纹利落横切过画面改变形状韵律，随后一枚带着手工剪纸毛边的趣味积木红(#D93829)与拼贴暖赭黄(#E4B638)小色块灵动跃入组成一个极具巧思的原创抽象视觉双关图形，清爽明快的平面定格与水平条纹擦除转场，散发聪明幽默的美式现代品牌魅力。",
+      "prompt_en": "Original mid-century American modernist graphic motion design inspired by Paul Rand visual wit philosophy (strictly NO IBM, UPS, ABC, NeXT, Westinghouse logos and NO Eye-Bee-M poster replica), set on a crisp warm cream book paper canvas #F4EFE4, pure matte ink black #141517 circles and an iconic 28-degree tilted black geometric cube snap playfully into alignment like intelligent wooden blocks, immediately sliced by razor-clean horizontal cobalt blue stripes #1F5B9E while vibrant charming hand-cut paper accents in block red #D93829 and warm ochre yellow #E4B638 hop in to assemble a clever original abstract visual pun alongside crisp slab-serif typography, snappy stop-motion horizontal stripe wipe transitions."
+    },
+    "ui_web": {
+      "aesthetic_direction": "书纸米白高智识画布 × 等距水平扫描条纹与微幽默积木交互 UI",
+      "layout_rules": "以复古书纸米白 #F4EFE4 为舒展阅读底，巧用 repeating-linear-gradient 制作钴蓝 #1F5B9E 等距横条纹分割区，卡片穿插微倾纯黑立方与红黄积木状态徽标",
+      "micro_interaction": "清脆聪明卡榫回弹 cubic-bezier(0.34, 1.4, 0.64, 1) (240ms)，悬停图标触发微小几何双关合拢小彩蛋",
+      "css_tokens": ":root { --pr-bg: #F4EFE4; --pr-ink: #141517; --pr-blue: #1F5B9E; --pr-red: #D93829; --pr-yellow: #E4B638; --pr-font-slab: 'Rockwell', 'Clarendon', serif; }",
+      "best_for": [
+        "科技开发者品牌官网",
+        "创意战略设计与品牌全案工作室",
+        "深度数字阅读杂志门户",
+        "现代教育与智慧创意应用"
+      ]
+    },
+    "poster_brand": {
+      "composition": "彻底扔掉平庸商品实拍图！在复古米白纸中央稳稳立起一个让消费者秒懂微笑的纯原创几何视觉双关谜语核心，配一段水平条纹切分韵律与板衬线稳重标题（禁企业现成商标）",
+      "craft_finish": "300g温暖美洲纯质无涂布书纸配水平微凸起条纹压纹，核心红黄双关图形点施哑光厚墨丝网印刷，配微斜25°封签腰封",
+      "brand_fit": [
+        "高端科技产品礼盒与开发者周边",
+        "智慧文创与出版机构精品书礼",
+        "现代精品咖啡与趣味设计品牌"
+      ],
+      "brief_template": "抽象提取保罗·兰德“几何视觉双关谜语（Visual Rebus）+ 水平条纹秩序 + 积木拙趣”设计本款礼盒（严禁出现IBM/UPS/ABC/NeXT商标及标志原形）：选用复古书纸米白（#F4EFE4）高档特种纸构建一个聪明幽默的纯原创核心双关图形，辅以兰德智识钴蓝（#1F5B9E）水平条纹韵律、倾斜纯黑方块（#141517）及积木红（#D93829）/暖赭黄（#E4B638）点缀，配硬朗板衬线字标，兼具大厂信赖度与趣味灵气。"
+    },
+    "ai_image": {
+      "prompt_zh": "保罗·兰德美国现代平面设计与机智视觉双关（Visual Rebus）艺术美学启发（绝对严禁出现 IBM、UPS、ABC、NeXT、Westinghouse 等企业商标字符以及 Eye-Bee-M 海报原图），纯原创复古现代主义平面艺术海报与拼贴图形插画：在温润厚实的复古书纸米白#F4EFE4胶印艺术纸背景上，构筑一个由硬朗纯几何块、一块微微倾斜28度的印刷纯墨黑#141517立体方块，以及一枚被等距兰德智识钴蓝#1F5B9E水平条纹整齐切分的纯圆环组成的极简主义主图形；画面中巧妙嵌合几枚带着儿童积木般质朴手剪微毛边的趣味积木红#D93829与拼贴暖赭黄#E4B638小几何碎片，构成一个充满机智冷幽默的双关隐喻符号，搭配清晰干净的硬朗板衬线英文字母布局",
+      "prompt_en": "Original mid-century American modernist graphic design illustration and witty visual rebus poster inspired by Paul Rand philosophy (strictly NO IBM, UPS, ABC, NeXT, Westinghouse logos and NO Eye-Bee-M replica), clean tactile vintage cream paper background #F4EFE4 showcasing a clever original playful visual pun built from bold Bauhaus pure geometric shapes sliced by crisp horizontal cobalt blue stripes #1F5B9E, contrasted with charming slightly naive hand-cut collage shapes in playful block red #D93829 and warm ochre yellow #E4B638 alongside a tilted deep matte black #141517 geometric cube form and crisp slab-serif typography, sharp screenprint ink texture, intelligent modernist wit",
+      "negative_prompt": "IBM logo, UPS shield, ABC circle logo, NeXT cube logo, Eye Bee M poster, photorealistic glossy 3D metallic, messy Victorian scroll ornaments, cluttered busy text walls, cheesy shiny stock icons, neon dark cyberpunk"
+    },
+    "spatial_product": {
+      "form_language": "倾斜28°极简品牌雕塑立方装置 + 等距蓝色百叶水平格栅墙体 + 积木模块化纯色展陈台（全部原创形态）",
+      "materials": "哑光涂漆保留天然木纹的实木模块、阳极氧化钴蓝铝质百叶条栅、哑光粉涂黑钢板几何立方体与米白亚麻吸音板",
+      "lighting_atmosphere": "既如世界五百强总部般可信赖又藏着令人会心一笑幽默彩蛋的现代智识空间"
+    }
+  },
+  "anti_patterns": [
+    "直接盗用IBM八横条、UPS盾牌、ABC圆标、NeXT黑立方等商业注册商标或照抄Eye-Bee-M海报",
+    "忽视严密几何结构只留下杂乱无章的幼稚园瞎涂鸦导致廉价混乱",
+    "往极简平涂双关图形里硬加3D塑料斜面立体发光破坏现代平面智慧锋芒",
+    "满屏堆砌多张产品说明书式写实照违背“少即有力双关谜语”原则"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "保罗·克利",
+      "role_split": "保罗·兰德机智双关视觉谜语与水平条纹秩序 60% / 保罗·克利诗意童真几何线色律动 40%",
+      "use_case": "高格调儿童智识教育产品、精品文化咖啡文创与幽默高端出版设计"
+    },
+    {
+      "partner": "约瑟夫·米勒-布罗克曼",
+      "role_split": "保罗·兰德等距条纹标志与幽默双关中心 55% / 米勒-布罗克曼12栏瑞士数学排印严谨骨架 45%",
+      "use_case": "全球科技品牌设计规范官网、高端年度报告与权威品牌视觉识别系统"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 保罗·兰德平面与书籍设计馆藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "Cooper Hewitt 保罗·兰德历史档案检索",
+      "institution": "Cooper Hewitt",
+      "url": "https://collection.cooperhewitt.org/"
+    }
+  ],
+  "char_count": 6887,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/保罗·兰德.md"
+}

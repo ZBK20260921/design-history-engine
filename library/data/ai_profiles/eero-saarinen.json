@@ -1,0 +1,161 @@
+{
+  "id": "eero-saarinen",
+  "name": "埃罗·沙里宁",
+  "english_name": "Eero Saarinen",
+  "aliases": [
+    "埃罗·沙里宁",
+    "小沙里宁"
+  ],
+  "tier": "S",
+  "chapter": "第07章 工业设计的兴起与美国流线型",
+  "movement": "战后美国雕塑感有机建筑与单一支撑流线现代主义巨匠",
+  "era": "1910-1961（巅峰期 1940-1961）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1961年逝世，常规版权延至2031年底，但Knoll对其Pedestal/Tulip郁金香单腿桌椅与Womb子宫椅持有极严且可续展的三维商业外观Trade Dress商标权，TWA航站楼与圣路易斯拱门亦受地标影像限制；商用、软装及AI生图绝对严禁复刻郁金香椅、子宫椅、TWA航站楼及大拱门原貌或名称，仅安全抽象提取“液态单柄连续力学曲线、无柱混凝土薄壳展翼空间与瓷白撞猩红未来美学”",
+  "one_liner": "发誓消灭“腿之贫民窟”的雕塑感现代主义全能天才；用液态高脚杯单柄逻辑、展翼薄壳混凝土与不锈钢天穹弧线教会现代建筑凌空飞翔",
+  "mood_tags": [
+    "液态雕塑连续",
+    "摆脱桌腿杂乱",
+    "混凝土翅膀飞翔",
+    "单点支承优雅",
+    "未来航空神殿"
+  ],
+  "form_tags": [
+    "高脚杯单柄渐细底座",
+    "双曲抛物面薄壳混凝土",
+    "悬链线不锈钢天穹孤弧",
+    "包裹怀抱型无缝壳体"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "消灭支撑腿的贫民窟：让所有结构顺着光滑连续的中央单柄向上如高脚酒杯般收束绽放，无突兀焊接拼缝",
+    "无柱连续液态薄壳曲率：使用双向连续抛物面与薄壳混凝土让墙面、天花与地坪水乳交融流淌一体",
+    "瓷白液态雕塑×航天猩红张力：大面积无缝净白曲面上陡然点亮饱和度炽烈的暖调天鹅绒猩红焦点",
+    "加权悬链线（Catenary）锐利不锈银弧：体现材料在极端受力下紧绷优雅、冲破云霄的工程美感",
+    "因事制宜哲学（Style for the Job）与严守红线：拒绝套模版且绝不复刻Knoll维权桌椅或地标原建筑"
+  ],
+  "color_palette": [
+    {
+      "name": "郁金瓷液白",
+      "hex": "#F4F3EE",
+      "role": "液态雕塑主底",
+      "usage": "占45%，丝滑浇筑白混凝土与高光连续壳体表面"
+    },
+    {
+      "name": "翼壳石灰沙",
+      "hex": "#D5C7B2",
+      "role": "建筑暖中性缓冲",
+      "usage": "占20%，石灰沙质水磨石无缝连廊地坪与曲壳柔和灰面"
+    },
+    {
+      "name": "悬链不锈银",
+      "hex": "#D4D9DE",
+      "role": "精密金属筋骨",
+      "usage": "占15%，拉丝不锈钢薄壳切边、弧形玻璃肋与精密压铸金属件"
+    },
+    {
+      "name": "航天猩红",
+      "hex": "#C82829",
+      "role": "剧场级亮点色",
+      "usage": "占12%，太空时代天鹅绒地毡与核心聚焦微点，瞬间点燃视觉张力"
+    },
+    {
+      "name": "航空深蓝夜",
+      "hex": "#1F2B38",
+      "role": "背景深邃天际",
+      "usage": "占8%，巨幅弧形幕墙外深蓝黄昏夜空与锐利沉稳主字墨"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪旗黑 Light",
+      "思源黑体 Light"
+    ],
+    "latin": [
+      "Helvetica Light",
+      "Futura",
+      "Univers 45"
+    ],
+    "notes": "采取舒展疏朗、带有1960年代喷气航空与太空时代开阔气息的轻量几何无衬线体"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "低机位大广角弧线仰拍环绕推镜，沿着无柱液态白瓷混凝土连续薄壳穹顶滑翔而过，接单柄雕塑展台（严禁复刻郁金香椅/TWA/拱门）",
+      "lighting_mood": "5200K清澈自然天光在巨大白色雕塑曲面形成无缝漫射渐变，槽口隐藏3200K柔和暖光衬托弧线纵深",
+      "motion_texture": "无柱白色穹顶上的柔和天光移动、红丝绒地坪深处极微流雾、窗外深蓝夜空飞行器掠影",
+      "pacing": "交响乐大乐章般宏伟顺滑（每镜4-6秒），运用曲面弧线动势无缝匹配剪辑",
+      "prompt_zh": "埃罗·沙里宁雕塑感有机现代主义与连续液态曲率建筑美学原创概念分镜（绝对严禁出现郁金香椅、子宫椅、TWA 航站楼及圣路易斯拱门原建筑外观），纯原创未来航空美术馆或极简太空时代画廊内，一面完全由连续流畅混凝土薄壳浇筑而成的巨大洁白无柱穹顶空间(#F4F3EE)，穹顶弧线如巨鸟展翼自然滑落汇入石灰沙质感(#D5C7B2)一体地面，零一根多余直立梁柱！空间中央静立着一座由悬链线拉丝不锈钢(#D4D9DE)与单柄液态白瓷曲面融合的纯原创抽象概念展台雕塑，一点如航天丝绒般炽烈饱满的猩红(#C82829)铺陈于曲廊深处，黄昏深蓝天光(#1F2B38)透过巨大流线玻璃幕墙斜射而入，仰角大广角顺着薄壳连续抛物线流畅滑轨弧旋上升，极具人类 1960 年代未来飞翔建筑的宏伟液态诗意。",
+      "prompt_en": "Original sculptural organic modernist architecture and liquid single-stem continuum cinematography inspired by Eero Saarinen philosophy (strictly NO Tulip chair, NO Womb chair, NO TWA Flight Center building, NO Gateway Arch replica), inside an original sweeping futuristic aerospace gallery formed by huge continuous column-free thin-shell alabaster-white concrete vaults #F4F3EE curving gracefully down into seamless limestone-sand floors #D5C7B2, anchored by an original monolithic single-pedestal exhibition sculpture combining porcelain white fluidity with brushed catenary stainless steel #D4D9DE contrasting dramatically against a luminous crimson velvet corridor accent #C82829 and deep twilight blue sky #1F2B38 seen through sweeping curved glass walls, soaring wide-angle parabolic dolly glide."
+    },
+    "ui_web": {
+      "aesthetic_direction": "无缝液态连续白瓷曲率 × 单柄聚焦飞翔动势的未来主义 UI",
+      "layout_rules": "以郁金瓷液白 #F4F3EE 铺出无切割无缝长卷，弃用琐碎方框改用大倒角 32px 流体容器与拉丝不锈银 #D4D9DE 极细弧线，行动按钮启用高戏剧性航天猩红 #C82829",
+      "micro_interaction": "航空流体滑翔缓动 cubic-bezier(0.16, 1, 0.3, 1) (550ms)，滚屏如水滴融汇无缝衔合",
+      "css_tokens": ":root { --es-bg: #F4F3EE; --es-sand: #D5C7B2; --es-steel: #D4D9DE; --es-crimson: #C82829; --es-navy: #1F2B38; --es-radius: 32px; --es-font: 'Helvetica Neue', 'Futura', sans-serif; }",
+      "best_for": [
+        "新能源流线电动豪华汽车官网",
+        "商业航天与高级航空服务门户",
+        "高端无接缝未来白电产品站",
+        "当代雕塑建筑美术馆数字展厅"
+      ]
+    },
+    "poster_brand": {
+      "composition": "70%丝滑瓷白雕塑留白，依靠一道柔和无墨渐变弧脊浮雕制造戏剧张力，黄金落点嵌以航天猩红高饱和印点或字行（禁用郁金香椅及地标原型）",
+      "craft_finish": "雪白陶瓷触感高克重特种哑光卡纸施以无墨3D渐消连续曲面立体击凸，侧缘配拉丝银箔边，内衬铺设炽烈航天猩红植绒内托",
+      "brand_fit": [
+        "新能源豪车/旗舰出行品牌礼盒",
+        "未来主义高端智能穿戴硬件",
+        "顶级当代建筑艺术展限量画册"
+      ],
+      "brief_template": "抽象提取埃罗·沙里宁“单柄液态连续曲面与白壳撞猩红太空时代张力”设计礼盒（严禁使用郁金香椅、子宫椅、TWA航站楼与拱门造型及商标）：通体采用毫无拼接缝隙感的郁金瓷液白（#F4F3EE）流畅弧面特种纸壳，盖面压出渐消优雅悬链线3D无墨浮雕弧脊，侧缘配悬链不锈银（#D4D9DE），内托揭开展现航天猩红（#C82829）植绒空间与航空深蓝（#1F2B38）极简字体，极具雕塑未来感。"
+    },
+    "ai_image": {
+      "prompt_zh": "埃罗·沙里宁雕塑感有机现代主义建筑与连续液态曲率哲学启发（绝对严禁出现郁金香椅 Tulip Chair、子宫椅 Womb Chair、TWA 飞翼航站楼及圣路易斯拱门原建筑外观），纯原创未来主义现代美术馆内景与抽象单柄装置静物摄影：宏伟宽敞的大厅由连续流畅无柱的薄壳石膏瓷白混凝土拱券#F4F3EE自然浇筑而成，天花与弯曲墙体像白色液态奶油般丝滑汇入石灰沙质感#D5C7B2无缝地坪；中央摆放一座纯原创的流线型单柄渐变瓷白艺术雕塑展台，旁边搭配高耸纤细的加权悬链线拉丝不锈钢#D4D9DE门框；空间深处铺有一条醒目炽烈的航天猩红#C82829天鹅绒地坪微点睛，巨幅弧形落地幕墙外透出深邃优雅的航空深蓝暮空#1F2B38，极度震撼的1960年代未来主义建筑雕塑摄影",
+      "prompt_en": "Original sculptural organic modernist architecture and liquid single-stem continuum design inspired by Eero Saarinen philosophy (strictly NO Tulip chair, NO Womb chair, NO TWA Flight Center building, NO Gateway Arch replica), an original soaring futuristic gallery hall formed from continuous thin-shell cast alabaster-white concrete vaults #F4F3EE curving gracefully down into seamless limestone-sand floors #D5C7B2 with zero clumsy structural columns, anchored by an original fluid monolithic single-pedestal exhibition console in porcelain white and brushed catenary stainless steel #D4D9DE contrasting dramatically against a rich crimson velvet accent zone #C82829 and deep twilight blue sky #1F2B38 beyond sweeping curved glass walls, luminous architectural wide-angle photography",
+      "negative_prompt": "Tulip chair, Saarinen Pedestal table, Womb chair, TWA Flight Center replica, St Louis Gateway Arch replica, Knoll furniture catalog, cluttered clumsy four-legged wooden chairs, rusty dark industrial factory, ornate Gothic gargoyles, messy electrical wires, low poly"
+    },
+    "spatial_product": {
+      "form_language": "消除杂乱支撑脚的单柄渐变收敛底座 + 墙顶地三合一无柱薄壳浇筑空间流体（全原创形态）",
+      "materials": "现场浇筑细白清水混凝土、GRC双曲率光滑石膏板、汽车级白色哑光烤漆铸铝、拉丝304不锈钢及纯羊毛猩红地毯",
+      "lighting_atmosphere": "宛如踏入一艘兼具雕塑艺术灵韵与太空时代想象力的未来飞翔圣殿"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目、室内建模或AI生图中违规复刻Knoll严密保护的郁金香椅、子宫椅或TWA航站楼及拱门原型",
+    "弧线失去悬链线紧绷力度，做成肥腻臃肿像大胖面包一样的廉价曲线",
+    "在连贯流淌的白瓷壳面上切出乱七八糟的黑粗石材拼接缝破坏连续液态魔力",
+    "四处摆满多余杂乱的支架和细碎斜撑违背“消灭腿之贫民窟”法则"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "雷蒙德·罗维",
+      "role_split": "沙里宁液态单柄连续薄壳与瓷白撞猩红 60% / 罗维空气动力学流线金属高速饰条 40%",
+      "use_case": "新能源流线电动车官网与内饰、未来高端航空体验空间与前沿硬件（沙里宁红区去原型调用）"
+    },
+    {
+      "partner": "野口勇",
+      "role_split": "沙里宁无柱大跨度洁白薄壳流动空间 55% / 野口勇枯山水天然岩石与2700K和纸秋月光 45%",
+      "use_case": "双红去原型梦幻组合：当代东方美术馆、高奢度假村心灵大堂与静谧雕塑建筑"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 埃罗·沙里宁馆藏档案",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "Vitra Design Museum 沙里宁设计档案",
+      "institution": "Vitra Design Museum",
+      "url": "https://www.design-museum.de/en/"
+    }
+  ],
+  "char_count": 7309,
+  "markdown_rel_path": "艺术家/07-美国工业设计与流线型/埃罗·沙里宁.md"
+}

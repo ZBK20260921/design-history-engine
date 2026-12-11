@@ -1,0 +1,169 @@
+{
+  "id": "don-norman",
+  "name": "唐·诺曼",
+  "english_name": "Don Norman",
+  "aliases": [
+    "Donald Arthur Norman",
+    "用户体验 (UX) 设计之父",
+    "《设计心理学》作者",
+    "NN/g 联合创始人"
+  ],
+  "tier": "S",
+  "chapter": "第11章 当代与可持续数字设计",
+  "movement": "以人为中心的设计 (HCD) / 用户体验 (UX) 与认知人机工程学 / 情感化设计",
+  "era": "1935–（活跃期 1966–至今）",
+  "copyright_level": "red",
+  "copyright_guardrail": "唐·诺曼仍在世，其学术出版物、jnd.org及NN/g版权受严格保护。严禁1:1复刻《设计心理学》原书封面或“受虐狂茶壶”经典插图，严禁盗用NN/g官方标志与付费报告原图表；仅抽象调用可供性、明确视觉意符、自然空间映射、防错物理约束与即时反馈视觉体系。",
+  "one_liner": "痛击‘诺曼门’反人类困惑，以可供性、意符、自然空间映射、防错约束与即时反馈建立有同理心的以人为中心设计秩序。",
+  "mood_tags": [
+    "清晰直觉",
+    "同理善意",
+    "零歧义秩序",
+    "认知安宁",
+    "人机共情"
+  ],
+  "form_tags": [
+    "零歧义视觉意符",
+    "物理空间自然映射",
+    "防错物理/数字约束",
+    "即时状态反馈环",
+    "本能/行为/反思三层次"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "可供性与明确意符（Affordances & Signifiers）：让能推的地方绝对光滑平板、能拉的地方必有明显把杆或视觉蓝标，绝不欺骗用户直觉",
+    "空间自然映射与防错约束（Mapping & Constraints）：控件位置和外形直接模拟被控物真实空间分布，从结构与界面源头阻断误操作",
+    "即时清晰的闭环反馈：每次点击、拉动或按压必须在瞬间给出明确的光、形变或简洁文案确认，彻底消除困惑与焦虑"
+  ],
+  "color_palette": [
+    {
+      "name": "人机意符交互蓝",
+      "hex": "#1E5AA8",
+      "role": "核心动作意符色",
+      "usage": "色弱友好的标准引导蓝，明确宣告‘此处可点、可推或主要前进动作’"
+    },
+    {
+      "name": "无负担认知洁净白",
+      "hex": "#F7F8FA",
+      "role": "清晰认知底面",
+      "usage": "低眩光、零干扰浅冷白底，减轻视觉扫描压力聚焦核心任务"
+    },
+    {
+      "name": "高对比阅读深炭黑",
+      "hex": "#232A34",
+      "role": "绝对清晰可读墨",
+      "usage": "满足无障碍高对比度文本色，确保不同年龄与光线条件下字字清晰"
+    },
+    {
+      "name": "正向即时反馈绿",
+      "hex": "#2E9E6B",
+      "role": "成功确认回响色",
+      "usage": "动作执行成功后秒级亮起的安全、确认及任务通过状态指示绿"
+    },
+    {
+      "name": "防错约束警示琥珀",
+      "hex": "#E87A24",
+      "role": "防呆安全边界色",
+      "usage": "温和却坚定地标注潜在误触风险、物理防反插卡扣及温和纠偏提示"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Medium/Regular",
+      "苹方 Medium",
+      "拒绝极细体排布关键操作导引"
+    ],
+    "latin": [
+      "Inter",
+      "IBM Plex Sans",
+      "Atkinson Hyperlegible（防止字符混淆）"
+    ],
+    "notes": "用‘拉开门 / 保存设置’等直白动作词做标签，标签紧贴被控物放置，错误提示必附修复指引"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "自然人手第一视角顺畅跟拍（POV Intuitive Interaction），零顿挫演示意图→意符→操作→反馈四步闭环",
+      "lighting_mood": "明亮友好的现代实验室均匀日光，操作触点触发瞬间亮起温和清楚的交互蓝或确认翡翠绿状态光环",
+      "motion_texture": "物理微凸推板 2mm 清脆沉降回弹、物理空间映射旋钮同向联动调节、零欺骗顺畅开关门板动作",
+      "pacing": "清晰安定的四拍认知因果流转节拍，充满零焦虑掌控感",
+      "prompt_zh": "以人为中心的人机交互（HCD）现代展示短片，第一视角柔和自然跟拍。明亮洁净白现代设计工作室桌面上，一台全新原创设计、呈现极清晰空间自然映射排布的智能桌面温控终端，功能区按真实内部对应方位设置，核心开关采用带有细微纹理的交互蓝色（#1E5AA8）平坦物理推板，毫无冗余错位把手。自然人手凭直觉一按即下，瞬间亮起翠绿确认反馈光环，4K 明亮写实专业质感。",
+      "prompt_en": "Human-Centered Design (HCD) and UX showcase film, smooth first-person POV interaction shot. In a bright clean off-white studio, an original smart countertop controller displays unmistakable spatial natural mapping and clear visual signifiers: a tactile matte interaction-blue (#1E5AA8) flush push pad replaces ambiguous handles. A natural human hand presses intuitively without reading a manual, instantly lighting an emerald-green confirmation arc, bright 4k photorealistic industrial cinema."
+    },
+    "ui_web": {
+      "aesthetic_direction": "零歧义认知友好产品界面：靠清晰微投影区分按钮可供性，严守高对比可阅读性、自然空间接近性及实时温和纠错原则",
+      "layout_rules": "清晰层级分组、单列聚焦表单配实时行内绿勾回响、关键高危操作设防错约束阻拦并随时提供安全 Undo 撤销通道",
+      "micro_interaction": "即点即应：微物理按压沉降、清晰标出进度百分比与余时、错填即时定位高亮并给出一步修复方案",
+      "css_tokens": "--dn-bg-clarity: #F7F8FA; --dn-text-charcoal: #232A34; --dn-signifier-blue: #1E5AA8; --dn-feedback-green: #2E9E6B; --dn-constraint-amber: #E87A24; --dn-font-ui: 'Inter', 'PingFang SC', 'Source Han Sans CN', sans-serif;",
+      "best_for": [
+        "医疗诊断终端与长者健康 App",
+        "复杂航空/金融/工控高容错 SaaS",
+        "全年龄段智慧政务数字公共平台",
+        "车载直观物理/触控混合座舱 HMI"
+      ]
+    },
+    "poster_brand": {
+      "composition": "把包装开启口变成直观的自解释交互面板：高对比交互蓝色按压图标与明确大箭头直接紧贴物理开启舌片放置",
+      "craft_finish": "无眩光高对比哑光白卡纸主体，而真正需要人手拉动的舌片则用光面局部 UV + 防滑斜纹模切 + 交互蓝 `#1E5AA8` 形成‘视触双意符’",
+      "brand_fit": [
+        "家用精密血压/健康医疗设备",
+        "精密仪器工具套装",
+        "初次安装智能家居硬件",
+        "跨代际科普实验套件"
+      ],
+      "brief_template": "为[品牌/产品]打造零困惑以人为中心开箱包装（严禁使用《设计心理学》封面、茶壶插画或 NN/g 标志）：通体选用零眩光洁净哑光白卡纸，在正确开启舌片以交互蓝（#1E5AA8）叠加防滑凹凸纹理局部 UV 精准高亮‘按此拉开’，内部托盘按 1→2→3 使用先后自然空间顺序排布零件，确保免看冗长说明书即可零失误上手。"
+    },
+    "ai_image": {
+      "prompt_zh": "以人为中心设计（HCD）与认知工程美学产品静物摄影，明亮柔和自然光照下展示一款全新原创的直观居家桌面智能调光/温控系统原型：机身主体为极净低眩光哑光冷白材质（#F7F8FA），开关与旋钮排列严格遵循空间自然映射秩序，核心触发区采用带清晰纹理的人机意符交互蓝（#1E5AA8）微凸推片，侧面配置清晰正向确认翡翠绿状态光环与温和防错拨片锁，绝无对称迷惑性假把手与极细暗字，极度清晰友好优雅，8K 超清摄影。",
+      "prompt_en": "Human-Centered Design (HCD) industrial product photography under crisp natural daylight, featuring an original ultra-intuitive smart countertop controller in soothing matte off-white (#F7F8FA). Tactile controls follow strict spatial natural mapping aligned directly to their regulated zones; primary trigger uses an unmistakable textured interaction-blue (#1E5AA8) push pad signifier paired with an emerald confirmation arc and amber safety lock. Zero deceptive symmetry or confusing labels, empathetic clarity, 8k.",
+      "negative_prompt": "The Design of Everyday Things cover, masochist teapot, Norman teapot, NN/g logo, confusing mirror door handles, invisible flat touch surfaces, dark neon cyberpunk haze, unreadable tiny italic text, cluttered shiny chrome"
+    },
+    "spatial_product": {
+      "form_language": "彻底根除“诺曼门”困惑——只能推的门面严禁装拉手而做平滑宽金属推板，必须拉的门才装竖把；空间导视直接用同构方向标紧贴通道入口，插口全面物理防反插",
+      "materials": "高对比哑光洁净白耐磨树脂/金属烤漆 + 材质粗糙度截然不同的防滑硅胶/压纹触点 + 交互蓝阳极氧化铝标记嵌件 + 防眩磨砂玻璃",
+      "lighting_atmosphere": "4000K–4500K 明亮无死角均匀清晰中性日光照度，重要门禁及按键旁设有温和明确的反馈点光指引"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻《设计心理学》原书封面、“受虐狂茶壶”原插图或盗用 NN/g 官方报告图表与徽标",
+    "严禁陷入为了极简美观而隐藏所有按键与操作意符的‘伪极简隐形门陷阱’",
+    "严禁在仅允许推的方向安装诱人抓握拉手，或在数字端放置长得像可点击按钮却无反馈的死文本",
+    "严禁弹出‘Error 400’等冷冰冰指责用户的错误弹窗而不提供直接修复方案与 Undo 退路"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "深泽直人",
+      "role_split": "唐·诺曼定无歧义意符秩序、物理防错约束与即时反馈心理学骨架；深泽直人将这些法则柔化为大微圆角温润日常直觉器物",
+      "use_case": "全龄段智能适老家居家电、极端高亲和度跨文化消费电子"
+    },
+    {
+      "partner": "乔纳森·艾夫",
+      "role_split": "艾夫负责 CNC 喷砂金属工艺顶峰质感与极净视觉高级度；诺曼坚守物理操控可辨识意符与容错底线，防止过度极简变难用",
+      "use_case": "旗舰消费电子下一代 AI 交互终端、高精密专业级数字工作站软件"
+    },
+    {
+      "partner": "维克多·帕帕奈克",
+      "role_split": "帕帕奈克定生态可维修单材质与社会公平伦理；诺曼负责零困惑免学习成本的公共应急装置导视与操作逻辑",
+      "use_case": "灾害紧急医疗救援工具包、城市全无障碍环保公共基础设施系统"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Don Norman Official Website (jnd.org) 著作与认知设计文章",
+      "institution": "jnd.org",
+      "url": "https://jnd.org/"
+    },
+    {
+      "title": "Nielsen Norman Group (NN/g) — UX Research & HCD Guidelines",
+      "institution": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/"
+    }
+  ],
+  "char_count": 5413,
+  "markdown_rel_path": "艺术家/11-当代与可持续数字设计/唐·诺曼.md"
+}

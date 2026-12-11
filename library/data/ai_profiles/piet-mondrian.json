@@ -1,0 +1,171 @@
+{
+  "id": "piet-mondrian",
+  "name": "皮特·蒙德里安",
+  "english_name": "Piet Mondrian",
+  "aliases": [
+    "蒙德里安",
+    "风格派",
+    "新造型主义",
+    "De Stijl",
+    "Neoplasticism",
+    "Piet Mondrian"
+  ],
+  "tier": "S",
+  "chapter": "第05章 现代主义设计的萌起",
+  "movement": "荷兰风格派（De Stijl） / 新造型主义（Neoplasticism）",
+  "era": "1872-1944（巅峰期 1917-1944）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1944年逝世已逾80年），垂直水平正交网格语法、三原色动态均衡算法与《百老汇爵士乐》像素脉冲理念可安全商用再创作。",
+  "one_liner": "荷兰风格派核心灵魂与新造型主义鼻祖，把世界提纯为垂直水平黑线与红黄蓝黑白灰的非对称动态均衡，直接奠基现代网页网格与像素美学。",
+  "mood_tags": [
+    "纯粹平衡",
+    "宇宙秩序",
+    "爵士律动",
+    "现代极简",
+    "精神澄明"
+  ],
+  "form_tags": [
+    "绝对垂直水平正交黑线",
+    "红黄蓝三原色块",
+    "非对称动态均衡",
+    "白黑灰非彩色大呼吸"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "绝对垂直×绝对水平正交：严禁任何斜线与曲线，一切结构由横竖黑线正交切割",
+    "三原色×非彩色铁律：仅用正红、明黄、钴蓝配白、黑、浅灰，消灭绿色棕色与渐变",
+    "非对称动态均衡（90%留白×10%爆破）：绝不画均等九宫格，靠大面积白灰与边缘小色块构成力学天平",
+    "无限延展开放边界：线条往往不画成死板封闭框，而是伸向画外暗示无限宇宙结构",
+    "《百老汇爵士乐》像素脉冲：可拆解黑线为沿网格高速跳动的三原色小方块视觉节拍"
+  ],
+  "color_palette": [
+    {
+      "name": "新造型纯白",
+      "hex": "#F7F6F2",
+      "role": "大呼吸留白底",
+      "usage": "占画幅65%以上的无色基础盘，决定了风格派高级呼吸感"
+    },
+    {
+      "name": "正交墨黑",
+      "hex": "#141414",
+      "role": "结构钢骨黑线",
+      "usage": "用于粗细不等的横竖正交分割线与锐利无衬线字体"
+    },
+    {
+      "name": "风格派正红",
+      "hex": "#D62828",
+      "role": "最高权重重心色",
+      "usage": "用于单块核心聚焦方块，视觉份量极重"
+    },
+    {
+      "name": "宇宙群青蓝",
+      "hex": "#1D4E89",
+      "role": "理性对角平衡色",
+      "usage": "沉稳深蓝，常置于另一角平衡正红方块"
+    },
+    {
+      "name": "爵士明黄",
+      "hex": "#F4C430",
+      "role": "节奏提亮脉冲色",
+      "usage": "用于窄长条点亮或《百老汇爵士乐》级城市网格脉冲线条"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪旗黑",
+      "思源黑体",
+      "横平竖直现代几何无衬线"
+    ],
+    "latin": [
+      "Futura",
+      "Helvetica Neue",
+      "Univers"
+    ],
+    "notes": "文字必须严格对齐正交网格基线，字重清晰干脆，禁止斜体或飘逸手写感。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "严格90度正交水平/垂直轨道推进或垂直俯拍曼哈顿街区网格，严禁任何斜角晃动",
+      "lighting_mood": "5500K 均匀无影美术馆漫射平光，确保红黄蓝三原色块纯平饱满无脏暗阴影",
+      "motion_texture": "粗细黑直线如滑轨般动态切割纯白画面，以及《百老汇爵士乐》式三原色小方块脉冲滑行",
+      "pacing": "强爵士鼓点或电子乐精确切分音卡点（0.8-2秒/镜），擅用风格派黑线网格分屏擦除切镜",
+      "prompt_zh": "皮特·蒙德里安荷兰风格派“新造型主义”美学分镜，彻底消除一切斜线与曲线，画面由粗细有别的纯黑正交垂直与水平直线切割大面积纯净无瑕的哑光石膏白与极淡灰块，仅在非对称边缘关键矩形框内点亮极高纯度的正红、明黄与宇宙群青蓝实色窗口（同时融入《百老汇爵士乐》式沿网格高速跳动的三原色像素流光），5500K均匀无影平光，严格90度横平竖直滑轨运镜与网格分屏擦除剪辑，清澈纯粹的现代主义几何律动。",
+      "prompt_en": "Piet Mondrian De Stijl Neoplasticism cinematography, strictly orthogonal vertical and horizontal solid black structural lines with zero diagonals or curves, dividing vast fields of pure matte off-white and pale grey negative space in dynamic asymmetric equilibrium, minimal key rectangles illuminated with pure vibrant primary red, sunlit yellow and cobalt blue (plus Broadway Boogie Woogie style pulsing pixel squares gliding along grid tracks), flat shadowless 5500K studio light, crisp 90-degree orthogonal tracking and grid-split wipe transitions."
+    },
+    "ui_web": {
+      "aesthetic_direction": "暴露黑线非对称 CSS Grid UI：纯白大留白画布、2px-3px 绝对纯黑正交分割线、零圆角、仅限交互核心点亮三原色块",
+      "layout_rules": "利用不等距行列组合打破平庸均等卡片，所有内容严丝合缝卡入正交网格格子，禁用模糊投影",
+      "micro_interaction": "爵士琴键般干脆瞬时响应 cubic-bezier(0.19, 1, 0.22, 1)，悬停空白格子瞬间填满正红或明黄实色",
+      "css_tokens": ":root { --bg-white: #F7F6F2; --bg-grey: #EAEAE6; --ink-black: #141414; --accent-red: #D62828; --accent-yellow: #F4C430; --accent-blue: #1D4E89; --border-thick: 3px solid #141414; --border-thin: 1.5px solid #141414; --radius-zero: 0px; --ease-boogie: cubic-bezier(0.19, 1, 0.22, 1); }",
+      "best_for": [
+        "先锋创意工作室与建筑官网",
+        "当代美术馆/艺术节数字平台",
+        "前端开发/AI设计工具官网",
+        "独立时尚与电子音乐厂牌站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "高白底面由几根宽窄不等的黑直线非对称切割，留出65%以上大面积白灰呼吸区，仅在边缘小格填色",
+      "craft_finish": "350g+ 高白微纹艺术卡纸，采用高浓度专色实印（正红/明黄/钴蓝/哑黑绝无渐变），黑线做微凸丝印强化分割感",
+      "brand_fit": [
+        "极简时尚服饰与包袋",
+        "高端美妆/男士护肤礼盒",
+        "现代美术馆特展周边",
+        "爵士与电子音乐黑胶封套"
+      ],
+      "brief_template": "以荷兰风格派蒙德里安“新造型主义”构建主视觉：全屏严禁任何斜线、曲线与渐变过渡，用粗细不同的横竖纯黑直线非对称切割画幅，强制保留65%以上纯白/浅灰呼吸留白，仅在少数边缘小矩形块引爆纯粹红黄蓝三原色，字形选用干脆无衬线对齐网格。"
+    },
+    "ai_image": {
+      "prompt_zh": "皮特·蒙德里安荷兰风格派新造型主义抽象设计美学，严格没有任何斜线与曲线的绝对垂直水平正交纯黑网格直线，非对称动态均衡分割开大面积纯净哑光白色与极浅灰方块留白，仅在少部分边缘矩形格子里填充纯粹饱满的正红、明黄与宇宙群青蓝实色块（或如《百老汇爵士乐》般跳跃的三原色脉冲方块线条），纯平无阴影立体透视，极简澄明且充满数学音乐节奏的现代主义博物馆典藏级视觉。",
+      "prompt_en": "In the style of Piet Mondrian, Dutch De Stijl Neoplasticism abstract composition, strictly orthogonal vertical and horizontal solid black lines of varied thickness with zero diagonals or curves, creating dynamic asymmetric balance across large pure off-white and pale grey matte planes, punctuated by minimal concentrated blocks of vivid primary red, yellow and cobalt blue, strictly flat 2D graphic plane with no shadows or gradients, crisp timeless modernist clarity.",
+      "negative_prompt": "diagonal lines, curved organic tendrils, soft gradients, 3d realistic shading, messy watercolor splatter, evenly spaced rainbow checkerboard, brown earth tones, green leaves"
+    },
+    "spatial_product": {
+      "form_language": "里特维尔德式平面与直线独立悬挑穿插结构，打破封闭箱体，各构件保持纯粹平直色彩边界",
+      "materials": "哑光白漆木板/铝板、实色正红/明黄/钴蓝工业烤漆面板、纯黑涂装钢架与可滑动轻质白墙",
+      "lighting_atmosphere": "均匀明亮的美术馆与先锋买手店照明，以清晰色块分隔激发智性愉悦感"
+    }
+  },
+  "anti_patterns": [
+    "切成平均等大的九宫格且把所有格子填满彩色（最常见的山寨儿童拼图错误）",
+    "混入绿色、紫色、渐变阴影或45度斜线，违背新造型主义纯粹语法",
+    "留白空间不足50%导致三原色喧闹刺眼失衡"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "奥布里·比亚兹莱",
+      "role_split": "蒙德里安控非对称CSS Grid与三原色像素节奏 70% / 比亚兹莱控局部黑墨文字反差与极细线插画 30%",
+      "use_case": "超酷先锋数字媒体网站、现代音乐节与独立杂志"
+    },
+    {
+      "partner": "弗兰克·劳埃德·赖特",
+      "role_split": "蒙德里安控横竖平面交错秩序 70% / 赖特控温暖木石天然材质替代部分工业烤漆 30%",
+      "use_case": "高端现代居住空间与温润极简家居品牌"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "荷兰海牙市立美术馆全球最大蒙德里安典藏",
+      "institution": "Kunstmuseum Den Haag",
+      "url": "https://www.kunstmuseum.nl"
+    },
+    {
+      "title": "纽约 MoMA《百老汇爵士乐》及风格派藏品",
+      "institution": "MoMA",
+      "url": "https://www.moma.org"
+    },
+    {
+      "title": "马德里索菲亚王后博物馆风格派档案",
+      "institution": "Museo Reina Sofía",
+      "url": "https://www.museoreinasofia.es"
+    }
+  ],
+  "char_count": 5704,
+  "markdown_rel_path": "艺术家/05-现代主义萌起/皮特·蒙德里安.md"
+}

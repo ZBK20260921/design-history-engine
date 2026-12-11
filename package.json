@@ -1,0 +1,38 @@
+{
+  "name": "design-history-engine",
+  "version": "1.2.0",
+  "description": "110 S-tier modern design history masters visual grammar engine: zero-dependency MCP Server, Antigravity plugin, Agent Skill/CLI, interactive HTML workbench, and Obsidian vault.",
+  "type": "module",
+  "bin": {
+    "design-history-engine": "./server/mcp-server.mjs"
+  },
+  "scripts": {
+    "build": "python library/scripts/build_art_library.py",
+    "test": "node tests/verify.mjs",
+    "mcp": "node server/mcp-server.mjs",
+    "cli": "node server/mcp-server.mjs --cli"
+  },
+  "keywords": [
+    "design-history",
+    "mcp",
+    "ai-agent",
+    "skill",
+    "design-tokens",
+    "storyboard",
+    "prompt-engineering",
+    "obsidian"
+  ],
+  "author": "ZBK20260921",
+  "license": "MIT AND CC-BY-NC-SA-4.0",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZBK20260921/design-history-engine.git"
+  },
+  "homepage": "https://zbk20260921.github.io/design-history-engine/",
+  "bugs": {
+    "url": "https://github.com/ZBK20260921/design-history-engine/issues"
+  }
+}

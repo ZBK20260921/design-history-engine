@@ -1,0 +1,162 @@
+{
+  "id": "paul-klee",
+  "name": "保罗·克利",
+  "english_name": "Paul Klee",
+  "aliases": [
+    "克利",
+    "保罗·克雷"
+  ],
+  "tier": "S",
+  "chapter": "第06章 包豪斯",
+  "movement": "包豪斯形式与色彩理论大师（Bauhaus）",
+  "era": "1879-1940（包豪斯巅峰期 1921-1931）",
+  "copyright_level": "green",
+  "copyright_guardrail": "1940年逝世已逾85年全面进入全球公有领域，其散步线条逻辑、复调水彩方砖与教学笔记矢量图谱均可自由商用",
+  "one_liner": "包豪斯最具诗意与音乐性的形式大师；提出“牵着一条线去散步”与“使不可见之物可见”，以半透明复调水彩方砖与奇趣箭头符号温柔点亮现代主义",
+  "mood_tags": [
+    "诗意线条散步",
+    "复调色彩水韵",
+    "童心哲思",
+    "透明矿彩砖格",
+    "微观宇宙诗"
+  ],
+  "form_tags": [
+    "自由游走单线矢量",
+    "半透明水彩方砖阵",
+    "方向指引箭头符号",
+    "油画移印麻布肌理"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "牵着一条线去散步（Taking a Line for a Walk）：以呼吸自在游走的单线钢笔轨迹替代僵硬死直的尺规死框",
+    "巴赫式复调水彩方砖（Polyphonic Grid）：在大小渐变的矩形方砖矩阵上多遍罩染半透明水彩形成视觉和弦",
+    "动态小箭头与诗意暗号系统：借小巧黑色箭头、音符与极简象形符号无声操控视线流向与重力节奏",
+    "1914突尼斯矿物质温润色调：远离刺眼荧光，主打陶土橙、羊皮纸淡金米、苔藓灰绿与暮色蓝灰",
+    "亚麻布纹与油墨移印手泽感：在严密几何秩序中保留纸纤维渗化与移印毛刺的温情手作温度"
+  ],
+  "color_palette": [
+    {
+      "name": "羊皮纸淡金米",
+      "hex": "#E8DCC4",
+      "role": "底色",
+      "usage": "占35%，水彩棉纸、亚麻画底与人文UI温润呼吸背景"
+    },
+    {
+      "name": "突尼斯陶土橙",
+      "hex": "#CC6B42",
+      "role": "主暖色",
+      "usage": "占22%，北非暖矿焦点与太阳温煦方砖色块"
+    },
+    {
+      "name": "苔藓灰绿",
+      "hex": "#6B846B",
+      "role": "舒缓绿",
+      "usage": "占18%，植物灰调平衡冷暖冲突，极度护眼柔和"
+    },
+    {
+      "name": "暮色蓝灰",
+      "hex": "#4A667E",
+      "role": "对位冷色",
+      "usage": "占15%，安静夜音层次与复调深度冷砖"
+    },
+    {
+      "name": "暖炭细墨线",
+      "hex": "#2C2623",
+      "role": "线描墨",
+      "usage": "占10%，略带褐暖调的散步细钢笔线、小箭头与正文墨色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正清刻本悦宋",
+      "汉仪玄宋",
+      "仓耳今楷"
+    ],
+    "latin": [
+      "Gill Sans Light",
+      "Garamond",
+      "Futura Light"
+    ],
+    "notes": "整体字重宜清雅轻盈、留足字距呼吸感，契合散步细线的优雅人文书卷气"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴近粗纸表面的温柔平移跟拍，追随一根暖炭细墨线条自由散步游走，后拉展现复调方砖点亮全景",
+      "lighting_mood": "3800K-4200K突尼斯午后温煦漫射柔光，光线仿佛穿过古羊皮纸与半透明水彩纱幕散出内发光",
+      "motion_texture": "水彩颜料在棉纸纤维中的微弱毛细渗化、油墨移印细线的轻盈呼吸颤动与飘落小箭头",
+      "pacing": "室内乐舒缓呼吸节奏（每镜3-5秒），采用“散步线条出画入画连续接镜（Continuous Line Match Cut）”",
+      "prompt_zh": "保罗·克利包豪斯诗意几何与“线条散步”人文动画分镜，在温润古羊皮纸淡金米(#E8DCC4)亚麻粗布纹理空间中，一支细腻的暖炭墨钢笔线(#2C2623)如同伴随巴赫小提琴旋律般自由悠闲地“散步”生长，游走编织出奇巧的微机械小鸟剪影与指示方向的小箭头，背景随之浮现出层层半透明水彩罩染而成的复调几何方砖——突尼斯陶土橙(#CC6B42)、苔藓灰绿(#6B846B)与暮色蓝灰(#4A667E)如古音琴键般依次温柔点亮明暗，3800K南欧午后温煦散射日光，细腻水彩渗化微粒动效。",
+      "prompt_en": "Paul Klee Bauhaus poetic animation cinema, inside a warm parchment beige #E8DCC4 raw linen paper space, a delicate fine warm charcoal ink pen line #2C2623 playfully takes a whimsical continuous walk like a Bach violin melody, sketching poetic kinetic symbols and tiny directional arrows while translucent mineral watercolor mosaic squares of Tunisian terracotta orange #CC6B42, moss sage green #6B846B, and twilight slate blue #4A667E softly bloom and glaze in polyphonic harmony behind it, gentle 3800K golden illumination."
+    },
+    "ui_web": {
+      "aesthetic_direction": "温润人文复调水彩底纹 × SVG“散步细线”渐进式叙事界面",
+      "layout_rules": "羊皮纸淡金米 #E8DCC4 主底搭配低对比水彩梯级方格卡片，运用连续 SVG 单线路径作为页面滚动导引与章节连接",
+      "micro_interaction": "温和无突兀感缓动 cubic-bezier(0.37, 0, 0.63, 1)，悬停触发矿物质淡彩柔和晕染及引导小箭头轻巧转向",
+      "css_tokens": ":root { --pk-bg: #E8DCC4; --pk-linen: #F5EFE2; --pk-ink: #2C2623; --pk-orange: #CC6B42; --pk-green: #6B846B; --pk-blue: #4A667E; --pk-radius: 2px; }",
+      "best_for": [
+        "人文出版与诗意阅读App",
+        "精品手冲茶与沙龙香氛官网",
+        "冥想疗愈与独立音乐平台",
+        "高品质美育与互动绘本"
+      ]
+    },
+    "poster_brand": {
+      "composition": "梯级渐变的半透明水彩方砖铺陈音乐感背景，上方仅用细腻散步钢笔单线与小巧精致指引箭头勾勒诗意品牌符号，字体轻雅留白",
+      "craft_finish": "300g+ 吸墨良好的纯棉水彩特种纸（法国阿诗/羊皮纸肌理），多色透明专色叠印配极精细暖炭灰压凹细线模仿油墨移印触感",
+      "brand_fit": [
+        "东方高雅茶礼与手作陶瓷",
+        "沙龙香氛与天然芳疗品牌",
+        "文学精装书封与博物馆文创"
+      ],
+      "brief_template": "运用保罗·克利“复调水彩与线条散步”视觉设计本款礼盒：选用羊皮纸淡金米（#E8DCC4）纯棉水彩纸，印制突尼斯陶土橙（#CC6B42）与苔藓灰绿（#6B846B）半透明渐层方砖，并以极纤细的压凹单线和小箭头呈现诗意与包豪斯温情秩序。"
+    },
+    "ai_image": {
+      "prompt_zh": "保罗·克利包豪斯复调艺术与《教学笔记》风格，一支细腻灵动的暖炭墨钢笔单线#2C2623在画面里自由散步游走，形成带有微机械诗意的小符号与精致方向小箭头，背景铺陈由半透明矿物质水彩反复罩染叠加而成的渐变方砖网格——羊皮纸淡金米#E8DCC4、突尼斯陶土橙#CC6B42、苔藓灰绿#6B846B与暮色蓝灰#4A667E自然渗化融合，露出细腻亚麻画布与油墨移印手泽肌理，充满音乐复调节奏、温和3800K阳光诗意与哲思童心",
+      "prompt_en": "Paul Klee Bauhaus polyphonic painting and Pedagogical Sketchbook aesthetic, an active continuous fine dark ink pen line #2C2623 taking a playful whimsical walk forming delicate poetic geometric symbols and tiny directional vector arrows across translucent layered watercolor mosaic grid squares of Tunisian terracotta orange #CC6B42, warm parchment beige #E8DCC4, moss sage green #6B846B, and twilight slate blue #4A667E, subtle raw linen canvas weave and oil-transfer texture, soft mineral pigment glazing, gentle 3800K warmth",
+      "negative_prompt": "flat glossy digital vector shapes, thick black opaque Mondrian borders, harsh neon fluorescent colors, hyperrealistic 3D photographic render, scary grotesque monsters, cluttered chaotic graffiti, sterile stark white plastic background"
+    },
+    "spatial_product": {
+      "form_language": "大小渐变的温润矿物方格墙体与细金属丝自由曲折悬吊装置结合，柔和Block感与纤细线描诗意并存",
+      "materials": "手抹淡金米与陶土矿物灰泥墙、半透明水彩夹绢玻璃隔断、天然原色亚麻软包及细做旧黑铜线吊饰",
+      "lighting_atmosphere": "安详澄明、充满哲学微光与人情温度的书香艺术空间，令人瞬间放下焦虑并开启专注冥想"
+    }
+  },
+  "anti_patterns": [
+    "缺失内在几何方砖节奏与受力逻辑，退化成杂乱无章的幼儿园乱涂乱画",
+    "采用死板不透气的厚重电子纯色与刺眼死黑框线，毁掉半透明水彩呼吸感",
+    "强行搭配极粗黑大字标题压垮轻灵纤细的散步线条比例",
+    "过度塞满星星月亮箭头符号变成杂乱占星杂货店风格"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约翰内斯·伊顿",
+      "role_split": "克利复调网格水彩质地与线条诗意 60% / 伊顿面积比例与冷暖纯度控场 40%",
+      "use_case": "精品东方茶饮、高端美育产品、文化香氛与书籍包装"
+    },
+    {
+      "partner": "查尔斯·雷尼·麦金托什",
+      "role_split": "克利暖矿水彩砖纹与手绘细线 60% / 麦金托什东方禅意格栅留白秩序 40%",
+      "use_case": "静谧人文茶空间、独立文艺书店及诗意生活品牌"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "瑞士伯尔尼保罗·克利中心官方馆藏",
+      "institution": "Zentrum Paul Klee",
+      "url": "https://www.zpk.org/en/"
+    },
+    {
+      "title": "MoMA 保罗·克利画作收藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6144,
+  "markdown_rel_path": "艺术家/06-包豪斯/保罗·克利.md"
+}

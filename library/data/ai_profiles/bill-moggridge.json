@@ -1,0 +1,165 @@
+{
+  "id": "bill-moggridge",
+  "name": "比尔·莫格里奇",
+  "english_name": "Bill Moggridge",
+  "aliases": [
+    "William Grant Moggridge",
+    "交互设计 (IxD) 命名人",
+    "首台翻盖笔记本创造者",
+    "IDEO 联合创始人"
+  ],
+  "tier": "S",
+  "chapter": "第11章 当代与可持续数字设计",
+  "movement": "交互设计 (IxD) 奠基 / 设计思维 (Design Thinking) / 便携式数字硬件先驱",
+  "era": "1943–2012（活跃期 1969–2012）",
+  "copyright_level": "red",
+  "copyright_guardrail": "比尔·莫格里奇于2012年逝世（保护至2082年），IDEO、史密森尼及相关文献与GRiD Compass等历史产品权益受保护。严禁1:1复刻GRiD Compass 1101原机专利细节或《Designing Interactions》封面，严禁使用IDEO或Cooper Hewitt商标；仅抽象调用经典翻盖（Clamshell）比例语言、黑镁合金配电致发光琥珀屏复古未来美学及设计思维原型故事板语法。",
+  "one_liner": "开创交互设计（IxD）学科与翻盖移动计算形态，以太空黑镁合金、琥珀微光屏和设计思维原型共创连接硬件与人的对话。",
+  "mood_tags": [
+    "硬核复古未来",
+    "硅谷共创",
+    "理性洞察",
+    "精巧紧凑",
+    "人机桥梁"
+  ],
+  "form_tags": [
+    "经典翻盖折叠几何",
+    "黑镁合金硬朗折角",
+    "单色电致发光琥珀屏",
+    "设计思维便签原型图解",
+    "实体硬件转轴秩序"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "翻盖对折（Clamshell）移动秩序：依靠精密钢制铰链实现保护、便携与 110° 完美仰角视觉交互的三位一体",
+    "软硬行为同重（Soft-face Synergy）：黑镁合金冷峻实用外壳必须与屏幕内部清晰鲜活的交互行为响应（琥珀矢量网格）共生",
+    "设计思维透明故事板：不隐匿推演过程，允许用暖灰纸底便签和交互蓝流程箭头坦诚串联人机对话与快速试错迭代"
+  ],
+  "color_palette": [
+    {
+      "name": "GRiD 镁合金哑光太空黑",
+      "hex": "#1C1E22",
+      "role": "标志硬件主色",
+      "usage": "带微砂触感的沉稳军工航天黑外壳与深邃沉浸终端基底"
+    },
+    {
+      "name": "电致发光琥珀橙",
+      "hex": "#F5A623",
+      "role": "点阵高能交互色",
+      "usage": "致敬早期高精度单色发光平板屏，用于点阵波形与交互亮点"
+    },
+    {
+      "name": "设计思维便签暖灰白",
+      "hex": "#E6E4DF",
+      "role": "共创纸面基底色",
+      "usage": "工作坊图纸与用户旅程便签的温润纸质基底色"
+    },
+    {
+      "name": "交互原型流程蓝",
+      "hex": "#2D6CDF",
+      "role": "系统逻辑引导色",
+      "usage": "清晰指示‘输入—转化—回响’状态连线的矢量流程亮蓝"
+    },
+    {
+      "name": "精密硬件转轴金属灰",
+      "hex": "#6B7280",
+      "role": "结构机械次级灰",
+      "usage": "精密阻尼铰链、硬件条纹散热槽与次级等宽字符边界灰"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Medium/Bold 配合明快流程圆角节点编号与等宽参数框"
+    ],
+    "latin": [
+      "IBM Plex Mono / OCR-A（琥珀终端屏幕）+ Univers / Akzidenz-Grotesk（方法论正文）"
+    ],
+    "notes": "采用故事板四格因果排布与黑底琥珀微光数值面板结合，清晰呈现设计背后的互动逻辑"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "黑金属外壳铰链微距滑轨推进接机械阻尼翻盖（Clamshell）优雅升起至110度并唤醒单色琥珀屏幕波形",
+      "lighting_mood": "深邃研发室极低照度环境内由终端屏幕散发温润高亮的电致发光琥珀橙单色辉光映亮指尖与金属切角",
+      "motion_texture": "单色发光屏像素波纹扫描唤醒、暖灰故事板流程蓝箭头连线快速动态生长、精钢转轴稳健阻尼滑动",
+      "pacing": "工坊手绘原型快速蒙太奇切入航天级便携硬核精密开机定格的动静对位节奏",
+      "prompt_zh": "复古未来主义交互设计与硬核航天便携工业短片，微距特写平稳推镜。深邃研发室暗调桌面上，一台全新原创设计的紧凑翻盖式（Clamshell）便携专业计算声学终端依精密钢制铰链平稳展开至 110 度。机身通体采用砂感涂装哑光太空黑压铸镁合金（#1C1E22）配合硬朗微倒角与条纹散热凹槽，屏幕随即点亮极具复古科幻韵味的电致发光单色琥珀橙（#F5A623）高对比点阵波形，照亮机械键帽，8K 胶片质感无商标。",
+      "prompt_en": "Retro-futurist interaction design film, smooth macro reveal shot in a dark studio. An original compact clamshell portable computing field unit opens smoothly on precision steel friction hinges to 110 degrees. Built from matte sand-textured space-black die-cast magnesium (#1C1E22) with functional cooling ribs and crisp micro-chamfers, its slim display glows with monochrome electroluminescent amber-orange (#F5A623) pixel-grid telemetry casting warm reflections on dark keys, 8k, no logos."
+    },
+    "ui_web": {
+      "aesthetic_direction": "复古未来琥珀终端与设计思维共创画布双态网页：支持在太空黑琥珀监视屏态与暖灰纸白便签流程画布态间切换",
+      "layout_rules": "上下翻盖对折双区结构（Split Clamshell Viewport），上方呈现交互即时输出视口，下方排列物理机械质感控制块与协同便签池",
+      "micro_interaction": "悬停与点击伴随精密微机械轴开关反馈感及清晰交互蓝贝塞尔流程连线点亮动画",
+      "css_tokens": "--bm-magnesium-black: #1C1E22; --bm-amber-glow: #F5A623; --bm-workshop-paper: #E6E4DF; --bm-flow-blue: #2D6CDF; --bm-hinge-grey: #6B7280; --bm-font-mono: 'IBM Plex Mono', monospace;",
+      "best_for": [
+        "AI 工作流与设计思维白板协同工具",
+        "开发者交互终端与合成器Web界面",
+        "便携硬件与极客外设交互官网",
+        "数字设计博物馆互动展厅"
+      ]
+    },
+    "poster_brand": {
+      "composition": "把包装做成自带压线铰链的‘翻盖交互手册’——外盒黑砂金属底配琥珀细线点阵图，110° 翻开后内盖印有暖灰底交互蓝上手故事板",
+      "craft_finish": "细腻微砂黑色染透厚卡纸（模拟压铸镁合金涂装手感）叠加高对比亮琥珀橙专色丝印，内衬使用再生暖灰道林纸打印流程图解",
+      "brand_fit": [
+        "客制化便携键盘与极客电子合成器",
+        "设计思维与创新方法工具盒",
+        "户外探测仪器",
+        "数字交互史精装著作"
+      ],
+      "brief_template": "为[品牌/产品]打造‘翻盖交互式’概念包装（严禁复刻 GRiD Compass 1101 原外形或出现 IDEO 标志）：采用微砂感纯黑特种硬卡纸制成侧边带精密压线铰链的翻盖结构盒，正面丝印亮琥珀橙像素坐标系，翻开盒盖内页印制暖灰底交互蓝‘三分钟上手对话故事板’。"
+    },
+    "ai_image": {
+      "prompt_zh": "1980年代航天复古未来主义交互设计工业美学摄影，设计工作室桌面上摆着一台全新原创设计的紧凑翻盖式（Clamshell）便携专业计算或野外测控终端原型，通体砂感涂装哑光太空黑压铸镁合金（#1C1E22）配合硬朗微倒角切边、精密钢质转轴和条纹散热格栅；半掀开的屏幕发出温润高对比度电致发光琥珀橙（#F5A623）矢量点阵波形，照亮微凸机械按键；旁放几张暖灰白设计思维便签草图配交互蓝流向箭头，电影级写实 8K。",
+      "prompt_en": "1980s aerospace retro-futurist interaction design product photography on a studio desk: an original ultra-compact clamshell portable field computing prototype machined in matte sand-textured space-black die-cast magnesium (#1C1E22) with crisp micro-chamfers, steel friction hinges, and rhythmic cooling ribs. Its tilted slim display emits warm monochrome electroluminescent amber-orange (#F5A623) vector pixel graphics above matte tactile keys, beside warm-grey sketch cards with interaction-blue (#2D6CDF) flowchart arrows, 8k.",
+      "negative_prompt": "GRiD Compass 1101 exact replica, MacBook, ThinkPad, IDEO logo, Designing Interactions book cover, cheap shiny white plastic, messy neon RGB rainbow lights, steampunk brass gears, baroque scrollwork, blurry screen"
+    },
+    "spatial_product": {
+      "form_language": "空间与工作台强调‘Clamshell 即时折叠移动性与跨学科共创透明感’，显露精良不锈钢阻尼折合转轴，大尺度磁吸故事板吸音共创墙围绕核心硬件实验区",
+      "materials": "细砂喷涂哑光黑镁铝合金、精密不锈钢机械铰链、暖灰吸音毛毡故事板共创面板、低眩光高透琥珀亚克力",
+      "lighting_atmosphere": "协同讨论区维持 4000K 明亮均衡中性照明，产品核心展示区制造深邃低照度暗对比聚光凸显黑镁外壳与琥珀屏幕辉光"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻 GRiD Compass 1101 原外壳细节、《Designing Interactions》封面及 IDEO 或库珀·休伊特博物馆商标",
+    "严禁画成笨重脏乱、堆满无用黄铜齿轮与铆钉的蒸汽朋克机器",
+    "严禁只讲究硬件外观雕琢而彻底忽略屏幕软件流光、手绘流程图或用户操作交互对话线索",
+    "严禁滥用杂乱艳俗的彩色 RGB 跑马灯破坏黑镁合金与琥珀单色光的纯粹航天极客气场"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "迪特·拉姆斯",
+      "role_split": "拉姆斯定高度理性的功能按键格栅分区与触觉秩序；莫格里奇赋予翻盖 Clamshell 便携结构、太空黑镁质感及软件交互桥梁",
+      "use_case": "发烧级便携数字化音频现场控制台、野外精密勘测移动终端"
+    },
+    {
+      "partner": "唐·诺曼",
+      "role_split": "莫格里奇主导跨界共创工作流原型与软硬件折叠形态；诺曼校准零困惑的视觉意符与自然映射交互逻辑",
+      "use_case": "高容错应急野战医疗移动计算设备、AI 全龄交互工作坊平台"
+    },
+    {
+      "partner": "约翰·前田",
+      "role_split": "莫格里奇定硬朗复古未来的太空黑镁折叠实体界限；前田把电致发光琥珀屏转化为诗意的极简动态代码粒子视觉",
+      "use_case": "复古未来计算艺术互动展陈、创意编程极客便携随身终端"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Cooper Hewitt, Smithsonian Design Museum — Design Archive",
+      "institution": "Smithsonian Institution",
+      "url": "https://www.cooperhewitt.org/"
+    },
+    {
+      "title": "IDEO — Design Thinking & Interaction Heritage",
+      "institution": "IDEO",
+      "url": "https://www.ideo.com/"
+    }
+  ],
+  "char_count": 5402,
+  "markdown_rel_path": "艺术家/11-当代与可持续数字设计/比尔·莫格里奇.md"
+}

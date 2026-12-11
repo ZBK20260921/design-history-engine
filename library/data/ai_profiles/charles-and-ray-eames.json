@@ -1,0 +1,162 @@
+{
+  "id": "charles-and-ray-eames",
+  "name": "伊姆斯夫妇",
+  "english_name": "Charles and Ray Eames",
+  "aliases": [
+    "查尔斯与雷·伊姆斯",
+    "查尔斯·伊姆斯",
+    "雷·伊姆斯"
+  ],
+  "tier": "S",
+  "chapter": "第07章 工业设计的兴起与美国流线型",
+  "movement": "美国中世纪现代主义巅峰 / 有机模压家具与多媒体先驱（Mid-Century Modern）",
+  "era": "1907-1978 / 1912-1988（巅峰期 1945-1978）",
+  "copyright_level": "red",
+  "copyright_guardrail": "Ray Eames逝世于1988年，70年版权保护至2058年底，Eames Office、Herman Miller与Vitra极严厉管控670躺椅、LCW、DSW、Hang-It-All彩球架、House Bird及8号住宅与Powers of Ten原片；商单、软装与AI生图绝对严禁复刻上述具名产品/雕塑/住宅外形及商标名，仅可抽象转译“三次元复合曲木层纹美、加州阳光彩点配色与十的次方指数缩放视角”",
+  "one_liner": "将机械冷漠现代主义软化为加州阳光温情的传奇夫妻档；以三次元热压曲木重塑有机现代主义，并以神作《十的次方》开启现代宏微缩放视觉语法",
+  "mood_tags": [
+    "中世纪现代主义",
+    "三次元曲木温情",
+    "加州阳光彩点",
+    "十的次方缩放",
+    "认真对待玩乐"
+  ],
+  "form_tags": [
+    "三次元复合热压模压曲木",
+    "黑色橡胶减震垫衔接",
+    "彩色嵌板轻钢阳光格",
+    "十倍连续指数宏微变焦"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "三维复合热压曲木曲线：单块胶合板沿多轴同时顺滑弯曲贴合人体曲线，并诚实显露侧边层压木纹",
+    "橡胶减震垫关节分离法：用微小橡胶弹性垫片柔韧衔接曲木面与细金属支架，保留呼吸缝隙与轻盈弹性",
+    "加州阳光彩点×工业钢网混搭：将高雅芥末黄、朱砂橘与松石蓝和谐塞进标准轻钢玻璃生活空间，拥抱烟火气",
+    "《十的次方》跨尺度视野（10^n）：以10倍指数连续变焦串联微观纹理、生活桌面、地球与星辰宇宙",
+    "严守红色版权隔离：绝不复刻670椅、LCW、DSW、House Bird与彩球挂架等具名产品外观，仅用上述美学法则原创"
+  ],
+  "color_palette": [
+    {
+      "name": "温暖阳光米",
+      "hex": "#F3ECE0",
+      "role": "主底色",
+      "usage": "占35%，加州海滨日光照射墙面与织物的明朗生活感呼吸底"
+    },
+    {
+      "name": "加州胡桃暖木",
+      "hex": "#6D442B",
+      "role": "材质灵魂色",
+      "usage": "占25%，天然胡桃复合曲木温润厚重主色，稳住全局防止彩点幼稚"
+    },
+    {
+      "name": "中世纪芥末黄",
+      "hex": "#DFAC2C",
+      "role": "复古活力黄",
+      "usage": "占15%，带有温暖矿物质底蕴的中世纪标志亮色模块"
+    },
+    {
+      "name": "加州朱砂橘",
+      "hex": "#D94B2B",
+      "role": "焦点热情橘",
+      "usage": "占13%，富于生活欢愉感的核心交互按钮与点睛标签"
+    },
+    {
+      "name": "松石海岸蓝",
+      "hex": "#3B7B8C",
+      "role": "冷调平衡",
+      "usage": "占12%，南加州太平洋微绿蓝调，精妙中和暖木与橘黄热力"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Regular",
+      "汉仪旗黑"
+    ],
+    "latin": [
+      "Futura",
+      "Rockwell",
+      "Century Gothic"
+    ],
+    "notes": "可尝试极具中世纪现代味的几何无衬线体与粗重几何衬线体（如Rockwell）混排，兼顾理性与生活玩心"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "《十的次方》连续十倍指数宏微缩放（10^n Exponential Zoom）：从原创胡桃曲木微观纤维顺滑拉远穿过彩点工坊直到海岸星空（禁原椅原屋原片翻拍）",
+      "lighting_mood": "4200K南加州海岸午后穿透桉树枝叶的斑驳金色自然光（Dappled Golden Sunlight），柔和照射暖木与彩板",
+      "motion_texture": "斑驳树影在曲木与阳光米墙面上的轻盈晃动、空中金色微尘、取景缩放方框精确卡位刻度线动效",
+      "pacing": "无缝连贯缩放与充满生活好奇心的欢快呼吸（2-4秒/段或连续缩放一镜到底），使用中心方框嵌套缩放匹配切",
+      "prompt_zh": "伊姆斯夫妇“十的次方（Powers of Ten）”与南加州中世纪现代主义（Mid-Century Modern）生活诗意原创分镜（绝对避开 670 躺椅、LCW/DSW 椅、彩球挂架、黑鸟及伊姆斯住宅原貌），清晨4200K南加州温暖金色阳光穿过桉树枝叶在温暖阳光米(#F3ECE0)地面投下斑驳温柔树影，镜头施展令人屏息的“十倍连续指数宏微缩放运镜”：从一片细腻温润的胡桃木(#6D442B)热压复合曲木波浪边缘微观木层纹理极速顺滑拉远，经过一个充满中世纪芥末黄(#DFAC2C)、朱砂橘(#D94B2B)与松石蓝(#3B7B8C)几何积木色彩的原创创意工坊，穿透细黑方格玻璃窗升入加州海岸星空，温暖睿智品牌形象片质感。",
+      "prompt_en": "Original Mid-Century Modern lifestyle cinema and Powers of Ten inspired exponential scale-zoom sequence (strictly NO Eames Lounge Chair 670, NO LCW/DSW chairs, NO Hang-It-All, NO House Bird, NO Case Study House 8 replica), 4200K warm Southern California sunlight filtering through eucalyptus leaves casting dappled shadows onto warm sunlit cream #F3ECE0 floors, smooth continuous exponential zoom out starting from extreme macro striations of seamlessly compound-molded warm walnut plywood #6D442B wave sculpture, gliding across an original joyful architect workbench dotted with Mid-Century mustard yellow #DFAC2C, vermilion orange #D94B2B, and coastal teal #3B7B8C modular blocks."
+    },
+    "ui_web": {
+      "aesthetic_direction": "《十的次方》语义缩放（Semantic Zoom）无限画布 × 加州中世纪暖阳彩点 UI",
+      "layout_rules": "温暖阳光米 #F3ECE0 基底搭配 14px 柔和曲木倒角卡片与细黑网格，支持从宏观鸟瞰缩略图平滑钻取至微观细节层级，用芥末黄/朱砂橘/松石蓝圆点充当活力导航锚点",
+      "micro_interaction": "橡胶减震垫温润微弹曲线 cubic-bezier(0.25, 1.25, 0.5, 1)，悬停卡片微微弹性上浮并展开嵌套方框刻度细节",
+      "css_tokens": ":root { --cre-bg: #F3ECE0; --cre-surface: #FAF6EE; --cre-walnut: #6D442B; --cre-yellow: #DFAC2C; --cre-orange: #D94B2B; --cre-teal: #3B7B8C; --cre-ink: #2C2724; --cre-radius: 14px; }",
+      "best_for": [
+        "无限画布与知识图谱SaaS工具",
+        "现代科普互动教育平台",
+        "生活方式家居与咖啡品牌站",
+        "创意玩具与高阶美育电商"
+      ]
+    },
+    "poster_brand": {
+      "composition": "阳光米底划分出轻快细黑格栅，内嵌胡桃木色块撞击芥末黄、朱砂橘与松石蓝几何矩形及饱满彩点，轻巧富有节日礼物感（严禁复刻现有原图案）",
+      "craft_finish": "350g温暖阳光米再生棉卡配合“真实胡桃薄木皮复合腰封”，盒面开出模切方格透视窗口露出内胆彩色积木模块，如打开创意木玩礼盒",
+      "brand_fit": [
+        "高品质桌游与创意益智设计玩具",
+        "精品挂耳咖啡与生活方式消费礼盒",
+        "科技公司企业文化周边与设计年鉴"
+      ],
+      "brief_template": "抽象提取伊姆斯夫妇加州中世纪美学与“认真对待玩乐”精神设计包装（严禁出现670/LCW/DSW椅、黑鸟及Eames商标）：以温暖阳光米（#F3ECE0）棉纸配胡桃木纹（#6D442B）腰封，正面模切细格窗口露出芥末黄（#DFAC2C）、朱砂橘（#D94B2B）与松石蓝（#3B7B8C）彩色分格模块。"
+    },
+    "ai_image": {
+      "prompt_zh": "伊姆斯夫妇加州中世纪现代主义（Mid-Century Modern）与热压曲木有机造型哲学启发（绝对禁止生成670休闲躺椅、LCW胶合板椅、DSW壳椅、Hang-It-All彩球挂架、Eames House Bird小鸟或8号实验住宅原貌），纯原创极具温度的当代极简雕刻感三维曲木波浪艺术摆件或抽象流线建筑装置：由单块温暖美国胡桃木复合胶合板#6D442B沿着三轴平滑热压弯曲出柔美流畅的有机人体曲线，边缘清晰显露出细腻层压木纹剖面，经由隐约黑色橡胶垫轻盈悬浮连接在纤细黑钢丝支架上，置身于充满南加州4200K斑驳桉树阳光与温暖米白#F3ECE0的创意工作室，背景点缀中世纪芥末黄#DFAC2C、朱砂橘#D94B2B和松石蓝#3B7B8C趣味彩色模块，极富生活爱意与玩心",
+      "prompt_en": "Original Mid-Century Modern architectural craft and biomorphic plywood sculpture study inspired by Charles and Ray Eames material philosophy (strictly NO Eames Lounge Chair 670, NO LCW/DSW molded chairs, NO Hang-It-All ball rack, NO Eames House Bird, NO Case Study House 8 replica), an original abstract fluid sculptural ribbon crafted from seamlessly three-dimensionally compound-molded warm American walnut plywood #6D442B revealing delicate layered wood edge laminations joined softly via dark rubber shock-mounts to slender black wire struts, nestled inside a sunlit California studio accented with playful Mid-Century geometric color blocks in mustard yellow #DFAC2C, vermilion orange #D94B2B, and coastal teal #3B7B8C against warm sunny cream #F3ECE0, 4200K dappled eucalyptus sunlight",
+      "negative_prompt": "Eames Lounge Chair 670, Eames LCW plywood chair, Eames DSW shell chair, Hang-It-All coat rack, Eames House Bird sculpture, Case Study House 8 facade, Herman Miller catalog, Vitra furniture, cold sterile white hospital room, sharp brutalist dark concrete, Victorian carved furniture, cyberpunk neon"
+    },
+    "spatial_product": {
+      "form_language": "标准细黑工业钢格架内自由填嵌彩色生态面板、温润复合曲木护面与丰富民间艺术/绿植烟火气组合（100%原创形态）",
+      "materials": "七层以上交叉胶合显露精美边缘条纹的美国胡桃曲木、哑光细黑标准钢材、半哑光彩色涂装板、棉麻软织物与黑色减震橡胶垫",
+      "lighting_atmosphere": "南加州桉树光影斑驳晃动、轻松快乐、毫无冰冷说教感并邀请全员自由动手创造的生活工作天堂"
+    }
+  },
+  "anti_patterns": [
+    "直接仿制、摆放或生成市面上泛滥且受严密版权保护的670躺椅、LCW、DSW、彩球挂架与小鸟雕塑原型",
+    "缺失胡桃木温润深木色压阵，只剩红黄蓝绿塑料色堆在一起显得低幼廉价",
+    "做成一尘不染、毫无生活痕迹的冰冷极简性冷淡样板间，丧失加州好主人般的温暖烟火气",
+    "给曲木设计加上生硬钝痛的90度直切方角，破坏有机复合流线手感"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "亨利·德雷夫斯",
+      "role_split": "伊姆斯加州暖阳曲木与快乐缩放叙事 65% / 德雷夫斯人机手握尺度与直觉交互 35%",
+      "use_case": "100%去原型合规的智能家居平台、消费电子、科普软件及生活品牌"
+    },
+    {
+      "partner": "保罗·克利",
+      "role_split": "伊姆斯标准轻钢彩板与玩乐温暖 60% / 克利复调矿彩砖格与诗意细线 40%",
+      "use_case": "独立文化出版、高端美育玩具、儿童美术馆与精品生活书店"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "伊姆斯基金会官方网站",
+      "institution": "Eames Foundation",
+      "url": "https://eamesfoundation.org/"
+    },
+    {
+      "title": "MoMA 伊姆斯夫妇典藏档案",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6931,
+  "markdown_rel_path": "艺术家/07-美国工业设计与流线型/伊姆斯夫妇.md"
+}

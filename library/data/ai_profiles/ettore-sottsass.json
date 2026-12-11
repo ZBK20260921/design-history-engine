@@ -1,0 +1,160 @@
+{
+  "id": "ettore-sottsass",
+  "name": "埃托雷·索特萨斯",
+  "english_name": "Ettore Sottsass",
+  "aliases": [
+    "埃托雷·索特萨斯",
+    "索特萨斯"
+  ],
+  "tier": "S",
+  "chapter": "第10章 后现代主义与多元化设计",
+  "movement": "意大利后现代激进设计教父 / “孟菲斯集团（Memphis Group）”创始人与灵魂导师",
+  "era": "1917-2007（巅峰期 1969-1995）",
+  "copyright_level": "red",
+  "copyright_guardrail": "2007年逝世（国际版权延续至2077年底），Estate of Ettore Sottsass/ARS联合Memphis Milano(Carlton书架/Casablanca边柜/Tahiti灯及Memphis商标)、Olivetti(Valentine红打字机)与Abet Laminati(《Bacterio》原版纹理)实行极严全球侵权打击；商用产品、软装、印花及AI生图绝对严禁复刻上述具名产品外貌、原版花纹或使用Memphis商标文字，仅可安全抽象提取“45度斜插积木图腾堆叠+塑料层压高饱和平涂撞色+100%原创黑白蛇形线/圆点/三角碎纹”进行100%原创",
+  "one_liner": "1981年米兰创立“孟菲斯”炸翻极简“好品味”霸权的后现代教父；将廉价塑料层压板、斜插积木图腾与糖果撞色升华成情绪解放的狂欢圣殿",
+  "mood_tags": [
+    "孟菲斯叛逆狂欢",
+    "斜插图腾积木",
+    "廉价塑料高贵化",
+    "细菌几何波浪纹",
+    "糖果情绪荷尔蒙"
+  ],
+  "form_tags": [
+    "45度斜向穿插彩色搁板",
+    "圆球圆柱三角图腾叠塔",
+    "原创点线蛇形波浪碎纹",
+    "高饱和无渐变撞色塑料面"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "反叛“好品味”的情绪图腾堆叠：把圆球圆柱倒锥与45度斜插隔板像积木图腾般违背重力叠加，制造惊喜张力",
+    "加冕廉价塑料层压板为王：摒弃“只有大理石胡桃木才高级”偏见，歌颂平涂防火塑料板鲜艳光亮质感",
+    "全新原创几何小碎片矩阵：在纯色块面上铺开纯黑蛇形波浪线、点阵圆点与微小三角赋予活跃呼吸",
+    "糖果四色撞击纯墨黑压阵：用电光薄荷绿、正红、艳明黄、糖果浅粉高饱和冲撞，并用纯黑描边纹理压稳下盘",
+    "严守2077国际红色及品牌防线：绝对不复刻Carlton、Valentine、Tahiti原造型、Bacterio原花纹及Memphis商标"
+  ],
+  "color_palette": [
+    {
+      "name": "孟菲斯电光薄荷绿",
+      "hex": "#36C9B0",
+      "role": "80s波普青主色",
+      "usage": "占25%，极具80年代青春活力与薄荷硬糖清爽感的高纯电光青绿"
+    },
+    {
+      "name": "塑料层压艳明黄",
+      "hex": "#F6D02F",
+      "role": "阳光层压亮黄",
+      "usage": "占20%，热烈灿烂、带有快餐塑料桌面复古光彩的明快柠檬黄"
+    },
+    {
+      "name": "糖果波普浅粉",
+      "hex": "#F28FB1",
+      "role": "大胆甜美撞粉",
+      "usage": "占20%，打破阳刚直男工业感、高调俏皮的口香糖甜美粉色块"
+    },
+    {
+      "name": "瓦伦丁炽热正红",
+      "hex": "#E52B2B",
+      "role": "热恋激情焦红",
+      "usage": "占18%，致敬红色打字机与情绪张力的浓烈高纯朱砂炽红"
+    },
+    {
+      "name": "细菌纹拼贴墨黑",
+      "hex": "#18191C",
+      "role": "压阵描边纹理墨",
+      "usage": "占17%，极其关键的3px硬边框与蛇形波浪点阵碎纹黑墨，稳住艳色不发飘"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪尚巍手书",
+      "站酷酷黑"
+    ],
+    "latin": [
+      "Futura Extra Bold",
+      "Avant Garde Gothic"
+    ],
+    "notes": "可大胆进行斜置、大小错落及几何图形穿插排布，彰显80年代青年流行狂欢节奏"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "明亮欢快棚拍舞台内，原创塑料层压圆球锥体45°斜插挡板积木图腾伴随放克鼓点哐当弹跳堆叠并铺展黑白蛇形碎纹（禁Carlton/Valentine/Tahiti/原纹）",
+      "lighting_mood": "4800K均质高亮塑料层压棚光，让光滑平涂塑料边缘划出干净利落高光条，彰显人造塑料自信",
+      "motion_texture": "斜插挡板卡紧时轻微弹性摇晃、黑白蛇形波浪与小三角纹路随鼓点闪烁交替反色",
+      "pacing": "1980s放克Synth-Pop舞曲踩点（每镜1.2-2.5秒），采用45°斜插几何板块交叉闭合转场",
+      "prompt_zh": "埃托雷·索特萨斯意大利后现代主义激进糖果积木图腾美学原创概念分镜（绝对严禁出现 Carlton 人形斜插彩架、Valentine 红色打字机、Tahiti 鸭嘴灯、Casablanca 边柜及 Abet Laminati 《Bacterio》原版花纹和 Memphis 商标），纯原创 1980 年代米兰先锋波普多媒体艺术空间内，4800K 明快纯净的棚拍平光打亮一片毫无沉重石材枷锁的愉悦彩塑剧场：一只只由光滑高亮平涂塑料层压板材制成的纯原创抽象几何积木图腾（圆球顶着倒立三角、圆柱托起斜倾 45° 的彩色挡板）伴随复古放克合成器鼓点哐当弹跳堆叠，机身表面铺满纯原创拼贴墨黑(#18191C)手绘蛇形波浪线与微型三角圆点矩阵纹，剧烈冲撞出孟菲斯电光薄荷绿(#36C9B0)、瓦伦丁炽热正红(#E52B2B)、塑料层压艳明黄(#F6D02F)与糖果波普浅粉(#F28FB1)的超级多巴胺交响。",
+      "prompt_en": "Original 1980s Italian Postmodern radical geometric totem design motion graphics inspired by Ettore Sottsass playful laminate philosophy (strictly NO Carlton bookcase replica, NO Olivetti Valentine typewriter, NO Tahiti lamp, NO Casablanca cabinet, NO copyrighted Bacterio pattern and NO Memphis brand text), inside a bright cheerful Milanese pop studio bathed in clean 4800K flat lighting, an array of original whimsical stacking geometric plastic-laminate monolith blocks (spheres, cylinders, inverted cones and bold 45-degree diagonal intersecting shelves) bounce and stack harmoniously to a funky retro synth beat; surfaces glow in saturated candy flat colors of electric mint teal #36C9B0, intense crimson #E52B2B, bright laminate yellow #F6D02F and candy pastel pink #F28FB1 overlaid with 100% original crisp ink black #18191C squiggle waves, tiny triangles and polka-dot graphic surface patterns, playful 45-degree diagonal wipe cuts."
+    },
+    "ui_web": {
+      "aesthetic_direction": "3px纯黑硬边糖果撞色卡片 × 45°斜角元素与原创蛇形波浪碎纹 Neo-Memphis UI",
+      "layout_rules": "以电光薄荷绿 #36C9B0、艳明黄 #F6D02F 与糖果浅粉 #F28FB1 大胆分块平涂，全面施加 3px solid #18191C 描边配 5px 5px 0 #18191C 硬阴影，穿插纯原创蛇形波浪与空心三角SVG装饰，行动钮用炽热正红 #E52B2B",
+      "micro_interaction": "积木弹性扣紧 cubic-bezier(0.34, 1.56, 0.64, 1) (260ms)，悬停卡片微微斜偏2°弹出波浪碎纹底纹",
+      "css_tokens": ":root { --es-mint: #36C9B0; --es-red: #E52B2B; --es-yellow: #F6D02F; --es-pink: #F28FB1; --es-black: #18191C; --es-shadow: 5px 5px 0 #18191C; --es-font: 'Futura Extra Bold', 'Avant Garde Gothic', sans-serif; }",
+      "best_for": [
+        "爆款潮玩盲盒与潮流滑板电商",
+        "年轻态时尚彩妆与气泡饮品新品站",
+        "街头文化市集与青年音乐节门户",
+        "交互式潮酷游戏或创意展示页"
+      ]
+    },
+    "poster_brand": {
+      "composition": "把包装彻底变成斜切拼撞的糖果块阵！3-4块45°斜插薄荷绿/浅粉/明黄平涂卡面配合极厚纯黑原创蛇形圆点涂鸦纹，加上异形立体叠片卡扣（禁Carlton/打字机/Bacterio原纹及Memphis字样）",
+      "craft_finish": "平滑高挺卡纸配哑光防刮塑料触感膜底，表面黑色原创波浪圆点纹路施以极高隆起厚黑立体丝印UV，形成滑塑料与凸油墨双触感，外加45°斜切异形套盒",
+      "brand_fit": [
+        "年轻人潮流盲盒盲袋与街头潮玩礼盒",
+        "潮流果味饮品、时尚彩妆与炫彩咖啡套盒",
+        "先锋独立音乐专辑与青年潮流周边"
+      ],
+      "brief_template": "抽象提炼埃托雷·索特萨斯“斜插积木图腾、塑料层压糖果撞色与原创几何碎纹狂欢”设计本款潮流礼盒（绝对严禁出现Carlton书架、Valentine打字机、Tahiti灯造型、Bacterio原纹及Memphis商标）：采用光滑塑料触感高挺特种纸配合45°斜切结构，大胆平涂冲撞电光薄荷绿（#36C9B0）、炽热正红（#E52B2B）、塑料艳明黄（#F6D02F）与糖果浅粉（#F28FB1），上面覆盖高隆起拼贴墨黑（#18191C）纯原创蛇形波浪线及微小三角圆点立体丝印纹，一秒抢爆全货架目光。"
+    },
+    "ai_image": {
+      "prompt_zh": "埃托雷·索特萨斯意大利后现代主义激进设计与塑料层压糖果积木图腾哲学启发（绝对严禁生成 Carlton 人形斜插彩架、Olivetti Valentine 红色便携打字机、Tahiti 鸭嘴台灯、Casablanca 边柜、Abet Laminati 《Bacterio》原版纹理以及任何 Memphis 商业品牌文字），纯原创 1980 年代意大利后现代波普艺术装置静物与雕塑角摄影：明亮欢乐的现代设计展厅角落里，矗立着一组纯原创、像反重力儿童彩色积木和部落神秘图腾般垂直堆叠而成的抽象塑料层压几何装置雕塑（由光洁圆球、倒立圆锥、圆柱与打破垂直规律的 45° 倾斜彩色斜插隔板构筑），表面采用无渐变高纯度塑料层压高光贴面——疯狂碰撞出孟菲斯电光薄荷绿#36C9B0、瓦伦丁炽热正红#E52B2B、塑料层压艳明黄#F6D02F与糖果波普浅粉#F28FB1，部分区块表面印着 100% 原创拼贴墨黑#18191C手绘感蛇形波浪线条、小圆点与碎三角形几何图案，4800K明快影棚光照出塑料光泽边界",
+      "prompt_en": "Original 1980s Italian Postmodern radical playful geometric totem design inspired by Ettore Sottsass playful laminate philosophy (strictly NO Carlton bookcase replica, NO Olivetti Valentine typewriter, NO Tahiti lamp, NO Casablanca cabinet, NO copyrighted Bacterio textile pattern and NO Memphis brand text), an original sculptural still-life room corner showcasing playful stacking geometric plastic-laminate monolith blocks with bold 45-degree diagonal intersecting shelves, spheres, cylinders and inverted cones glowing in saturated candy flat colors—electric mint teal #36C9B0, intense crimson #E52B2B, bright plastic laminate yellow #F6D02F and pop pastel candy pink #F28FB1—contrasted boldly with crisp matte ink black #18191C original hand-drawn geometric squiggle waves, tiny triangles and polka-dot graphic surface patterns, playful surreal postmodern gallery studio lighting",
+      "negative_prompt": "Carlton bookcase replica, Olivetti Valentine typewriter, Tahiti duck lamp, Casablanca sideboard, Bacterio exact pattern, Memphis Milano logo, gloomy drab beige office, dusty gray concrete Bauhaus monotony, authentic Victorian baroque wood carvings, messy dirty rusty mud"
+    },
+    "spatial_product": {
+      "form_language": "45°反重力斜角穿插陈列货架 + 圆球圆柱倒锥图腾式零售中岛柱 + 大碎石水磨石地面与层压板彩门（全原创形态）",
+      "materials": "高饱和纯色与原创碎纹高压耐火塑料层压贴面板、大颗粒彩色玻璃水磨石地坪、哑光粉涂黑圆管支柱及高纯烤漆积木构件",
+      "lighting_atmosphere": "宛如步入1981年米兰糖果狂欢派对现场——叛逆、明快、情绪饱满得让烦闷瞬间清零的未来游乐屋"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目中违规复刻Carlton书架、Valentine打字机、Tahiti灯、Casablanca边柜或盗印Bacterio原花纹与Memphis字样",
+    "忘记使用拼贴墨黑#18191C粗边界线与碎纹压阵导致浅粉薄荷绿黄流于俗气廉价塑料滩",
+    "做出沉闷灰暗脏渐变色彻底丢失光滑防火贴面板无渐变纯色高纯冲击力",
+    "摆得横平竖直四平八稳不敢让斜插隔板违背重力破坏无趣秩序"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "罗伯特·文丘里",
+      "role_split": "索特萨斯斜插积木图腾与高饱和糖果碎纹狂欢 55% / 文丘里装饰棚屋超级大招牌与学院反讽 45%",
+      "use_case": "双红去原型后现代双雄合体：新潮流商业街区店面、潮玩咖啡品牌与高吸睛个性时尚网站"
+    },
+    {
+      "partner": "保罗·兰德",
+      "role_split": "索特萨斯糖果层压撞色与几何蛇形波浪狂喜 55% / 保罗·兰德现代企业标志双关凝练度 45%",
+      "use_case": "索特萨斯红区去原型：年轻态消费科技品牌（潮流外设/新零售）兼具记忆度与极强趣味的系统设计"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 埃托雷·索特萨斯馆藏档案检索",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "The Met 大都会艺术博物馆 索特萨斯收藏",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection"
+    }
+  ],
+  "char_count": 7693,
+  "markdown_rel_path": "艺术家/10-后现代与多元化设计/埃托雷·索特萨斯.md"
+}

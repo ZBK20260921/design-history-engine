@@ -1,0 +1,5123 @@
+{
+  "generated_at": "2026-12-11",
+  "total_artists": 110,
+  "artists": [
+    {
+      "id": "christopher-dresser",
+      "name": "克里斯托弗·德雷瑟",
+      "english_name": "Christopher Dresser",
+      "aliases": [
+        "人类首位独立工业设计师",
+        "几何电镀银茶壶先驱",
+        "维多利亚现代主义预言家",
+        "艺术植物学博士"
+      ],
+      "tier": "S",
+      "chapter": "第02章 工艺美术运动",
+      "movement": "工艺美术运动与设计改革 / 早期现代工业设计先驱 / 日本主义与几何抽象",
+      "era": "1834–1904（活跃期 1859–1904）",
+      "copyright_level": "green",
+      "one_liner": "提前包豪斯四十年预言现代工业设计：拥抱机器批量制造，以镜面纯银几何体、黑乌木直线柄与外露红铜铆钉开创减法先声。",
+      "mood_tags": [
+        "超前冷峻",
+        "几何精准",
+        "工业诚实",
+        "东瀛简素",
+        "理科浪漫"
+      ],
+      "form_tags": [
+        "极简几何圆球与棱柱器皿",
+        "直线黑乌木几何折角柄",
+        "外露红铜黄铜工艺铆钉",
+        "无多余雕花镜面电镀银",
+        "植物解剖几何抽象纹样"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#D8DDE2",
+        "#191A1C",
+        "#B87333",
+        "#3C5E53",
+        "#EFEBE2"
+      ],
+      "char_count": 5600,
+      "markdown_rel_path": "艺术家/02-工艺美术运动/克里斯托弗·德雷瑟.md",
+      "profile_rel_path": "data/ai_profiles/christopher-dresser.json"
+    },
+    {
+      "id": "augustus-pugin",
+      "name": "奥古斯都·普金",
+      "english_name": "Augustus Welby Northmore Pugin",
+      "aliases": [
+        "A. W. N. Pugin",
+        "英国哥特复兴运动灵魂导师",
+        "英国议会大厦室内与大本钟总设计师",
+        "现代结构诚实论先行理论家"
+      ],
+      "tier": "S",
+      "chapter": "第02章 工艺美术运动",
+      "movement": "哥特复兴运动 (Gothic Revival) / 建筑真实原则与结构诚实论 / 英国维多利亚时代改革设计",
+      "era": "1812–1852（活跃期 1831–1852）",
+      "copyright_level": "green",
+      "one_liner": "比包豪斯早八十年写出功能主义铁律：“建筑中绝不应出现任何非便利或非结构的冗余物；墙纸地砖绝不能假装立体阴影。”",
+      "mood_tags": [
+        "庄严崇高",
+        "忠实虔诚",
+        "锐利升腾",
+        "繁密有序",
+        "道德克制"
+      ],
+      "form_tags": [
+        "诚实显露结构铆钉榫卯",
+        "平面化二维植物草叶纹样",
+        "锐利哥特尖拱与垂直线脚",
+        "上院绯红与镀金黄铜仪礼",
+        "彩釉地砖与对称花窗几何"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#8B2323",
+        "#C59B27",
+        "#2E3A46",
+        "#2E4A36",
+        "#EAE2D3"
+      ],
+      "char_count": 6294,
+      "markdown_rel_path": "艺术家/02-工艺美术运动/奥古斯都·普金.md",
+      "profile_rel_path": "data/ai_profiles/augustus-pugin.json"
+    },
+    {
+      "id": "william-morris",
+      "name": "威廉·莫里斯",
+      "english_name": "William Morris",
+      "aliases": [
+        "莫里斯",
+        "威廉莫里斯",
+        "Morris & Co.",
+        "Kelmscott Press"
+      ],
+      "tier": "S",
+      "chapter": "第02章 工艺美术运动",
+      "movement": "英国工艺美术运动（Arts and Crafts Movement）",
+      "era": "1834-1896（巅峰期 1859-1896）",
+      "copyright_level": "green",
+      "one_liner": "现代设计之父与英国工艺美术运动领袖，提出“家中不留无用或不美之物”，以《草莓小偷》天然靛蓝拔染纹样与凯尔姆斯科特版式立下诚实工艺魂魄。",
+      "mood_tags": [
+        "田园牧歌",
+        "天然匠心",
+        "哥特书卷气",
+        "丰富秩序",
+        "永恒温暖"
+      ],
+      "form_tags": [
+        "四方连续平面植物纹样",
+        "严禁假三维透视的纯平面感",
+        "密织繁花装饰书框",
+        "红砖尖顶诚实结构"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#264059",
+        "#9B3D2C",
+        "#5E734A",
+        "#EBE1CE",
+        "#231E1A"
+      ],
+      "char_count": 6508,
+      "markdown_rel_path": "艺术家/02-工艺美术运动/威廉·莫里斯.md",
+      "profile_rel_path": "data/ai_profiles/william-morris.json"
+    },
+    {
+      "id": "cfa-voysey",
+      "name": "查尔斯·沃赛",
+      "english_name": "C. F. A. Voysey",
+      "aliases": [
+        "Charles Francis Annesley Voysey",
+        "心形符号建筑师与图案大师",
+        "英伦田园清新主义宗师",
+        "英国现代住宅先驱"
+      ],
+      "tier": "S",
+      "chapter": "第02章 工艺美术运动",
+      "movement": "工艺美术运动 (Arts and Crafts Movement) / 英国乡土住宅革新 / 早期现代扁平图案",
+      "era": "1857–1941（活跃期 1883–1930）",
+      "copyright_level": "green",
+      "one_liner": "扫除维多利亚阴沉繁重，以洁白灰泥水平住宅、对称心形镂空暖意与扁平鸟树纹样敲开现代轻盈家居设计大门。",
+      "mood_tags": [
+        "清新田园",
+        "温暖诚朴",
+        "扁平童趣",
+        "宁静庇护",
+        "明朗英伦"
+      ],
+      "form_tags": [
+        "对称心形镂空符码",
+        "洁白粗糙拉毛灰泥外墙",
+        "水平长窗与低坡宽檐屋顶",
+        "扁平化鸟虫树影对称墙纸",
+        "素雅高背直条橡木家具"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F4F1E8",
+        "#4F7252",
+        "#B83A32",
+        "#8E6743",
+        "#5B7B8C"
+      ],
+      "char_count": 5483,
+      "markdown_rel_path": "艺术家/02-工艺美术运动/查尔斯·沃赛.md",
+      "profile_rel_path": "data/ai_profiles/cfa-voysey.json"
+    },
+    {
+      "id": "charles-robert-ashbee",
+      "name": "查尔斯·罗伯特·阿什比",
+      "english_name": "Charles Robert Ashbee",
+      "aliases": [
+        "C. R. Ashbee",
+        "手工艺行会创始人",
+        "孔雀胸针与现代英国银器大师",
+        "Essex House Press 创始人"
+      ],
+      "tier": "S",
+      "chapter": "第02章 工艺美术运动",
+      "movement": "工艺美术运动 (Arts and Crafts Movement) / 合作社行会实践 / 爱德华时代先锋银艺珠宝",
+      "era": "1863–1942（活跃期 1888–1930）",
+      "copyright_level": "green",
+      "one_liner": "带领手工艺行会迁入田园乡村，用 85% 温润手锤素银留白、纤细环形银丝与孔雀绿松石蛋面宝石，重塑灵动轻盈的现代银艺与珠宝。",
+      "mood_tags": [
+        "灵动清雅",
+        "田园乌托邦",
+        "宝石手造",
+        "银光微温",
+        "诗意革新"
+      ],
+      "form_tags": [
+        "细银丝镂空孔雀扇尾",
+        "手锤微凹银质杯碗",
+        "蛋面素切宝石包镶",
+        "纤细三岔流线杯柄",
+        "新艺术过渡植物弧线"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#CFD6DC",
+        "#2E8B8A",
+        "#1F3A5F",
+        "#C9A45C",
+        "#F2EFE9"
+      ],
+      "char_count": 5780,
+      "markdown_rel_path": "艺术家/02-工艺美术运动/查尔斯·罗伯特·阿什比.md",
+      "profile_rel_path": "data/ai_profiles/charles-robert-ashbee.json"
+    },
+    {
+      "id": "joseph-paxton",
+      "name": "约瑟夫·帕克斯顿",
+      "english_name": "Joseph Paxton",
+      "aliases": [
+        "Sir Joseph Paxton",
+        "水晶宫缔造者",
+        "英国现代预制装配式建筑先驱",
+        "仿生大跨度温室结构鼻祖"
+      ],
+      "tier": "S",
+      "chapter": "第02章 工艺美术运动",
+      "movement": "工业革命工程建筑革新 / 仿生结构与模数化预制建造 / 1851年伦敦世博会水晶宫",
+      "era": "1803–1865（活跃期 1826–1865）",
+      "copyright_level": "green",
+      "one_liner": "在吸墨纸上用九分钟画出现代建筑黎明：以单一玻璃片为全尺模数、以王莲叶脉为仿生桁架，建成全螺栓可拆迁的透明‘水晶宫’。",
+      "mood_tags": [
+        "晶莹通透",
+        "理性秩序",
+        "工业雄心",
+        "轻盈宏阔",
+        "阳光漫溢"
+      ],
+      "form_tags": [
+        "标准化玻璃模数网格",
+        "纤细铸铁柱与锻铁桁架",
+        "王莲仿生放射肋骨构架",
+        "脊沟式玻璃锯齿采光顶",
+        "可拆卸螺栓预制套件"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#D9E8EE",
+        "#4A5560",
+        "#F2EFE9",
+        "#3B6E4C",
+        "#C49B54"
+      ],
+      "char_count": 7293,
+      "markdown_rel_path": "艺术家/02-工艺美术运动/约瑟夫·帕克斯顿.md",
+      "profile_rel_path": "data/ai_profiles/joseph-paxton.json"
+    },
+    {
+      "id": "john-ruskin",
+      "name": "约翰·拉斯金",
+      "english_name": "John Ruskin",
+      "aliases": [
+        "工艺美术运动思想教父",
+        "《建筑的七盏明灯》作者",
+        "《威尼斯之石》作者",
+        "圣乔治行会创立者"
+      ],
+      "tier": "S",
+      "chapter": "第02章 工艺美术运动",
+      "movement": "工艺美术运动 (Arts and Crafts Movement) / 哥特复兴美学哲学 / 劳动尊严与生态思想先驱",
+      "era": "1819–1900（活跃期 1843–1890）",
+      "copyright_level": "green",
+      "one_liner": "以《建筑的七盏明灯》与《哥特的本质》奠定‘真实之灯’与‘手工微瑕生命尊严’，成为点燃整个工艺美术运动与现代设计觉醒的思想教父。",
+      "mood_tags": [
+        "古朴诚挚",
+        "岁月包浆",
+        "自然敬畏",
+        "诗意手绘",
+        "道德崇高"
+      ],
+      "form_tags": [
+        "坦诚石木自然本色",
+        "手工微瑕生命律动",
+        "哥特尖拱与石雕花叶",
+        "细密博物水彩地质剖面",
+        "岁月沧桑铜绿与氧化斑"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#8C6A4A",
+        "#3A5F6F",
+        "#C9A65B",
+        "#EFE9DC",
+        "#2C302E"
+      ],
+      "char_count": 5428,
+      "markdown_rel_path": "艺术家/02-工艺美术运动/约翰·拉斯金.md",
+      "profile_rel_path": "data/ai_profiles/john-ruskin.json"
+    },
+    {
+      "id": "philip-webb",
+      "name": "菲利普·韦布",
+      "english_name": "Philip Webb",
+      "aliases": [
+        "Philip Speakman Webb",
+        "英国现代乡土住宅之父",
+        "红屋总建筑师",
+        "工艺美术建筑奠基人"
+      ],
+      "tier": "S",
+      "chapter": "第02章 工艺美术运动",
+      "movement": "工艺美术运动 (Arts and Crafts Movement) / 英国乡土住宅革新 / 建筑功能由内而外",
+      "era": "1831–1915（活跃期 1858–1900）",
+      "copyright_level": "green",
+      "one_liner": "用‘红屋’颠覆千年对称假面具：坦然裸露本色烧结红砖与陡坡红瓦，首创依据室内采光与居住动线‘由内而外’自由生长的功能平面。",
+      "mood_tags": [
+        "笃实温厚",
+        "乡土诗意",
+        "质朴真诚",
+        "归园田居",
+        "坚毅长存"
+      ],
+      "form_tags": [
+        "本色裸露烧结红砖墙",
+        "由内而外不对称 L 形布局",
+        "陡峭红瓦尖顶与烟囱立柱",
+        "明榫粗犷橡木屋架与壁炉",
+        "建筑融入果园藤蔓景观"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#9E4233",
+        "#6B4C35",
+        "#4A5D46",
+        "#E7DFCF",
+        "#3A3D3B"
+      ],
+      "char_count": 5586,
+      "markdown_rel_path": "艺术家/02-工艺美术运动/菲利普·韦布.md",
+      "profile_rel_path": "data/ai_profiles/philip-webb.json"
+    },
+    {
+      "id": "henry-van-de-velde",
+      "name": "亨利·凡·德·威尔德",
+      "english_name": "Henry van de Velde",
+      "aliases": [
+        "凡德维尔德",
+        "凡·德·威尔德",
+        "亨利·范·德·维尔德",
+        "van de Velde"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "比利时新艺术 / 德意志制造联盟 / 魏玛工艺美术学校（包豪斯前身）",
+      "era": "1863-1957（巅峰理论与教育期 1895-1914）",
+      "copyright_level": "yellow",
+      "one_liner": "提出“线条即力量”的比利时设计枢纽大师，剥除植物花卉装饰，创办包豪斯前身魏玛工艺美术学校，打通新艺术与现代工业流线的历史关节。",
+      "mood_tags": [
+        "力量流动",
+        "理智优雅",
+        "结构律动",
+        "先锋启蒙",
+        "有机张力"
+      ],
+      "form_tags": [
+        "抽象无花纹力学线",
+        "流线型动力学弧度",
+        "总体艺术无缝衔接",
+        "过渡期理性体块"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#5C3A28",
+        "#C89B4F",
+        "#E9E2D2",
+        "#3C4F4A",
+        "#1C1A18"
+      ],
+      "char_count": 5733,
+      "markdown_rel_path": "艺术家/03-新艺术运动/亨利·凡·德·威尔德.md",
+      "profile_rel_path": "data/ai_profiles/henry-van-de-velde.json"
+    },
+    {
+      "id": "henri-de-toulouse-lautrec",
+      "name": "亨利·德·图卢兹-劳特累克",
+      "english_name": "Henri de Toulouse-Lautrec",
+      "aliases": [
+        "劳特累克",
+        "图卢兹-劳特累克",
+        "图卢兹·劳特累克",
+        "Lautrec",
+        "Toulouse-Lautrec"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "后印象派 / 现代平面海报奠基（浮世绘与蒙马特石版）",
+      "era": "1864-1901（石版海报巅峰期 1891-1899）",
+      "copyright_level": "green",
+      "one_liner": "将日本浮世绘斜切视点引入巴黎夜场海报，以侵略性的前景剪影遮挡、高俯视斜板与纯平撞色大块面奠定现代平面设计语法。",
+      "mood_tags": [
+        "冷峻纪实",
+        "戏剧剧场感",
+        "波西米亚叛逆",
+        "霓虹夜色",
+        "锐利现代"
+      ],
+      "form_tags": [
+        "前景大剪影裁切",
+        "扁平撞色大块面",
+        "高俯视斜切地板",
+        "极简夸张粗轮廓"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#17181C",
+        "#E5C14F",
+        "#D94E34",
+        "#657B5E",
+        "#EFE8D6"
+      ],
+      "char_count": 5015,
+      "markdown_rel_path": "艺术家/03-新艺术运动/亨利·德·图卢兹-劳特累克.md",
+      "profile_rel_path": "data/ai_profiles/henri-de-toulouse-lautrec.json"
+    },
+    {
+      "id": "rene-lalique",
+      "name": "勒内·拉利克",
+      "english_name": "René Lalique",
+      "aliases": [
+        "拉里克",
+        "拉利克",
+        "Rene Lalique"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "新艺术运动珠宝（Art Nouveau） × 装饰艺术运动玻璃（Art Deco）",
+      "era": "1860-1945（新艺术珠宝 1895-1912 / 玻璃巅峰 1912-1940）",
+      "copyright_level": "yellow",
+      "one_liner": "唯一横跨新艺术妖冶珠宝与Art Deco工业水晶的双巅峰巨匠，以无胎透明珐琅与乳白磨砂蛋白石玻璃颠覆“宝石克重决定奢华”陈规。",
+      "mood_tags": [
+        "精灵空灵",
+        "冰晶奢华",
+        "奇幻魅惑",
+        "精密冷艳",
+        "神圣透光"
+      ],
+      "form_tags": [
+        "无胎透明珐琅翼膜",
+        "乳白浮雕压铸水晶",
+        "生物变形混合体",
+        "对称节律羽翼"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#DCE8E6",
+        "#5E9B8A",
+        "#7C9BB5",
+        "#C7A652",
+        "#14181D"
+      ],
+      "char_count": 5487,
+      "markdown_rel_path": "艺术家/03-新艺术运动/勒内·拉利克.md",
+      "profile_rel_path": "data/ai_profiles/rene-lalique.json"
+    },
+    {
+      "id": "gustav-klimt",
+      "name": "古斯塔夫·克里姆特",
+      "english_name": "Gustav Klimt",
+      "aliases": [
+        "克里木特",
+        "克林姆",
+        "古斯塔夫·克林姆特",
+        "Klimt"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "维也纳分离派（Vienna Secession）",
+      "era": "1862-1918（黄金时期 1901-1909）",
+      "copyright_level": "green",
+      "one_liner": "维也纳分离派精神领袖，用拜占庭真金箔、几何矩形与螺旋符号构造扁平神殿，以二维装饰与三维写实肉体的拼贴对冲缔造奢华张力。",
+      "mood_tags": [
+        "神圣灼热",
+        "奢华暧昧",
+        "心理张力",
+        "神秘感",
+        "纪念碑性"
+      ],
+      "form_tags": [
+        "金箔马赛克平面",
+        "几何方块vs螺旋对冲",
+        "写实肉体与扁平装饰拼贴",
+        "正方形与长卷饰带"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#D4AF37",
+        "#1C1A19",
+        "#D8C0A8",
+        "#9E2A2B",
+        "#2E4057"
+      ],
+      "char_count": 5342,
+      "markdown_rel_path": "艺术家/03-新艺术运动/古斯塔夫·克里姆特.md",
+      "profile_rel_path": "data/ai_profiles/gustav-klimt.json"
+    },
+    {
+      "id": "hector-guimard",
+      "name": "埃克托·吉马德",
+      "english_name": "Hector Guimard",
+      "aliases": [
+        "吉马德",
+        "赫克托·吉马德",
+        "巴黎地铁风格",
+        "Style Guimard",
+        "Hector Guimard"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "法国新艺术运动建筑与模块化工业铸铁（Style Guimard）",
+      "era": "1867-1942（巅峰期 1895-1910）",
+      "copyright_level": "green",
+      "one_liner": "法国新艺术建筑最高代表，将生物植物骨骼曲线分解为标准化模块化铸铁零件，锻造出永恒的巴黎地铁铜绿拱门与铃兰花灯图腾。",
+      "mood_tags": [
+        "生物脉络",
+        "巴黎地铁浪漫",
+        "奇幻铸铁",
+        "优雅张力",
+        "有机工业化"
+      ],
+      "form_tags": [
+        "模块化铸铁骨骼拼装",
+        "蜻蜓翼玻璃雨棚",
+        "铃兰花蕾琥珀灯",
+        "流体新艺术字标"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#4C6F5C",
+        "#E8A642",
+        "#D6C5A9",
+        "#7C4B3B",
+        "#1A221E"
+      ],
+      "char_count": 5470,
+      "markdown_rel_path": "艺术家/03-新艺术运动/埃克托·吉马德.md",
+      "profile_rel_path": "data/ai_profiles/hector-guimard.json"
+    },
+    {
+      "id": "emile-galle",
+      "name": "埃米尔·加莱",
+      "english_name": "Émile Gallé",
+      "aliases": [
+        "埃米勒·加雷",
+        "加莱",
+        "加雷",
+        "Emile Galle"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "新艺术运动 · 法国南锡学派（École de Nancy）",
+      "era": "1846-1904（巅峰期 1884-1904）",
+      "copyright_level": "green",
+      "one_liner": "法国南锡学派创始人，将植物学微距观察、象征主义诗歌与多层酸蚀套色玻璃工艺熔为一炉，缔造森林秘境般的半透纵深美学。",
+      "mood_tags": [
+        "森林秘境",
+        "幽微神秘",
+        "诗意象征",
+        "东方禅意",
+        "苍翠沉静"
+      ],
+      "form_tags": [
+        "多层半透套色叠层",
+        "有机植物根茎造型",
+        "酸蚀浮雕肌理",
+        "天然木纹拼贴画"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#2D4739",
+        "#6E5271",
+        "#D8A45E",
+        "#E9E3D3",
+        "#3B2820"
+      ],
+      "char_count": 5116,
+      "markdown_rel_path": "艺术家/03-新艺术运动/埃米尔·加莱.md",
+      "profile_rel_path": "data/ai_profiles/emile-galle.json"
+    },
+    {
+      "id": "aubrey-beardsley",
+      "name": "奥布里·比亚兹莱",
+      "english_name": "Aubrey Beardsley",
+      "aliases": [
+        "比亚兹莱",
+        "比尔兹莱",
+        "Aubrey Vincent Beardsley"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "英国唯美主义 / 世纪末颓废派与新艺术线描",
+      "era": "1872-1898（巅峰期 1893-1897）",
+      "copyright_level": "green",
+      "one_liner": "借照相锌版直印技术彻底消灭中间灰调，将浮世绘非对称大留白、纯黑印度墨块与神经质极细单线融合的暗黑平面鬼才。",
+      "mood_tags": [
+        "暗黑哥特",
+        "妖冶颓废",
+        "极简锋利",
+        "反讽戏剧感",
+        "神秘悬疑"
+      ],
+      "form_tags": [
+        "绝对黑白二元对比",
+        "积极负空间留白",
+        "神经质钢笔单线",
+        "扁平浮世绘非对称"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#0D0D0D",
+        "#F5F2EB",
+        "#1F1D1B",
+        "#D8C66B",
+        "#7A2021"
+      ],
+      "char_count": 5273,
+      "markdown_rel_path": "艺术家/03-新艺术运动/奥布里·比亚兹莱.md",
+      "profile_rel_path": "data/ai_profiles/aubrey-beardsley.json"
+    },
+    {
+      "id": "otto-wagner",
+      "name": "奥托·瓦格纳",
+      "english_name": "Otto Wagner",
+      "aliases": [
+        "瓦格纳",
+        "奥托·华格纳",
+        "Otto Wagner"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "奥地利现代建筑先驱 / 维也纳分离派精神导师",
+      "era": "1841-1918（巅峰转型期 1894-1912）",
+      "copyright_level": "green",
+      "one_liner": "奥地利现代建筑之父，55岁反叛学院派并著《现代建筑》，提出“不实用的东西绝不可能美”，以铝帽铆钉阵与玻璃钢大厅造就邮政储蓄银行开山丰碑。",
+      "mood_tags": [
+        "现代理性",
+        "银亮通透",
+        "工业优雅",
+        "务实庄严",
+        "先锋秩序"
+      ],
+      "form_tags": [
+        "暴露铝制锚栓点阵",
+        "玻璃钢架透明大厅",
+        "洗练白大理石方格板",
+        "实用即美结构诚实"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#EAE8E3",
+        "#9EA7B0",
+        "#24282C",
+        "#4F7463",
+        "#C5A059"
+      ],
+      "char_count": 5872,
+      "markdown_rel_path": "艺术家/03-新艺术运动/奥托·瓦格纳.md",
+      "profile_rel_path": "data/ai_profiles/otto-wagner.json"
+    },
+    {
+      "id": "antoni-gaudi",
+      "name": "安东尼·高迪",
+      "english_name": "Antoni Gaudí",
+      "aliases": [
+        "戈迪",
+        "安东尼奥·高迪",
+        "高迪",
+        "Antoni Gaudi"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "西班牙加泰罗尼亚现代主义（Catalan Modernisme）",
+      "era": "1852-1926（巅峰创作期 1883-1926）",
+      "copyright_level": "green",
+      "one_liner": "加泰罗尼亚建筑鬼才与重力物理学家，拒绝直角直线，独创倒置悬链线拱力学、森林分叉柱与碎瓷拼贴，让石材如生命骨骼与虹光般生长。",
+      "mood_tags": [
+        "神圣狂想",
+        "原始大地感",
+        "奇幻瑰丽",
+        "生物雕塑感",
+        "太阳神殿"
+      ],
+      "form_tags": [
+        "悬链线抛物拱",
+        "树状分叉螺旋柱",
+        "双曲抛物面曲面",
+        "碎瓷拼贴 Trencadis"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#E2D5BE",
+        "#1B6B8A",
+        "#D9822B",
+        "#8C3B2B",
+        "#3A5A40"
+      ],
+      "char_count": 5594,
+      "markdown_rel_path": "艺术家/03-新艺术运动/安东尼·高迪.md",
+      "profile_rel_path": "data/ai_profiles/antoni-gaudi.json"
+    },
+    {
+      "id": "jules-cheret",
+      "name": "朱尔斯·谢雷特",
+      "english_name": "Jules Chéret",
+      "aliases": [
+        "朱尔斯·谢列特",
+        "谢雷特",
+        "谢列特",
+        "Jules Cheret"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "新艺术运动先驱 / 法国美好年代彩色石版招贴",
+      "era": "1836-1932（巴黎彩色石版巅峰期 1869-1900）",
+      "copyright_level": "green",
+      "one_liner": "现代海报之父，革新三四色石版叠印技术并创造欢快自由的“谢雷特女郎”，将灰暗街头转化为阳光明媚的巴黎露天美术馆。",
+      "mood_tags": [
+        "欢快明媚",
+        "轻盈热烈",
+        "巴黎摩登",
+        "自由活力",
+        "复古节庆"
+      ],
+      "form_tags": [
+        "对角线腾空动态",
+        "三原色喷点渐变",
+        "自由手绘展示体",
+        "零背景虚空浮游"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F2C94C",
+        "#D94436",
+        "#2B6CB0",
+        "#F7F0DF",
+        "#1F242D"
+      ],
+      "char_count": 5068,
+      "markdown_rel_path": "艺术家/03-新艺术运动/朱尔斯·谢雷特.md",
+      "profile_rel_path": "data/ai_profiles/jules-cheret.json"
+    },
+    {
+      "id": "charles-rennie-mackintosh",
+      "name": "查尔斯·雷尼·麦金托什",
+      "english_name": "Charles Rennie Mackintosh",
+      "aliases": [
+        "麦金托什",
+        "查尔斯·麦金托什",
+        "CRM",
+        "Charles Rennie Mackintosh"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "英国/苏格兰格拉斯哥学派（Glasgow Style）",
+      "era": "1868-1928（巅峰期 1896-1910）",
+      "copyright_level": "green",
+      "one_liner": "苏格兰格拉斯哥学派灵魂，将日本禅宗障子空间留白与极度瘦长垂直直线熔为一炉，在黑白冷峻格栅中藏入一朵温柔丁香紫玫瑰。",
+      "mood_tags": [
+        "诗意冷峻",
+        "东方禅意",
+        "高挑孤傲",
+        "黑白静谧",
+        "浪漫克制"
+      ],
+      "form_tags": [
+        "1:3极端修长垂直线",
+        "日式障子格栅光影",
+        "高背屏风椅子雕塑",
+        "几何格拉斯哥玫瑰"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F3F1EC",
+        "#18171A",
+        "#9E849F",
+        "#D9A7B0",
+        "#768274"
+      ],
+      "char_count": 5616,
+      "markdown_rel_path": "艺术家/03-新艺术运动/查尔斯·雷尼·麦金托什.md",
+      "profile_rel_path": "data/ai_profiles/charles-rennie-mackintosh.json"
+    },
+    {
+      "id": "the-glasgow-four",
+      "name": "格拉斯哥四人组",
+      "english_name": "The Glasgow Four",
+      "aliases": [
+        "格拉斯哥学派四人组",
+        "幽灵学派",
+        "The Spook School",
+        "The Four",
+        "Glasgow Four"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "苏格兰格拉斯哥学派 / 英国象征主义与几何新艺术",
+      "era": "1890s-1900s（团体活跃巅峰 1894-1902）",
+      "copyright_level": "green",
+      "one_liner": "由麦金托什夫妇与麦克奈尔夫妇组成的传奇设计团体，人称“幽灵学派”，以苍白拉长的神秘人影、石膏浮雕与垂直琴弦线条震动维也纳分离派。",
+      "mood_tags": [
+        "空灵幽玄",
+        "凯尔特神秘",
+        "苍白诗意",
+        "纤细阴郁",
+        "象征主义梦境"
+      ],
+      "form_tags": [
+        "极度拉长细瘦人物",
+        "垂直平行线与圆弧纠缠",
+        "石膏浅浮雕肌理 Gesso",
+        "银灰紫冷调雾感"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#B9B4C2",
+        "#D8C9CE",
+        "#4B524E",
+        "#232226",
+        "#9D8B5C"
+      ],
+      "char_count": 5510,
+      "markdown_rel_path": "艺术家/03-新艺术运动/格拉斯哥四人组.md",
+      "profile_rel_path": "data/ai_profiles/the-glasgow-four.json"
+    },
+    {
+      "id": "josef-hoffmann",
+      "name": "约瑟夫·霍夫曼",
+      "english_name": "Josef Hoffmann",
+      "aliases": [
+        "霍夫曼",
+        "方形霍夫曼",
+        "Quadratl-Hoffmann",
+        "Josef Hoffmann"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "维也纳分离派 / 维也纳工坊（Wiener Werkstätte）",
+      "era": "1870-1956（巅峰期 1903-1920）",
+      "copyright_level": "yellow",
+      "one_liner": "被誉为“方形霍夫曼”的维也纳工坊创始人，用1:1正方形网格、黑白棋盘格与青铜包边白大理石方体，把新艺术推向精密奢华的现代几何主义。",
+      "mood_tags": [
+        "精密秩序",
+        "冷峻奢华",
+        "黑白理智",
+        "贵族工艺",
+        "现代前卫"
+      ],
+      "form_tags": [
+        "正方形格网 Gitterwerk",
+        "黑白棋盘方格",
+        "青铜包边大理石方体",
+        "垂直与直角秩序"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#141414",
+        "#F5F3EE",
+        "#9A8258",
+        "#B8BEC4",
+        "#2B3A35"
+      ],
+      "char_count": 5635,
+      "markdown_rel_path": "艺术家/03-新艺术运动/约瑟夫·霍夫曼.md",
+      "profile_rel_path": "data/ai_profiles/josef-hoffmann.json"
+    },
+    {
+      "id": "joseph-maria-olbrich",
+      "name": "约瑟夫·马里亚·奥尔布里希",
+      "english_name": "Joseph Maria Olbrich",
+      "aliases": [
+        "奥尔布里希",
+        "约瑟夫·奥尔布里希",
+        "Olbrich",
+        "J. M. Olbrich"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "维也纳分离派 / 德国达姆施塔特艺术家村",
+      "era": "1867-1908（巅峰建筑与策展期 1897-1908）",
+      "copyright_level": "green",
+      "one_liner": "维也纳分离派建筑灵魂与达姆施塔特总设计师，以“90%纯白素体立方体×10%镂空镀金球冠”的绝对克制反差缔造现代神殿原型。",
+      "mood_tags": [
+        "神圣纯净",
+        "纪念碑感",
+        "太阳神殿",
+        "庄严优雅",
+        "现代前夜"
+      ],
+      "form_tags": [
+        "纯白几何立方体",
+        "局部镂空金球穹顶",
+        "阶梯五指山墙",
+        "对称祭坛门廊"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F4F1EA",
+        "#D4AF37",
+        "#5C6858",
+        "#8C3F32",
+        "#1F1E1C"
+      ],
+      "char_count": 5364,
+      "markdown_rel_path": "艺术家/03-新艺术运动/约瑟夫·马里亚·奥尔布里希.md",
+      "profile_rel_path": "data/ai_profiles/joseph-maria-olbrich.json"
+    },
+    {
+      "id": "victor-horta",
+      "name": "维克多·霍塔",
+      "english_name": "Victor Horta",
+      "aliases": [
+        "霍尔塔",
+        "霍塔",
+        "维克托·霍塔",
+        "Victor Horta"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "比利时新艺术运动建筑（Belgian Art Nouveau）",
+      "era": "1861-1947（巅峰建筑期 1893-1906）",
+      "copyright_level": "green",
+      "one_liner": "1893年以塔塞尔公馆打响世界新艺术建筑第一枪，率先将工业铸铁与彩玻天窗引入民居，将承重铁骨锻造为贯穿全空间的“鞭梢线”。",
+      "mood_tags": [
+        "暖阳流光",
+        "优雅通透",
+        "有机律动",
+        "绅士奢华",
+        "建筑生命力"
+      ],
+      "form_tags": [
+        "铸铁鞭梢曲线",
+        "暴露金属结构铆钉",
+        "彩玻天窗中庭",
+        "整体艺术空间一体化"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#D69E4E",
+        "#4A5248",
+        "#E6D2AA",
+        "#8C4A32",
+        "#262320"
+      ],
+      "char_count": 5373,
+      "markdown_rel_path": "艺术家/03-新艺术运动/维克多·霍塔.md",
+      "profile_rel_path": "data/ai_profiles/victor-horta.json"
+    },
+    {
+      "id": "alphonse-mucha",
+      "name": "阿尔丰斯·穆夏",
+      "english_name": "Alphonse Mucha",
+      "aliases": [
+        "慕夏",
+        "穆夏",
+        "Alphonse Maria Mucha",
+        "Alfons Mucha"
+      ],
+      "tier": "S",
+      "chapter": "第03章 新艺术运动",
+      "movement": "新艺术运动（法国巴黎 / 捷克装饰风格）",
+      "era": "1860-1939（巅峰期 1894-1906）",
+      "copyright_level": "green",
+      "one_liner": "用等宽棕褐轮廓线、拜占庭圆形光环背板与柔和低饱和植物粉彩，将商业海报升华为面向大众的神圣仪式感美学。",
+      "mood_tags": [
+        "神圣华丽",
+        "唯美优雅",
+        "自然浪漫",
+        "仪式感",
+        "梦幻"
+      ],
+      "form_tags": [
+        "有机曲线",
+        "圆形光环背板",
+        "等宽粗轮廓线",
+        "拱门对称框架",
+        "字体图形一体化"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#C8A96A",
+        "#7A8C72",
+        "#C98B84",
+        "#EFE6D5",
+        "#3A2C27"
+      ],
+      "char_count": 5661,
+      "markdown_rel_path": "艺术家/03-新艺术运动/阿尔丰斯·穆夏.md",
+      "profile_rel_path": "data/ai_profiles/alphonse-mucha.json"
+    },
+    {
+      "id": "a-m-cassandre",
+      "name": "卡桑德尔",
+      "english_name": "A. M. Cassandre",
+      "aliases": [
+        "阿道夫·穆龙·卡桑德尔",
+        "卡桑德",
+        "A. M. Cassandre",
+        "Adolphe Jean-Marie Mouron"
+      ],
+      "tier": "S",
+      "chapter": "第04章 装饰艺术运动",
+      "movement": "装饰艺术运动（Art Deco）平面与字体设计巅峰",
+      "era": "1901-1968（巅峰期 1925-1939）",
+      "copyright_level": "yellow",
+      "one_liner": "装饰艺术运动海报之王，提出“海报是面向移动路人的电报”，以极低仰角巨物压迫感、立体派喷枪渐变与自研 Peignot 字体缔造工业史诗。",
+      "mood_tags": [
+        "机械雄伟",
+        "速度压迫",
+        "现代浪漫",
+        "工业史诗",
+        "锐利几何"
+      ],
+      "form_tags": [
+        "极低仰角巨物透视",
+        "立体派喷枪渐变",
+        "汇聚铁轨透视线",
+        "字图建筑一体化"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#172230",
+        "#C84B31",
+        "#E6B34B",
+        "#D8D1C5",
+        "#3E5C76"
+      ],
+      "char_count": 5893,
+      "markdown_rel_path": "艺术家/04-装饰艺术运动/卡桑德尔.md",
+      "profile_rel_path": "data/ai_profiles/a-m-cassandre.json"
+    },
+    {
+      "id": "erte",
+      "name": "埃尔特",
+      "english_name": "Erté",
+      "aliases": [
+        "Romain de Tirtoff",
+        "装饰艺术运动之父",
+        "《Harper's Bazaar》传奇封面画师",
+        "剧场与时尚插画宗师"
+      ],
+      "tier": "S",
+      "chapter": "第04章 装饰艺术运动",
+      "movement": "装饰艺术运动 (Art Deco) / 剧场与高级时装插画 / 丝网版画奢华插画",
+      "era": "1892–1990（活跃期 1915–1990）",
+      "copyright_level": "red",
+      "one_liner": "将人形夸张拉长为 9–10 头身戏剧舞台剪影，以午夜丝绒蓝黑平涂配精细金银平行流苏线谱写 Art Deco 巅峰梦幻。",
+      "mood_tags": [
+        "剧场魅惑",
+        "华丽修长",
+        "午夜神秘",
+        "爵士优雅",
+        "戏剧张力"
+      ],
+      "form_tags": [
+        "9-10 头身极简 S 形剪影",
+        "几何扇形放射珠链",
+        "高纯度水粉金线平涂",
+        "孔雀羽翎弧线阵列",
+        "戏剧舞台对称边框"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#0E1726",
+        "#D4AF37",
+        "#0F6B5E",
+        "#C4283B",
+        "#F5EFE6"
+      ],
+      "char_count": 5260,
+      "markdown_rel_path": "艺术家/04-装饰艺术运动/埃尔特.md",
+      "profile_rel_path": "data/ai_profiles/erte.json"
+    },
+    {
+      "id": "william-van-alen",
+      "name": "威廉·范·阿伦",
+      "english_name": "William Van Alen",
+      "aliases": [
+        "克莱斯勒大厦总建筑师",
+        "Art Deco 摩天楼诗人",
+        "太阳拱顶与不锈钢建筑先锋"
+      ],
+      "tier": "S",
+      "chapter": "第04章 装饰艺术运动",
+      "movement": "装饰艺术运动 (Art Deco) / 美式摩天楼爵士浪漫主义 / 不锈钢外立面先锋",
+      "era": "1882–1954（活跃期 1911–1950）",
+      "copyright_level": "yellow",
+      "one_liner": "首创大规模应用抗蚀不锈钢包覆七重太阳放射拱顶与三角形星芒窗，将汽车机械浪漫与太阳神光铸入摩天云端。",
+      "mood_tags": [
+        "摩天狂想",
+        "金属星芒",
+        "机械炫耀",
+        "爵士镀金",
+        "昂扬升腾"
+      ],
+      "form_tags": [
+        "七层放射太阳拱顶",
+        "三角形辐射星芒窗格",
+        "不锈钢镜面塔尖包覆",
+        "流线机械翼徽浮雕",
+        "退台阶梯对称摩天体量"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#C9D1D9",
+        "#8E2924",
+        "#1E242B",
+        "#D4AF37",
+        "#E8E2D4"
+      ],
+      "char_count": 5287,
+      "markdown_rel_path": "艺术家/04-装饰艺术运动/威廉·范·阿伦.md",
+      "profile_rel_path": "data/ai_profiles/william-van-alen.json"
+    },
+    {
+      "id": "eileen-gray",
+      "name": "艾琳·格雷",
+      "english_name": "Eileen Gray",
+      "aliases": [
+        "爱琳·格雷",
+        "艾莲·格雷",
+        "Eileen Gray"
+      ],
+      "tier": "S",
+      "chapter": "第04章 装饰艺术运动",
+      "movement": "装饰艺术运动（Art Deco 生漆） × 温暖人文现代主义",
+      "era": "1878-1976（巅峰期 1913-1934）",
+      "copyright_level": "red",
+      "one_liner": "横跨Art Deco东方大漆与现代主义建筑的传奇女性宗师，反对把家变成冰冷机器，主张以人体亲密尺度、可旋转透光隔断与黑漆冷钢营造温暖灵活的居住美学。",
+      "mood_tags": [
+        "人文亲密",
+        "生漆幽邃",
+        "蔚蓝海风",
+        "灵活智巧",
+        "柔韧现代"
+      ],
+      "form_tags": [
+        "东方大漆模块屏风",
+        "镀铬弯曲钢管框架",
+        "可变形滑动空间",
+        "地中海纯白海景框"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#1B1716",
+        "#F4F2EC",
+        "#7A2E22",
+        "#C9CED3",
+        "#2E6F8E"
+      ],
+      "char_count": 5684,
+      "markdown_rel_path": "艺术家/04-装饰艺术运动/艾琳·格雷.md",
+      "profile_rel_path": "data/ai_profiles/eileen-gray.json"
+    },
+    {
+      "id": "jean-dunand",
+      "name": "让·杜南",
+      "english_name": "Jean Dunand",
+      "aliases": [
+        "Jules-John Dunand",
+        "Art Deco 漆艺与金属锻打宗师",
+        "蛋壳漆器大师",
+        "诺曼底号邮轮壁画缔造者"
+      ],
+      "tier": "S",
+      "chapter": "第04章 装饰艺术运动",
+      "movement": "装饰艺术运动 (Art Deco) / 迪南金属锤打工艺 (Dinanderie) / 东方大漆现代重译",
+      "era": "1877–1942（活跃期 1900–1942）",
+      "copyright_level": "green",
+      "one_liner": "将东方天然大漆（Urushi）施于欧洲锤打金属重器，并以碎蛋壳微米镶嵌出如光芒射线般流动的 Art Deco 金漆巅峰。",
+      "mood_tags": [
+        "奢华沉厚",
+        "东方幽玄",
+        "金漆流光",
+        "摩登贵气",
+        "工艺极致"
+      ],
+      "form_tags": [
+        "蛋壳碎片镶嵌裂纹",
+        "镜面黑朱生漆底",
+        "迪南锤打几何铜器",
+        "放射状梯级浮雕金线",
+        "远洋邮轮巨幅金漆壁板"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#131110",
+        "#9E2A22",
+        "#C8A252",
+        "#EAE3D2",
+        "#6D4C3D"
+      ],
+      "char_count": 5506,
+      "markdown_rel_path": "艺术家/04-装饰艺术运动/让·杜南.md",
+      "profile_rel_path": "data/ai_profiles/jean-dunand.json"
+    },
+    {
+      "id": "raymond-hood",
+      "name": "雷蒙德·胡德",
+      "english_name": "Raymond Hood",
+      "aliases": [
+        "Raymond Mathewson Hood",
+        "洛克菲勒中心首席总建筑师",
+        "现代摩天楼退台大师",
+        "黑金摩天楼先驱"
+      ],
+      "tier": "S",
+      "chapter": "第04章 装饰艺术运动",
+      "movement": "装饰艺术运动 (Art Deco) / 现代摩天楼主义 / 立体都市综合体",
+      "era": "1881–1934（活跃期 1922–1934）",
+      "copyright_level": "green",
+      "one_liner": "以煤炭黑砖配火焰金冠、蓝绿釉陶横带与高耸石灰石刀片退台群构筑起 Art Deco 时代最有戏剧魄力的‘城中之城’。",
+      "mood_tags": [
+        "黑金凛冽",
+        "垂直雄伟",
+        "都市乌托邦",
+        "实用浪漫",
+        "现代跃迁"
+      ],
+      "form_tags": [
+        "纽约区划阶梯退台",
+        "黑砖配金箔煤炭火焰顶",
+        "竖向刀片平板摩天体",
+        "釉面陶土横向带窗",
+        "下沉广场与立体城中之城"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#1B1B1D",
+        "#C9A23F",
+        "#2A7B76",
+        "#B8B4AC",
+        "#D8CEBD"
+      ],
+      "char_count": 5608,
+      "markdown_rel_path": "艺术家/04-装饰艺术运动/雷蒙德·胡德.md",
+      "profile_rel_path": "data/ai_profiles/raymond-hood.json"
+    },
+    {
+      "id": "alexander-rodchenko",
+      "name": "亚历山大·罗德琴科",
+      "english_name": "Alexander Rodchenko",
+      "aliases": [
+        "罗德琴科",
+        "亚历山大·米哈伊洛维奇·罗德琴科",
+        "Aleksandr Rodchenko"
+      ],
+      "tier": "S",
+      "chapter": "第05章 现代主义设计的萌起",
+      "movement": "俄国构成主义与生产主义（Constructivism / Productivism）",
+      "era": "1891-1956（巅峰期 1921-1935）",
+      "copyright_level": "yellow",
+      "one_liner": "终结传统架上绘画转投商业海报与摄影的前卫宗师，以45度斜轴、极端仰俯“罗德琴科视角”与红黑蒙太奇定义了现代潮流平面与动感剪辑基因",
+      "mood_tags": [
+        "视觉轰炸",
+        "极端仰俯角",
+        "先锋反叛",
+        "生产主义铁血",
+        "高对比张力"
+      ],
+      "form_tags": [
+        "30-45度强烈对角线",
+        "扇形爆发扩音射线",
+        "红黑米白硬切色块",
+        "极端虫视与鸟瞰摄影"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#EAE0CC",
+        "#151515",
+        "#CC2924",
+        "#4E4D4A",
+        "#D9A12B"
+      ],
+      "char_count": 6313,
+      "markdown_rel_path": "艺术家/05-现代主义萌起/亚历山大·罗德琴科.md",
+      "profile_rel_path": "data/ai_profiles/alexander-rodchenko.json"
+    },
+    {
+      "id": "le-corbusier",
+      "name": "勒·柯布西耶",
+      "english_name": "Le Corbusier",
+      "aliases": [
+        "柯布西耶",
+        "柯布",
+        "夏尔-爱德华·让纳雷",
+        "Le Corbusier"
+      ],
+      "tier": "S",
+      "chapter": "第05章 现代主义设计的萌起",
+      "movement": "现代主义建筑（国际主义先声）/ 纯粹主义 / 粗野主义",
+      "era": "1887-1965（巅峰期 1922-1965）",
+      "copyright_level": "yellow",
+      "one_liner": "20世纪最具统治力的现代建筑宗师，提出“住宅是居住的机器”与新建筑五点，以萨伏伊纯白机械诗意与朗香清水混凝土圣光重塑现代空间。",
+      "mood_tags": [
+        "纯净机器诗意",
+        "地中海阳光",
+        "建筑漫步",
+        "粗野神圣",
+        "几何崇高"
+      ],
+      "form_tags": [
+        "新建筑五点白盒子",
+        "底层架空细柱 Pilotis",
+        "横向连续长窗",
+        "清水混凝土朗香圣光洞窗"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F2F0EC",
+        "#989A96",
+        "#232629",
+        "#28537A",
+        "#B84A39"
+      ],
+      "char_count": 6254,
+      "markdown_rel_path": "艺术家/05-现代主义萌起/勒·柯布西耶.md",
+      "profile_rel_path": "data/ai_profiles/le-corbusier.json"
+    },
+    {
+      "id": "el-lissitzky",
+      "name": "埃尔·利西茨基",
+      "english_name": "El Lissitzky",
+      "aliases": [
+        "利西茨基",
+        "拉扎尔·马尔科维奇·利西茨基",
+        "艾尔·利西茨基"
+      ],
+      "tier": "S",
+      "chapter": "第05章 现代主义设计的萌起",
+      "movement": "俄国构成主义与至上主义跨界（Constructivism / Suprematism）",
+      "era": "1890-1941（巅峰期 1919-1930）",
+      "copyright_level": "green",
+      "one_liner": "把至上主义抽象几何引向三维建筑与现代印刷排版的跨界桥梁宗师，以无重力“普朗”轴测宇宙与铅字建筑法则开启现代动态图形与2.5D设计时代",
+      "mood_tags": [
+        "无重力轴测",
+        "铅字架构",
+        "尖锐穿刺力",
+        "跨界中转站",
+        "动态空间"
+      ],
+      "form_tags": [
+        "2.5D等距轴测悬空体块",
+        "尖锐楔形穿刺圆形",
+        "红黑双色排版几何块",
+        "拇指切口阶梯索引"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#DDD6C7",
+        "#141414",
+        "#D12620",
+        "#7D807E",
+        "#B87D4B"
+      ],
+      "char_count": 6314,
+      "markdown_rel_path": "艺术家/05-现代主义萌起/埃尔·利西茨基.md",
+      "profile_rel_path": "data/ai_profiles/el-lissitzky.json"
+    },
+    {
+      "id": "frank-lloyd-wright",
+      "name": "弗兰克·劳埃德·赖特",
+      "english_name": "Frank Lloyd Wright",
+      "aliases": [
+        "赖特",
+        "弗兰克·赖特",
+        "FLW",
+        "Frank Lloyd Wright"
+      ],
+      "tier": "S",
+      "chapter": "第05章 现代主义设计的萌起",
+      "movement": "美国有机建筑（Organic Architecture） / 草原学派",
+      "era": "1867-1959（巅峰期 1900-1959）",
+      "copyright_level": "yellow",
+      "one_liner": "沙利文首席弟子、美国有机建筑宗师，从草原住宅、凌空瀑布之上的《流水别墅》到螺旋《古根海姆》，教导建筑打破盒子并与土地自然共生。",
+      "mood_tags": [
+        "自然共生",
+        "水平雄浑",
+        "庇护温暖",
+        "悬挑震撼",
+        "几何禅意"
+      ],
+      "form_tags": [
+        "极长水平悬挑屋檐",
+        "本地粗叠石×光滑混凝土",
+        "打破盒子流动平面",
+        "几何抽象草原彩玻"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#D8CEBC",
+        "#8A7F6E",
+        "#C45B3B",
+        "#4A583E",
+        "#241E1A"
+      ],
+      "char_count": 5877,
+      "markdown_rel_path": "艺术家/05-现代主义萌起/弗兰克·劳埃德·赖特.md",
+      "profile_rel_path": "data/ai_profiles/frank-lloyd-wright.json"
+    },
+    {
+      "id": "vladimir-tatlin",
+      "name": "弗拉基米尔·塔特林",
+      "english_name": "Vladimir Tatlin",
+      "aliases": [
+        "塔特林",
+        "弗拉基米尔·叶夫格拉福维奇·塔特林"
+      ],
+      "tier": "S",
+      "chapter": "第05章 现代主义设计的萌起",
+      "movement": "俄国构成主义（Constructivism）",
+      "era": "1885-1953（巅峰期 1914-1932）",
+      "copyright_level": "green",
+      "one_liner": "俄国构成主义第一奠基人，提出“真实材料置于真实空间（Faktura）”信条，以未建成的《第三国际纪念塔》开创20世纪动态钢铁巨构与外骨骼设计美学",
+      "mood_tags": [
+        "工程师美学",
+        "动态乌托邦",
+        "材料真实性",
+        "空间张力",
+        "先锋结构狂飙"
+      ],
+      "form_tags": [
+        "倾斜双螺旋钢桁架",
+        "悬吊角隅反浮雕",
+        "自转几何玻璃内胆",
+        "裸露铆接与钢丝拉索"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#3E4347",
+        "#A6ACB2",
+        "#B32E24",
+        "#E3DDD1",
+        "#191B1D"
+      ],
+      "char_count": 6527,
+      "markdown_rel_path": "艺术家/05-现代主义萌起/弗拉基米尔·塔特林.md",
+      "profile_rel_path": "data/ai_profiles/vladimir-tatlin.json"
+    },
+    {
+      "id": "peter-behrens",
+      "name": "彼得·贝伦斯",
+      "english_name": "Peter Behrens",
+      "aliases": [
+        "贝伦斯",
+        "彼得·贝伦思",
+        "Peter Behrens"
+      ],
+      "tier": "S",
+      "chapter": "第05章 现代主义设计的萌起",
+      "movement": "德国工业设计奠基 / 德意志制造联盟 / 企业VI鼻祖",
+      "era": "1868-1940（AEG巅峰期 1907-1914）",
+      "copyright_level": "green",
+      "one_liner": "德国现代工业设计第一人与首位企业VI系统发明者，统合AEG从涡轮机厂到电水壶的全域美学，亲手培养出格罗皮乌斯、密斯与柯布西耶三大宗师。",
+      "mood_tags": [
+        "工业庄严",
+        "精密秩序",
+        "理性神殿",
+        "德国制造",
+        "永恒稳健"
+      ],
+      "form_tags": [
+        "倾斜钢骨玻璃幕墙",
+        "六角八角标准化模块",
+        "建筑级纪念碑角柱",
+        "企业VI全域统一律"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#26292E",
+        "#B58D4E",
+        "#D6CFC2",
+        "#4B5D67",
+        "#8B432F"
+      ],
+      "char_count": 6085,
+      "markdown_rel_path": "艺术家/05-现代主义萌起/彼得·贝伦斯.md",
+      "profile_rel_path": "data/ai_profiles/peter-behrens.json"
+    },
+    {
+      "id": "theo-van-doesburg",
+      "name": "特奥·凡·杜斯伯格",
+      "english_name": "Theo van Doesburg",
+      "aliases": [
+        "杜斯伯格",
+        "凡·杜斯伯格",
+        "西奥·凡·杜斯伯格"
+      ],
+      "tier": "S",
+      "chapter": "第05章 现代主义设计的萌起",
+      "movement": "荷兰风格派创始人 & 元素主义（De Stijl / Elementarism）",
+      "era": "1883-1931（巅峰期 1917-1930）",
+      "copyright_level": "green",
+      "one_liner": "《风格派》杂志统帅与全欧现代主义催化人，以45度斜角反叛蒙德里安静态正交并开创元素主义（Elementarism），用三维彩色浅浮雕空间重塑公共娱乐建筑",
+      "mood_tags": [
+        "45度斜角反叛",
+        "元素主义动能",
+        "沉浸色彩建筑",
+        "理论狂飙手",
+        "失重运动感"
+      ],
+      "form_tags": [
+        "45度斜切网格平面",
+        "反构图斜倾色块",
+        "全方形模块几何字体",
+        "墙顶地连续包裹浮雕块"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#8D9094",
+        "#F1EFEA",
+        "#CF3028",
+        "#224E93",
+        "#EAB927"
+      ],
+      "char_count": 6568,
+      "markdown_rel_path": "艺术家/05-现代主义萌起/特奥·凡·杜斯伯格.md",
+      "profile_rel_path": "data/ai_profiles/theo-van-doesburg.json"
+    },
+    {
+      "id": "piet-mondrian",
+      "name": "皮特·蒙德里安",
+      "english_name": "Piet Mondrian",
+      "aliases": [
+        "蒙德里安",
+        "风格派",
+        "新造型主义",
+        "De Stijl",
+        "Neoplasticism",
+        "Piet Mondrian"
+      ],
+      "tier": "S",
+      "chapter": "第05章 现代主义设计的萌起",
+      "movement": "荷兰风格派（De Stijl） / 新造型主义（Neoplasticism）",
+      "era": "1872-1944（巅峰期 1917-1944）",
+      "copyright_level": "green",
+      "one_liner": "荷兰风格派核心灵魂与新造型主义鼻祖，把世界提纯为垂直水平黑线与红黄蓝黑白灰的非对称动态均衡，直接奠基现代网页网格与像素美学。",
+      "mood_tags": [
+        "纯粹平衡",
+        "宇宙秩序",
+        "爵士律动",
+        "现代极简",
+        "精神澄明"
+      ],
+      "form_tags": [
+        "绝对垂直水平正交黑线",
+        "红黄蓝三原色块",
+        "非对称动态均衡",
+        "白黑灰非彩色大呼吸"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F7F6F2",
+        "#141414",
+        "#D62828",
+        "#1D4E89",
+        "#F4C430"
+      ],
+      "char_count": 5704,
+      "markdown_rel_path": "艺术家/05-现代主义萌起/皮特·蒙德里安.md",
+      "profile_rel_path": "data/ai_profiles/piet-mondrian.json"
+    },
+    {
+      "id": "hermann-muthesius",
+      "name": "赫尔曼·穆特修斯",
+      "english_name": "Hermann Muthesius",
+      "aliases": [
+        "穆特修斯",
+        "赫尔曼·穆特休斯"
+      ],
+      "tier": "S",
+      "chapter": "第05章 现代主义设计的萌起",
+      "movement": "德意志制造联盟（Deutscher Werkbund）",
+      "era": "1861-1927（巅峰期 1904-1914）",
+      "copyright_level": "green",
+      "one_liner": "德意志制造联盟缔造者与工业典型化（Typisierung）理论先驱，推动设计从孤品手工走向诚实、标准化的大工业理性秩序",
+      "mood_tags": [
+        "实事求是",
+        "工业典型化",
+        "理性克制",
+        "德意志秩序",
+        "诚实建造"
+      ],
+      "form_tags": [
+        "L型功能布局",
+        "标准化模数网格",
+        "素面灰泥红砖体块",
+        "规整白漆格栅大窗"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#EBE6DC",
+        "#4A4F54",
+        "#5C4332",
+        "#9A4B38",
+        "#1E2022"
+      ],
+      "char_count": 6384,
+      "markdown_rel_path": "艺术家/05-现代主义萌起/赫尔曼·穆特修斯.md",
+      "profile_rel_path": "data/ai_profiles/hermann-muthesius.json"
+    },
+    {
+      "id": "gerrit-rietveld",
+      "name": "赫里特·里特维尔德",
+      "english_name": "Gerrit Rietveld",
+      "aliases": [
+        "里特维尔德",
+        "格里特·里特维尔德",
+        "赫里特·托马斯·里特维尔德"
+      ],
+      "tier": "S",
+      "chapter": "第05章 现代主义设计的萌起",
+      "movement": "荷兰风格派（De Stijl）",
+      "era": "1888-1964（巅峰期 1918-1934）",
+      "copyright_level": "red",
+      "one_liner": "将蒙德里安二维红黄蓝网格推入三维实体家具与可变形开放住宅的风格派“魔术木匠”，以错位节点和无角柱滑墙重构现代空间自由",
+      "mood_tags": [
+        "三维新造型",
+        "悬浮线面",
+        "错位节点",
+        "机械自由空间",
+        "乌得勒支几何诗"
+      ],
+      "form_tags": [
+        "三向正交错位搭接杆",
+        "彩色端头延长线",
+        "无角柱悬挑转角窗",
+        "可滑动变形隔断墙"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#EAECE9",
+        "#18191B",
+        "#C82822",
+        "#1D4B8F",
+        "#E8C12A"
+      ],
+      "char_count": 6236,
+      "markdown_rel_path": "艺术家/05-现代主义萌起/赫里特·里特维尔德.md",
+      "profile_rel_path": "data/ai_profiles/gerrit-rietveld.json"
+    },
+    {
+      "id": "louis-sullivan",
+      "name": "路易斯·沙利文",
+      "english_name": "Louis Sullivan",
+      "aliases": [
+        "沙利文",
+        "路易斯·亨利·沙利文",
+        "芝加哥学派",
+        "Louis Henry Sullivan"
+      ],
+      "tier": "S",
+      "chapter": "第05章 现代主义设计的萌起",
+      "movement": "美国芝加哥学派（Chicago School）/ 有机摩天大楼先驱",
+      "era": "1856-1924（巅峰期 1890-1910）",
+      "copyright_level": "green",
+      "one_liner": "美国摩天大楼之父与芝加哥学派灵魂，提出“形式追随功能”，用垂直钢骨架网格碰撞入口与檐口爆发的有机赤陶种子浮雕。",
+      "mood_tags": [
+        "雄伟挺拔",
+        "大都会秩序",
+        "生命爆发力",
+        "赤陶暖重",
+        "工业浪漫"
+      ],
+      "form_tags": [
+        "三段式摩天楼划分",
+        "芝加哥宽格栅大窗",
+        "理性钢骨×有机种子浮雕",
+        "拱门繁花入口"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#A8543B",
+        "#3E4A44",
+        "#D9CDB8",
+        "#C89B54",
+        "#1E1D1B"
+      ],
+      "char_count": 5847,
+      "markdown_rel_path": "艺术家/05-现代主义萌起/路易斯·沙利文.md",
+      "profile_rel_path": "data/ai_profiles/louis-sullivan.json"
+    },
+    {
+      "id": "paul-klee",
+      "name": "保罗·克利",
+      "english_name": "Paul Klee",
+      "aliases": [
+        "克利",
+        "保罗·克雷"
+      ],
+      "tier": "S",
+      "chapter": "第06章 包豪斯",
+      "movement": "包豪斯形式与色彩理论大师（Bauhaus）",
+      "era": "1879-1940（包豪斯巅峰期 1921-1931）",
+      "copyright_level": "green",
+      "one_liner": "包豪斯最具诗意与音乐性的形式大师；提出“牵着一条线去散步”与“使不可见之物可见”，以半透明复调水彩方砖与奇趣箭头符号温柔点亮现代主义",
+      "mood_tags": [
+        "诗意线条散步",
+        "复调色彩水韵",
+        "童心哲思",
+        "透明矿彩砖格",
+        "微观宇宙诗"
+      ],
+      "form_tags": [
+        "自由游走单线矢量",
+        "半透明水彩方砖阵",
+        "方向指引箭头符号",
+        "油画移印麻布肌理"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#E8DCC4",
+        "#CC6B42",
+        "#6B846B",
+        "#4A667E",
+        "#2C2623"
+      ],
+      "char_count": 6144,
+      "markdown_rel_path": "艺术家/06-包豪斯/保罗·克利.md",
+      "profile_rel_path": "data/ai_profiles/paul-klee.json"
+    },
+    {
+      "id": "oskar-schlemmer",
+      "name": "奥斯卡·施莱默",
+      "english_name": "Oskar Schlemmer",
+      "aliases": [
+        "施莱默",
+        "奥斯卡·施勒默"
+      ],
+      "tier": "S",
+      "chapter": "第06章 包豪斯",
+      "movement": "包豪斯舞台剧场工坊主任 / 几何人体动力学大师",
+      "era": "1888-1943（巅峰期 1922-1932）",
+      "copyright_level": "green",
+      "one_liner": "包豪斯舞台工坊灵魂人物与“人体几何建筑师”；借《三人芭蕾》将舞者重塑为球锥装甲偶人，开启先锋解构高定时装、电音机械舞台与虚拟角色动画美学先河",
+      "mood_tags": [
+        "三人芭蕾偶人",
+        "几何人体建筑",
+        "三幕色域戏剧",
+        "机械优雅滑行",
+        "舞台空间标尺"
+      ],
+      "form_tags": [
+        "球锥圆柱装甲偶人",
+        "极简无五官侧脸剪影",
+        "空间透视网格与金属长杆",
+        "黄粉黑三幕递进剧场"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#16171A",
+        "#EFC630",
+        "#D67B88",
+        "#C4C8CC",
+        "#B9392E"
+      ],
+      "char_count": 6775,
+      "markdown_rel_path": "艺术家/06-包豪斯/奥斯卡·施莱默.md",
+      "profile_rel_path": "data/ai_profiles/oskar-schlemmer.json"
+    },
+    {
+      "id": "ludwig-mies-van-der-rohe",
+      "name": "密斯·凡·德·罗",
+      "english_name": "Ludwig Mies van der Rohe",
+      "aliases": [
+        "密斯",
+        "路德维希·密斯·凡·德·罗"
+      ],
+      "tier": "S",
+      "chapter": "第06章 包豪斯",
+      "movement": "包豪斯末任校长 / 极简现代主义建筑宗师（International Style）",
+      "era": "1886-1969（巅峰期 1929-1968）",
+      "copyright_level": "red",
+      "one_liner": "包豪斯末任校长与全球极简主义至高宗师；以“少即是多”和“上帝在细节中”将极简推向天然贵石、酸化古铜与镜面钢玻的顶奢建筑神殿",
+      "mood_tags": [
+        "少即是多",
+        "细节即上帝",
+        "皮肤与骨骼",
+        "流动奢华空间",
+        "古铜工字摩天律"
+      ],
+      "form_tags": [
+        "镜面十字形钢柱",
+        "独立悬浮大理石片墙",
+        "外露古铜工字竖梃",
+        "极致退让城市广场"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#D8CDBB",
+        "#3D312A",
+        "#2B463C",
+        "#232629",
+        "#D4D8DC"
+      ],
+      "char_count": 6851,
+      "markdown_rel_path": "艺术家/06-包豪斯/密斯·凡·德·罗.md",
+      "profile_rel_path": "data/ai_profiles/ludwig-mies-van-der-rohe.json"
+    },
+    {
+      "id": "laszlo-moholy-nagy",
+      "name": "拉兹洛·莫霍利-纳吉",
+      "english_name": "László Moholy-Nagy",
+      "aliases": [
+        "莫霍利-纳吉",
+        "莫霍伊-纳吉",
+        "拉兹洛·莫霍伊-纳吉"
+      ],
+      "tier": "S",
+      "chapter": "第06章 包豪斯",
+      "movement": "包豪斯金属工坊与“新视觉”多媒体先驱（Bauhaus / New Bauhaus）",
+      "era": "1895-1946（巅峰期 1923-1946）",
+      "copyright_level": "green",
+      "one_liner": "把包豪斯引向工业光电与多媒体未来的改革核心；以“光画法”、“照片排印（Typophoto）”及《光-空间调节器》开启现代动态光学影像与交互设计先河",
+      "mood_tags": [
+        "光的雕刻师",
+        "新视觉颠覆",
+        "多媒体先锋",
+        "透明亚克力未来",
+        "动态机械光影"
+      ],
+      "form_tags": [
+        "穿孔金属旋转光影",
+        "照片排印Typophoto",
+        "无相机X光透视剪影",
+        "透明有机玻璃悬吊"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#0E1012",
+        "#F2F3F5",
+        "#8A9096",
+        "#D62822",
+        "#5E8DA3"
+      ],
+      "char_count": 6519,
+      "markdown_rel_path": "艺术家/06-包豪斯/拉兹洛·莫霍利-纳吉.md",
+      "profile_rel_path": "data/ai_profiles/laszlo-moholy-nagy.json"
+    },
+    {
+      "id": "marianne-brandt",
+      "name": "玛丽安娜·布兰特",
+      "english_name": "Marianne Brandt",
+      "aliases": [
+        "布兰特",
+        "玛丽安·布兰特"
+      ],
+      "tier": "S",
+      "chapter": "第06章 包豪斯",
+      "movement": "包豪斯金属工坊首位女性天才与代理主任",
+      "era": "1893-1983（包豪斯金属与照明巅峰期 1924-1932）",
+      "copyright_level": "red",
+      "one_liner": "破壁执掌包豪斯金属工坊的女性工业设计巨擘；以纯柏拉图球柱切割重组碰撞黑檀木温润触感，兼具镜面金属球自拍先锋视野",
+      "mood_tags": [
+        "几何金属诗意",
+        "半球圆柱精工",
+        "偏心功能平衡",
+        "黑檀木撞镍银",
+        "女性破壁先驱"
+      ],
+      "form_tags": [
+        "纯球体半球体精确切分",
+        "偏心不对称壶盖盖钮",
+        "工业级万向关节照明",
+        "金属球曲面广角自拍"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#E5E3DE",
+        "#D7DCE0",
+        "#C49B54",
+        "#1E1B18",
+        "#B8352B"
+      ],
+      "char_count": 6852,
+      "markdown_rel_path": "艺术家/06-包豪斯/玛丽安娜·布兰特.md",
+      "profile_rel_path": "data/ai_profiles/marianne-brandt.json"
+    },
+    {
+      "id": "walter-gropius",
+      "name": "瓦尔特·格罗皮乌斯",
+      "english_name": "Walter Gropius",
+      "aliases": [
+        "格罗皮乌斯",
+        "沃尔特·格罗皮乌斯"
+      ],
+      "tier": "S",
+      "chapter": "第06章 包豪斯",
+      "movement": "包豪斯创始人 / 现代国际主义建筑（Bauhaus）",
+      "era": "1883-1969（巅峰期 1911-1933）",
+      "copyright_level": "yellow",
+      "one_liner": "包豪斯缔造者与现代设计教育制度之父，以无角柱透明幕墙和德绍“风车形”功能建筑定鼎“艺术与技术新统一”百年现代主义宪法",
+      "mood_tags": [
+        "透明民主",
+        "艺术技术统一",
+        "风车功能分区",
+        "工业纯净白盒",
+        "现代设计圣殿"
+      ],
+      "form_tags": [
+        "无柱悬挑透明玻璃幕墙",
+        "非对称风车形平面",
+        "横跨街道行政天桥",
+        "垂直无衬线立面大字"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F2F0EB",
+        "#22252A",
+        "#8DA4B5",
+        "#96999B",
+        "#C43129"
+      ],
+      "char_count": 6939,
+      "markdown_rel_path": "艺术家/06-包豪斯/瓦尔特·格罗皮乌斯.md",
+      "profile_rel_path": "data/ai_profiles/walter-gropius.json"
+    },
+    {
+      "id": "wassily-kandinsky",
+      "name": "瓦西里·康定斯基",
+      "english_name": "Wassily Kandinsky",
+      "aliases": [
+        "康定斯基",
+        "瓦西里·瓦西里耶维奇·康定斯基"
+      ],
+      "tier": "S",
+      "chapter": "第06章 包豪斯",
+      "movement": "抽象艺术先驱 / 包豪斯形式理论大师（Der Blaue Reiter / Bauhaus）",
+      "era": "1866-1944（包豪斯几何抽象巅峰期 1922-1933）",
+      "copyright_level": "green",
+      "one_liner": "纯抽象艺术开创者与包豪斯《点、线、面》宗师；确立“黄三角、红正方、蓝圆形”经典通感公理，将视觉设计演绎成精密激昂的交响总谱",
+      "mood_tags": [
+        "视觉交响乐",
+        "几何动力学",
+        "精神通感",
+        "点线面原子",
+        "锐利碰撞"
+      ],
+      "form_tags": [
+        "黄三角红方蓝圆公理",
+        "交叉射线与棋盘格",
+        "漂浮半透明重合圆",
+        "波浪锐角力度轨迹"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#EFE9DA",
+        "#1A1B1E",
+        "#EFC529",
+        "#C9382B",
+        "#204A87"
+      ],
+      "char_count": 6415,
+      "markdown_rel_path": "艺术家/06-包豪斯/瓦西里·康定斯基.md",
+      "profile_rel_path": "data/ai_profiles/wassily-kandinsky.json"
+    },
+    {
+      "id": "josef-albers",
+      "name": "约瑟夫·阿尔伯斯",
+      "english_name": "Josef Albers",
+      "aliases": [
+        "阿尔伯斯",
+        "约瑟夫·亚伯斯"
+      ],
+      "tier": "S",
+      "chapter": "第06章 包豪斯",
+      "movement": "包豪斯基础课与玻璃大师 / 色彩相对论宗师（Bauhaus / Black Mountain / Yale）",
+      "era": "1888-1976（巅峰期 1923-1976）",
+      "copyright_level": "red",
+      "one_liner": "横跨包豪斯与耶鲁的百年教育传奇；在《色彩的互动》中提出“颜色永远在欺骗人眼”的色彩相对论，亦是零废料折纸包装结构学祖师",
+      "mood_tags": [
+        "色彩相对论",
+        "光学透明幻觉",
+        "单张折纸承重",
+        "耶鲁严苛理性",
+        "知觉魔术师"
+      ],
+      "form_tags": [
+        "相邻边界色彩互渗",
+        "零废料单张折纸结构",
+        "不透明伪造透明重叠色阶",
+        "高差感知实验室"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#D96B27",
+        "#5B7A8C",
+        "#4E5A4B",
+        "#EBB821",
+        "#C9C5BC"
+      ],
+      "char_count": 6828,
+      "markdown_rel_path": "艺术家/06-包豪斯/约瑟夫·阿尔伯斯.md",
+      "profile_rel_path": "data/ai_profiles/josef-albers.json"
+    },
+    {
+      "id": "johannes-itten",
+      "name": "约翰内斯·伊顿",
+      "english_name": "Johannes Itten",
+      "aliases": [
+        "伊顿",
+        "约翰尼斯·伊顿",
+        "约翰内斯·伊腾"
+      ],
+      "tier": "S",
+      "chapter": "第06章 包豪斯",
+      "movement": "包豪斯基础课创立者 / 现代色彩理论宗师（Bauhaus Vorkurs）",
+      "era": "1888-1967（包豪斯巅峰期 1919-1923、理论集成期 1961）",
+      "copyright_level": "yellow",
+      "one_liner": "百年设计学院基础课（Vorkurs）与《色彩艺术》缔造者；以“七大色彩对比”、歌德面积比例天平与极端材质肌理训练彻底解放现代设计师的色彩与触觉感官",
+      "mood_tags": [
+        "七大色彩对比",
+        "肌理感官觉醒",
+        "神秘灵性初阶",
+        "面积精密均衡",
+        "四季主观色谱"
+      ],
+      "form_tags": [
+        "十二色相环几何星阵",
+        "歌德明度面积比格栅",
+        "双材质极端触感拼贴",
+        "同心方格视觉震颤矩阵"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#4B2E73",
+        "#1D56A3",
+        "#D63329",
+        "#2E8B57",
+        "#F2C522"
+      ],
+      "char_count": 6325,
+      "markdown_rel_path": "艺术家/06-包豪斯/约翰内斯·伊顿.md",
+      "profile_rel_path": "data/ai_profiles/johannes-itten.json"
+    },
+    {
+      "id": "herbert-bayer",
+      "name": "赫伯特·拜耶",
+      "english_name": "Herbert Bayer",
+      "aliases": [
+        "拜耶",
+        "赫伯特·拜尔"
+      ],
+      "tier": "S",
+      "chapter": "第06章 包豪斯",
+      "movement": "包豪斯印刷与广告工坊主任 / 现代字体排印与立体展陈大师",
+      "era": "1900-1985（巅峰期 1925-1960）",
+      "copyright_level": "yellow",
+      "one_liner": "25岁执掌包豪斯印刷工坊的平面与导视宗师；以全小写《通用字体》革除冗余字母，并用“扩展视觉”彻底激活现代博物馆360度立体空间展陈",
+      "mood_tags": [
+        "全小写革命",
+        "扩展视觉360度",
+        "红黑排印极简",
+        "现代导视鼻祖",
+        "圆规直尺字体"
+      ],
+      "form_tags": [
+        "圆规几何单线小写体",
+        "红黑粗线条不对称矩阵",
+        "多角度悬吊倾斜展板",
+        "眼球视角信息引导图"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F3EFE6",
+        "#141414",
+        "#D62E24",
+        "#1E56A0",
+        "#EBBF24"
+      ],
+      "char_count": 6241,
+      "markdown_rel_path": "艺术家/06-包豪斯/赫伯特·拜耶.md",
+      "profile_rel_path": "data/ai_profiles/herbert-bayer.json"
+    },
+    {
+      "id": "marcel-breuer",
+      "name": "马塞尔·布劳耶",
+      "english_name": "Marcel Breuer",
+      "aliases": [
+        "布劳耶",
+        "马塞尔·布鲁尔",
+        "马塞尔·布罗伊尔"
+      ],
+      "tier": "S",
+      "chapter": "第06章 包豪斯",
+      "movement": "包豪斯家具工坊主任 / 现代主义建筑宗师（Bauhaus / Brutalism）",
+      "era": "1902-1981（包豪斯钢管巅峰期 1925-1931，战后混凝土建筑期 1953-1966）",
+      "copyright_level": "red",
+      "one_liner": "将自行车镀铬无缝钢管引入现代家具的包豪斯天才，提出“坐在富有弹性的空气柱上”，彻底把笨重实木箱柜解放为悬空透明的金属线条雕塑",
+      "mood_tags": [
+        "透明线条雕塑",
+        "自行车钢管革命",
+        "悬挑弹性空气柱",
+        "冷铬撞鞍革",
+        "倒梯建筑纪念碑"
+      ],
+      "form_tags": [
+        "连续弯折无缝镀铬圆管",
+        "悬空张拉皮革织带",
+        "单线悬臂弹性支撑",
+        "粗犷倒置阶梯建筑立面"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#EAEBE8",
+        "#D4D8DC",
+        "#1A1A1C",
+        "#8A5635",
+        "#D8C39E"
+      ],
+      "char_count": 6897,
+      "markdown_rel_path": "艺术家/06-包豪斯/马塞尔·布劳耶.md",
+      "profile_rel_path": "data/ai_profiles/marcel-breuer.json"
+    },
+    {
+      "id": "george-nelson",
+      "name": "乔治·尼尔森",
+      "english_name": "George Nelson",
+      "aliases": [
+        "乔治·尼尔森",
+        "尼尔森"
+      ],
+      "tier": "S",
+      "chapter": "第07章 工业设计的兴起与美国流线型",
+      "movement": "美国战后有机波普现代主义与系统化办公家具设计之父",
+      "era": "1908-1986（巅峰期 1945-1972）",
+      "copyright_level": "red",
+      "one_liner": "缔造Herman Miller战后设计王朝的超级伯乐与系统设计先驱；用储物墙、行动办公系统与欢快离散彩色圆片把现代主义变成阳光明媚的积木剧场",
+      "mood_tags": [
+        "离散圆片欢快",
+        "战后明朗波普",
+        "模块化墙面律",
+        "色彩几何跳动",
+        "现代生活剧场"
+      ],
+      "form_tags": [
+        "独立圆形色片阵列",
+        "细黑金属纤腿悬浮",
+        "放射状抽象时间无字盘",
+        "建筑墙体嵌入式模块格"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F4F0E8",
+        "#6C4931",
+        "#E35B3A",
+        "#E9C338",
+        "#5AA396"
+      ],
+      "char_count": 6652,
+      "markdown_rel_path": "艺术家/07-美国工业设计与流线型/乔治·尼尔森.md",
+      "profile_rel_path": "data/ai_profiles/george-nelson.json"
+    },
+    {
+      "id": "henry-dreyfuss",
+      "name": "亨利·德雷夫斯",
+      "english_name": "Henry Dreyfuss",
+      "aliases": [
+        "德雷夫斯",
+        "亨利·德雷福斯"
+      ],
+      "tier": "S",
+      "chapter": "第07章 工业设计的兴起与美国流线型",
+      "movement": "美国人机工程学之父 / 功能工业设计宗师（Ergonomics / Human Factors）",
+      "era": "1904-1972（巅峰期 1930-1972）",
+      "copyright_level": "yellow",
+      "one_liner": "美国人机工程学与现代UX交互鼻祖；在《为人类设计》立下“乔与约瑟芬”人体尺度法典，坚持一切造型必须由内而外敬畏人类的双手与双眼",
+      "mood_tags": [
+        "为人而设计",
+        "人机工程之父",
+        "零学习直觉",
+        "电木温润贴合",
+        "数据尺度小人"
+      ],
+      "form_tags": [
+        "贴合手掌防滑曲面",
+        "倾斜45度易读表盘",
+        "极简高触觉圆盘旋钮",
+        "人机尺度测量线图"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#1B1C1E",
+        "#EFECE4",
+        "#5A626A",
+        "#2F5D8A",
+        "#D9822B"
+      ],
+      "char_count": 6828,
+      "markdown_rel_path": "艺术家/07-美国工业设计与流线型/亨利·德雷夫斯.md",
+      "profile_rel_path": "data/ai_profiles/henry-dreyfuss.json"
+    },
+    {
+      "id": "charles-and-ray-eames",
+      "name": "伊姆斯夫妇",
+      "english_name": "Charles and Ray Eames",
+      "aliases": [
+        "查尔斯与雷·伊姆斯",
+        "查尔斯·伊姆斯",
+        "雷·伊姆斯"
+      ],
+      "tier": "S",
+      "chapter": "第07章 工业设计的兴起与美国流线型",
+      "movement": "美国中世纪现代主义巅峰 / 有机模压家具与多媒体先驱（Mid-Century Modern）",
+      "era": "1907-1978 / 1912-1988（巅峰期 1945-1978）",
+      "copyright_level": "red",
+      "one_liner": "将机械冷漠现代主义软化为加州阳光温情的传奇夫妻档；以三次元热压曲木重塑有机现代主义，并以神作《十的次方》开启现代宏微缩放视觉语法",
+      "mood_tags": [
+        "中世纪现代主义",
+        "三次元曲木温情",
+        "加州阳光彩点",
+        "十的次方缩放",
+        "认真对待玩乐"
+      ],
+      "form_tags": [
+        "三次元复合热压模压曲木",
+        "黑色橡胶减震垫衔接",
+        "彩色嵌板轻钢阳光格",
+        "十倍连续指数宏微变焦"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F3ECE0",
+        "#6D442B",
+        "#DFAC2C",
+        "#D94B2B",
+        "#3B7B8C"
+      ],
+      "char_count": 6931,
+      "markdown_rel_path": "艺术家/07-美国工业设计与流线型/伊姆斯夫妇.md",
+      "profile_rel_path": "data/ai_profiles/charles-and-ray-eames.json"
+    },
+    {
+      "id": "harley-earl",
+      "name": "哈利·厄尔",
+      "english_name": "Harley Earl",
+      "aliases": [
+        "厄尔",
+        "哈里·厄尔",
+        "哈利·J·厄尔"
+      ],
+      "tier": "S",
+      "chapter": "第07章 工业设计的兴起与美国流线型",
+      "movement": "美国汽车造型之父 / 底特律喷气时代与计划废止制（Detroit Styling / Jet Age）",
+      "era": "1893-1969（GM 巅峰期 1927-1959）",
+      "copyright_level": "yellow",
+      "one_liner": "美国汽车造型之父与全球首位设计副总裁；发明全尺寸油泥雕塑与概念车制度，以“更低、更宽、更长”镀铬尾鳍点燃1950年代美国黄金梦幻消费时代",
+      "mood_tags": [
+        "更低更宽更长",
+        "喷气火箭尾鳍",
+        "油泥曲面雕塑",
+        "镀铬黄金狂欢",
+        "梦想概念车"
+      ],
+      "form_tags": [
+        "工业油泥流线双曲面",
+        "全景环绕玻璃前风挡",
+        "双色烤漆镀铬亮饰条",
+        "战斗机灵感升空尾鳍"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#4CA39B",
+        "#F3EDE0",
+        "#DDE2E6",
+        "#B8292F",
+        "#181A1E"
+      ],
+      "char_count": 6769,
+      "markdown_rel_path": "艺术家/07-美国工业设计与流线型/哈利·厄尔.md",
+      "profile_rel_path": "data/ai_profiles/harley-earl.json"
+    },
+    {
+      "id": "eero-saarinen",
+      "name": "埃罗·沙里宁",
+      "english_name": "Eero Saarinen",
+      "aliases": [
+        "埃罗·沙里宁",
+        "小沙里宁"
+      ],
+      "tier": "S",
+      "chapter": "第07章 工业设计的兴起与美国流线型",
+      "movement": "战后美国雕塑感有机建筑与单一支撑流线现代主义巨匠",
+      "era": "1910-1961（巅峰期 1940-1961）",
+      "copyright_level": "red",
+      "one_liner": "发誓消灭“腿之贫民窟”的雕塑感现代主义全能天才；用液态高脚杯单柄逻辑、展翼薄壳混凝土与不锈钢天穹弧线教会现代建筑凌空飞翔",
+      "mood_tags": [
+        "液态雕塑连续",
+        "摆脱桌腿杂乱",
+        "混凝土翅膀飞翔",
+        "单点支承优雅",
+        "未来航空神殿"
+      ],
+      "form_tags": [
+        "高脚杯单柄渐细底座",
+        "双曲抛物面薄壳混凝土",
+        "悬链线不锈钢天穹孤弧",
+        "包裹怀抱型无缝壳体"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F4F3EE",
+        "#D5C7B2",
+        "#D4D9DE",
+        "#C82829",
+        "#1F2B38"
+      ],
+      "char_count": 7309,
+      "markdown_rel_path": "艺术家/07-美国工业设计与流线型/埃罗·沙里宁.md",
+      "profile_rel_path": "data/ai_profiles/eero-saarinen.json"
+    },
+    {
+      "id": "walter-dorwin-teague",
+      "name": "沃尔特·多温·提格",
+      "english_name": "Walter Dorwin Teague",
+      "aliases": [
+        "沃尔特·多温·提格",
+        "沃尔特·提格",
+        "蒂格"
+      ],
+      "tier": "S",
+      "chapter": "第07章 工业设计的兴起与美国流线型",
+      "movement": "美国第一代工业设计奠基人 / 经典理性流线型与企业全案系统设计先驱",
+      "era": "1883-1960（巅峰期 1927-1960）",
+      "copyright_level": "yellow",
+      "one_liner": "用古希腊黄金比例驯服机器的美国工业设计界元老；一手定调精密仪器平行银铬条纹、标准化白瓷商业空间与波音喷气客舱系统秩序",
+      "mood_tags": [
+        "古典比例理性",
+        "机器韵律线条",
+        "镜面蓝铬叠层",
+        "白瓷工业洁净",
+        "航空客舱秩序"
+      ],
+      "form_tags": [
+        "水平镀铬速度条带",
+        "同心圆镜面蓝玻盘",
+        "黑色烤漆配银亮饰边",
+        "标准化瓷砖建筑模块"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F3F4F0",
+        "#17191D",
+        "#D5DCE2",
+        "#28588A",
+        "#1D5B42"
+      ],
+      "char_count": 6683,
+      "markdown_rel_path": "艺术家/07-美国工业设计与流线型/沃尔特·多温·提格.md",
+      "profile_rel_path": "data/ai_profiles/walter-dorwin-teague.json"
+    },
+    {
+      "id": "norman-bel-geddes",
+      "name": "诺曼·贝尔·盖迪斯",
+      "english_name": "Norman Bel Geddes",
+      "aliases": [
+        "盖迪斯",
+        "诺曼·贝尔·格迪斯"
+      ],
+      "tier": "S",
+      "chapter": "第07章 工业设计的兴起与美国流线型",
+      "movement": "美国流线型运动先知 / 复古未来主义之父（Streamline Moderne / Retrofuturism）",
+      "era": "1893-1958（巅峰期 1929-1945）",
+      "copyright_level": "yellow",
+      "one_liner": "百老汇舞美巨擘转型的流线型运动第一先知；以《地平线》定鼎水滴空气动力学，更凭1939《未来世界》沙盘亲自开启全球复古未来主义科幻视觉宇宙",
+      "mood_tags": [
+        "复古未来主义",
+        "水滴流体美学",
+        "未来都市沙盘",
+        "柴油朋克先知",
+        "戏剧光影奇观"
+      ],
+      "form_tags": [
+        "水滴空气动力学剖面",
+        "翼展百米飞翼巨构",
+        "多层立体高架立交城",
+        "水平流线镀铬条"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#1D2C3A",
+        "#D1D8DF",
+        "#3B6E8C",
+        "#ECE8DF",
+        "#E59B38"
+      ],
+      "char_count": 6835,
+      "markdown_rel_path": "艺术家/07-美国工业设计与流线型/诺曼·贝尔·盖迪斯.md",
+      "profile_rel_path": "data/ai_profiles/norman-bel-geddes.json"
+    },
+    {
+      "id": "isamu-noguchi",
+      "name": "野口勇",
+      "english_name": "Isamu Noguchi",
+      "aliases": [
+        "野口勇",
+        "伊萨姆·野口"
+      ],
+      "tier": "S",
+      "chapter": "第07章 工业设计的兴起与美国流线型",
+      "movement": "有机生物形态雕塑 / 东西方现代主义融合宗师（Biomorphic Modernism）",
+      "era": "1904-1988（巅峰期 1944-1988）",
+      "copyright_level": "red",
+      "one_liner": "横跨东西方现代主义的雕塑与大地景观巨擘；提出“一切皆雕塑”，用天然鹅卵石弧度与和纸暖月微光为工业现代主义注入东方禅意呼吸",
+      "mood_tags": [
+        "一切皆雕塑",
+        "东方禅意和纸",
+        "生物形态曲线",
+        "粗凿撞温润石",
+        "秋月微光疗愈"
+      ],
+      "form_tags": [
+        "鹅卵石失衡叠加曲率",
+        "手抄桑皮和纸透光膜",
+        "粗砺玄武岩天然凿面",
+        "枯山水雕刻大地景观"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F5EEDC",
+        "#D8D1C4",
+        "#3B3C3E",
+        "#C4A57B",
+        "#E8B872"
+      ],
+      "char_count": 7021,
+      "markdown_rel_path": "艺术家/07-美国工业设计与流线型/野口勇.md",
+      "profile_rel_path": "data/ai_profiles/isamu-noguchi.json"
+    },
+    {
+      "id": "raymond-loewy",
+      "name": "雷蒙德·罗维",
+      "english_name": "Raymond Loewy",
+      "aliases": [
+        "罗维",
+        "雷蒙·罗维",
+        "雷蒙德·洛威"
+      ],
+      "tier": "S",
+      "chapter": "第07章 工业设计的兴起与美国流线型",
+      "movement": "美国职业工业设计奠基 / 流线型运动（Streamline Moderne）",
+      "era": "1893-1986（巅峰期 1929-1975）",
+      "copyright_level": "yellow",
+      "one_liner": "登上《时代》封面的美国工业设计之父；以“MAYA（最先进但可接受）”准则与流线镀铬速度美学，把冰冷工业品点石成金为商业爆款神话",
+      "mood_tags": [
+        "MAYA商业哲学",
+        "流线子弹速度",
+        "圆角烤漆家电",
+        "镀铬速度条",
+        "包装降维爆破"
+      ],
+      "form_tags": [
+        "水滴流线子弹头罩",
+        "三道平行镀铬速度条",
+        "大倒圆角洁白烤漆壳",
+        "双面居中极简红色靶心"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F4F5F2",
+        "#D42B22",
+        "#CFD5DA",
+        "#252A30",
+        "#E8B828"
+      ],
+      "char_count": 6872,
+      "markdown_rel_path": "艺术家/07-美国工业设计与流线型/雷蒙德·罗维.md",
+      "profile_rel_path": "data/ai_profiles/raymond-loewy.json"
+    },
+    {
+      "id": "paul-rand",
+      "name": "保罗·兰德",
+      "english_name": "Paul Rand",
+      "aliases": [
+        "保罗·兰德",
+        "保罗·朗德"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "美国现代平面设计与企业视觉识别（CI）之父",
+      "era": "1914-1996（巅峰期 1945-1992）",
+      "copyright_level": "yellow",
+      "one_liner": "将欧洲现代几何嫁接美国幽默机智与商业巨舰的平面设计之父；用八道横条驯服IBM，主张“不要试图标新立异，只要力求做到极好”",
+      "mood_tags": [
+        "视觉幽默双关",
+        "企业识别圣经",
+        "几何拼贴拙趣",
+        "横条纹节奏律",
+        "一锤定音智慧"
+      ],
+      "form_tags": [
+        "极简水平条纹切分",
+        "圆形几何配小字穿插",
+        "微倾黑色立方体构图",
+        "童真剪纸拼贴几何撞击"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F4EFE4",
+        "#141517",
+        "#1F5B9E",
+        "#D93829",
+        "#E4B638"
+      ],
+      "char_count": 6887,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/保罗·兰德.md",
+      "profile_rel_path": "data/ai_profiles/paul-rand.json"
+    },
+    {
+      "id": "gio-ponti",
+      "name": "吉奥·庞蒂",
+      "english_name": "Gio Ponti",
+      "aliases": [
+        "吉奥·庞蒂",
+        "焦·庞蒂",
+        "乔·庞蒂"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "意大利现代主义建筑与工业设计之父 / 《Domus》杂志创始人",
+      "era": "1891-1979（巅峰期 1928-1971）",
+      "copyright_level": "red",
+      "one_liner": "创办《Domus》杂志的意大利现代设计之父；用18毫米三角梣木铸就1.7公斤轻盈传奇与菱形切角天际线，把地中海阳光釉彩注入理性现代主义",
+      "mood_tags": [
+        "意大利阳光浪漫",
+        "三角超轻极简骨",
+        "地中海瓷砖韵律",
+        "菱形切割轻建筑",
+        "意式生活优雅"
+      ],
+      "form_tags": [
+        "18mm极细三角木腿骨架",
+        "菱形渐收切角修长体量",
+        "蓝白黄手工几何陶瓷砖",
+        "斜切镂空轻盈书格界面"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F5F2EA",
+        "#1D6FA5",
+        "#F2C94C",
+        "#D7BC93",
+        "#24292E"
+      ],
+      "char_count": 7244,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/吉奥·庞蒂.md",
+      "profile_rel_path": "data/ai_profiles/gio-ponti.json"
+    },
+    {
+      "id": "sori-yanagi",
+      "name": "柳宗理",
+      "english_name": "Sori Yanagi",
+      "aliases": [
+        "柳宗理",
+        "Yanagi Sori"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "日本现代工业设计之父 / “民艺与机械工业融合”用之美宗师",
+      "era": "1915-2011（巅峰期 1952-1990）",
+      "copyright_level": "red",
+      "one_liner": "日本现代工业设计之父与“用之美”民艺传承者；拒画冰冷电脑空想图，坚持手捏1:1石膏模寻觅掌心温度，将日常厨具与曲木升华成无名诗篇",
+      "mood_tags": [
+        "用之美民艺魂",
+        "手捏石膏温度",
+        "蝴蝶双翅对称",
+        "哑光不锈谦逊",
+        "东方日常诗意"
+      ],
+      "form_tags": [
+        "镜像对称弧面双片曲木",
+        "极简黄铜横杆互锁点",
+        "贴合手掌无锐角弧度",
+        "温润哑光拉丝金属锅体"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F3EFE6",
+        "#B8BDC2",
+        "#7A462B",
+        "#2B2D2F",
+        "#C59B56"
+      ],
+      "char_count": 7277,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/柳宗理.md",
+      "profile_rel_path": "data/ai_profiles/sori-yanagi.json"
+    },
+    {
+      "id": "hans-wegner",
+      "name": "汉斯·瓦格纳",
+      "english_name": "Hans Wegner",
+      "aliases": [
+        "汉斯·瓦格纳",
+        "汉斯·维格纳"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "丹麦现代主义“椅子大师（Master of the Chair）” / 有机细木工结构美学宗师",
+      "era": "1914-2007（巅峰期 1943-1990）",
+      "copyright_level": "red",
+      "one_liner": "一生打磨近500把椅子的丹麦“椅子大师”；将中国明式圈椅的空灵骨韵融入北欧蒸汽弯木与百米手工纸绳，让诚实外露榫卯360度闪耀雕塑之美",
+      "mood_tags": [
+        "明式圈椅东韵",
+        "蒸汽弯木肌骨",
+        "榫卯诚实外露",
+        "手织纸绳呼吸",
+        "丹麦温润木魂"
+      ],
+      "form_tags": [
+        "连续圆拱搭脑靠背",
+        "生物骨骼中间粗两端细",
+        "隐约透光镂空木肋条",
+        "温润天然纸绳编织面"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F3F1EB",
+        "#D6BC96",
+        "#E7DEC8",
+        "#9C6238",
+        "#3A2B22"
+      ],
+      "char_count": 7426,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/汉斯·瓦格纳.md",
+      "profile_rel_path": "data/ai_profiles/hans-wegner.json"
+    },
+    {
+      "id": "ikko-tanaka",
+      "name": "田中一光",
+      "english_name": "Ikko Tanaka",
+      "aliases": [
+        "田中一光"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "日本“琳派现代主义”平面设计宗师 / 无印良品(MUJI)创始艺术总监与东方极简精神立法者",
+      "era": "1930-2002（巅峰期 1965-2001）",
+      "copyright_level": "red",
+      "one_liner": "让江户琳派浮世绘与现代瑞士几何网格灵魂相拥的东方大师；既能用九个几何块拼出东方神韵，又能创立无印简素美学定义全球素颜极简潮流",
+      "mood_tags": [
+        "琳派现代解构",
+        "纯几何绘东方魂",
+        "无印简素克制",
+        "浮世绘撞瑞士网",
+        "朱砂樱粉和纸韵"
+      ],
+      "form_tags": [
+        "纯圆半圆矩形色块拼构",
+        "极高饱和纯平涂无渐变",
+        "原浆牛皮纸素色衬底",
+        "垂直居中静谧和风排版"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F5F1E8",
+        "#C8A882",
+        "#D63329",
+        "#17181B",
+        "#E8A2A8"
+      ],
+      "char_count": 7502,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/田中一光.md",
+      "profile_rel_path": "data/ai_profiles/ikko-tanaka.json"
+    },
+    {
+      "id": "saul-bass",
+      "name": "索尔·巴斯",
+      "english_name": "Saul Bass",
+      "aliases": [
+        "索尔·巴斯",
+        "索尔·贝斯"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "美国好莱坞现代电影片头教父 / 极简视觉隐喻与企业品牌识别（CI）巨匠",
+      "era": "1920-1996（巅峰期 1954-1996）",
+      "copyright_level": "yellow",
+      "one_liner": "凭一把剪刀和三张彩纸重塑好莱坞片头与现代品牌识别（CI）的视觉魔术师；将万言复杂故事高度提纯为一秒震颤灵魂的剪纸隐喻",
+      "mood_tags": [
+        "手撕剪纸灵魂",
+        "极简视觉隐喻",
+        "好莱坞片头鼻祖",
+        "焦灼心理张力",
+        "三色海报爆发"
+      ],
+      "form_tags": [
+        "粗糙剪刀手裁锯齿形",
+        "纯色剪影符号高度提纯",
+        "动态字体裂解与错位",
+        "大面积炽热焦灼橘红"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#E25822",
+        "#141413",
+        "#F2EAD7",
+        "#687076",
+        "#DFAD26"
+      ],
+      "char_count": 6901,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/索尔·巴斯.md",
+      "profile_rel_path": "data/ai_profiles/saul-bass.json"
+    },
+    {
+      "id": "josef-muller-brockmann",
+      "name": "约瑟夫·米勒-布罗克曼",
+      "english_name": "Josef Müller-Brockmann",
+      "aliases": [
+        "约瑟夫·米勒-布罗克曼",
+        "米勒-布罗克曼",
+        "约瑟夫·穆勒-布罗克曼"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "瑞士国际主义平面设计风格（Swiss Style / International Typographic Style）绝对圣经宗师",
+      "era": "1914-1996（巅峰期 1951-1985）",
+      "copyright_level": "yellow",
+      "one_liner": "建立全球现代平面排印与网页CSS Grid共同祖庭的瑞士风格总宗师；用数学网格与抽象几何弧线为冷冰冰的纸墨吹进交响乐般的秩序灵魂",
+      "mood_tags": [
+        "瑞士网格圣经",
+        "交响声波数学",
+        "客观排印精准",
+        "齐左不齐右律",
+        "非对称大留白"
+      ],
+      "form_tags": [
+        "多栏严谨数学栅格",
+        "渐进放大几何圆弧",
+        "无衬线大字撞极微字",
+        "对角线45度动力切割"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F5F4F0",
+        "#111214",
+        "#D92B23",
+        "#1A539C",
+        "#5E6166"
+      ],
+      "char_count": 6752,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/约瑟夫·米勒-布罗克曼.md",
+      "profile_rel_path": "data/ai_profiles/josef-muller-brockmann.json"
+    },
+    {
+      "id": "verner-panton",
+      "name": "维纳·潘顿",
+      "english_name": "Verner Panton",
+      "aliases": [
+        "维纳·潘顿",
+        "维尔纳·潘顿",
+        "潘顿"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "丹麦波普未来主义与沉浸式单件模塑色彩洞穴革命宗师（Pop Space-Age Organic Modernism）",
+      "era": "1926-1998（巅峰期 1958-1978）",
+      "copyright_level": "red",
+      "one_liner": "以高饱和光谱炸碎“北欧性冷淡木头神话”的丹麦叛逆顽童；联手Vitra实现单件注塑悬臂神话并在Visiona把房子变成波浪色彩狂欢洞穴",
+      "mood_tags": [
+        "炽焰光谱迷幻",
+        "波浪色彩洞穴",
+        "无缝流体高光",
+        "反叛木头性冷淡",
+        "太空波普狂欢"
+      ],
+      "form_tags": [
+        "一体连续S形流动性",
+        "连续隧道软包波浪墙",
+        "嵌套同心半球漫反射",
+        "高饱和全光谱递变矩阵"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#D62828",
+        "#B51763",
+        "#F06423",
+        "#4E2A84",
+        "#F4F2EE"
+      ],
+      "char_count": 7458,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/维纳·潘顿.md",
+      "profile_rel_path": "data/ai_profiles/verner-panton.json"
+    },
+    {
+      "id": "dieter-rams",
+      "name": "迪特·拉姆斯",
+      "english_name": "Dieter Rams",
+      "aliases": [
+        "迪特·拉姆斯",
+        "拉姆斯"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "德国新功能主义（New Functionalism）/ 乌尔姆-博朗功能极简宗师",
+      "era": "1932-在世（巅峰期 1955-1995）",
+      "copyright_level": "red",
+      "one_liner": "德国新功能主义在世传奇与“少，但更好”立法者；以好设计十项原则、信号暖灰面板和一点克制绿橙功能开关重塑了整个现代消费电子审美",
+      "mood_tags": [
+        "少即更好哲学",
+        "功能诚实克制",
+        "博朗工业理性",
+        "高灰精密网格",
+        "极简点睛开关"
+      ],
+      "form_tags": [
+        "细密圆形穿孔声学阵",
+        "哑光浅灰折弯铝板壳",
+        "极少色彩功能小圆钮",
+        "零装饰直角微R倒角"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#E8E8E5",
+        "#8D9092",
+        "#222325",
+        "#2F9E44",
+        "#E8590C"
+      ],
+      "char_count": 7152,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/迪特·拉姆斯.md",
+      "profile_rel_path": "data/ai_profiles/dieter-rams.json"
+    },
+    {
+      "id": "alvar-aalto",
+      "name": "阿尔瓦·阿尔托",
+      "english_name": "Alvar Aalto",
+      "aliases": [
+        "阿尔瓦·阿尔托",
+        "奥尔托"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "北欧芬兰有机人文现代主义建筑与弯曲木家具设计之父（Nordic Organic Modernism）",
+      "era": "1898-1976（巅峰期 1929-1971）",
+      "copyright_level": "red",
+      "one_liner": "给冷血钢筋现代主义注入北欧森林体温的有机人文宗师；用温润白桦弯木、帕米奥医疗阳光与湖岸波形曲线教会现代设计抚慰人类心灵",
+      "mood_tags": [
+        "芬兰白桦体温",
+        "人文有机曲线",
+        "森林湖泊呼吸",
+        "医疗般疗愈光",
+        "北欧极简温情"
+      ],
+      "form_tags": [
+        "柔和层压弯木丝滑弧",
+        "非对称湖岸线自由曲",
+        "垂直浅木条吸音节律",
+        "无眩光漫反射曲面天顶"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F6F4EE",
+        "#DFC295",
+        "#E8BE42",
+        "#6E9EA8",
+        "#2E3336"
+      ],
+      "char_count": 7219,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/阿尔瓦·阿尔托.md",
+      "profile_rel_path": "data/ai_profiles/alvar-aalto.json"
+    },
+    {
+      "id": "arne-jacobsen",
+      "name": "阿恩·雅各布森",
+      "english_name": "Arne Jacobsen",
+      "aliases": [
+        "阿恩·雅各布森",
+        "雅各布森",
+        "雅各布逊"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "丹麦现代功能主义“整体设计（Total Design / Gesamtkunstwerk）”建筑与工业器物宗师",
+      "era": "1902-1971（巅峰期 1938-1970）",
+      "copyright_level": "red",
+      "one_liner": "一手包办SAS皇家酒店从玻璃幕墙到黄油刀的丹麦总体设计巨匠；以冷峻幕墙方盒对撞零直线流体曲线与无焊缝圆柱拉丝不锈钢优雅半个世纪",
+      "mood_tags": [
+        "总体设计统筹",
+        "海雾青冷玻璃",
+        "零直线软包裹",
+        "圆柱不锈极简",
+        "哥本哈根贵族"
+      ],
+      "form_tags": [
+        "冷静直角玻璃幕墙框",
+        "连续有机包裹无直线壳",
+        "纤细不锈钢圆管微收脚",
+        "无焊缝正圆柱几何器皿"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#DCE0E2",
+        "#5C787F",
+        "#B9BFC4",
+        "#9B5630",
+        "#1F2427"
+      ],
+      "char_count": 7687,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/阿恩·雅各布森.md",
+      "profile_rel_path": "data/ai_profiles/arne-jacobsen.json"
+    },
+    {
+      "id": "armin-hofmann",
+      "name": "阿明·霍夫曼",
+      "english_name": "Armin Hofmann",
+      "aliases": [
+        "阿明·霍夫曼",
+        "阿尔敏·霍夫曼"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "瑞士国际主义平面设计巴塞尔学派（Basel School of Design）创始人与终极美学教头",
+      "era": "1920-2020（巅峰期 1947-1986）",
+      "copyright_level": "red",
+      "one_liner": "百岁写就《平面设计手册》的瑞士巴塞尔学派灵魂教父；以高颗粒动态摄影猛撞剃刀般垂直无衬线黑字，在黑白正负碰撞间炸出戏剧张力",
+      "mood_tags": [
+        "巴塞尔黑白锋芒",
+        "虚焦动撞锐硬字",
+        "正负形互咬呼吸",
+        "戏剧暗房银盐感",
+        "点线面极限哲学"
+      ],
+      "form_tags": [
+        "柔焦高颗粒动态影",
+        "垂直刀锋粗黑无衬线",
+        "极致黑白高反差比",
+        "正负形互切留白"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#0E0F11",
+        "#F3F2EE",
+        "#7A7D82",
+        "#36383D",
+        "#C92A2A"
+      ],
+      "char_count": 6989,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/阿明·霍夫曼.md",
+      "profile_rel_path": "data/ai_profiles/armin-hofmann.json"
+    },
+    {
+      "id": "yusaku-kamekura",
+      "name": "龟仓雄策",
+      "english_name": "Yusaku Kamekura",
+      "aliases": [
+        "龟仓雄策",
+        "亀倉雄策"
+      ],
+      "tier": "S",
+      "chapter": "第08章 战后各国现代设计与职业化",
+      "movement": "日本现代平面设计教父 / 1964东京奥运会视觉系统总设计师与日本设计中心(NDC)创始人",
+      "era": "1915-1997（巅峰期 1954-1989）",
+      "copyright_level": "yellow",
+      "one_liner": "联合创办日本设计中心(NDC)并操刀1964东京奥运的日本平面教父；凭红日正圆几何、高速定格黑影摄影与45%留白开创现代东方盛典秩序",
+      "mood_tags": [
+        "东方几何庄严",
+        "红日正圆图腾",
+        "瞬间动感抓拍",
+        "现代日本觉醒",
+        "极简力量冲击"
+      ],
+      "form_tags": [
+        "纯正朱红几何满圆",
+        "高速动态黑白人影切",
+        "金属暗金线性环饰",
+        "大面积极净留白中轴"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F6F5F0",
+        "#121316",
+        "#D91E2A",
+        "#C49A45",
+        "#6E737B"
+      ],
+      "char_count": 7492,
+      "markdown_rel_path": "艺术家/08-战后各国现代设计/龟仓雄策.md",
+      "profile_rel_path": "data/ai_profiles/yusaku-kamekura.json"
+    },
+    {
+      "id": "andy-warhol",
+      "name": "安迪·沃霍尔",
+      "english_name": "Andy Warhol",
+      "aliases": [
+        "安迪·沃霍尔",
+        "沃霍尔"
+      ],
+      "tier": "S",
+      "chapter": "第09章 丰裕社会、国际主义与波普设计",
+      "movement": "美国波普艺术（Pop Art）核心教父 / “工厂（The Factory）”丝网印流水线艺术之王",
+      "era": "1928-1987（巅峰期 1961-1987）",
+      "copyright_level": "red",
+      "one_liner": "在纽约“工厂”用丝网印把超市日常和消费图腾抬进美术馆的波普教父；以无限复制矩阵、糖果荧光撞色和故意错位油墨重构20世纪流行文化",
+      "mood_tags": [
+        "工厂流水线重复",
+        "电光糖果荧光撞",
+        "丝网粗网版错位",
+        "消费狂欢反讽",
+        "大众偶像镜面"
+      ],
+      "form_tags": [
+        "2x2与3x3等距矩阵网格",
+        "二值化粗网点阴影版画",
+        "1-2px故意套印错位叠色",
+        "纯高饱和无过渡糖果色域"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#E61C7A",
+        "#F7D716",
+        "#1FB5A3",
+        "#141416",
+        "#EBECEF"
+      ],
+      "char_count": 7418,
+      "markdown_rel_path": "艺术家/09-丰裕社会与波普设计/安迪·沃霍尔.md",
+      "profile_rel_path": "data/ai_profiles/andy-warhol.json"
+    },
+    {
+      "id": "peter-max",
+      "name": "彼得·马克斯",
+      "english_name": "Peter Max",
+      "aliases": [
+        "彼得·马克斯",
+        "彼得·麦克斯"
+      ],
+      "tier": "S",
+      "chapter": "第09章 丰裕社会、国际主义与波普设计",
+      "movement": "美国 1960 年代“宇宙波普（Cosmic '60s）”与迷幻流行插画传奇巨擘",
+      "era": "1937-2026（巅峰期 1966-1979）",
+      "copyright_level": "red",
+      "one_liner": "曾童年生长于上海、1969年以“宇宙60年代”太阳彩虹浪潮登上《LIFE》封面的迷幻波普教主；用霓虹喷枪渐变与深靛蓝星空点亮乐观和平梦想",
+      "mood_tags": [
+        "宇宙波普狂想",
+        "爱之夏迷幻光",
+        "彩虹云卷流动",
+        "霓虹糖果渐变",
+        "东方灵性乐观"
+      ],
+      "form_tags": [
+        "太阳放射同心光束线",
+        "新艺术波浪飘逸彩带",
+        "高饱和粗轮廓混色涂绘",
+        "星辰云朵对称宇宙构图"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#1A1240",
+        "#1E64D8",
+        "#E52E71",
+        "#FF8A00",
+        "#22B573"
+      ],
+      "char_count": 7095,
+      "markdown_rel_path": "艺术家/09-丰裕社会与波普设计/彼得·马克斯.md",
+      "profile_rel_path": "data/ai_profiles/peter-max.json"
+    },
+    {
+      "id": "richard-hamilton",
+      "name": "理查德·汉密尔顿",
+      "english_name": "Richard Hamilton",
+      "aliases": [
+        "理查德·汉密尔顿",
+        "汉密尔顿"
+      ],
+      "tier": "S",
+      "chapter": "第09章 丰裕社会、国际主义与波普设计",
+      "movement": "英国“波普艺术之父” / 伦敦独立团体（Independent Group）核心思想家",
+      "era": "1922-2011（巅峰期 1952-1992）",
+      "copyright_level": "red",
+      "one_liner": "比沃霍尔更早竖起波普大旗并立下11项波普铁律的英国波普鼻祖；用严谨建筑透视线框框住杂志硬剪纸拼贴，把消费时代的狂欢化作冷静机智的反讽寓言",
+      "mood_tags": [
+        "英伦反讽波普",
+        "杂志硬切蒙太奇",
+        "丰裕消费堆砌",
+        "11项波普宣言",
+        "现代荒诞并置"
+      ],
+      "form_tags": [
+        "粗剪照片硬边拼贴透视",
+        "高反差杂志印刷网点质感",
+        "超现实尺度错位室内拼图",
+        "极简盲压白底冷幽默对比"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F2EFE9",
+        "#1A1B1E",
+        "#D93829",
+        "#F4D35E",
+        "#3A7CA5"
+      ],
+      "char_count": 7419,
+      "markdown_rel_path": "艺术家/09-丰裕社会与波普设计/理查德·汉密尔顿.md",
+      "profile_rel_path": "data/ai_profiles/richard-hamilton.json"
+    },
+    {
+      "id": "shigeo-fukuda",
+      "name": "福田繁雄",
+      "english_name": "Shigeo Fukuda",
+      "aliases": [
+        "福田繁雄"
+      ],
+      "tier": "S",
+      "chapter": "第09章 丰裕社会、国际主义与波普设计",
+      "movement": "日本错视视觉魔术师 / 正负形图底反转（Figure-Ground）与矛盾空间平面宗师",
+      "era": "1932-2009（巅峰期 1970-2005）",
+      "copyright_level": "red",
+      "one_liner": "出身玩具世家的日本“视觉魔术师”；不用五百字废话，仅靠一秒惊呼的黑白正负形互咬反转与因果悖论冷幽默便击穿全人类幽默与良心",
+      "mood_tags": [
+        "图底反转神技",
+        "视觉悖论幽默",
+        "玩具匠心魔术",
+        "极简两色暴击",
+        "零文字国际语"
+      ],
+      "form_tags": [
+        "黑白正负无缝互咬图形",
+        "因果物理逆转错位构图",
+        "明黄警示底配纯黑剪影",
+        "90度投影变身三维雕塑"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F5CA18",
+        "#111214",
+        "#F6F5F0",
+        "#D92B2B",
+        "#73777D"
+      ],
+      "char_count": 7465,
+      "markdown_rel_path": "艺术家/09-丰裕社会与波普设计/福田繁雄.md",
+      "profile_rel_path": "data/ai_profiles/shigeo-fukuda.json"
+    },
+    {
+      "id": "milton-glaser",
+      "name": "米尔顿·格拉泽",
+      "english_name": "Milton Glaser",
+      "aliases": [
+        "米尔顿·格拉泽",
+        "密尔顿·格拉泽"
+      ],
+      "tier": "S",
+      "chapter": "第09章 丰裕社会、国际主义与波普设计",
+      "movement": "纽约“推图工作室（Push Pin Studios）”人文插画与波普反叛宗师",
+      "era": "1929-2020（巅峰期 1954-2005）",
+      "copyright_level": "red",
+      "one_liner": "用纯黑剪影配流动彩虹波浪反叛冷漠网格的推图工作室灵魂与城市爱意诗人；融文艺复兴壁画于波普插画，证明设计根植于故事与人文温度",
+      "mood_tags": [
+        "人文插画反叛",
+        "彩虹波浪剪影",
+        "幽默复古混搭",
+        "手绘温度情感",
+        "纽约街头说书人"
+      ],
+      "form_tags": [
+        "纯黑大面积剪影切块",
+        "高饱和流线彩虹波浪带",
+        "粗黑手绘钢笔描边色块",
+        "暖复古纸面古典现代混拼"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F5EEDB",
+        "#161618",
+        "#D92626",
+        "#6A329F",
+        "#2574A9"
+      ],
+      "char_count": 7768,
+      "markdown_rel_path": "艺术家/09-丰裕社会与波普设计/米尔顿·格拉泽.md",
+      "profile_rel_path": "data/ai_profiles/milton-glaser.json"
+    },
+    {
+      "id": "victor-vasarely",
+      "name": "维克托·瓦萨雷里",
+      "english_name": "Victor Vasarely",
+      "aliases": [
+        "维克托·瓦萨雷里",
+        "瓦萨雷利",
+        "维克多·瓦萨雷里"
+      ],
+      "tier": "S",
+      "chapter": "第09章 丰裕社会、国际主义与波普设计",
+      "movement": "欧普艺术（Op Art / 光效应视幻艺术）之父 / “造型字母表”计算美学先驱",
+      "era": "1906-1997（巅峰期 1955-1985）",
+      "copyright_level": "red",
+      "one_liner": "比电脑显卡还早二十年用纸笔跑通“造型字母表”算法的欧普艺术之父；用严密数学网格膨胀变形与黑白震颤条纹骗过大脑皮层制造宇宙球体幻境",
+      "mood_tags": [
+        "视网膜震颤迷幻",
+        "数学球体膨胀",
+        "造型字母模块化",
+        "光效应冷峻炫目",
+        "算法生成前驱"
+      ],
+      "form_tags": [
+        "透视网格凸起球体错觉",
+        "黑白高对比平行波浪线",
+        "菱形正方嵌入圆点矩阵",
+        "渐进阶梯色阶明度过渡"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#0C0D10",
+        "#F5F6F8",
+        "#1A4FD6",
+        "#E32636",
+        "#F5C400"
+      ],
+      "char_count": 7523,
+      "markdown_rel_path": "艺术家/09-丰裕社会与波普设计/维克托·瓦萨雷里.md",
+      "profile_rel_path": "data/ai_profiles/victor-vasarely.json"
+    },
+    {
+      "id": "jony-ive",
+      "name": "乔纳森·艾夫",
+      "english_name": "Jony Ive",
+      "aliases": [
+        "Sir Jonathan Paul Ive",
+        "KBE",
+        "苹果前首席设计官",
+        "LoveFrom 联合创始人"
+      ],
+      "tier": "S",
+      "chapter": "第10章 后现代主义与多元化设计",
+      "movement": "当代精密消费电子极简主义 / CNC 一体成型金属艺 / 软硬融合设计",
+      "era": "1967–（活跃期 1992–至今）",
+      "copyright_level": "red",
+      "one_liner": "以整块实心金属 CNC 切削雕琢无接缝的一体化精密曲面，用减法与 G2 连续弧角让冷硬科技升华为掌心丝缎。",
+      "mood_tags": [
+        "精密冷冽",
+        "完美主义",
+        "丝缎触感",
+        "极净未来",
+        "人性科技"
+      ],
+      "form_tags": [
+        "CNC 铝一体成型",
+        "G2 连续曲率圆角",
+        "微米级喷砂氧化金属",
+        "黑曜石玻璃全贴合",
+        "隐藏接缝无螺丝表面"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#D5D8DC",
+        "#1D1D1F",
+        "#F5F5F7",
+        "#86868B",
+        "#4A90E2"
+      ],
+      "char_count": 5393,
+      "markdown_rel_path": "艺术家/10-后现代与多元化设计/乔纳森·艾夫.md",
+      "profile_rel_path": "data/ai_profiles/jony-ive.json"
+    },
+    {
+      "id": "kenya-hara",
+      "name": "原研哉",
+      "english_name": "Kenya Hara",
+      "aliases": [
+        "日本设计中心 (NDC) 代表",
+        "MUJI 艺术总监",
+        "《设计中的设计》作者",
+        "白（SHIRO）哲学提出者"
+      ],
+      "tier": "S",
+      "chapter": "第10章 后现代主义与多元化设计",
+      "movement": "当代日式极简视觉美学 / 空（Emptiness）与白（White）哲学 / 触觉设计",
+      "era": "1958–（活跃期 1983–至今）",
+      "copyright_level": "red",
+      "one_liner": "以东方“空”作为包容万物想象的空容器，凭借微暖和纸白（SHIRO）、未知化悬念与微触觉肌理唤醒静谧感官共鸣。",
+      "mood_tags": [
+        "空灵浩瀚",
+        "微光触觉",
+        "静谧沉思",
+        "东方式白",
+        "诗意克制"
+      ],
+      "form_tags": [
+        "极高比例留白容器",
+        "微压凹纸纤维肌理",
+        "素麻布软包裹导视",
+        "极细低噪排版",
+        "地平线式无边界构图"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#FAFAF7",
+        "#EAE6DE",
+        "#C8BEB0",
+        "#2B2B29",
+        "#8A2424"
+      ],
+      "char_count": 5239,
+      "markdown_rel_path": "艺术家/10-后现代与多元化设计/原研哉.md",
+      "profile_rel_path": "data/ai_profiles/kenya-hara.json"
+    },
+    {
+      "id": "ettore-sottsass",
+      "name": "埃托雷·索特萨斯",
+      "english_name": "Ettore Sottsass",
+      "aliases": [
+        "埃托雷·索特萨斯",
+        "索特萨斯"
+      ],
+      "tier": "S",
+      "chapter": "第10章 后现代主义与多元化设计",
+      "movement": "意大利后现代激进设计教父 / “孟菲斯集团（Memphis Group）”创始人与灵魂导师",
+      "era": "1917-2007（巅峰期 1969-1995）",
+      "copyright_level": "red",
+      "one_liner": "1981年米兰创立“孟菲斯”炸翻极简“好品味”霸权的后现代教父；将廉价塑料层压板、斜插积木图腾与糖果撞色升华成情绪解放的狂欢圣殿",
+      "mood_tags": [
+        "孟菲斯叛逆狂欢",
+        "斜插图腾积木",
+        "廉价塑料高贵化",
+        "细菌几何波浪纹",
+        "糖果情绪荷尔蒙"
+      ],
+      "form_tags": [
+        "45度斜向穿插彩色搁板",
+        "圆球圆柱三角图腾叠塔",
+        "原创点线蛇形波浪碎纹",
+        "高饱和无渐变撞色塑料面"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#36C9B0",
+        "#F6D02F",
+        "#F28FB1",
+        "#E52B2B",
+        "#18191C"
+      ],
+      "char_count": 7693,
+      "markdown_rel_path": "艺术家/10-后现代与多元化设计/埃托雷·索特萨斯.md",
+      "profile_rel_path": "data/ai_profiles/ettore-sottsass.json"
+    },
+    {
+      "id": "david-carson",
+      "name": "大卫·卡森",
+      "english_name": "David Carson",
+      "aliases": [
+        "垃圾摇滚排版教父",
+        "《Ray Gun》传奇艺术总监",
+        "解构排版反叛者"
+      ],
+      "tier": "S",
+      "chapter": "第10章 后现代主义与多元化设计",
+      "movement": "解构主义平面设计 / 垃圾摇滚排版 (Grunge Typography)",
+      "era": "1955–（活跃期 1983–至今）",
+      "copyright_level": "red",
+      "one_liner": "以“易读性不等于沟通”彻底炸毁冷峻瑞士网格，用撕裂、重叠、粗砺碳粉质感与直觉节奏释放排版的摇滚情绪。",
+      "mood_tags": [
+        "叛逆撕裂",
+        "情绪直觉",
+        "粗砺颗粒",
+        "地下摇滚",
+        "狂躁律动"
+      ],
+      "form_tags": [
+        "反瑞士网格",
+        "破碎重叠字排",
+        "撕纸拼贴边缘",
+        "极密负字距",
+        "复印劣化肌理"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#141414",
+        "#E8E2D5",
+        "#D9381E",
+        "#E2B426",
+        "#4A6B7C"
+      ],
+      "char_count": 5066,
+      "markdown_rel_path": "艺术家/10-后现代与多元化设计/大卫·卡森.md",
+      "profile_rel_path": "data/ai_profiles/david-carson.json"
+    },
+    {
+      "id": "frank-gehry",
+      "name": "弗兰克·盖里",
+      "english_name": "Frank Gehry",
+      "aliases": [
+        "Frank Owen Gehry",
+        "Ephraim Owen Goldberg",
+        "解构主义建筑大师",
+        "揉皱纸片雕塑家"
+      ],
+      "tier": "S",
+      "chapter": "第10章 后现代主义与多元化设计",
+      "movement": "解构主义 / 非线性雕塑建筑 / 数字曲面先锋",
+      "era": "1929–2025（活跃期 1972–2025）",
+      "copyright_level": "red",
+      "one_liner": "以揉皱牛皮纸团、鱼跃动势与航空曲面算法彻底粉碎直角方盒，让钛金属与叠加瓦楞纸如落日船帆般自由翻卷。",
+      "mood_tags": [
+        "狂放动态",
+        "金属流动",
+        "雕塑戏剧",
+        "先锋反叛",
+        "落日流光"
+      ],
+      "form_tags": [
+        "揉皱纸团曲面",
+        "钛金属鱼鳞幕墙",
+        "非正交体块碰撞",
+        "鼓风金属船帆",
+        "叠加瓦楞纸切面"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#C5CCD4",
+        "#D8B88C",
+        "#C19A6B",
+        "#2C3238",
+        "#6EA6D1"
+      ],
+      "char_count": 5089,
+      "markdown_rel_path": "艺术家/10-后现代与多元化设计/弗兰克·盖里.md",
+      "profile_rel_path": "data/ai_profiles/frank-gehry.json"
+    },
+    {
+      "id": "zaha-hadid",
+      "name": "扎哈·哈迪德",
+      "english_name": "Zaha Hadid",
+      "aliases": [
+        "Dame Zaha Mohammad Hadid",
+        "曲线女王 (Queen of the Curve)",
+        "参数化主义先驱",
+        "ZHA 创始人"
+      ],
+      "tier": "S",
+      "chapter": "第10章 后现代主义与多元化设计",
+      "movement": "解构主义 / 参数化主义 (Parametricism) / 液态流体设计",
+      "era": "1950–2016（活跃期 1983–2016）",
+      "copyright_level": "red",
+      "one_liner": "消除地面、墙面与屋顶的一切直角界限，以算法编织如液态瓷白丝绸般连续起伏的反重力流体空间。",
+      "mood_tags": [
+        "液态未来",
+        "速度流线",
+        "科幻圣洁",
+        "反重力悬浮",
+        "参数化秩序"
+      ],
+      "form_tags": [
+        "零直角流体壳体",
+        "地形与屋面无缝连续",
+        "参数化等高线百叶",
+        "至上主义斜切飞翼",
+        "双曲面玻璃钢蒙皮"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F4F5F7",
+        "#B5BDC7",
+        "#16191E",
+        "#75B8C8",
+        "#D63230"
+      ],
+      "char_count": 5089,
+      "markdown_rel_path": "艺术家/10-后现代与多元化设计/扎哈·哈迪德.md",
+      "profile_rel_path": "data/ai_profiles/zaha-hadid.json"
+    },
+    {
+      "id": "naoto-fukasawa",
+      "name": "深泽直人",
+      "english_name": "Naoto Fukasawa",
+      "aliases": [
+        "无意识设计之父",
+        "±0 创始人",
+        "日本民艺馆馆长",
+        "MUJI 核心设计顾问"
+      ],
+      "tier": "S",
+      "chapter": "第10章 后现代主义与多元化设计",
+      "movement": "极简工业设计 / 无意识设计 (Without Thought) / 当代民艺化器物",
+      "era": "1956–（活跃期 1980–至今）",
+      "copyright_level": "red",
+      "one_liner": "舍弃一切炫技与多余按键，精准捕捉人类下意识身体直觉，让器物以温润磨砂与柔和微圆角静静溶于生活日常。",
+      "mood_tags": [
+        "静谧亲和",
+        "直觉本能",
+        "温润哑光",
+        "克制留白",
+        "归于日常"
+      ],
+      "form_tags": [
+        "无意识直觉原型",
+        "连续大微圆角",
+        "零接缝一体化外壳",
+        "素雅磨砂树脂与原木",
+        "消隐冗余按键"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F3F1EC",
+        "#D8D5CE",
+        "#C9B194",
+        "#383838",
+        "#A8382B"
+      ],
+      "char_count": 5062,
+      "markdown_rel_path": "艺术家/10-后现代与多元化设计/深泽直人.md",
+      "profile_rel_path": "data/ai_profiles/naoto-fukasawa.json"
+    },
+    {
+      "id": "richard-rogers",
+      "name": "理查德·罗杰斯",
+      "english_name": "Richard Rogers",
+      "aliases": [
+        "Richard George Rogers",
+        "Baron Rogers of Riverside",
+        "RSHP 创始人",
+        "蓬皮杜中心总建筑师"
+      ],
+      "tier": "S",
+      "chapter": "第10章 后现代主义与多元化设计",
+      "movement": "高技派 / 机器美学 / 外骨骼建筑",
+      "era": "1933–2021（活跃期 1967–2020）",
+      "copyright_level": "red",
+      "one_liner": "把结构骨肉、管线血管与垂直电梯全部翻出表皮之外，用红黄蓝绿功能色标与不锈钢桁架解放出无柱自由的民主机器空间。",
+      "mood_tags": [
+        "硬核工业",
+        "精密机械",
+        "明快未来",
+        "都市机器",
+        "透明开放"
+      ],
+      "form_tags": [
+        "外骨骼钢架",
+        "四色功能管线",
+        "外部透明电梯井",
+        "无柱自由空间",
+        "拉索桁架张力"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#0066B3",
+        "#E1251B",
+        "#F7C600",
+        "#009A44",
+        "#C9CFD4"
+      ],
+      "char_count": 5459,
+      "markdown_rel_path": "艺术家/10-后现代与多元化设计/理查德·罗杰斯.md",
+      "profile_rel_path": "data/ai_profiles/richard-rogers.json"
+    },
+    {
+      "id": "robert-venturi",
+      "name": "罗伯特·文丘里",
+      "english_name": "Robert Venturi",
+      "aliases": [
+        "罗伯特·文丘里",
+        "范丘里",
+        "文丘里"
+      ],
+      "tier": "S",
+      "chapter": "第10章 后现代主义与多元化设计",
+      "movement": "美国后现代主义（Postmodernism）建筑与符号学设计奠基人 / 《向拉斯维加斯学习》作者",
+      "era": "1925-2018（巅峰期 1962-1995）",
+      "copyright_level": "red",
+      "one_liner": "痛击“少即是多”、大喊“少即令人厌倦（Less is a bore）”的美国后现代主义开山教父；携手丹尼斯·斯科特·布朗以《向拉斯维加斯学习》重构现代符号与商业趣味",
+      "mood_tags": [
+        "少即令人厌倦",
+        "复杂性与矛盾",
+        "装饰棚屋招牌",
+        "古典符号反讽",
+        "学院派幽默感"
+      ],
+      "form_tags": [
+        "裂缝对称双坡山墙剪影",
+        "二维扁平层板贴面仿古",
+        "大方盒子顶巨大信息招牌",
+        "故意错位窗棂与拱形门廊"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F2EBD9",
+        "#9AB0A6",
+        "#E66C8C",
+        "#F2C14E",
+        "#22252A"
+      ],
+      "char_count": 7955,
+      "markdown_rel_path": "艺术家/10-后现代与多元化设计/罗伯特·文丘里.md",
+      "profile_rel_path": "data/ai_profiles/robert-venturi.json"
+    },
+    {
+      "id": "philippe-starck",
+      "name": "菲利普·斯塔克",
+      "english_name": "Philippe Starck",
+      "aliases": [
+        "菲利普·斯塔克",
+        "斯塔克",
+        "菲利普·史塔克"
+      ],
+      "tier": "S",
+      "chapter": "第10章 后现代主义与多元化设计",
+      "movement": "法国当代“设计顽童” / 民主化塑料流体与非物质幽灵美学宗师",
+      "era": "1949-在世（巅峰期 1982-至今）",
+      "copyright_level": "red",
+      "one_liner": "在餐巾纸上勾出外星榨汁机、把皇室椅化成全透明空气塑料的法国在世鬼才；用“非物质幽灵透明化”与社交话题幽默践行民主化现代设计",
+      "mood_tags": [
+        "透明幽灵消隐",
+        "外星蜘蛛幽默",
+        "民主注塑奢华",
+        "古典巴洛克幽光",
+        "法国顽童哲思"
+      ],
+      "form_tags": [
+        "全透明聚碳酸酯古典剪影",
+        "超细仿生三足抛光铝腿",
+        "一次性注塑无缝流畅曲面",
+        "水晶般空气感折射光边"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F2F6FA",
+        "#C8CFD6",
+        "#1B1D21",
+        "#88C0D0",
+        "#D9468F"
+      ],
+      "char_count": 7556,
+      "markdown_rel_path": "艺术家/10-后现代与多元化设计/菲利普·斯塔克.md",
+      "profile_rel_path": "data/ai_profiles/philippe-starck.json"
+    },
+    {
+      "id": "norman-foster",
+      "name": "诺曼·福斯特",
+      "english_name": "Norman Foster",
+      "aliases": [
+        "诺曼·福斯特",
+        "福斯特勋爵"
+      ],
+      "tier": "S",
+      "chapter": "第10章 后现代主义与多元化设计",
+      "movement": "英国高技派（High-Tech / 结构表现主义）与绿色可持续生态建筑宗师",
+      "era": "1935-在世（巅峰期 1975-至今）",
+      "copyright_level": "red",
+      "one_liner": "1999年普利兹克奖得主与英国高技派生态宗师；用外露斜交菱形钢桁架释放无柱大厅，借镜面太阳漏斗把清澈自然光与绿色未来引入都市天际线",
+      "mood_tags": [
+        "高技结构诚实",
+        "生态阳光漏斗",
+        "斜交网筒流线",
+        "航空轻盈精密",
+        "透明城市民主"
+      ],
+      "form_tags": [
+        "菱形斜交网Diagrid钢框",
+        "外置巨型桁架悬挂无柱厅",
+        "镜面反光日光漏斗天井",
+        "无缝大弧通透绿色幕墙"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F6F8FA",
+        "#DCE1E5",
+        "#C7DCE6",
+        "#6D7780",
+        "#1E242B"
+      ],
+      "char_count": 7837,
+      "markdown_rel_path": "艺术家/10-后现代与多元化设计/诺曼·福斯特.md",
+      "profile_rel_path": "data/ai_profiles/norman-foster.json"
+    },
+    {
+      "id": "michael-graves",
+      "name": "迈克尔·格雷夫斯",
+      "english_name": "Michael Graves",
+      "aliases": [
+        "迈克尔·格雷夫斯",
+        "格雷夫斯"
+      ],
+      "tier": "S",
+      "chapter": "第10章 后现代主义与多元化设计",
+      "movement": "美国后现代建筑与大众微笑家居设计宗师 / 纽约“白派（New York Five）”转型传奇",
+      "era": "1934-2015（巅峰期 1978-2008）",
+      "copyright_level": "red",
+      "one_liner": "从高冷纯白现代派转身拥抱大众烟火的后现代微笑大师；以波特兰大厦定调古典大地彩，更以小鸟水壶与平价百货设计让日常物品令人心头一暖",
+      "mood_tags": [
+        "古典大地三色",
+        "鸣鸟日常微笑",
+        "后现代幽默感",
+        "平价大众美学",
+        "古典方块对称"
+      ],
+      "form_tags": [
+        "稳重圆锥或方台几何底座",
+        "童趣动物微点睛机关",
+        "古典壁柱彩带扁平化",
+        "抛光钢银配大地陶土彩"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F2EAD8",
+        "#CFD4D9",
+        "#6E95A8",
+        "#B55239",
+        "#E3392D"
+      ],
+      "char_count": 7716,
+      "markdown_rel_path": "艺术家/10-后现代与多元化设计/迈克尔·格雷夫斯.md",
+      "profile_rel_path": "data/ai_profiles/michael-graves.json"
+    },
+    {
+      "id": "paula-scher",
+      "name": "保拉·谢尔",
+      "english_name": "Paula Scher",
+      "aliases": [
+        "Pentagram 首位女性合伙人",
+        "纽约公共剧院视觉主脑",
+        "手绘文字地图艺术家",
+        "超级大字排狂人"
+      ],
+      "tier": "S",
+      "chapter": "第11章 当代与可持续数字设计",
+      "movement": "后现代折衷排版 / 都市环境超级平面 (Environmental Graphics) / 手绘数据地图艺术",
+      "era": "1948–（活跃期 1970–至今）",
+      "copyright_level": "red",
+      "one_liner": "将字母放大到撑破画框与建筑外墙，用高声浪木活字挤拼与手绘文字地图把文字直接变成发出都市声响的建筑与绘画。",
+      "mood_tags": [
+        "街头震耳",
+        "大字爆裂",
+        "活力都市",
+        "手绘密度",
+        "犀利直率"
+      ],
+      "form_tags": [
+        "撑破画框超大字体",
+        "多字宽活字错落挤拼",
+        "城市高对比斜切透视字",
+        "密布手绘文字地理图",
+        "字体化建筑空间界面"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#111111",
+        "#E1251B",
+        "#F5D000",
+        "#F4F1EA",
+        "#1E4D8C"
+      ],
+      "char_count": 5237,
+      "markdown_rel_path": "艺术家/11-当代与可持续数字设计/保拉·谢尔.md",
+      "profile_rel_path": "data/ai_profiles/paula-scher.json"
+    },
+    {
+      "id": "don-norman",
+      "name": "唐·诺曼",
+      "english_name": "Don Norman",
+      "aliases": [
+        "Donald Arthur Norman",
+        "用户体验 (UX) 设计之父",
+        "《设计心理学》作者",
+        "NN/g 联合创始人"
+      ],
+      "tier": "S",
+      "chapter": "第11章 当代与可持续数字设计",
+      "movement": "以人为中心的设计 (HCD) / 用户体验 (UX) 与认知人机工程学 / 情感化设计",
+      "era": "1935–（活跃期 1966–至今）",
+      "copyright_level": "red",
+      "one_liner": "痛击‘诺曼门’反人类困惑，以可供性、意符、自然空间映射、防错约束与即时反馈建立有同理心的以人为中心设计秩序。",
+      "mood_tags": [
+        "清晰直觉",
+        "同理善意",
+        "零歧义秩序",
+        "认知安宁",
+        "人机共情"
+      ],
+      "form_tags": [
+        "零歧义视觉意符",
+        "物理空间自然映射",
+        "防错物理/数字约束",
+        "即时状态反馈环",
+        "本能/行为/反思三层次"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#1E5AA8",
+        "#F7F8FA",
+        "#232A34",
+        "#2E9E6B",
+        "#E87A24"
+      ],
+      "char_count": 5413,
+      "markdown_rel_path": "艺术家/11-当代与可持续数字设计/唐·诺曼.md",
+      "profile_rel_path": "data/ai_profiles/don-norman.json"
+    },
+    {
+      "id": "bill-moggridge",
+      "name": "比尔·莫格里奇",
+      "english_name": "Bill Moggridge",
+      "aliases": [
+        "William Grant Moggridge",
+        "交互设计 (IxD) 命名人",
+        "首台翻盖笔记本创造者",
+        "IDEO 联合创始人"
+      ],
+      "tier": "S",
+      "chapter": "第11章 当代与可持续数字设计",
+      "movement": "交互设计 (IxD) 奠基 / 设计思维 (Design Thinking) / 便携式数字硬件先驱",
+      "era": "1943–2012（活跃期 1969–2012）",
+      "copyright_level": "red",
+      "one_liner": "开创交互设计（IxD）学科与翻盖移动计算形态，以太空黑镁合金、琥珀微光屏和设计思维原型共创连接硬件与人的对话。",
+      "mood_tags": [
+        "硬核复古未来",
+        "硅谷共创",
+        "理性洞察",
+        "精巧紧凑",
+        "人机桥梁"
+      ],
+      "form_tags": [
+        "经典翻盖折叠几何",
+        "黑镁合金硬朗折角",
+        "单色电致发光琥珀屏",
+        "设计思维便签原型图解",
+        "实体硬件转轴秩序"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#1C1E22",
+        "#F5A623",
+        "#E6E4DF",
+        "#2D6CDF",
+        "#6B7280"
+      ],
+      "char_count": 5402,
+      "markdown_rel_path": "艺术家/11-当代与可持续数字设计/比尔·莫格里奇.md",
+      "profile_rel_path": "data/ai_profiles/bill-moggridge.json"
+    },
+    {
+      "id": "massimo-vignelli",
+      "name": "玛西莫·维涅里",
+      "english_name": "Massimo Vignelli",
+      "aliases": [
+        "纽约地铁图与导视总设计师",
+        "Unigrid 之父",
+        "《维涅里设计法则》作者",
+        "Unimark 联合创始人"
+      ],
+      "tier": "S",
+      "chapter": "第11章 当代与可持续数字设计",
+      "movement": "现代主义企业识别系统 / 模块化信息架构 (Unigrid) / 城市公共导视系统",
+      "era": "1931–2014（活跃期 1957–2014）",
+      "copyright_level": "red",
+      "one_liner": "秉持‘设计是一体的’，以寥寥经典字体、Unigrid 黑色粗顶栏栅格与 45°/90° 电路线图构筑永恒清晰的现代公共信息秩序。",
+      "mood_tags": [
+        "理性隽永",
+        "公共秩序",
+        "精准隽雅",
+        "语义清晰",
+        "意式智性"
+      ],
+      "form_tags": [
+        "45°/90° 电路拓扑线网",
+        "Unigrid 黑色粗顶栏模块",
+        "黑底白字彩色正圆导视",
+        "寥寥经典字体严格规范",
+        "极高反差红白黑秩序"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#121212",
+        "#FFFFFF",
+        "#E32619",
+        "#0057A8",
+        "#F5B800"
+      ],
+      "char_count": 5199,
+      "markdown_rel_path": "艺术家/11-当代与可持续数字设计/玛西莫·维涅里.md",
+      "profile_rel_path": "data/ai_profiles/massimo-vignelli.json"
+    },
+    {
+      "id": "john-maeda",
+      "name": "约翰·前田",
+      "english_name": "John Maeda",
+      "aliases": [
+        "前田约翰",
+        "《简约法则》作者",
+        "计算设计先驱",
+        "前 RISD 校长"
+      ],
+      "tier": "S",
+      "chapter": "第11章 当代与可持续数字设计",
+      "movement": "计算设计 (Computational Design) / 简约法则 / 生成式数字交互",
+      "era": "1966–（活跃期 1995–至今）",
+      "copyright_level": "red",
+      "one_liner": "将程序代码转化为感性画笔，以‘减去显而易见的、增加有意义的’十条简约法则重塑数字与 AI 时代的极简诗意。",
+      "mood_tags": [
+        "代码诗意",
+        "极简秩序",
+        "数字动态",
+        "敏捷智慧",
+        "理性人本"
+      ],
+      "form_tags": [
+        "算法像素网格",
+        "响应式动态字体",
+        "减明显增意义留白",
+        "几何单点触发",
+        "黑白对比计算矩阵"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#0E1014",
+        "#F4F5F2",
+        "#FF3B30",
+        "#00A8E8",
+        "#8E9299"
+      ],
+      "char_count": 5123,
+      "markdown_rel_path": "艺术家/11-当代与可持续数字设计/约翰·前田.md",
+      "profile_rel_path": "data/ai_profiles/john-maeda.json"
+    },
+    {
+      "id": "victor-papanek",
+      "name": "维克多·帕帕奈克",
+      "english_name": "Victor Papanek",
+      "aliases": [
+        "Victor Joseph Papanek",
+        "《为真实的世界设计》作者",
+        "可持续设计与社会设计鼻祖",
+        "绿色生态设计先驱"
+      ],
+      "tier": "S",
+      "chapter": "第11章 当代与可持续数字设计",
+      "movement": "可持续设计 / 生态设计与仿生学 / 社会负责任设计 (Social Design)",
+      "era": "1923–1998（活跃期 1950–1998）",
+      "copyright_level": "red",
+      "one_liner": "痛斥工业“计划报废”与消费主义废品文化，主张用最低耗能再生材质、DIY 开源构架与仿生智慧为真实人类和地球造物。",
+      "mood_tags": [
+        "生态质朴",
+        "人文关怀",
+        "实用真诚",
+        "可循环再生",
+        "粗砺草根"
+      ],
+      "form_tags": [
+        "免胶可拆解组装",
+        "再生牛皮纸与废料再造",
+        "自然仿生轻量化骨骼",
+        "DIY 矢量说明书图解",
+        "极简低耗实用原型"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#3A5F41",
+        "#C4A47C",
+        "#D96B27",
+        "#EFECE4",
+        "#2B302C"
+      ],
+      "char_count": 5266,
+      "markdown_rel_path": "艺术家/11-当代与可持续数字设计/维克多·帕帕奈克.md",
+      "profile_rel_path": "data/ai_profiles/victor-papanek.json"
+    },
+    {
+      "id": "henri-matisse",
+      "name": "亨利·马蒂斯",
+      "english_name": "Henri Matisse",
+      "aliases": [
+        "野兽派领袖",
+        "水粉剪纸 (Gouaches Découpées) 宗师",
+        "用剪刀绘画现代平面构图源头"
+      ],
+      "tier": "S",
+      "chapter": "第98章 纯艺视觉源头扩展",
+      "movement": "野兽派 (Fauvism) / 晚期水粉剪纸艺术 (Gouaches Découpées) / 现代色彩自主性与纯平面造型革命",
+      "era": "1869–1954（活跃期 1896–1954）",
+      "copyright_level": "yellow",
+      "one_liner": "“用剪刀直接在色彩中雕刻”：终结线描与填色五百年对立，在暖白纸面放出群青蓝、炽朱红与亮黄的纯平生命欢歌。",
+      "mood_tags": [
+        "明朗欢愉",
+        "生命律动",
+        "热烈奔放",
+        "天真澄澈",
+        "轻快自由"
+      ],
+      "form_tags": [
+        "剪刀直剪哑光水粉纸弧线",
+        "群青蓝与高纯原色平涂撞色",
+        "抽象植物叶片与珊瑚有机形",
+        "无投影纯平正负空间互嵌",
+        "极高张力手工切口呼吸边缘"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#1448A8",
+        "#E13C2A",
+        "#F5C71A",
+        "#1D7A4C",
+        "#F7F4EC"
+      ],
+      "char_count": 6471,
+      "markdown_rel_path": "艺术家/98-纯艺视觉源头扩展/亨利·马蒂斯.md",
+      "profile_rel_path": "data/ai_profiles/henri-matisse.json"
+    },
+    {
+      "id": "kitagawa-utamaro",
+      "name": "喜多川歌麿",
+      "english_name": "Kitagawa Utamaro",
+      "aliases": [
+        "喜多川勇助",
+        "紫屋",
+        "江户浮世绘美人画巅峰宗师",
+        "大首绘与云母摺巨匠"
+      ],
+      "tier": "S",
+      "chapter": "第98章 纯艺视觉源头扩展",
+      "movement": "日本江户浮世绘美人画巅峰 (Bijin-ga) / 大首绘特写肖像与云母摺版画革新 / 日本主义平面美学源头",
+      "era": "约 1753–1806（活跃期 1780–1806）",
+      "copyright_level": "green",
+      "one_liner": "将镜头推至肩颈与耳畔细发之间：以撒入云母粉的冷银微光底色，衬出一张绝无西方立体阴影的胡粉清丽东方面容。",
+      "mood_tags": [
+        "幽微婉约",
+        "珠光素净",
+        "私密凝视",
+        "高华清丽",
+        "线韵绝伦"
+      ],
+      "form_tags": [
+        "大首绘半身近景裁切",
+        "云母摺珠光银灰单色底",
+        "毛割发丝微雕生漆墨线",
+        "无阴影胡粉素肌扁平造型",
+        "非对称高机位俯仰视点"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#D6D2C9",
+        "#F5EDE0",
+        "#C94B5A",
+        "#1E1D21",
+        "#7D8C75"
+      ],
+      "char_count": 6567,
+      "markdown_rel_path": "艺术家/98-纯艺视觉源头扩展/喜多川歌麿.md",
+      "profile_rel_path": "data/ai_profiles/kitagawa-utamaro.json"
+    },
+    {
+      "id": "ogata-korin",
+      "name": "尾形光琳",
+      "english_name": "Ogata Kōrin",
+      "aliases": [
+        "法桥光琳",
+        "青青堂",
+        "日本江户琳派集大成宗师",
+        "红白梅图屏风与燕子花图屏风缔造者"
+      ],
+      "tier": "S",
+      "chapter": "第98章 纯艺视觉源头扩展",
+      "movement": "日本江户“琳派 (Rinpa)”平面装饰美学 / 金箔屏风无地平线抽象构成与“溜込”湿墨技法",
+      "era": "1658–1716（活跃期 1690–1716）",
+      "copyright_level": "green",
+      "one_liner": "将屏风抹平为没有地平线的纯金宇宙：在微闪方格金箔上劈出氧化银箔流纹与湿墨滴彩老梅，三百年直通克里姆特与田中一光。",
+      "mood_tags": [
+        "绚烂孤高",
+        "金箔华贵",
+        "极简韵律",
+        "流动玄幽",
+        "东方诗禅"
+      ],
+      "form_tags": [
+        "纯金箔无地平线抽象背景",
+        "氧化泛黑银箔几何流纹",
+        "溜込湿墨水彩渗化苔纹",
+        "高饱和矿物群青与石绿平涂",
+        "左右对开二曲屏风动态剪裁"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#D4AE52",
+        "#1B3D78",
+        "#1B1C1E",
+        "#B8322A",
+        "#3D6E47"
+      ],
+      "char_count": 6780,
+      "markdown_rel_path": "艺术家/98-纯艺视觉源头扩展/尾形光琳.md",
+      "profile_rel_path": "data/ai_profiles/ogata-korin.json"
+    },
+    {
+      "id": "katsushika-hokusai",
+      "name": "葛饰北斋",
+      "english_name": "Katsushika Hokusai",
+      "aliases": [
+        "葛饰为斋",
+        "画狂老人卍",
+        "江户浮世绘风景版画革新宗师",
+        "《富岳三十六景》缔造者"
+      ],
+      "tier": "S",
+      "chapter": "第98章 纯艺视觉源头扩展",
+      "movement": "日本江户浮世绘风景版画革命 (Ukiyo-e Fūkei-ga) / 几何构图与贝罗蓝色彩革新 / 日本主义全球设计源头",
+      "era": "1760–1849（活跃期 1779–1849）",
+      "copyright_level": "green",
+      "one_liner": "将圆弧与等腰三角藏进惊涛骇浪的几何大宗师：用贝罗蓝手擦晕染和极近巨物穿框，把浮世绘升华为欧洲现代平面设计的东方源头。",
+      "mood_tags": [
+        "惊涛狂澜",
+        "静穆永恒",
+        "奇崛构图",
+        "东方诗骨",
+        "刚柔并蓄"
+      ],
+      "form_tags": [
+        "鹰爪飞沫巨浪螺旋弧线",
+        "贝罗蓝木版晕染渐层",
+        "极强近大远小穿框透视",
+        "等腰三角与圆规几何定骨",
+        "锐利粗细抑扬墨线轮廓"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#143B66",
+        "#4E7FA8",
+        "#F2EAD8",
+        "#C45036",
+        "#1D2228"
+      ],
+      "char_count": 6343,
+      "markdown_rel_path": "艺术家/98-纯艺视觉源头扩展/葛饰北斋.md",
+      "profile_rel_path": "data/ai_profiles/katsushika-hokusai.json"
+    },
+    {
+      "id": "pang-xunqin",
+      "name": "庞薰琹",
+      "english_name": "Pang Xunqin",
+      "aliases": [
+        "庞虞铉",
+        "决澜社创始人",
+        "中央工艺美术学院奠基人",
+        "《中国图案集》作者"
+      ],
+      "tier": "S",
+      "chapter": "第99章 中国近现代商业设计扩展",
+      "movement": "中国现代设计教育奠基 / 现代主义决澜社 / 东方历代纹样现代化重组",
+      "era": "1906–1985（活跃期 1925–1985）",
+      "copyright_level": "red",
+      "one_liner": "融合巴黎现代构成主义理智与中国历代漆陶蜡染纹样，以素绢米灰、松石青与赤朱重编现代东方适合纹样体系。",
+      "mood_tags": [
+        "典雅清峻",
+        "决澜先锋",
+        "汉唐气象",
+        "织锦温润",
+        "学理严密"
+      ],
+      "form_tags": [
+        "历代纹样现代几何重组",
+        "适合纹样与四方连续律",
+        "苗族蜡染青赤色块交错",
+        "决澜派铁线与立体构成",
+        "素绢雅致平涂叠染"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#2D6B68",
+        "#B54434",
+        "#D8B26E",
+        "#E8DFD1",
+        "#232629"
+      ],
+      "char_count": 5410,
+      "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/庞薰琹.md",
+      "profile_rel_path": "data/ai_profiles/pang-xunqin.json"
+    },
+    {
+      "id": "zhang-guangyu",
+      "name": "张光宇",
+      "english_name": "Zhang Guangyu",
+      "aliases": [
+        "东方毕加索",
+        "《大闹天宫》造型总设计",
+        "《西游漫记》作者",
+        "中国现代漫画与装饰艺术奠基人"
+      ],
+      "tier": "S",
+      "chapter": "第99章 中国近现代商业设计扩展",
+      "movement": "中国现代装饰艺术 / 民间戏曲立体主义融合 / 现代动漫与商业美术先驱",
+      "era": "1900–1965（活跃期 1918–1965）",
+      "copyright_level": "yellow",
+      "one_liner": "以“毕加索＋城隍庙”的绝妙熔炉，用铁线描刚劲几何轮廓、戏曲夸张比例与年画重彩缔造出中国现代装饰与动画视觉基石。",
+      "mood_tags": [
+        "奇幻瑰丽",
+        "东方狂想",
+        "辛辣诙谐",
+        "庙会神采",
+        "刚劲装饰"
+      ],
+      "form_tags": [
+        "立体几何戏曲脸谱重构",
+        "铁线描夸张轮廓变形",
+        "年画木版强对比块面",
+        "民间皮影剪纸镂空节奏",
+        "东方云纹与火焰几何化"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#D1322B",
+        "#F2B705",
+        "#1E5F74",
+        "#1F1C1A",
+        "#EDE3CE"
+      ],
+      "char_count": 5794,
+      "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/张光宇.md",
+      "profile_rel_path": "data/ai_profiles/zhang-guangyu.json"
+    },
+    {
+      "id": "xu-yongqing",
+      "name": "徐咏青",
+      "english_name": "Xu Yongqing",
+      "aliases": [
+        "徐永清",
+        "徐坪生",
+        "徐宗范",
+        "中国水彩画第一人",
+        "郑徐合璧"
+      ],
+      "tier": "S",
+      "chapter": "第99章 中国近现代商业设计扩展",
+      "movement": "土山湾画馆 / 中国水彩画先驱 / 商务印书馆美术与月份牌",
+      "era": "1880-1953（巅峰期 1905-1935）",
+      "copyright_level": "green",
+      "one_liner": "被誉为“中国水彩画第一人”与商业美术教育宗师，将土山湾西洋透视融入江南烟雨透明水彩，并与郑曼陀开创“郑徐合璧”。",
+      "mood_tags": [
+        "烟雨空灵",
+        "清润文雅",
+        "江南诗意",
+        "学院写实",
+        "温润天光"
+      ],
+      "form_tags": [
+        "湿画水彩天光晕染",
+        "西洋透视×国画意境",
+        "中锋偏锋灵活笔触",
+        "空灵留白虚实相间"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#5C7A78",
+        "#8EA69B",
+        "#C4A882",
+        "#F4EFE4",
+        "#333D3B"
+      ],
+      "char_count": 5889,
+      "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/徐咏青.md",
+      "profile_rel_path": "data/ai_profiles/xu-yongqing.json"
+    },
+    {
+      "id": "hang-zhiying",
+      "name": "杭稚英",
+      "english_name": "Hang Zhiying",
+      "aliases": [
+        "杭穉英",
+        "稚英画室",
+        "杭氏画室",
+        "Hang Zhiying"
+      ],
+      "tier": "S",
+      "chapter": "第99章 中国近现代商业设计扩展",
+      "movement": "中国近现代月份牌巅峰 / 海派商业广告流水线（稚英画室）",
+      "era": "1901-1947（巅峰期 1922-1945）",
+      "copyright_level": "yellow",
+      "one_liner": "月份牌画坛一代盟主与近代首个商业设计事务所“稚英画室”创办人，将擦笔水彩结合喷枪与迪士尼高饱和色彩，缔造“嗲甜糯嫩”海派摩登巅峰。",
+      "mood_tags": [
+        "海派摩登",
+        "娇甜明艳",
+        "十里洋场",
+        "喜庆丰盈",
+        "阳光娇媚"
+      ],
+      "form_tags": [
+        "擦笔结合喷枪晕染",
+        "迪士尼好莱坞高饱和设色",
+        "修长旗袍摩登双姝",
+        "弧形繁花商品展示框"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#E04F5F",
+        "#2A7B76",
+        "#F2C14E",
+        "#F8DFD4",
+        "#241E20"
+      ],
+      "char_count": 6006,
+      "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/杭稚英.md",
+      "profile_rel_path": "data/ai_profiles/hang-zhiying.json"
+    },
+    {
+      "id": "zheng-mantuo",
+      "name": "郑曼陀",
+      "english_name": "Zheng Mantuo",
+      "aliases": [
+        "郑耀先",
+        "曼陀花馆主",
+        "擦笔水彩鼻祖"
+      ],
+      "tier": "S",
+      "chapter": "第99章 中国近现代商业设计扩展",
+      "movement": "中国近现代月份牌商业美术 / 擦笔水彩画派",
+      "era": "1888-1961（月份牌革新巅峰期 1914-1930）",
+      "copyright_level": "yellow",
+      "one_liner": "中国月份牌广告画泰斗与擦笔水彩画法鼻祖，以炭精擦笔打底融合透明水彩罩染出“白里透红”柔焦质感，铸就清润含蓄的海派商业美学。",
+      "mood_tags": [
+        "民国清润",
+        "温婉含蓄",
+        "海派摩登",
+        "粉妆柔光",
+        "商业亲和力"
+      ],
+      "form_tags": [
+        "擦笔炭精柔焦塑形",
+        "透明水彩罩染",
+        "含情直视视线互动",
+        "中西骨相融合"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#F2CFC2",
+        "#D98479",
+        "#7E9A8B",
+        "#F6EFE2",
+        "#5A473E"
+      ],
+      "char_count": 5452,
+      "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/郑曼陀.md",
+      "profile_rel_path": "data/ai_profiles/zheng-mantuo.json"
+    },
+    {
+      "id": "chen-zhifo",
+      "name": "陈之佛",
+      "english_name": "Chen Zhifo",
+      "aliases": [
+        "雪翁 (Xueweng)",
+        "尚美图案馆创始人",
+        "《图案法 ABC》作者",
+        "现代黄筌"
+      ],
+      "tier": "S",
+      "chapter": "第99章 中国近现代商业设计扩展",
+      "movement": "中国现代图案学与染织设计奠基 / 尚美图案馆商业设计 / 现代工笔花鸟革新",
+      "era": "1896–1962（活跃期 1918–1962）",
+      "copyright_level": "yellow",
+      "one_liner": "以《图案法 ABC》构建中国现代染织与图案设计法则，将现代构成主义注入宋元院体工笔，成就“艳而不俗、淡而有味”的雪翁清韵。",
+      "mood_tags": [
+        "清雅高洁",
+        "淡而有味",
+        "细密温润",
+        "书卷静美",
+        "东方织韵"
+      ],
+      "form_tags": [
+        "二方/四方连续织锦格律",
+        "适合纹样几何秩序约束",
+        "游丝铁线勾勒积染",
+        "艳而不俗低饱和设色",
+        "宋元院体花鸟现代构成"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#DFD9C9",
+        "#B84A39",
+        "#5A7D6C",
+        "#C99A49",
+        "#2E3538"
+      ],
+      "char_count": 5261,
+      "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/陈之佛.md",
+      "profile_rel_path": "data/ai_profiles/chen-zhifo.json"
+    },
+    {
+      "id": "tao-yuanqing",
+      "name": "陶元庆",
+      "english_name": "Tao Yuanqing",
+      "aliases": [
+        "陶璇卿",
+        "鲁迅“御用”书籍装帧宗师",
+        "中国现代新文艺装帧先驱",
+        "元庆园主人"
+      ],
+      "tier": "S",
+      "chapter": "第99章 中国近现代商业设计扩展",
+      "movement": "中国现代书籍装帧艺术奠基 / 五四新文化运动平面美学 / 中西融合表现主义版画感",
+      "era": "1893–1929（活跃期 1923–1929）",
+      "copyright_level": "green",
+      "one_liner": "以“新的形、新的色，而又仍是中国的魂”开创五四新文艺书衣体系，借版画剪影、残阳赭红与魏碑题签铸就东方书香象征诗。",
+      "mood_tags": [
+        "凄艳沉郁",
+        "五四哲思",
+        "书卷诗心",
+        "悲怆有力",
+        "简练凝重"
+      ],
+      "form_tags": [
+        "极简木刻版画式剪影",
+        "残阳余晖斜切留白",
+        "宋词意境仕女线描",
+        "书画题签一体共生布局",
+        "古汉画像石几何凝重块"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#C94A32",
+        "#1E2226",
+        "#D6C7A9",
+        "#4F6D6A",
+        "#8C6239"
+      ],
+      "char_count": 5625,
+      "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/陶元庆.md",
+      "profile_rel_path": "data/ai_profiles/tao-yuanqing.json"
+    },
+    {
+      "id": "lei-guiyuan",
+      "name": "雷圭元",
+      "english_name": "Lei Guiyuan",
+      "aliases": [
+        "雷曾憙",
+        "雷悦轩",
+        "中国现代设计之父",
+        "米字格理论宗师"
+      ],
+      "tier": "S",
+      "chapter": "第99章 中国近现代商业设计扩展",
+      "movement": "中国现代设计教育与图案学体系创建 / 新东方几何构图（米字格/格律体）",
+      "era": "1906–1989（活跃期 1927–1989）",
+      "copyright_level": "red",
+      "one_liner": "以《新图案学》和《中国图案作法初探》揭密中国纹样背后的‘米字格/九宫格’科学几何骨架，奠基庄重大方的新东方现代设计秩序。",
+      "mood_tags": [
+        "庄重大方",
+        "几何理序",
+        "东方格律",
+        "典雅浑朴",
+        "学理深厚"
+      ],
+      "form_tags": [
+        "米字格放射对称骨架",
+        "九宫格向心结构",
+        "格律体/喜相逢构图律",
+        "落花流水放射节奏",
+        "漆画与染织几何化抽象"
+      ],
+      "media_tags": [
+        "AI 视频",
+        "UI/网页",
+        "平面/包装",
+        "AI 图像",
+        "空间/工业产品"
+      ],
+      "primary_colors": [
+        "#1E4D3B",
+        "#B83B2A",
+        "#D1A856",
+        "#EFE8DA",
+        "#24292E"
+      ],
+      "char_count": 5363,
+      "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/雷圭元.md",
+      "profile_rel_path": "data/ai_profiles/lei-guiyuan.json"
+    }
+  ]
+}

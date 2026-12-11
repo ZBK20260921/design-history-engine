@@ -1,0 +1,170 @@
+{
+  "id": "antoni-gaudi",
+  "name": "安东尼·高迪",
+  "english_name": "Antoni Gaudí",
+  "aliases": [
+    "戈迪",
+    "安东尼奥·高迪",
+    "高迪",
+    "Antoni Gaudi"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "西班牙加泰罗尼亚现代主义（Catalan Modernisme）",
+  "era": "1852-1926（巅峰创作期 1883-1926）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1926年逝世已满百年），悬链线拱结构、树状柱林空间语法、双曲抛物面与Trencadis碎瓷美学可安全商用再创作。",
+  "one_liner": "加泰罗尼亚建筑鬼才与重力物理学家，拒绝直角直线，独创倒置悬链线拱力学、森林分叉柱与碎瓷拼贴，让石材如生命骨骼与虹光般生长。",
+  "mood_tags": [
+    "神圣狂想",
+    "原始大地感",
+    "奇幻瑰丽",
+    "生物雕塑感",
+    "太阳神殿"
+  ],
+  "form_tags": [
+    "悬链线抛物拱",
+    "树状分叉螺旋柱",
+    "双曲抛物面曲面",
+    "碎瓷拼贴 Trencadis"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "倒置重力悬链线拱（Catenary）：门窗穹顶呈自然受力抛物弧，告别生硬半圆与90度直角",
+    "树干倾斜分叉与骨感结构：微斜石柱在顶部多向分叉托起星孔穹顶，消解外置飞扶壁",
+    "绝不平铺直叙：墙面与阳台呈被海浪风沙雕刻千年的有机波浪石窟肌理",
+    "Trencadis碎瓷光影拼贴：彩色碎陶片完美贴合复杂双曲面并在烈日下反射龙鳞波光",
+    "光影作画圣殿：素雅米白沙石充当画布，借由东西冷暖彩色花窗投射炫目虹彩"
+  ],
+  "color_palette": [
+    {
+      "name": "石灰岩砂米",
+      "hex": "#E2D5BE",
+      "role": "岩石雕塑主基底",
+      "usage": "用于多孔沙石墙面、树状石柱及承接彩窗光影的画布，占约35%"
+    },
+    {
+      "name": "地中海钴蓝",
+      "hex": "#1B6B8A",
+      "role": "海洋碎瓷与东侧冷光",
+      "usage": "用于立面瓷片渐变、天井采光渐变与东侧清晨蓝绿花窗圣光"
+    },
+    {
+      "name": "加泰罗尼亚落日橙",
+      "hex": "#D9822B",
+      "role": "太阳碎瓷与西侧暖光",
+      "usage": "用于西侧夕阳火红光瀑、屋顶鳞片与高活力视觉焦点"
+    },
+    {
+      "name": "赤陶砖红",
+      "hex": "#8C3B2B",
+      "role": "大地暖矿色",
+      "usage": "用于早期砖石建筑与红泥陶片质感锚点"
+    },
+    {
+      "name": "橄榄釉绿",
+      "hex": "#3A5A40",
+      "role": "自然生机过渡色",
+      "usage": "用于陶瓷植物拼贴、龙脊青鳞过渡与深调平衡"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪尚巍手书",
+      "方正粗雅宋（柔角修饰）",
+      "有机雕塑感美术字"
+    ],
+    "latin": [
+      "Fraunces Soft",
+      "Cinzel",
+      "Gaudi Modernisme Display"
+    ],
+    "notes": "字形应带有机雕琢圆润收尾，避免死板机械直角等线体，标题可与拱门轮廓互嵌。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极低机位广角垂直仰拍旋转推升（Extreme Low-angle Wide Spiral Ascent），贴地仰望树状柱林与星孔穹顶；拱门隧道匹配前进转场",
+      "lighting_mood": "东侧7000K冰蓝翠绿冷光束与西侧2400K落日烈橙暖光束对冲穿透彩色花窗，在素白波浪石柱上交织七彩丁达尔光柱",
+      "motion_texture": "多孔石灰岩质感与烈日下碎瓷釉面龙鳞微光闪烁（Iridescent Shimmer），伴随圣殿光线浮尘",
+      "pacing": "宏大敬畏的史诗节奏（4-6秒/镜），适配连续拱门前进穿行剪辑",
+      "prompt_zh": "安东尼·高迪加泰罗尼亚建筑奇观美学分镜，极低机位广角旋转仰拍，高耸入云的倾斜分叉树状螺旋石柱森林与悬链线抛物拱洞，绝对无直角，多孔暖石灰岩砂米墙面，东侧冰蓝翠绿与西侧落日烈橙彩色花窗透射出绚丽丁达尔光束在石柱上交织，屋顶与曲面嵌满闪烁釉光的碎瓷拼贴鳞片（Trencadis），奇幻神圣而充满重力拓扑美感。",
+      "prompt_en": "Antoni Gaudi Catalan Modernisme architectural wonder cinematography, extreme low-angle wide rotating ascent, soaring inclined tree-like branching columns and catenary parabolic arches with zero right angles, porous warm limestone surfaces illuminated by opposing turquoise-blue and sunset-orange stained glass volumetric sunbeams, shimmering glazed trencadis broken ceramic mosaic scales along undulating bone-like curves, sacred surrealist grandeur."
+    },
+    "ui_web": {
+      "aesthetic_direction": "加泰罗尼亚奇幻拱门 UI：温润石灰岩米底色、高瘦悬链线拱门遮罩、碎瓷蓝橙对撞流光",
+      "layout_rules": "全站弃用90度生硬直角，主体视觉模块使用抛物拱门容器（50% 50% 16px 16px / 35% 35% 16px 16px）错落如洞穴柱林",
+      "micro_interaction": "模拟重力摆动的柔和悬链曲线 cubic-bezier(0.37, 0, 0.63, 1)，悬停产生如彩窗日光漫射般的光晕迁移",
+      "css_tokens": ":root { --bg-limestone: #F3EBDC; --bg-sandstone: #E2D5BE; --ink-stone: #231F1D; --accent-cobalt: #1B6B8A; --accent-sunset: #D9822B; --accent-terracotta: #8C3B2B; --radius-catenary: 50% 50% 16px 16px / 35% 35% 16px 16px; --ease-catenary: cubic-bezier(0.37, 0, 0.63, 1); }",
+      "best_for": [
+        "3D/参数化前沿建筑设计工作室",
+        "奇幻游戏世界观官网",
+        "地中海创意文旅与艺术节",
+        "超现实概念交互数字展"
+      ]
+    },
+    "poster_brand": {
+      "composition": "用一道高瘦稳固的悬链线抛物拱切开画面锁定中心主体，外部大面积多孔砂石米白呼吸留白",
+      "craft_finish": "320g+ 粗颗粒矿物石纹纸或蛋壳棉卡，采用多阶深雕刻击凸（Sculptural Emboss）叠加局部炫彩光油釉面",
+      "brand_fit": [
+        "精酿/红酒与地中海风味品牌",
+        "先锋雕塑香氛与家居",
+        "文旅艺术节与戏剧",
+        "创意建筑展陈"
+      ],
+      "brief_template": "以安东尼·高迪有机力学美学主导视觉：完全消除直角矩形框，以高瘦抛物悬链拱作为视觉窗口，融合温润石灰岩砂米肌理与高饱和地中海蓝、落日橙碎瓷彩光，强调生物骨骼雕塑感与烈日神殿般的蓬勃生命力。"
+    },
+    "ai_image": {
+      "prompt_zh": "安东尼·高迪加泰罗尼亚现代主义超现实建筑与艺术设计，完全没有任何直角的有机流体美学，如森林巨树般倾斜分叉的螺旋石灰岩石柱与重力悬链线抛物拱券，仿生骨节流线石材窗框，曲面覆盖地中海钴蓝、落日橙与橄榄釉绿的闪烁碎瓷马赛克拼贴（Trencadis），东冷蓝西暖橙彩色花窗透射出梦幻绚丽的七彩圣光洒在米白多孔沙石表面，宏伟神圣奇幻质感。",
+      "prompt_en": "In the style of Antoni Gaudi, Catalan Modernisme organic architectural masterpiece, strictly zero straight right-angle lines, soaring inclined tree-like branching columns and catenary parabolic arches, undulating limestone bone-like sculptural curves encrusted with shimmering glazed trencadis broken ceramic mosaic in Mediterranean cobalt blue, sunset orange and olive green, luminous stained-glass rainbow light beams bathing porous cream stone interior, awe-inspiring surrealist grandeur.",
+      "negative_prompt": "brutalist straight concrete box, rigid 90-degree rectangular grid, flat minimal grey office, messy cheap graffiti, neon cyberpunk purple, plastic smooth cgi"
+    },
+    "spatial_product": {
+      "form_language": "顺应人体骨骼工学的零棱角平滑反弯曲面，结合双曲抛物面薄壳与悬链受力结构",
+      "materials": "打磨天然多孔砂岩/水磨石、整木手工铣型橡木、不规则釉面碎瓷拼贴、粗犷锻铁藤蔓与彩绘吹制玻璃",
+      "lighting_atmosphere": "借助建筑开窗将冷暖彩色日光直接投射在素白曲面雕塑上，时刻随太阳轨迹流动"
+    }
+  },
+  "anti_patterns": [
+    "直接把花哨廉价贴纸马赛克铺在平面墙上冒充 Trencadis（失去曲面波动与釉面反光）",
+    "乱扭曲却不顾重心与重力支撑逻辑，显得东倒西歪滑稽混乱",
+    "出现生硬的90度直角办公室盒子结构，瞬间破功",
+    "内部光线死气沉沉，忘记高迪靠彩窗与日光造景的核心秘密"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "勒内·拉利克",
+      "role_split": "高迪控悬链线拓扑与双曲仿生骨架 70% / 拉利克控纯白蛋白石磨砂透光质感 30%",
+      "use_case": "去除杂色的超未来纯白神殿概念大片、顶奢空间装置"
+    },
+    {
+      "partner": "维克多·霍塔",
+      "role_split": "高迪控石骨穹顶与彩窗圣光 70% / 霍塔控暴露铸铁铆钉与精巧鞭梢细部 30%",
+      "use_case": "大型奇幻史诗游戏城堡室内、欧洲魔幻题材影视场景"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "圣家堂官方建筑几何与历史档案",
+      "institution": "Basílica de la Sagrada Família",
+      "url": "https://sagradafamilia.org"
+    },
+    {
+      "title": "米拉之家高迪空间（Espai Gaudí）",
+      "institution": "La Pedrera - Casa Milà",
+      "url": "https://www.lapedrera.com"
+    },
+    {
+      "title": "巴特罗之家官方数字导览",
+      "institution": "Casa Batlló",
+      "url": "https://www.casabatllo.es"
+    }
+  ],
+  "char_count": 5594,
+  "markdown_rel_path": "艺术家/03-新艺术运动/安东尼·高迪.md"
+}

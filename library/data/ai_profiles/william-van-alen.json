@@ -1,0 +1,168 @@
+{
+  "id": "william-van-alen",
+  "name": "威廉·范·阿伦",
+  "english_name": "William Van Alen",
+  "aliases": [
+    "克莱斯勒大厦总建筑师",
+    "Art Deco 摩天楼诗人",
+    "太阳拱顶与不锈钢建筑先锋"
+  ],
+  "tier": "S",
+  "chapter": "第04章 装饰艺术运动",
+  "movement": "装饰艺术运动 (Art Deco) / 美式摩天楼爵士浪漫主义 / 不锈钢外立面先锋",
+  "era": "1882–1954（活跃期 1911–1950）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "威廉·范·阿伦逝世于1954年，建筑风格原则已近公有领域，但克莱斯勒大厦目前涉及纽约商业地标图像权限及Chrysler汽车商标权益。商业生成严禁1:1复刻克莱斯勒大厦七层太阳拱精确造型或出现Chrysler汽车标志；须重构拱圈层数与辐射角度做抽象风格衍生。",
+  "one_liner": "首创大规模应用抗蚀不锈钢包覆七重太阳放射拱顶与三角形星芒窗，将汽车机械浪漫与太阳神光铸入摩天云端。",
+  "mood_tags": [
+    "摩天狂想",
+    "金属星芒",
+    "机械炫耀",
+    "爵士镀金",
+    "昂扬升腾"
+  ],
+  "form_tags": [
+    "七层放射太阳拱顶",
+    "三角形辐射星芒窗格",
+    "不锈钢镜面塔尖包覆",
+    "流线机械翼徽浮雕",
+    "退台阶梯对称摩天体量"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "放射太阳同心退台拱（Sunburst Terraced Crown）：多级同心半圆拱套叠渐缩，其上密布向中心聚拢的等腰三角形星芒透光窗",
+    "Nirosta 镜面不锈钢冷光碰撞深红花岗岩：以永不生锈的抗蚀不锈钢冷银高光为主冠，底部配非洲红花岗岩与镀金黄铜稳重奠基",
+    "阶梯对称垂直升腾感：采取极端仰视中轴对称与肩部流线机械飞翼突起装饰，把现代机械文明塑造成昂扬纪念碑"
+  ],
+  "color_palette": [
+    {
+      "name": "Nirosta 镜面不锈钢银",
+      "hex": "#C9D1D9",
+      "role": "绝对灵魂主色",
+      "usage": "塔顶与机械飞翼使用的抗蚀亮银不锈钢光泽"
+    },
+    {
+      "name": "大堂非洲红花岗岩",
+      "hex": "#8E2924",
+      "role": "沉稳高贵重色",
+      "usage": "门厅基座与厚重饰面使用的带矿物纹路非洲深红石材"
+    },
+    {
+      "name": "曼哈顿夜空钢铁深灰",
+      "hex": "#1E242B",
+      "role": "夜晚反衬底色",
+      "usage": "夜幕建筑背景与金属窗框深灰铅色"
+    },
+    {
+      "name": "电梯与大堂镀金黄铜",
+      "hex": "#D4AF37",
+      "role": "奢华镶嵌点睛",
+      "usage": "扇形莲花拼花电梯门、吊灯与细金镶边的爵士时代华贵金"
+    },
+    {
+      "name": "Art Deco 石灰石塔身米白",
+      "hex": "#E8E2D4",
+      "role": "塔身退台基底",
+      "usage": "阶梯状垂直塔身立柱石材与辅助轻盈留白基底"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪润圆或方正启体",
+      "具有三角形锐利转角与窄高竖向张力的摩登美术字"
+    ],
+    "latin": [
+      "Broadway",
+      "Metropolis 1920",
+      "Peignot",
+      "Futura Condensed"
+    ],
+    "notes": "页面顶栏及四角采用三层逐级内缩的阶梯状 Deco 金银双线边框，后衬放射细线光芒"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴着退台摩天大楼米白石柱闪电攀升仰拍，接穿过云层绕银色放射太阳拱顶 180° 黄昏螺旋航拍",
+      "lighting_mood": "曼哈顿黄金落日暖辉与暮蓝晴空在不锈钢菱格板上强烈双色对映，入夜后三角形星芒窗由内亮起暖金光",
+      "motion_texture": "三角形星芒窗阵依层向上次第亮起、不锈钢拼接面板随云影游移产生波浪金属闪耀、镀金扇形电梯门双开",
+      "pacing": "雄浑昂扬、层层攀登至云霄高潮的爵士大乐队（Big Band Jazz）推进节奏",
+      "prompt_zh": "1930年代纽约装饰艺术运动摩天楼建筑奇观大片，广角仰视无人机垂直攀升接黄昏环绕航拍。镜头沿着全新原创设计的阶梯退台摩天大楼垂直石灰石壁柱极速飙升，掠过探出转角的流线不锈钢飞翼雕塑，盘旋至顶部多层退缩镜面不锈钢（#C9D1D9）太阳放射拱顶——成排等腰三角形星芒玻璃窗沿半圆弧层层辐射升至尖顶。落日金辉与暮蓝天光同时折射闪烁，夜幕瞬间星芒窗齐亮暖金光，8K 史诗建筑电影，无克莱斯勒商标。",
+      "prompt_en": "1930s New York Art Deco skyscraper architectural marvel film, dramatic wide low-angle vertical climb into a sunset aerial crown orbit. Camera rockets up ribbed limestone piers past sleek stainless-steel winged corner sculptures to an original multi-tiered radiating Nirosta stainless-steel sunburst crown (#C9D1D9) filled with converging triangular starry windows tapering to a spire. Sunset gold and twilight blue shimmer across faceted steel as warm amber window lights ignite, 8k, no Chrysler trademark."
+    },
+    "ui_web": {
+      "aesthetic_direction": "阶梯镀银太阳拱门奢华桌面交互站：以三层向内缩进的对称阶梯线框、中心放射太阳网格及红花岗岩配亮银金属打造荣光体验",
+      "layout_rules": "绝对中轴对称布局、顶部太阳放射 180° 细线辐射 Hero、卡片采用梯形阶梯切角双细线金属边框",
+      "micro_interaction": "悬停与转场模拟 Art Deco 大堂扇形镶嵌电梯门向两侧顺滑双开，阶梯银框如叶轮逐层点亮银金微光",
+      "css_tokens": "--va-nirosta-steel: #C9D1D9; --va-african-granite: #8E2924; --va-skyline-dark: #1E242B; --va-brass-gold: #D4AF37; --va-limestone-white: #E8E2D4; --va-font-deco: 'Broadway', 'Futura Condensed', 'Source Han Sans CN', sans-serif;",
+      "best_for": [
+        "奢华顶层酒店与私人俱乐部官网",
+        "高端经典机械腕表与豪车展示厅",
+        "爵士与稀世年份酒庄数字殿堂",
+        "高端金融地产地标项目门户"
+      ]
+    },
+    "poster_brand": {
+      "composition": "向上逐级退台收尖的对称塔楼构图：底端厚重深红花岗岩基座上，中上部绽放一把冷银辐射太阳半圆拱扇面",
+      "craft_finish": "深红岩石纹理哑光特种纸配镜面铝箔镀铬银卡双拼，采用居中向两侧平推开启的‘电梯门式礼盒’，表面冷烫放射三角形银线",
+      "brand_fit": [
+        "顶级单一麦芽威士忌与年份香槟盒",
+        "奢华瑞士机械腕表大师盒",
+        "复古奢华男装定制",
+        "地标城市纪念典藏礼"
+      ],
+      "brief_template": "为[品牌/产品]打造 Art Deco 太阳不锈钢礼赞礼盒（严禁 1:1 复刻克莱斯勒大厦七层原顶冠或 Chrysler 商标）：做成向左右平移分开的双开电梯门盒体，主材用非洲红纹理特种暗红纸配亮银镜面冷烫印全新设计的太阳放射三角形拱扇与古铜金阶梯线框。"
+    },
+    "ai_image": {
+      "prompt_zh": "1930年代纽约装饰艺术运动摩天楼建筑概念摄影，极具压迫感与荣耀感的对称垂直广角仰视构图，展现全新原创设计的爵士时代高耸摩天塔冠：阶梯退台米白石灰石向上汇聚，转角伸出流线型抛光不锈钢飞翼雕塑装饰，最顶端高耸着五重阶梯同心半圆弧交叠的 Nirosta 镜面不锈钢（#C9D1D9）太阳放射拱顶，拱面嵌满精密三角形星芒采光窗直至针状尖顶，黄昏晴蓝天空下金属银鳞反射冷冽寒光与暖金斜阳，8K 超清建筑大片。",
+      "prompt_en": "1930s New York Art Deco skyscraper architectural photograph, dramatic symmetrical low-angle view of an original Jazz Age tower crown. Stepped off-white limestone setbacks merge with streamlined polished stainless-steel winged corner sculptures, topped by a dazzling five-tiered concentric radiating Nirosta stainless-steel sunburst crown (#C9D1D9) pierced with converging triangular starry windows tapering to a needle spire under crisp twilight blue and sunset highlights, 8k.",
+      "negative_prompt": "exact Chrysler Building 7-arch crown, Chrysler logo, Empire State Building, ugly concrete brutalism, rusty ruins, messy neon cyberpunk, soft floral Art Nouveau vines, cartoon, blurry"
+    },
+    "spatial_product": {
+      "form_language": "空间入口与大型陈列门头做五级对称向内退缩的不锈钢包边红花岗岩拱门，天花灯光做放射三角形扇形槽灯，器物表面精雕菱格退台线脚",
+      "materials": "拉丝及镜面 316/Nirosta 不锈钢板、非洲红花岗岩或深红大理石、镀金黄铜嵌入细条、异域深木拼花与磨砂几何压花玻璃",
+      "lighting_atmosphere": "阶梯拱圈内侧暗藏向上洗光的暖金光带，在不锈钢冷银反光表面折射出极尽辉煌的冷暖交错金属光华"
+    }
+  },
+  "anti_patterns": [
+    "严禁在未加重构的情况下直接 1:1 复刻克莱斯勒大厦完全一致的七层原冠外观及 Chrysler 汽车商标字样",
+    "严禁做成缺乏结构纵深和不锈钢反射光阶的扁平粗糙锯齿剪贴画",
+    "严禁使用暗淡发灰发黑的铁皮质感取代清冽闪耀的镜面抗蚀不锈钢银光",
+    "严禁混入柔曼枝蔓的新艺术派有机花草图案破坏刚毅向上的机械射线礼赞"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "卡桑德尔",
+      "role_split": "范·阿伦提供立体不锈钢放射拱门、飞翼雕塑与红石金属质感；卡桑德尔注入极致平面仰角气动透视与喷绘线条速度感",
+      "use_case": "传奇机械腕表百年庆典短片、奢华酒饮高端城市地标联名视觉"
+    },
+    {
+      "partner": "让·杜南",
+      "role_split": "范·阿伦主外——不锈钢星芒摩天外框与建筑结构威仪；杜南主内——黑朱天然大漆镶嵌电梯面板与碎蛋壳沙龙内景",
+      "use_case": "顶级私人高空俱乐部全案空间设计、奢华跨界限量珍宝礼盒"
+    },
+    {
+      "partner": "诺曼·福斯特",
+      "role_split": "范·阿伦献上太阳辐射阶梯几何荣光与建筑神圣向上仪式感；福斯特以现代参数化斜三角网格与生态通风摩天科技重构未来大厦",
+      "use_case": "新世纪赛博乌托邦/太阳朋克未来都市超高层地标视觉设定"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA Collection — Art Deco Architecture & Design",
+      "institution": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "The Metropolitan Museum of Art — 20th-Century Design Archive",
+      "institution": "The Met",
+      "url": "https://www.metmuseum.org/art/collection"
+    }
+  ],
+  "char_count": 5287,
+  "markdown_rel_path": "艺术家/04-装饰艺术运动/威廉·范·阿伦.md"
+}

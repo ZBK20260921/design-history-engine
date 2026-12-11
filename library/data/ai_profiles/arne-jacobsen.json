@@ -1,0 +1,162 @@
+{
+  "id": "arne-jacobsen",
+  "name": "阿恩·雅各布森",
+  "english_name": "Arne Jacobsen",
+  "aliases": [
+    "阿恩·雅各布森",
+    "雅各布森",
+    "雅各布逊"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "丹麦现代功能主义“整体设计（Total Design / Gesamtkunstwerk）”建筑与工业器物宗师",
+  "era": "1902-1971（巅峰期 1938-1970）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1971年逝世（版权延续至2041年底），Fritz Hansen(Ant/Series 7/Egg/Swan椅)、Stelton(Cylinda-Line不锈钢餐具)及Louis Poulsen(AJ灯具)对上述传奇单品三维商业外观与商标执行全球极严打假维权；商用打样、软装及AI生图绝对严禁复刻上述具名椅灯壶造型及商品名，只安全抽象调用“冷静海雾青灰玻璃幕墙直角框架撞零直线流体包裹曲面+无焊缝正圆柱拉丝不锈钢器皿+海雾灰青配焦糖鞍革总体设计配色”",
+  "one_liner": "一手包办SAS皇家酒店从玻璃幕墙到黄油刀的丹麦总体设计巨匠；以冷峻幕墙方盒对撞零直线流体曲线与无焊缝圆柱拉丝不锈钢优雅半个世纪",
+  "mood_tags": [
+    "总体设计统筹",
+    "海雾青冷玻璃",
+    "零直线软包裹",
+    "圆柱不锈极简",
+    "哥本哈根贵族"
+  ],
+  "form_tags": [
+    "冷静直角玻璃幕墙框",
+    "连续有机包裹无直线壳",
+    "纤细不锈钢圆管微收脚",
+    "无焊缝正圆柱几何器皿"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "冷静直角玻璃框架×零直线流体壳体对撞：用纤细青灰直方窗格建立高雅秩序，内部置入全无生硬直线的包裹曲面",
+    "全链路总体设计一致性（Total Design）：从外立面、按钮字标到桌面金属容器严格服从同一套家族比例规律",
+    "蜂腰流线薄壳力学：借极其纤薄却腰部内收的连续弹性壳面与细瘦金属脚架创造优雅失重轻盈感",
+    "无焊缝正圆柱纯粹拉丝不锈钢：弃用复杂异形曲面，以纯正圆筒配锐利干脆的小切嘴定格百年极简贵气",
+    "严守红色版权零复刻底线：绝对禁用蛋椅、天鹅椅、七号椅、蚂蚁椅、AJ灯及Cylinda-Line原形与商品名"
+  ],
+  "color_palette": [
+    {
+      "name": "哥本哈根海雾灰",
+      "hex": "#DCE0E2",
+      "role": "冷冽海港主底",
+      "usage": "占35%，北欧阴天海雾空气感与浅冷精细水磨石大堂主底色"
+    },
+    {
+      "name": "皇家玻璃幕墙青",
+      "hex": "#5C787F",
+      "role": "建筑幕墙特征色",
+      "usage": "占25%，带灰调水泽蓝绿的极高雅建筑玻璃与结构分区色"
+    },
+    {
+      "name": "极简拉丝钢银",
+      "hex": "#B9BFC4",
+      "role": "工业精密银泽",
+      "usage": "占20%，无焊缝细腻哑光拉丝18/8不锈钢容器与铝压条光泽"
+    },
+    {
+      "name": "焦糖鞍革棕",
+      "hex": "#9B5630",
+      "role": "温润贵族焦点",
+      "usage": "占12%，点亮冷灰空间、随岁月愈发油润发亮的天然全粒面鞍革"
+    },
+    {
+      "name": "建筑墨铅黑",
+      "hex": "#1F2427",
+      "role": "窗棂与字墨线",
+      "usage": "占8%，超纤细玻璃窗框线条、电木把手与锐利克制字体主墨"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪旗黑 Light",
+      "思源黑体 Regular"
+    ],
+    "latin": [
+      "Futura",
+      "Helvetica Neue Light",
+      "Akzidenz-Grotesk"
+    ],
+    "notes": "冷静、均衡且具皇家现代建筑导视气质的无衬线清晰排版，切忌花哨杂乱混搭"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "平稳丝滑的建筑轨道推镜：自海雾青灰玻璃幕墙直角走廊优雅扫入零直线焦糖鞍革流畅弧形壁龛，再定格无缝圆柱拉丝不锈钢器皿微光（禁蛋椅/天鹅椅/七号椅/AJ灯/Cylinda壶）",
+      "lighting_mood": "5200K清冷哥本哈根海港阴天漫射日光结合壁龛深处3000K极微弱暖金光轻抚鞍革纹理",
+      "motion_texture": "细腻哑光拉丝钢筒随镜头慢移流淌出一丝银白高光带、玻璃窗外海雾云影缓动",
+      "pacing": "优雅冷静如古典弦乐行板（每镜3-5秒），采用直线窗框转有机弧形几何匹配剪辑",
+      "prompt_zh": "阿恩·雅各布森丹麦现代主义“总体设计（Total Design）”刚柔对比建筑器物美学原创概念分镜（绝对严禁出现蛋椅 Egg Chair、天鹅椅 Swan Chair、七号椅 Series 7、蚂蚁椅 Ant Chair、AJ 灯具及 Stelton Cylinda-Line 壶具原型），哥本哈根极简现代设计酒店大堂走廊之内，5200K 清冽海港散射日光透过建筑墨铅黑(#1F2427)纤细窗棂与皇家玻璃幕墙青(#5C787F)透明玻璃幕墙铺满哥本哈根海雾灰(#DCE0E2)洁净水磨石地坪，前景流畅连接一座纯原创零直线流体包裹型雕塑弧面壁龛，内部衬以温润高级的焦糖鞍革棕(#9B5630)全粒面皮革，台面静置一组纯原创无焊缝正圆柱形极简拉丝不锈钢(#B9BFC4)雕塑器皿，平滑如丝绸的建筑轨道推拉微距运镜。",
+      "prompt_en": "Original Danish Modern Total Design architectural cinematography inspired by Arne Jacobsen philosophy (strictly NO Egg chair, NO Swan chair, NO Series 7, NO Ant chair, NO AJ lamp and NO Stelton Cylinda-Line replicas), inside a refined mid-century Copenhagen modern design lobby where 5200K cool coastal overcast daylight filters through slim dark charcoal mullions #1F2427 and muted curtain-wall sea-glass blue-gray #5C787F onto coastal mist gray #DCE0E2 terrazzo floors, smoothly juxtaposed against an original seamless organic zero-straight-line curved gallery niche lined in rich caramel saddle leather #9B5630, and sleek original seamless cylindrical brushed stainless steel #B9BFC4 minimalist vessels resting cleanly, silky architectural tracking dolly glide."
+    },
+    "ui_web": {
+      "aesthetic_direction": "海雾青灰冷静窗格布局 × 零直线全胶囊流体焦糖鞍革焦点总体 UI",
+      "layout_rules": "用哥本哈根海雾灰 #DCE0E2 与皇家幕墙青 #5C787F 配合 1px 墨铅黑 #1F2427 建筑框线搭出刚性网格，核心按钮与展卡采用 9999px 全胶囊或流体弧面对比，重点买单行动钮采用焦糖鞍革棕 #9B5630",
+      "micro_interaction": "北欧贵族丝滑匀速缓动 cubic-bezier(0.2, 0.8, 0.2, 1) (320ms)，悬停泛起拉丝钢银光边微移",
+      "css_tokens": ":root { --aj-bg: #DCE0E2; --aj-teal: #5C787F; --aj-steel: #B9BFC4; --aj-saddle: #9B5630; --aj-ink: #1F2427; --aj-radius: 9999px; --aj-font: 'Futura', 'Helvetica Neue Light', sans-serif; }",
+      "best_for": [
+        "高端精品设计酒店官网",
+        "北欧轻奢腕表与独立音频硬件站",
+        "现代建筑设计与艺术画廊平台",
+        "追求全链路一致性的高奢品牌官网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "外方内圆二元秩序：外部海雾灰青严密直方礼盒结构配细银边框，开启瞬间内藏无缝流体焦糖皮革感内腔或正圆柱金属容器意象（禁名椅名壶外形）",
+      "craft_finish": "哥本哈根雾灰与灰青哑光特种艺术纸配拉丝银箔局部细线烫印腰封，内托使用温润焦糖鞍革质感植鞣纸压型无缝流线衬槽",
+      "brand_fit": [
+        "高端设计酒店限定伴手礼与香氛",
+        "精品男士理容与极简腕表礼盒",
+        "高级茶咖不锈钢随行器皿礼盒"
+      ],
+      "brief_template": "抽象提炼阿恩·雅各布森“总体设计刚柔对比、无缝圆柱拉丝不锈钢美学与海雾灰青撞焦糖鞍革高贵配色”打造本款礼盒（严禁复刻蛋椅、天鹅椅、七号椅、蚂蚁椅、AJ灯及Cylinda-Line原型与品牌字眼）：外盒采用哥本哈根海雾灰（#DCE0E2）与皇家幕墙青（#5C787F）直方精装结构配极简拉丝钢银（#B9BFC4）细烫框，抽屉内衬呈现温润焦糖鞍革棕（#9B5630）皮感无缝流体凹槽配建筑墨铅黑（#1F2427）克制导视字标，尽显北欧皇室现代贵族气质。"
+    },
+    "ai_image": {
+      "prompt_zh": "阿恩·雅各布森丹麦现代功能主义“总体设计（Total Design）”建筑与器物哲学启发（绝对严禁生成 Egg Chair 蛋椅、Swan Chair 天鹅椅、Series 7 七号椅、Ant Chair 蚂蚁椅、AJ Lamp 斜切灯以及 Stelton Cylinda-Line 茶壶水杯任何已知具名原型造型），纯原创哥本哈根现代主义高端艺术酒店大堂空间与桌面金属极简静物摄影：高挑开阔的室内空间由建筑墨铅黑#1F2427纤细工字窗棂与皇家玻璃幕墙青#5C787F透明大幕墙框定出理性冷静直角结构，窗外弥漫哥本哈根海雾灰#DCE0E2淡雅冷光；室内正中安置一座纯原创零直线、完全无缝顺滑流体曲面的雕塑级艺术休息弧形隔断壁龛，内部温柔铺贴温润油亮的焦糖鞍革棕#9B5630全粒面马鞍牛皮；一旁素雅水磨石矮台上静立着几只纯原创极简正圆柱形、毫无焊缝瑕疵的极简拉丝钢银#B9BFC4桌面艺术器皿与黑把手细节",
+      "prompt_en": "Original Danish Modern Total Design architectural interior and minimalist stainless steel craft composition inspired by Arne Jacobsen philosophy (strictly NO Egg chair, NO Swan chair, NO Series 7, NO Ant chair, NO AJ lamp and NO Stelton Cylinda-Line replicas), an ultra-refined sunlit Copenhagen modern lobby framed by slender dark charcoal mullions #1F2427 and cool muted sea-glass curtain wall blue-gray #5C787F overlooking coastal mist #DCE0E2, pairing an original seamless sculpted curved partition niche lined in supple caramel saddle leather #9B5630 with crisp slender brushed stainless steel #B9BFC4 cylindrical tabletop vessels on a pale terrazzo plinth, calm balanced northern daylight architectural photography",
+      "negative_prompt": "Egg chair replica, Swan chair replica, Series 7 chair, Ant chair 3100, AJ lamp, Stelton Cylinda-Line pitcher, Fritz Hansen catalog, messy ornate Victorian clutter, cheap neon pink LED, rustic country log cabin, bright saturated rainbow plastic"
+    },
+    "spatial_product": {
+      "form_language": "总体设计全要素一体化协同 + 直方冷幕墙窗框嵌套全无直线流体皮革壁龛 + 正圆柱无焊缝极简拉丝钢器具（全原创形态）",
+      "materials": "细腻拉丝18/8不锈钢、全粒面植鞣焦糖马鞍皮、低反射海雾青钢化玻璃幕墙配细黑铝框及超细米白水磨石",
+      "lighting_atmosphere": "冷静精致、贵族优雅却又不失一抹全粒面鞍革温润光辉的哥本哈根顶奢现代设计会客厅"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目或AI生图中违规复刻Fritz Hansen与Stelton严密维权的蛋椅、天鹅椅、七号椅、蚂蚁椅、AJ灯及Cylinda-Line壶",
+    "忽视“整体设计协调原则”导致字体、餐具、建筑各演各的陷入杂牌拼凑感",
+    "把温润高级的焦糖鞍革红棕错配成塑料廉价亮橘色破坏北欧贵族冷静感",
+    "只学冷硬直方幕墙忘记在空间中央置入零直线有机曲线导致彻底变成冰冷写字楼"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "汉斯·瓦格纳",
+      "role_split": "雅各布森冷静海雾灰青整体建筑协调感 55% / 瓦格纳温润手工细木工榫卯温度 45%",
+      "use_case": "双红去原型丹麦双骄合体：顶奢现代酒店设计、私人美术馆与高阶北欧生活美学住宅"
+    },
+    {
+      "partner": "沃尔特·多温·提格",
+      "role_split": "雅各布森零直线有机包覆曲率与正圆柱极简器皿 60% / 提格古典黄金比例平行镀铬细条 40%",
+      "use_case": "高端腕表官网、轻量精品音频硬件设计及极简高精密消费品全案"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Designmuseum Danmark 阿恩·雅各布森总体设计档案",
+      "institution": "Designmuseum Danmark",
+      "url": "https://designmuseum.dk/en/"
+    },
+    {
+      "title": "MoMA 阿恩·雅各布森馆藏检索",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 7687,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/阿恩·雅各布森.md"
+}

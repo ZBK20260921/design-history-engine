@@ -1,0 +1,162 @@
+{
+  "id": "hermann-muthesius",
+  "name": "赫尔曼·穆特修斯",
+  "english_name": "Hermann Muthesius",
+  "aliases": [
+    "穆特修斯",
+    "赫尔曼·穆特休斯"
+  ],
+  "tier": "S",
+  "chapter": "第05章 现代主义设计的萌起",
+  "movement": "德意志制造联盟（Deutscher Werkbund）",
+  "era": "1861-1927（巅峰期 1904-1914）",
+  "copyright_level": "green",
+  "copyright_guardrail": "1927年逝世已全面进入公有领域，可安全无限制商用与二次转译，避免直接盗用第三方摄影师的现代建筑实拍版权照片即可",
+  "one_liner": "德意志制造联盟缔造者与工业典型化（Typisierung）理论先驱，推动设计从孤品手工走向诚实、标准化的大工业理性秩序",
+  "mood_tags": [
+    "实事求是",
+    "工业典型化",
+    "理性克制",
+    "德意志秩序",
+    "诚实建造"
+  ],
+  "form_tags": [
+    "L型功能布局",
+    "标准化模数网格",
+    "素面灰泥红砖体块",
+    "规整白漆格栅大窗"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "实事求是（Sachlichkeit）高于一切虚荣造型：体块与界面由使用功能自然生长，不强求对称，不套用历史风格外壳",
+    "典型化与标准化（Typisierung）：追求千锤百炼的最佳通用标准型制与清晰模数重复，反对为炫技制造怪异孤品",
+    "诚实材料本色（素白灰泥×深栎木×素烧砖红）：暴露天然肌理与接缝逻辑，拒绝虚假贴皮与冗余线脚",
+    "从沙发靠垫到城市建设的整体现代文化（Gesamtkultur）：产品、版式与空间共享同一套冷静理性的比例尺",
+    "明净通透的白格窗与充足自然天光：用规整细格采光体系彻底取代维多利亚式的阴郁繁杂"
+  ],
+  "color_palette": [
+    {
+      "name": "米白灰泥",
+      "hex": "#EBE6DC",
+      "role": "底色",
+      "usage": "占40%，作为建筑外墙灰泥、无涂布书纸与网页温暖素净基底"
+    },
+    {
+      "name": "德国工业灰",
+      "hex": "#4A4F54",
+      "role": "主色",
+      "usage": "占30%，用于严格模数网格线、铸铁钢构、UI边框与标题主色"
+    },
+    {
+      "name": "深栎木褐",
+      "hex": "#5C4332",
+      "role": "辅色",
+      "usage": "占15%，源自木蜡油实木梁柱与诚实榫卯家具原材"
+    },
+    {
+      "name": "砖红陶瓦",
+      "hex": "#9A4B38",
+      "role": "点缀",
+      "usage": "占10%，用于坡屋顶陶瓦、清水砖壁炉或界面内极克制的焦点高亮"
+    },
+    {
+      "name": "深炭墨",
+      "hex": "#1E2022",
+      "role": "深墨",
+      "usage": "占5%，用于印刷正文铅字与精准阴影锚点"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Medium",
+      "汉仪旗黑",
+      "方正兰亭黑"
+    ],
+    "latin": [
+      "DIN Next",
+      "Akzidenz-Grotesk",
+      "Futura"
+    ],
+    "notes": "讲究德国标准工程制图般的字距均整、层级分明，忌用繁琐装饰花体与过分纤细炫技体"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "眼平高度（1.6m）三脚架定镜、水平轨道平稳横移（Lateral Tracking）或沿着标准化走廊中轴线匀速推进",
+      "lighting_mood": "5200K 柏林清澈中性日光穿过规整白漆格栅大窗均匀洒入，辅以 2900K 壁炉或工作台灯微暖平衡",
+      "motion_texture": "亚麻白纱帘微风轻拂、实木与素面灰泥上的缓慢日光位移、人物严谨从容的日常操作",
+      "pacing": "均匀稳重硬切（每镜2.5-4秒），利用窗框/门框直线对齐做精准匹配转场",
+      "prompt_zh": "赫尔曼·穆特修斯德意志制造联盟理性主义美学分镜，柏林清晨5200K清澈自然天光穿过规整白色方格落地大窗，均匀洒满米白灰泥墙面与深栎木实木书桌，空间完全摒弃繁琐雕花线脚，所有门窗家具呈现严谨的标准化模数比例与诚实原材肌理，水平轨道平稳匀速移动，客观、克制、实事求是的德意志现代设计启蒙电影质感。",
+      "prompt_en": "Hermann Muthesius Deutscher Werkbund rationalist cinema, calm steady eye-level lateral dolly shot through an honest modernist interior bathed in clear 5200K Berlin daylight streaming through crisp white grid muntin windows, bare cream stucco walls, dark oiled oak joinery, terracotta brick accents, zero historicist ornament, strict Typisierung modular order and Sachlichkeit clarity, understated German architectural documentary lighting."
+    },
+    "ui_web": {
+      "aesthetic_direction": "德意志标准秩序感 B2B 与工程规范美学（Sachlichkeit Design System）",
+      "layout_rules": "严格遵循 8px 步进基准模数与 12 栏工业栅格，统一 0-2px 极微倒角与 1px 清晰钢灰边框，无多余弥散阴影与浮夸渐变",
+      "micro_interaction": "140ms-200ms 干脆线性减速曲线 cubic-bezier(0.22, 1, 0.36, 1)，聚焦状态用砖红陶瓦细线切换，禁用夸张弹性动画",
+      "css_tokens": ":root { --hm-bg: #EBE6DC; --hm-surface: #F5F2EB; --hm-ink: #1E2022; --hm-steel: #4A4F54; --hm-oak: #5C4332; --hm-accent: #9A4B38; --hm-radius: 2px; }",
+      "best_for": [
+        "Design System 设计系统官网",
+        "精密工业与制造业B2B平台",
+        "建筑工程规划SaaS",
+        "理性长文与知识库工具"
+      ]
+    },
+    "poster_brand": {
+      "composition": "效仿《制造联盟年鉴》黄金比例矩形双栏线框结构，顶部铭牌徽章+中部高清客观产品图+底部齐平规格说明书式排版",
+      "craft_finish": "300g+ 环保无涂布再生灰卡或米白棉麻触感纸，搭配无墨压凹模数网格线与哑光专色砖红/工业灰印刷，禁高亮覆膜",
+      "brand_fit": [
+        "德国精密工具与机电设备",
+        "高定建筑设计与人文出版物",
+        "极简可持续家居与生活器物"
+      ],
+      "brief_template": "采用穆特修斯“典型化”标准化模数统合全系包装尺寸，选用无涂布米白再生卡纸（#EBE6DC）配工业灰（#4A4F54）工程铭牌字体，彻底去除装饰花边，仅以砖红（#9A4B38）标明核心规格差异。"
+    },
+    "ai_image": {
+      "prompt_zh": "赫尔曼·穆特修斯德意志制造联盟风格，实事求是理性主义建筑与日常器物设计，米白粗抹灰泥墙面，深色实木栎木结构，素烧砖红陶瓦屋顶与点缀，整齐白色方格长窗引入充沛自然日光，标准化模数几何家具与素净工业陶瓷器皿，彻底去除维多利亚花边与历史仿古雕花，诚实材料本色，5200K干净中性自然光照，建筑纪实摄影构图",
+      "prompt_en": "Hermann Muthesius and Deutscher Werkbund aesthetic, Das englische Haus inspired functional architecture and Typisierung industrial design, honest raw materials of warm cream lime stucco, dark natural oak wood, terracotta red brick, industrial steel gray #4A4F54 accents, crisp white grid windows with bright natural daylight, completely devoid of ornamental flourishes or historicist moldings, rational modular proportions, Sachlichkeit clarity, architectural photography, 5200K light",
+      "negative_prompt": "ornate Victorian filigree, baroque moldings, gilded gold rococo, glossy plastic textures, neon cyberpunk colors, messy chaotic clutter, whimsical fantasy curves, excessive floral patterns, fake marble veneer, dramatic noir dark shadows, over-saturated colors"
+    },
+    "spatial_product": {
+      "form_language": "功能主导的 L 形/矩形功能体块与严密模数门窗比例；工业产品呈现可通用互换的标准化基础几何形体",
+      "materials": "粗抹矿物灰泥墙、红褐素烧粘土砖瓦、木蜡油实木深栎木、哑光冷轧黑铁、素白陶瓷与天然亚麻棉织",
+      "lighting_atmosphere": "均匀充沛的 5200K 白色格栅自然天光，彻底扫除阴沉矫饰，营造清净、体面、物尽其用的理性日常生活秩序"
+    }
+  },
+  "anti_patterns": [
+    "缺少白色格子窗比例与大面积灰泥留白，退化成土味仿古红砖农家乐",
+    "把典型化做成枯燥粗糙、毫无温润比例与材质触感的死板后台表格",
+    "偷偷混入新艺术运动花蔓或古典柱式雕花，背叛实事求是原则",
+    "大面积使用廉价镜面镀铬或高光塑料材质，丢失木石工业原材诚实感"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "彼得·贝伦斯",
+      "role_split": "穆特修斯标准化生活网格与温润材色 70% / 贝伦斯重工企业VI符号与黄铜精密感 30%",
+      "use_case": "高端精密制造业、汽车工业、B2B企业级软件与设计系统"
+    },
+    {
+      "partner": "威廉·莫里斯",
+      "role_split": "穆特修斯功能空间与格栅秩序 65% / 莫里斯手工亚麻织物与植物温情 35%",
+      "use_case": "人文出版、高定有机家居生活品牌、静谧乡村度假建筑"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "德国制造联盟档案馆馆藏",
+      "institution": "Werkbundarchiv – Museum der Dinge",
+      "url": "https://www.museumderdinge.org/"
+    },
+    {
+      "title": "柏林国家博物馆建筑与艺术图书馆",
+      "institution": "Staatliche Museen zu Berlin",
+      "url": "https://www.smb.museum/en/"
+    }
+  ],
+  "char_count": 6384,
+  "markdown_rel_path": "艺术家/05-现代主义萌起/赫尔曼·穆特修斯.md"
+}

@@ -1,0 +1,168 @@
+{
+  "id": "cfa-voysey",
+  "name": "查尔斯·沃赛",
+  "english_name": "C. F. A. Voysey",
+  "aliases": [
+    "Charles Francis Annesley Voysey",
+    "心形符号建筑师与图案大师",
+    "英伦田园清新主义宗师",
+    "英国现代住宅先驱"
+  ],
+  "tier": "S",
+  "chapter": "第02章 工艺美术运动",
+  "movement": "工艺美术运动 (Arts and Crafts Movement) / 英国乡土住宅革新 / 早期现代扁平图案",
+  "era": "1857–1941（活跃期 1883–1930）",
+  "copyright_level": "green",
+  "copyright_guardrail": "查尔斯·沃赛逝于1941年已逾80年，其核心风格语言（心形镂空符码、白拉毛灰泥水平住宅及扁平自然花鸟纹样）已进入国际公有领域（Public Domain）。可安心衍生使用；唯避免直接商用现代机构（如V&A或商业复刻品牌）带独立摄影版权的实物馆藏原拍图。",
+  "one_liner": "扫除维多利亚阴沉繁重，以洁白灰泥水平住宅、对称心形镂空暖意与扁平鸟树纹样敲开现代轻盈家居设计大门。",
+  "mood_tags": [
+    "清新田园",
+    "温暖诚朴",
+    "扁平童趣",
+    "宁静庇护",
+    "明朗英伦"
+  ],
+  "form_tags": [
+    "对称心形镂空符码",
+    "洁白粗糙拉毛灰泥外墙",
+    "水平长窗与低坡宽檐屋顶",
+    "扁平化鸟虫树影对称墙纸",
+    "素雅高背直条橡木家具"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "去繁留白的田园清新革命：以粗糙白灰泥米白打底保持 45% 透气空间，低重心水平长窗搭配素面浅原橡木，彻底驱散维多利亚黑暗沉闷",
+    "绝对扁平的自然图形化（Flat Silhouettes）：知更鸟、郁金香、树木严格去 3D 体积厚阴影，仅凭纯净对称平面色块平涂构筑欢快韵律",
+    "对称心形（Heart Motif）家园印记：在直条实木靠背、金属门扣或排版分隔间巧设端庄对称心形符号，用人文善意融化现代几何理性"
+  ],
+  "color_palette": [
+    {
+      "name": "乡村别墅白灰泥米白",
+      "hex": "#F4F1E8",
+      "role": "绝对清新主底",
+      "usage": "白拉毛灰泥墙面与壁纸留白般的温润清爽主底色"
+    },
+    {
+      "name": "英伦田园苔藓草绿",
+      "hex": "#4F7252",
+      "role": "核心自然生机色",
+      "usage": "绿百叶窗框、植物叶片与生态交互主打的温润森野绿"
+    },
+    {
+      "name": "沃赛镂空心形暖朱红",
+      "hex": "#B83A32",
+      "role": "灵魂情感焦点",
+      "usage": "心形符号、郁金香花蕊与暖陶瓦屋顶的诚挚情感点睛红"
+    },
+    {
+      "name": "素面英伦橡木棕",
+      "hex": "#8E6743",
+      "role": "朴素家具骨架色",
+      "usage": "未涂浓重暗漆的英国白橡木自然直线条框与家具暖木色"
+    },
+    {
+      "name": "林间小鸟石板雾蓝",
+      "hex": "#5B7B8C",
+      "role": "宁静呼吸衬托色",
+      "usage": "扁平林鸟剪影与湖区石板地砖的清澈柔和灰蓝调"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源宋体 Light/Regular 搭配方正兰亭细黑或温和人文圆柔字体",
+      "保留大面积白灰泥般清朗留白"
+    ],
+    "latin": [
+      "Gill Sans",
+      "Johnston Sans",
+      "Caslon"
+    ],
+    "notes": "模仿低墙裙比例构图压稳下三分之一视觉底座，在章节间放入精巧对称心形树叶分节符"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "穿过阳光下的白拉毛灰泥门廊缓慢推进，落至水平玻璃长窗前素面橡木心形镂空椅与扁平小鸟壁纸动态舒展",
+      "lighting_mood": "英国湖区春日清晨极其通透洁净的自然窗户漫射日光，晨光穿过心形镂空投下温柔暖斑",
+      "motion_texture": "扁平对称小鸟轻巧扑棱回位、粗糙白灰泥墙壁砂粒迎光微闪、对称花茎水彩线条优雅生长",
+      "pacing": "明朗从容、如同英国田园竖琴伴清脆鸟鸣般的 3.5–5 秒舒爽治愈节拍",
+      "prompt_zh": "英国工艺美术运动后期田园清新住宅与扁平自然美学治愈短片，平稳推镜缓慢穿行。明媚清晨阳光照耀着拥有洁白粗糙拉毛灰泥（#F4F1E8）外墙与低矮绿窗百叶（#4F7252）的极简英伦白屋，推门步入水平长条窗前安宁的橡木客厅——摆着全新原创设计的素面英伦白橡木（#8E6743）瘦高直条靠背座椅原型，木板正中切出精致对称暖朱红边‘心形’镂空孔洞，晨光穿透心形投下暖斑，墙面铺展着充满童趣的扁平对称林间小鸟（#5B7B8C）与草木壁纸，8K 胶片写实。",
+      "prompt_en": "Late British Arts and Crafts pastoral domestic design film, serene smooth dolly-in through a sunlit whitewashed roughcast cottage (#F4F1E8) with mossy-green shutters (#4F7252) and wide horizontal windows. Inside stands an original slender straight-spindle natural English oak chair (#8E6743) featuring a clean symmetrical heart cutout accented in warm vermilion (#B83A32), casting morning sunbeams onto plaster walls adorned with charming flat symmetrical bird (#5B7B8C) and botanical wallpaper motifs, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "温暖庇护所与清新田园美学网页：用白灰泥温润米白做大画布，低重心长条水平分栏配苔藓绿主导航与对称心形情感触发标记",
+      "layout_rules": "水平带形长窗式 Hero 横幅、下三分之一稳重底带（Low Dado 法则）、细橡木色边框卡片",
+      "micro_interaction": "悬停与收藏时中心小巧对称心形图标轻盈舒展出两片扁平苔藓绿叶芽，页面转场如推开百叶木窗引入晨光",
+      "css_tokens": "--cv-roughcast-white: #F4F1E8; --cv-meadow-moss: #4F7252; --cv-heart-vermilion: #B83A32; --cv-english-oak: #8E6743; --cv-slate-blue: #5B7B8C; --cv-font-sans: 'Gill Sans', 'Source Han Sans CN', sans-serif;",
+      "best_for": [
+        "英伦田园风精品民宿与度假酒店官网",
+        "天然有机家居织物与母婴品牌电商",
+        "独立儿童与成人美育插画书店站",
+        "温暖治愈系健康家庭手账应用"
+      ]
+    },
+    "poster_brand": {
+      "composition": "面朝白墙的一方田园花窗：四周由苔绿与橡木褐细框定界，留白中央印对称平涂双鸟与心形花茎，配简洁人文字体",
+      "craft_finish": "类似粗糙白灰泥墙面手感的无光纯质厚白棉卡，正中采用精准刀模切出一枚真实‘对称心形镂空窗口’透出内衬苔藓绿底层，绝不覆塑料亮膜",
+      "brand_fit": [
+        "有机洋甘菊花茶与蜂蜜果酱礼盒",
+        "天然纯棉家居与香氛礼盒",
+        "精品儿童木质玩具与绘本",
+        "温暖风精品咖啡包装"
+      ],
+      "brief_template": "为[品牌/产品]打造沃赛田园清心礼盒（严禁直接复制历史商业复刻壁纸原样）：采用微粗白灰泥质感纯棉白卡（#F4F1E8），盒盖中央精准模切出一枚端庄对称的心形镂空透视窗口透出内衬苔藓草绿（#4F7252），周边以平涂版印全新原创雾蓝小鸟与暖朱红心形花朵纹样，零塑封纯朴温暖。"
+    },
+    "ai_image": {
+      "prompt_zh": "1900年代英国工艺美术运动后期清新扁平装饰艺术壁纸与平面海报杰作，展现查尔斯·沃赛‘明朗清透、扁平自然、对称心形’美学。在带轻微粗糙棉纸纹路的乡村白灰泥米白（#F4F1E8）底面上，绝对扁平、毫无3D体积厚阴影地对称排布一组全新原创英伦自然生态图案——两只姿态灵巧的林间歌唱小鸟（石板雾蓝 #5B7B8C）栖息于笔直秀挺的橡木棕色（#8E6743）几何花茎枝条间，周围舒展着苔藓草绿（#4F7252）扁平叶片与几朵暖朱红（#B83A32）对称心形郁金香花朵，保留45%清朗透亮留白呼吸，纯粹木刻版印平涂质感，8K 超清。",
+      "prompt_en": "Late 19th-century British Arts and Crafts flat botanical wallpaper pattern artwork in the bright pastoral spirit of C.F.A. Voysey. On a creamy whitewashed paper background (#F4F1E8), a joyful symmetrical motif depicts stylized minimalist songbirds in misty slate-blue (#5B7B8C) along slender oak-brown (#8E6743) stems, framed by crisp flat mossy-green leaves (#4F7252) and charming warm vermilion (#B83A32) heart-shaped tulip blooms. Pure flat unshaded graphic silhouettes with 45% serene breathing cream space, museum woodblock print quality, 8k.",
+      "negative_prompt": "exact Voysey historical wallpaper replica, dark gloomy Victorian cluttered room, 3d glossy plastic CGI, heavy muddy watercolor shading, cyberpunk neon, baroque gilded gold scrolls, sloppy rough sketch"
+    },
+    "spatial_product": {
+      "form_language": "彻底告别暗沉护墙板与繁琐花线，采用微粗白石灰乳胶墙配下 1/3 原色浅橡木低墙裙、水平长条大窗与瘦高带心形镂空素木直条椅、锻铁心形门把手",
+      "materials": "白拉毛粗质感石灰灰泥墙面、未刷厚暗漆的英国白橡木、苔藓绿哑光漆木百叶窗、湖区青灰石板地面壁炉与纯棉扁平印花布艺",
+      "lighting_atmosphere": "3500K–4000K 如英国田园春日高窗洒入般清爽明亮温暖的漫射光环境，配磨砂黄铜温润壁灯"
+    }
+  },
+  "anti_patterns": [
+    "严禁画成阴暗老气、满屋深褐色重重繁密花叶压死人喘不过气的维多利亚老古董客厅",
+    "严禁在花鸟纹样里塞入 3D 体积高光渲染或写实立体鸟羽阴影，毁掉扁平平面现代感",
+    "严禁把庄重温情的‘对称心形’变成廉价粉色塑料泡泡情人节网红贴纸",
+    "严禁直接商用现代档案机构带独立摄影版权的馆藏实物摄影原照"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "查尔斯·雷尼·麦金托什",
+      "role_split": "沃赛提供白墙低屋檐的温暖田园庇护安全感、素橡木与清新鸟花纹样；麦金托什注入苏格兰 1:3 瘦长椅背几何提炼与黑白紫玫瑰浪漫诗魂",
+      "use_case": "顶级英伦乡村美学精品民宿、文艺书店咖啡厅与现代木作家具系列"
+    },
+    {
+      "partner": "阿尔瓦·阿尔托",
+      "role_split": "沃赛定自然平坦清新的鸟树纹样与温暖家园哲学；阿尔托赋予北欧弯曲白桦木曲线技术与极端纯净的当代白色建筑光环境",
+      "use_case": "当代绿色亲子美学空间、新北欧×英伦有机实木家具与环保布艺品牌"
+    },
+    {
+      "partner": "原研哉",
+      "role_split": "原研哉定极致纯白空容器留白结构与触觉纸张标准；沃赛在素净米白空间中巧植温暖苔绿、灵动飞鸟与心形情感微温度",
+      "use_case": "极具人情味却兼具极简格调的高端母婴护肤、高端日常织物家居站"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Victoria and Albert Museum (V&A) — C. F. A. Voysey Collection",
+      "institution": "V&A Museum",
+      "url": "https://www.vam.ac.uk/collections"
+    },
+    {
+      "title": "The Metropolitan Museum of Art — Voysey Textiles & Wallpapers",
+      "institution": "The Met",
+      "url": "https://www.metmuseum.org/art/collection"
+    }
+  ],
+  "char_count": 5483,
+  "markdown_rel_path": "艺术家/02-工艺美术运动/查尔斯·沃赛.md"
+}

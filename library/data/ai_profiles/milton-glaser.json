@@ -1,0 +1,161 @@
+{
+  "id": "milton-glaser",
+  "name": "米尔顿·格拉泽",
+  "english_name": "Milton Glaser",
+  "aliases": [
+    "米尔顿·格拉泽",
+    "密尔顿·格拉泽"
+  ],
+  "tier": "S",
+  "chapter": "第09章 丰裕社会、国际主义与波普设计",
+  "movement": "纽约“推图工作室（Push Pin Studios）”人文插画与波普反叛宗师",
+  "era": "1929-2020（巅峰期 1954-2005）",
+  "copyright_level": "red",
+  "copyright_guardrail": "2020年6月逝世（国际版权延续至2090年底！），其《Bob Dylan》侧影彩虹发海报及Push Pin经典作品受遗产机构严格版权保护；同时《I ♥ NY》标志及各种城市变体均受美国纽约州经济发展部全球强硬商标维权管控！商用、文创及AI生图绝对严禁出现I-Heart-NY标志或仿冒心形城市字样，亦禁止复刻鲍勃·迪伦海报构图，仅安全抽象提取“纯黑剪影撞高饱和流动彩虹波浪带+粗黑手绘描边复古混搭插画+暖米白书纸情感叙事”",
+  "one_liner": "用纯黑剪影配流动彩虹波浪反叛冷漠网格的推图工作室灵魂与城市爱意诗人；融文艺复兴壁画于波普插画，证明设计根植于故事与人文温度",
+  "mood_tags": [
+    "人文插画反叛",
+    "彩虹波浪剪影",
+    "幽默复古混搭",
+    "手绘温度情感",
+    "纽约街头说书人"
+  ],
+  "form_tags": [
+    "纯黑大面积剪影切块",
+    "高饱和流线彩虹波浪带",
+    "粗黑手绘钢笔描边色块",
+    "暖复古纸面古典现代混拼"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "纯黑静默剪影×流动彩虹波浪：用大块无繁琐细节的纯黑剪影定锚，再自边缘喷涌出高饱和流动彩带",
+    "推图工作室“历史大混搭”：自由采撷文艺复兴、波斯细密画与新艺术曲线并以粗黑描边配现代波普色重组",
+    "反冷漠手绘笔触温情：保留人手握笔或蜡笔划过纸张的细腻温度，破除无菌商业表格感",
+    "直击人心的视觉情感暗号：敢于用简单幽默又富含共鸣感的双关意象谈论爱、城市与音乐",
+    "严守2090与纽约州商标绝对红线：严禁出现I ♥ NY及变体心标，严禁复刻鲍勃·迪伦彩虹侧影原图"
+  ],
+  "color_palette": [
+    {
+      "name": "复古海报暖米白",
+      "hex": "#F5EEDB",
+      "role": "书屋温暖纸底",
+      "usage": "占35%，带有1960年代旧书页与黑胶套页纸温暖米黄感的柔和基底"
+    },
+    {
+      "name": "剪影纯墨黑",
+      "hex": "#161618",
+      "role": "定锚剪影与描边",
+      "usage": "占25%，厚重纯黑主体轮廓剪影以及均匀铁丝般粗黑钢笔描边墨色"
+    },
+    {
+      "name": "推图炽热丹红",
+      "hex": "#D92626",
+      "role": "热情情感主色",
+      "usage": "占15%，饱含城市热情、心跳与果敢生命活力的正丹红波浪焦点"
+    },
+    {
+      "name": "迷幻波普紫罗兰",
+      "hex": "#6A329F",
+      "role": "音乐幻想彩带",
+      "usage": "占15%，带有60年代摇滚迷幻色彩幻想感的浓郁宝石紫罗兰丝带"
+    },
+    {
+      "name": "叙事彩绘钴蓝",
+      "hex": "#2574A9",
+      "role": "文艺复兴蓝调",
+      "usage": "占10%，沉稳雅致如古典壁画苍穹与人文故事般的亮湖钴蓝平衡"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正正粗黑",
+      "汉仪中宋"
+    ],
+    "latin": [
+      "Baby Teeth",
+      "Cooper Black",
+      "Garamond"
+    ],
+    "notes": "可大胆混排极具人文趣味弯曲感的大标题字与古典雅致书卷衬线字体"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "温暖柔和复古纸面舞台上，纯黑剪影定锚后由轮廓边缘生长延伸出流动手绘描边波普彩虹波浪带并配合书屋翻页动效（禁迪伦海报及I-Heart-NY）",
+      "lighting_mood": "4300K独立书屋与黑胶唱机午后暖柔灯光，照亮暖米白美术纸纹与宝石色水粉油墨肌理",
+      "motion_texture": "粗黑手绘钢笔线条逐帧游走描边（微手绘颤动感）、彩色波浪丝带丝滑交织舞动、温和手绘幽默小转场",
+      "pacing": "如音乐说书人讲故事般灵动温情（每镜2.5-4.5秒），采用流动彩虹丝带扫屏转场",
+      "prompt_zh": "米尔顿·格拉泽纽约推图工作室(Push Pin)人文波普插画与流动色彩诗意原创概念分镜（绝对严禁出现鲍勃·迪伦 Bob Dylan 侧影彩虹发海报原构图以及《I ♥ NY》红心标志或任何变体仿制），温润亲切的复古海报暖米白(#F5EEDB)高质感美术纸平面世界之内，正中央先落下一块厚实沉稳的剪影纯墨黑(#161618)纯原创抽象吹奏者或沉思创意者轮廓剪影，紧接着从剪影边缘猛然喷涌生长出宛如 1960 年代新艺术与民谣旋律般流畅起伏的波普彩带——热烈纯粹的推图炽热丹红(#D92626)、奇幻浪漫的迷幻波普紫罗兰(#6A329F)与沉稳叙事彩绘钴蓝(#2574A9)伴随清晰流畅的粗黑钢笔手绘描边舒展延伸，带着微微手工蜡笔质感与轻快幽默复古画册翻页动画节奏。",
+      "prompt_en": "Original 1960s American Push Pin humanist Pop Art motion animation inspired by Milton Glaser philosophy (strictly NO Bob Dylan rainbow hair poster replica, NO I Love NY heart logo or any heart-city text), set on a warm vintage off-white paper canvas #F5EEDB, an original solid bold matte ink-black #161618 silhouette of a vintage musician or dreamy thinker anchors the frame while expressive liquid flat psychedelic color ribbons in vibrant crimson red #D92626, rich pop violet #6A329F and cobalt blue #2574A9 burst out dynamically from the silhouette edge outlined in crisp hand-drawn black pen ink lines with gentle tactile crayon grain and storybook page-turn warmth, joyful musical humanist storytelling."
+    },
+    "ui_web": {
+      "aesthetic_direction": "暖米白复古书页画布 × 2px粗黑手绘描边卡片与多色流动波浪引导 UI",
+      "layout_rules": "以复古海报暖米白 #F5EEDB 为人文基调，卡片启用 2px solid #161618 粗黑手绘边配波普丹红 #D92626/紫罗兰 #6A329F/钴蓝 #2574A9 流动波浪SVG分隔线，字体兼顾 Cooper Black 趣味与 Garamond 书卷气",
+      "micro_interaction": "画笔划过纸张般灵动跃迁 cubic-bezier(0.3, 1.3, 0.5, 1) (320ms)，悬停引发剪影边彩色波浪轻闪",
+      "css_tokens": ":root { --mg-bg: #F5EEDB; --mg-ink: #161618; --mg-red: #D92626; --mg-violet: #6A329F; --mg-blue: #2574A9; --mg-border: 2px solid #161618; --mg-font: 'Garamond', 'Cooper Black', serif; }",
+      "best_for": [
+        "独立音乐厂牌与音乐节门户",
+        "深度文学出版与阅读社区",
+        "人文艺术精品咖啡与精酿官网",
+        "有温度的创意插画与教育平台"
+      ]
+    },
+    "poster_brand": {
+      "composition": "彻底跳出冰冷极简框！选一极具品牌故事感的主角化作纯黑单色大剪影定锚中央，由边缘流出一束宝石红紫蓝粗描边彩虹丝带包裹全盒，搭配幽默复古书卷字组（禁迪伦及心标）",
+      "craft_finish": "温润暖米白水彩肌理棉纸或厚美术纸（严禁覆冷冰冰亮膜），中心纯黑剪影采用哑光厚墨丝网印刷配手绘彩带细腻专色平涂",
+      "brand_fit": [
+        "独立手冲精品咖啡与手工巧克力盒",
+        "黑胶音乐专辑封套与文化书店周边",
+        "精酿啤酒与艺术主题休闲茶饮"
+      ],
+      "brief_template": "抽象提炼米尔顿·格拉泽“纯黑大剪影撞流线彩虹波浪带、推图手绘粗描边与人文温度”设计本款包装（严禁复刻迪伦海报及出现 I ♥ NY 红心变体）：选用复古暖米白（#F5EEDB）纹路美术纸，主视觉立起纯原创剪影纯墨黑（#161618）主题人物或乐器剪影，溢出推图丹红（#D92626）、迷幻波普紫罗兰（#6A329F）与故事钴蓝（#2574A9）流线手绘勾边彩带，配人文趣味复古衬线字标，打造如黑胶画册般让人爱不释手的温度礼盒。"
+    },
+    "ai_image": {
+      "prompt_zh": "米尔顿·格拉泽纽约推图工作室(Push Pin Studios)人文波普插画与古典现代混搭哲学启发（绝对严禁生成鲍勃·迪伦 Bob Dylan 侧影彩虹发海报原构图，以及绝对严禁出现《I ♥ NY》红心标志及其城市变体仿制商标），纯原创 1960 年代末美国人文波普艺术海报插画：铺满柔和暖意的复古海报暖米白#F5EEDB无涂布艺术纸底之上，画面稳稳立起一块极度凝练有力、不画繁琐五官细部的剪影纯墨黑#161618纯原创抽象剪影（例如怀抱吉他的街头诗人或古典思想者侧影），猛然从其轮廓边喷涌流淌出新艺术运动与波普风格交融的高饱和流动彩虹丝带装饰波浪——浓烈饱满的推图炽热丹红#D92626、梦幻浪漫的迷幻波普紫罗兰#6A329F与博雅叙事彩绘钴蓝#2574A9用清晰均匀的黑色手绘钢笔线勾边平涂，融汇文艺复兴优雅构图与快乐摇滚色彩张力",
+      "prompt_en": "Original 1960s American Push Pin humanist Pop Art poster illustration inspired by Milton Glaser philosophy (strictly NO Bob Dylan rainbow hair poster replica, NO I Love NY heart logo or any heart-city text), set on a warm vintage off-white paper canvas #F5EEDB, centered on a bold solid ink-black #161618 pure original silhouette profile of a vintage music instrument or creative thinker juxtaposed dynamically with sweeping flowing liquid ribbons of flat psychedelic colors in vibrant Push Pin crimson red #D92626, rich pop violet #6A329F and storytelling cobalt blue #2574A9 outlined with crisp hand-drawn black pen ink lines, fusing Renaissance storytelling elegance with joyful sixties graphic pop energy",
+      "negative_prompt": "Bob Dylan poster replica, I Love NY logo, heart city t-shirt replica, cold sterile Swiss corporate spreadsheet layout, shiny 3D glossy plastic CGI bubbles, grim horror bloody gore, ultra-photorealistic skin pores, neon cyberpunk wire clutter"
+    },
+    "spatial_product": {
+      "form_language": "手绘粗黑描边宝石色叙事大型壁画长廊 + 温暖书屋插画风导视立牌 + 复古黑胶与咖啡人文互动岛台（全原创构图）",
+      "materials": "高饱和哑光矿物插画漆墙面、暖旧奶油色亚麻壁布、带轻微手工磨痕的暖实木陈列柜及粗黑手写感铁艺店招",
+      "lighting_atmosphere": "宛如走进1960年代末格林威治村一间飘着黑胶唱片与手冲咖啡香气的友善城市文化客厅"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目中违规出现《I ♥ NY》或其城市变体红心标志（触犯纽约州政府严厉商标维权红线）或复刻鲍勃·迪伦彩虹发侧影",
+    "忽视古典绘画构图均衡感而涂鸦成杂乱无章低廉街头涂抹",
+    "使用刺眼惨白#FFFFFF冷底配廉价软件3D渐层破坏暖纸水彩石版印刷书卷味",
+    "把剪影画满碎琐五官细节导致失去强力简洁的纯黑剪影视觉冲击"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "阿尔丰斯·穆夏",
+      "role_split": "格拉泽纯黑剪影撞高饱和彩虹带与粗黑描边 60% / 穆夏新艺术流动海浪发丝曲线构架 40%",
+      "use_case": "格拉泽红区去原型梦幻复古搭配：黑胶专辑封面、高阶文学出版插画与精品艺术咖啡礼盒"
+    },
+    {
+      "partner": "保罗·兰德",
+      "role_split": "格拉泽暖米白书屋故事插画人文温情 55% / 兰德现代几何双关谜语与理性智慧 45%",
+      "use_case": "独立出版机构、城市人文创意街区导视品牌及兼具趣味智识的现代设计机构站"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 米尔顿·格拉泽海报考证与文献检索",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "SVA 纽约视觉艺术学院 Milton Glaser 档案入口",
+      "institution": "School of Visual Arts",
+      "url": "https://sva.edu/"
+    }
+  ],
+  "char_count": 7768,
+  "markdown_rel_path": "艺术家/09-丰裕社会与波普设计/米尔顿·格拉泽.md"
+}

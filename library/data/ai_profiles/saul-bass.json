@@ -1,0 +1,161 @@
+{
+  "id": "saul-bass",
+  "name": "索尔·巴斯",
+  "english_name": "Saul Bass",
+  "aliases": [
+    "索尔·巴斯",
+    "索尔·贝斯"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "美国好莱坞现代电影片头教父 / 极简视觉隐喻与企业品牌识别（CI）巨匠",
+  "era": "1920-1996（巅峰期 1954-1996）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1996年逝世（保护至2066年底），其经典电影海报与片头（迷魂记、惊魂记、金臂人等）及企业标志（AT&T、United Airlines、Minolta等）分属制片厂、遗产方与企业长期注册商标保护；商用与AI生图绝对严禁复刻原电影海报构图或使用上述企业商标，安全提取“手撕锯齿剪纸轮廓+2-3色高对比橘红墨黑米白+高度提纯隐喻符号+微倾动态字体”进行100%原创",
+  "one_liner": "凭一把剪刀和三张彩纸重塑好莱坞片头与现代品牌识别（CI）的视觉魔术师；将万言复杂故事高度提纯为一秒震颤灵魂的剪纸隐喻",
+  "mood_tags": [
+    "手撕剪纸灵魂",
+    "极简视觉隐喻",
+    "好莱坞片头鼻祖",
+    "焦灼心理张力",
+    "三色海报爆发"
+  ],
+  "form_tags": [
+    "粗糙剪刀手裁锯齿形",
+    "纯色剪影符号高度提纯",
+    "动态字体裂解与错位",
+    "大面积炽热焦灼橘红"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "高度象征化与极致总结（Symbolize and Summarize）：用单一极致提纯的核心隐喻符号替代臃肿照片堆砌",
+    "手撕剪纸锯齿边缘（Cut-Paper Jagged Silhouettes）：用带着粗钝剪痕与微小颤抖折角的直线多边形取代冰冷机器曲线",
+    "2-3色高反差平面暴力美学：绝不滥用颜色，常用焦灼橘红配墨黑米白瞬间击中十米外瞳孔",
+    "手裁错位动态字体（Bespoke Kinetic Type）：文字微微倾角或高低撕扯错位，本身就是奔跑尖叫的戏剧主角",
+    "片头即第一幕心理叙事：用图形位移撕裂直接把观众拖入剧场情绪，禁止无脑花哨3D渐变"
+  ],
+  "color_palette": [
+    {
+      "name": "好莱坞焦灼橘红",
+      "hex": "#E25822",
+      "role": "心理张力主角底",
+      "usage": "占35%，热烈浓重、自带戏剧焦灼感与视觉冲击力的剧场朱橘底色"
+    },
+    {
+      "name": "剪纸胶片墨黑",
+      "hex": "#141413",
+      "role": "锐利剪影重块",
+      "usage": "占35%，吸光厚实的卡纸墨黑大块剪影与撕裂条带"
+    },
+    {
+      "name": "旧新闻米白",
+      "hex": "#F2EAD7",
+      "role": "高反差复古底",
+      "usage": "占20%，温润带年代纸浆感的米白高对比亮字与核心留白切块"
+    },
+    {
+      "name": "希区柯克暗板岩灰",
+      "hex": "#687076",
+      "role": "悬疑阴影过渡",
+      "usage": "占5%，冷静克制的胶片灰调与都市钢铁辅助线色"
+    },
+    {
+      "name": "悬疑眩晕金黄",
+      "hex": "#DFAD26",
+      "role": "亮黄情绪点缀",
+      "usage": "占5%，用于明快或迷幻戏剧主题的浓郁复古芥末金黄点睛"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪尚巍手书",
+      "锐字真言体",
+      "思源黑体 Heavy"
+    ],
+    "latin": [
+      "Hitchcock",
+      "Futura Extra Bold"
+    ],
+    "notes": "适合局部作不规则直尺切角与微微高低角度错位，模拟巴斯标志性的手工剪切戏剧字魂"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "12fps手工定格剪纸步进节奏与粗暴直接的锯齿纸条撕裂转场，模仿手剪多层彩纸错位移动（禁复刻迷魂记/惊魂记原画面）",
+      "lighting_mood": "舞台单色强对比硬光打在哑光粗纹理卡纸表面，显露极微薄的0.5mm叠纸边缘投影与16mm胶片轻微呼吸暗角",
+      "motion_texture": "黑纸条如利刃横劈把文字撕裂成两半、粗糙卡纸纤维在灯光微颤下抖动、抽象象征符号快速定格跳切",
+      "pacing": "紧紧咬住急促爵士鼓点或弦乐顿挫（每镜0.8-2.2秒快慢急停剧烈反差），采用撕纸斜切擦除转场",
+      "prompt_zh": "索尔·巴斯美国现代电影片头与手撕剪纸视觉隐喻美学原创概念分镜（绝对严禁复刻《迷魂记》《惊魂记》《金臂人》原片头画面及 AT&T 等商标），纯原创高戏剧张力平面动态片头（Motion Graphics）分镜：铺天盖地的炽热好莱坞焦灼橘红(#E25822)哑光卡纸舞台上，几块边缘带有鲜明粗粝剪刀手裁棱角与微弱手撕纤维茬的胶片墨黑(#141413)抽象几何剪纸色块如利刃般横劈进入画面，紧接着一块旧新闻米白(#F2EAD7)的纯原创极简符号剪影咔嚓一声撕裂错位，带出故意微倾不规则排列的手裁风无衬线片名字母随紧张爵士鼓点逐字切碎位移，配合暗板岩灰(#687076)16mm胶片颗粒闪烁呼吸感，12fps定格纸艺步进节奏，一秒引爆心理戏剧高潮。",
+      "prompt_en": "Original mid-century Hollywood kinetic title sequence cinematography inspired by Saul Bass cut-paper visual metaphor philosophy (strictly NO Vertigo, NO Psycho, NO Man with the Golden Arm scenes and NO AT&T corporate logos), set on a vibrant matte cinema orange #E25822 paper stage, stark jagged hand-cut black paper geometric strips #141413 with subtle torn paper fiber edges slash across the frame in snappy 12fps stop-motion cadence, fracturing an original minimalist warm newsprint off-white #F2EAD7 symbolic silhouette while bespoke skewed hand-trimmed sans-serif title letters split and snap to tight jazz percussion, subtle slate gray #687076 16mm film grain texture, gripping psychological drama."
+    },
+    "ui_web": {
+      "aesthetic_direction": "微倾手裁多边形剪切容器 × 三色强反差电影剧场张力 UI",
+      "layout_rules": "用 clip-path: polygon 赋予区块1°-3°粗剪倾角边缘，严控在焦灼橘红 #E25822、胶片黑 #141413、旧新闻米白 #F2EAD7 三主色内，大标题允许字母微微高低错位",
+      "micro_interaction": "12fps 纸艺定格跃迁缓动 steps(4, end) 或爆发性 cubic-bezier(0.85, 0, 0.15, 1) (180ms)，悬停瞬间色块裁切位移反色",
+      "css_tokens": ":root { --sb-orange: #E25822; --sb-black: #141413; --sb-white: #F2EAD7; --sb-gray: #687076; --sb-gold: #DFAD26; --sb-clip: polygon(1% 0%, 99% 2%, 98% 99%, 0% 97%); --sb-font: 'Futura', 'Helvetica Neue', sans-serif; }",
+      "best_for": [
+        "独立电影节与剧场官网",
+        "先锋创意热店与文化厂牌门户",
+        "心理悬疑交互式叙事游戏/H5",
+        "态度鲜明的潮流媒体与播客网站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "坚决剔除臃肿商品实拍图！全版面由一个极聪明凝练的纯原创手撕剪纸双关隐喻符号统治视觉中心，三色限死，文字微倾错落嵌入色块间隙（禁原电影海报及商标）",
+      "craft_finish": "粗纤维染浆哑光复古特种卡纸配厚重粗颗粒丝网印厚墨（保留极微小套印张力），搭配不规则微倾斜角模切腰封",
+      "brand_fit": [
+        "独立电影剧场周边与典藏碟盒",
+        "精品潮流咖啡与文化厂牌联名礼盒",
+        "艺术书店与高张力原创桌面潮玩"
+      ],
+      "brief_template": "依据索尔·巴斯“高度提纯视觉隐喻（Symbolize & Summarize）+ 手撕剪纸张力”设计本款包装及海报（严禁复刻迷魂记、惊魂记、金臂人原图及AT&T等商标）：严控好莱坞焦灼橘红（#E25822）、剪纸墨黑（#141413）与旧新闻米白（#F2EAD7）三色，用一个手裁锯齿棱角纯原创抽象暗喻图形为核心，搭配微倾错落黑体字，选用粗糙哑光卡纸配丝网厚印，打造十米外一秒入魂的高级电影张力。"
+    },
+    "ai_image": {
+      "prompt_zh": "索尔·巴斯美国好莱坞黄金时代平面设计风格与手撕剪纸隐喻哲学启发（绝对禁止生成《迷魂记 Vertigo》《惊魂记 Psycho》《金臂人》原版电影海报构图以及 AT&T、联合航空等企业商标），纯原创复古现代主义剧场艺术海报矢量版画插画：极简三色强对比冲击力构成，大面积炽热纯粹的好莱坞焦灼橘红#E25822粗糙纸纤维背景之上，用带着鲜明粗钝剪刀直切锯齿边与微小手撕折角的多块纯哑光胶片墨黑#141413与旧新闻米白#F2EAD7剪纸色块，拼贴出一个高度抽象凝练、充满紧张心理戏剧冲突的纯原创隐喻核心符号，点缀一抹暗板岩灰#687076与眩晕金黄#DFAD26细条，搭配微斜角排列的无衬线大标题轮廓，带有真实手工丝网印刷微噪点质感",
+      "prompt_en": "Original mid-century American graphic poster art and cut-paper visual metaphor inspired by Saul Bass philosophy (strictly NO Vertigo, NO Psycho, NO Man with the Golden Arm poster replicas and NO AT&T or corporate logos), an original ultra-high-contrast 3-color minimalist composition featuring bold rough hand-cut paper silhouettes with jagged scissor-trimmed edges in intense burnt cinema orange #E25822 and deep matte ink black #141413 against warm newsprint off-white #F2EAD7, showcasing a stark symbolic fractured geometric emblem and slightly askew hand-cut sans-serif kinetic letters with slate gray #687076 accents, tactile vintage screenprint paper grain, gripping psychological drama",
+      "negative_prompt": "Vertigo spiral replica, Psycho poster replica, Man with the Golden Arm arm replica, AT&T globe logo, glossy 3D photorealistic rendering, smooth soft gradients, ornate Victorian lace, airbrushed gradient bubbles, crowded tiny details, neon rainbow cyberpunk"
+    },
+    "spatial_product": {
+      "form_language": "戏剧折纸角度倾斜门廊（5°-10°微倾张力）+ 单一巨型高饱和橘红/纯黑情绪展墙 + 剪影化立体导视（全原创形态）",
+      "materials": "哑光粗纹高饱和烤漆钢板、粗糙肌理水泥漆面壁画墙体、黑铝立体斜切字符与暖光电影聚光灯",
+      "lighting_atmosphere": "宛如拉开黄金时代悬疑戏剧院红色大幕的强品牌记忆点与视觉兴奋感"
+    }
+  },
+  "anti_patterns": [
+    "违背三色暴力极简原则堆砌五六种颜色导致海报焦点分散成花哨传单",
+    "添加光滑塑料3D高光渐变和柔和羽化阴影彻底摧毁干燥卡纸手剪质感",
+    "违规照搬《迷魂记》《惊魂记》《金臂人》原海报画面或复用AT&T等历史商标",
+    "把剪纸棱角拉成冰冷工整电脑平滑圆角失去了手工锯齿紧张呼吸感"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约瑟夫·米勒-布罗克曼",
+      "role_split": "索尔·巴斯手撕剪纸高潮视觉隐喻 55% / 米勒-布罗克曼严谨瑞士数学排印骨架 45%",
+      "use_case": "既拥有强烈心理冲击力又稳重大气的顶级电影节海报、剧场官网与独立刊物封面"
+    },
+    {
+      "partner": "亚历山大·罗德琴科",
+      "role_split": "索尔·巴斯三色剪纸隐喻与动态字体 60% / 罗德琴科构成主义激进大斜角空间动势 40%",
+      "use_case": "电子音乐节主视觉、硬核青年潮流品牌发布片与宣言式态度包装"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 索尔·巴斯海报与电影片头档案",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "SFMOMA 索尔·巴斯设计收藏检索",
+      "institution": "SFMOMA",
+      "url": "https://www.sfmoma.org/"
+    }
+  ],
+  "char_count": 6901,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/索尔·巴斯.md"
+}

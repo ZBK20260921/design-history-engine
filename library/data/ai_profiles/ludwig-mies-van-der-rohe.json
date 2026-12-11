@@ -1,0 +1,162 @@
+{
+  "id": "ludwig-mies-van-der-rohe",
+  "name": "密斯·凡·德·罗",
+  "english_name": "Ludwig Mies van der Rohe",
+  "aliases": [
+    "密斯",
+    "路德维希·密斯·凡·德·罗"
+  ],
+  "tier": "S",
+  "chapter": "第06章 包豪斯",
+  "movement": "包豪斯末任校长 / 极简现代主义建筑宗师（International Style）",
+  "era": "1886-1969（巅峰期 1929-1968）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1969年逝世，70年保护期至2039年底，且巴塞罗那椅/布尔诺椅等经典家具与商业外观受Knoll严厉独占授权及商标保护；商业设计、空间软装与AI生图绝对严禁复刻巴塞罗那椅、范斯沃斯住宅或西格拉姆大厦具体外观或使用Knoll商标名，仅可抽象转译“十字镜面钢柱+独立流动大理石墙+古铜工字竖梃”构造哲学",
+  "one_liner": "包豪斯末任校长与全球极简主义至高宗师；以“少即是多”和“上帝在细节中”将极简推向天然贵石、酸化古铜与镜面钢玻的顶奢建筑神殿",
+  "mood_tags": [
+    "少即是多",
+    "细节即上帝",
+    "皮肤与骨骼",
+    "流动奢华空间",
+    "古铜工字摩天律"
+  ],
+  "form_tags": [
+    "镜面十字形钢柱",
+    "独立悬浮大理石片墙",
+    "外露古铜工字竖梃",
+    "极致退让城市广场"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "皮肤与骨骼：结构细柱精准承重，外皮解放为纯粹通透大玻璃薄膜，展现极度诚实而克制的比例韵律",
+    "自由流动空间（Flowing Space）：放弃封闭死墙门框，用错落互不相交的独立大理石短墙引导视线与空气穿梭流转",
+    "少即是多×天价天然材质：剔除一切花哨造型后，必须用罗马洞石、墨绿大理石、酸化古铜等顶奢天然材质撑起绝对贵气",
+    "上帝在细节中（毫米级阴影缝）：材质交接绝不糊死，特意留出1-4px精准内凹阴影细缝（Shadow Gap）彰显工艺巅峰",
+    "尊严退让广场（Setback Plaza）：主动让出30%-40%高净空负空间区域，用极致的空旷确立不可撼动的高端秩序"
+  ],
+  "color_palette": [
+    {
+      "name": "罗马洞石暖米",
+      "hex": "#D8CDBB",
+      "role": "底色",
+      "usage": "占35%，微带石材孔洞温润肌理的高奢建筑与品牌基底"
+    },
+    {
+      "name": "古铜氧化深褐",
+      "hex": "#3D312A",
+      "role": "主金属色",
+      "usage": "占25%，酸化做旧青铜工字竖梃线条、0.3mm微烫金与核心深墨"
+    },
+    {
+      "name": "蒂诺斯墨绿大理石",
+      "hex": "#2B463C",
+      "role": "顶奢石材",
+      "usage": "占15%，带有白色天然玉脉的深邃墨绿宝石冷色压阵墙面"
+    },
+    {
+      "name": "茶色幕墙深灰",
+      "hex": "#232629",
+      "role": "暗调深色",
+      "usage": "占13%，防眩茶色玻璃幕墙、静态黑曜石水池倒影与深色模式基底"
+    },
+    {
+      "name": "镜面镀铬银",
+      "hex": "#D4D8DC",
+      "role": "点睛高光",
+      "usage": "占12%，十字形镜面抛光钢柱与精工金属收口细线寒星高光"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源宋体 Light",
+      "方正清刻本悦宋",
+      "思源黑体 Light"
+    ],
+    "latin": [
+      "Helvetica Neue UltraLight",
+      "Futura Light",
+      "Trajan"
+    ],
+    "notes": "字号极其克制小巧、字距大胆拉宽（0.25em以上），以古罗马碑铭般的疏朗比例衬托老钱贵族极简气质"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴近镜面黑水池超平稳水滑推轨（Water-Skimming Dolly），穿行错落开放大理石独立短墙并微距掠过毫米级金属石材接缝（禁原椅原楼）",
+      "lighting_mood": "5200K清晨静谧天光反射黑水池冷冽微光，室内搭配3000K隐藏式磨砂发光玻璃墙柔和内透漫射光",
+      "motion_texture": "绝对静止的镜面水池微小呼吸涟漪、镜面十字钢柱随运镜缓缓滑移出的细锐冷银高光条",
+      "pacing": "古典慢板协奏曲从容节奏（每镜3.5-6秒），采用垂直古铜竖梃划屏对齐与水面倒影翻转匹配切",
+      "prompt_zh": "密斯·凡·德·罗“少即是多”极简奢华现代主义建筑美学原创演绎分镜（严禁出现巴塞罗那椅、范斯沃斯住宅与西格拉姆大厦具体建筑原貌），清晨5200K清澈平静的天光洒在一座完全原创的开放流动水景展廊内，数根极致光滑的镜面镀铬十字形细钢柱(#D4D8DC)托起轻盈薄檐，几片互不相连、独立悬浮的天然蒂诺斯墨绿大理石(#2B463C)与对称纹理罗马洞石(#D8CDBB)矮墙优雅错落切分空间，酸化古铜(#3D312A)工字型细边框贴合茶色通透玻璃映射浅水池冷冽倒影，微距平稳推镜扫过毫米级接缝，顶奢建筑纪录片。",
+      "prompt_en": "Original ultra-luxury minimalist modernist architectural cinema inspired by Ludwig Mies van der Rohe Less is More philosophy (strictly NO Barcelona Chair, NO Farnsworth House, NO Seagram Building replica), 5200K calm crisp morning sky reflecting across a still black obsidian mirror pool outside an open flowing space with cruciform mirror chrome columns #D4D8DC, detached freestanding book-matched Roman travertine #D8CDBB and deep Tinos green marble #2B463C walls separated by razor-sharp millimeter shadow-gap seams, oxidized bronze I-beam mullions #3D312A and tinted charcoal glass #232629, ultra-slow stabilized dolly."
+    },
+    "ui_web": {
+      "aesthetic_direction": "退让大广场留白呼吸 × 毫米级阴影细缝顶奢极简门户 UI",
+      "layout_rules": "0px 锐利直角，首屏上方强力贯彻“城市退让广场”保留40%绝对留白，全站以 1px 古铜细线与 2px 阴影缝（Shadow Gap）精巧区隔模块",
+      "micro_interaction": "重型石扉徐徐推开缓动 cubic-bezier(0.22, 1, 0.36, 1) (450ms)，悬停微亮古铜金属轮廓与水波平静倒影光效，禁用弹跳动画",
+      "css_tokens": ":root { --mv-bg: #EFECE6; --mv-travertine: #D8CDBB; --mv-bronze: #3D312A; --mv-green: #2B463C; --mv-chrome: #D4D8DC; --mv-glass: #232629; --mv-radius: 0px; }",
+      "best_for": [
+        "顶级奢华腕表与珠宝官网",
+        "一线豪宅与商业地产门户",
+        "私人银行与家族办公室",
+        "顶级建筑与室内设计机构"
+      ]
+    },
+    "poster_brand": {
+      "composition": "75%净空特种纸纹理充当呼吸广场，仅在黄金中轴安放极细竖向古铜线条与极小宽字距标题，追求不动声色的老钱克制感",
+      "craft_finish": "400g天然矿物纹理罗马洞石暖米或深墨绿石纹艺术纸，施以0.3mm微细酸化古铜箔热烫配深邃2mm内凹“阴影缝”压纹及静音磁吸结构",
+      "brand_fit": [
+        "顶奢腕表、高定香水与珠宝礼盒",
+        "豪宅与五星奢华酒店画册",
+        "高端建筑事务所精品年鉴"
+      ],
+      "brief_template": "以密斯·凡·德·罗“少即是多与上帝在细节中”打造全新顶奢礼盒（严禁使用经典家具及建筑原型）：大面积采用罗马洞石暖米（#D8CDBB）天然肌理特种纸，清除所有冗余花纹，仅在精确分割线处烫压 0.3mm 氧化古铜（#3D312A）极细线配超宽字距轻量字体与静音磁吸开盒。"
+    },
+    "ai_image": {
+      "prompt_zh": "密斯·凡·德·罗“少即是多”极简奢华现代主义建筑哲学启发（绝对禁止生成巴塞罗那椅、范斯沃斯住宅或西格拉姆大厦原貌外观），纯原创极净现代主义开放式水景美术馆概念：细长绝对光滑的十字形镜面镀铬不锈钢钢柱#D4D8DC支撑起轻薄平屋顶，完全取消封闭死房，空间由几面互不接触、独立错落悬浮的天然蒂诺斯墨绿大理石#2B463C与罗马洞石#D8CDBB短墙优雅引导流转，外围环绕氧化古铜#3D312A极细工字边框茶色玻璃幕墙#232629与绝对静止的镜面黑水池，5200K清朗天光，毫米级精准收口接缝，顶奢建筑摄影质感",
+      "prompt_en": "Original ultra-luxury minimalist modernist architectural space inspired by Ludwig Mies van der Rohe Less is More and God is in the Details philosophy (strictly NO Barcelona Chair, NO Farnsworth House, NO Seagram Building replica), sleek cruciform mirror-polished chrome steel columns #D4D8DC supporting an airy thin flat roof, open flowing spatial layout defined by detached freestanding partition walls of book-matched Roman travertine #D8CDBB and deep Tinos green marble #2B463C, oxidized bronze I-beam mullions #3D312A framing tinted charcoal glass #232629 overlooking a completely still reflective mirror pool, razor-sharp millimeter shadow-gap detailing, 5200K calm daylight",
+      "negative_prompt": "Barcelona chair, Knoll furniture, Farnsworth House, Seagram Building facade, crowded messy furniture, cheap bare concrete bunker, ornate Victorian moldings, neon rave lighting, colorful plastic toys, curved organic blobs, shabby peeling paint"
+    },
+    "spatial_product": {
+      "form_language": "互不相交的独立石材/发光玻璃片墙构成“流动空间”动线，45度石材无接缝拼角配2mm内凹金属阴影缝（全原创形态）",
+      "materials": "半哑光打磨天然罗马洞石、对花抛光蒂诺斯墨绿大理石、人工酸化氧化古铜工字型钢、镜面不锈钢与静态黑水池",
+      "lighting_atmosphere": "噪点归零、不动声色的绝对优雅奢华与神庙般庄严永恒的时间静谧感"
+    }
+  },
+  "anti_patterns": [
+    "误将“少即是多”偷懒做成廉价白灰毛坯出租屋，丧失顶奢石材纹理与毫米级收口尊严",
+    "把墙体卡片四周死死围堵封死，丢失最动人的S型“流动空间”穿透呼吸感",
+    "使用廉价塑料感假石纹贴纸或浮夸亮闪土豪金五金代替做旧酸化古铜与真石",
+    "在商业项目、渲染或AI生图中违规生成或仿制受Knoll与遗产强保护的巴塞罗那椅、范斯沃斯住宅、西格拉姆大厦原貌"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "彼得·贝伦斯",
+      "role_split": "密斯顶奢石材流动空间与毫米细节 70% / 贝伦斯早年柏林工业神庙厚重比例 30%",
+      "use_case": "全球金融与奢华地产旗舰总部、高定腕表官方体验馆"
+    },
+    {
+      "partner": "艾琳·格雷",
+      "role_split": "密斯皮肤与骨骼石材古铜冷峻秩序 60% / 格雷生漆与私密生活优雅细节 40%",
+      "use_case": "双红去原型纯抽象转译：顶奢私密会所、高级沙龙香氛旗舰与高端住宅"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "巴塞罗那密斯·凡·德·罗基金会官网",
+      "institution": "Fundació Mies van der Rohe",
+      "url": "https://miesbcn.com/"
+    },
+    {
+      "title": "MoMA 密斯·凡·德·罗设计档案",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6851,
+  "markdown_rel_path": "艺术家/06-包豪斯/密斯·凡·德·罗.md"
+}

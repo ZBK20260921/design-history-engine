@@ -1,0 +1,164 @@
+{
+  "id": "robert-venturi",
+  "name": "罗伯特·文丘里",
+  "english_name": "Robert Venturi",
+  "aliases": [
+    "罗伯特·文丘里",
+    "范丘里",
+    "文丘里"
+  ],
+  "tier": "S",
+  "chapter": "第10章 后现代主义与多元化设计",
+  "movement": "美国后现代主义（Postmodernism）建筑与符号学设计奠基人 / 《向拉斯维加斯学习》作者",
+  "era": "1925-2018（巅峰期 1962-1995）",
+  "copyright_level": "red",
+  "copyright_guardrail": "2018年逝世（国际版权延续至2088年底），VSBA事务所与Knoll对其1964《瓦纳·文丘里住宅》正立面构图及Knoll后现代波普剪影椅系列拥有严格版权与商标保护；商用项目、软装建模及AI生图绝对严禁复刻上述住宅原立面与Knoll系列椅子原型，仅可安全抽象提取“‘少即令人厌倦’复杂矛盾多元隐喻+二维扁平化古典山墙切片戏仿+装饰棚屋(大方盒配巨型波普招牌)+粉灰绿撞霓虹粉黄学院幽默配色”进行100%原创",
+  "one_liner": "痛击“少即是多”、大喊“少即令人厌倦（Less is a bore）”的美国后现代主义开山教父；携手丹尼斯·斯科特·布朗以《向拉斯维加斯学习》重构现代符号与商业趣味",
+  "mood_tags": [
+    "少即令人厌倦",
+    "复杂性与矛盾",
+    "装饰棚屋招牌",
+    "古典符号反讽",
+    "学院派幽默感"
+  ],
+  "form_tags": [
+    "裂缝对称双坡山墙剪影",
+    "二维扁平层板贴面仿古",
+    "大方盒子顶巨大信息招牌",
+    "故意错位窗棂与拱形门廊"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "少即令人厌倦（Less is a bore）：勇敢接纳“既A又B（Both-And）”的多元混杂隐喻，告别冰冷无菌教条",
+    "二维扁平化古典戏仿：将山墙、门拱、柱式拍扁成极薄剪影贴片与历史开高智商玩笑，严禁笨重假石雕",
+    "“装饰棚屋”超级大看板法则：老实做好用常规方盒内核，而在正立面顶部高高挂起巨大醒目的流行符号大招牌",
+    "先立对称再亲手破功：摆好古典轴线框架后故意从正中劈开山墙裂缝或错开窗户半寸制造戏剧幽默",
+    "严守2088近期逝世红色底线：绝对不复刻瓦纳住宅立面原貌与Knoll波普拼贴椅系列原造型"
+  ],
+  "color_palette": [
+    {
+      "name": "古典奶油石膏",
+      "hex": "#F2EBD9",
+      "role": "历史书卷底",
+      "usage": "占35%，带有古典石膏与学院画册微暖感的温润柔和主画布底"
+    },
+    {
+      "name": "费城复古粉灰绿",
+      "hex": "#9AB0A6",
+      "role": "学院知性缓冲",
+      "usage": "占25%，极具书卷优雅气的粉灰鼠尾草绿，稳稳托住后续街头霓虹艳色不俗"
+    },
+    {
+      "name": "拉斯维加斯霓虹粉",
+      "hex": "#E66C8C",
+      "role": "商业招牌点睛",
+      "usage": "占15%，带有赌城街头黄昏招牌浪漫俏皮生命力的亮糖果粉红"
+    },
+    {
+      "name": "装饰棚屋亮黄",
+      "hex": "#F2C14E",
+      "role": "公路广告亮黄",
+      "usage": "占15%，极其抢眼欢快的公路超级看板复古芥末明黄"
+    },
+    {
+      "name": "铁艺轮廓炭黑",
+      "hex": "#22252A",
+      "role": "切片描边字墨",
+      "usage": "占10%，勾勒二维扁平剪影板材与古今混排文字轮廓的炭墨黑"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源宋体 Regular",
+      "方正正粗黑",
+      "汉仪尚巍手书"
+    ],
+    "latin": [
+      "Bodoni",
+      "Trajan",
+      "Impact",
+      "Helvetica Condensed"
+    ],
+    "notes": "故意让庄严古罗马碑刻衬线（Trajan/Bodoni）撞击街头商业广告粗字（Impact/Condensed）制造喜剧张力"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "平推舞台剧场纸板立面：先立古典奶油粉灰绿薄片方盒并劈开山墙裂隙错窗，随即顶部滑上巨型霓虹粉黄混排大招牌（禁瓦纳住宅及Knoll椅原型）",
+      "lighting_mood": "4500K晴朗费城午后日光照射平面剧场切片板投下俏皮短影，配合顶部超级大招牌微亮霓虹暖光",
+      "motion_texture": "扁平舞台板材沿轨道交错平移开合、窗格卡片噗噗弹出错位、巨型招牌字灯逐行点亮",
+      "pacing": "机智大学教授讲段子甩包袱般轻快停顿（每镜2-3.5秒），采用裂开山墙扁平片左右拉幕切",
+      "prompt_zh": "罗伯特·文丘里美国后现代主义“少即令人厌倦”与装饰棚屋符号美学原创概念分镜（绝对严禁出现 1964 瓦纳·文丘里住宅原建筑立面以及 Knoll 文丘里系列后现代椅子原型），4500K 明亮温暖的费城晴朗午后阳光之下，一座纯原创后现代趣味剧场式展示空间立面舞台缓缓展开——底层是由古典奶油石膏(#F2EBD9)与费城复古粉灰绿(#9AB0A6)大块面构成的极简薄片板材结构，正面竖立起一块故意在正中切开缝隙并错开窗位、打破庄严对称的纯原创扁平化三角山墙舞台道具板，紧接着顶部骤然亮起并滑上一面如同“装饰棚屋”般的巨大醒目波普超级招牌看板，高饱和拉斯维加斯霓虹粉(#E66C8C)与装饰棚屋亮黄(#F2C14E)混排着古老罗马碑刻衬线与粗壮街头无衬线大字（搭配铁艺轮廓炭黑 #22252A 精细勾边），舞台布景板层叠平移运动，极具学院派机智反讽美学。",
+      "prompt_en": "Original American Postmodern theatrical stage facade and Decorated Shed graphic cinematography inspired by Robert Venturi Less-is-a-bore philosophy (strictly NO Vanna Venturi House replica and NO Knoll Venturi Chippendale/Queen Anne chair replicas), bathed in bright 4500K warm afternoon daylight, a crisp flat-layered contemporary gallery stage rises from classical cream plaster #F2EBD9 and soft Philadelphia sage-gray green #9AB0A6 geometric panels featuring an original flat cutout split-gable parapet with playfully asymmetrical windows subverting rigid symmetry, suddenly crowned at top by an oversized humorous pop commercial billboard sign glowing in Las Vegas neon pink #E66C8C, mustard yellow #F2C14E and charcoal ink black #22252A mixing monumental Roman serifs with bold street sans-serif type, playful sliding stage-flat parallax motion."
+    },
+    "ui_web": {
+      "aesthetic_direction": "学院奶油粉灰绿耐看内容长卷 × 顶部霓虹粉黄“装饰棚屋”超级Hero招牌看板 UI",
+      "layout_rules": "以古典奶油石膏 #F2EBD9 与粉灰绿 #9AB0A6 筑就舒展主底，Hero区顶起拉斯维加斯霓虹粉 #E66C8C 与亮黄 #F2C14E 醒目超级看板横幅，刻意混用罗马衬线与街头粗字并微错位卡片 12px 打破呆板网格",
+      "micro_interaction": "舞台纸板拉开弹出彩蛋弹性 cubic-bezier(0.34, 1.45, 0.54, 1) (280ms)，悬停招牌点亮霓虹扁平硬边光晕",
+      "css_tokens": ":root { --rv-cream: #F2EBD9; --rv-sage: #9AB0A6; --rv-pink: #E66C8C; --rv-yellow: #F2C14E; --rv-ink: #22252A; --rv-font-roman: 'Cinzel', 'Bodoni MT', serif; --rv-font-street: 'Impact', 'Helvetica Condensed', sans-serif; }",
+      "best_for": [
+        "当代潮流博物馆与双年展官网",
+        "新派趣味餐饮与买手百货网站",
+        "创意策略咨询与文化播客站",
+        "反性冷淡文创出版数字平台"
+      ]
+    },
+    "poster_brand": {
+      "composition": "素雅低调学院底盒顶上直接糊一张尺寸极其夸张、裂缝三角山墙轮廓的超级流行招牌贴纸，古典碑文字体跟街头标语跨界同框斗嘴（禁原住宅及Knoll椅）",
+      "craft_finish": "古典奶油与粉灰绿哑光未涂布特种纸盒体配高饱和亮面不干胶超级大贴标（Oversized Die-Cut Pop Label）形成高雅与通俗质感反差",
+      "brand_fit": [
+        "博物馆艺术衍生文创与潮流礼盒",
+        "新锐趣味道地烘焙零食与饮品",
+        "高智商趣味出版与生活方式单品"
+      ],
+      "brief_template": "抽象提炼罗伯特·文丘里“少即令人厌倦、扁平古典戏仿与装饰棚屋超级大招牌”设计本款礼盒（严禁复刻瓦纳住宅立面与Knoll拼贴椅系列）：底盒选用古典奶油石膏（#F2EBD9）与复古粉灰绿（#9AB0A6）规整哑光纸盒，正盖打破对称斜贴超大比例、呈裂缝山墙异形模切的超级招牌贴纸，碰撞拉斯维加斯霓虹粉（#E66C8C）、亮黄（#F2C14E）与炭黑（#22252A）罗马衬线撞粗无衬线字标，好玩高级不枯燥。"
+    },
+    "ai_image": {
+      "prompt_zh": "罗伯特·文丘里美国后现代主义建筑与“少即令人厌倦（Less is a bore）”“装饰棚屋（Decorated Shed）”符号美学哲学启发（绝对严禁出现 1964 瓦纳·文丘里住宅 Vanna Venturi House 原建筑正面造型以及 Knoll 文丘里波普胶合板拼贴椅系列原造型），纯原创当代后现代幽默建筑亭与二维扁平剪影公共艺术装置摄影：4500K 明亮温暖的午后阳光下，一座由古典奶油石膏#F2EBD9与费城复古粉灰绿#9AB0A6平涂板材像剧场布景一样片层拼合而成的规整建筑展亭，亭冠采用纯原创的扁平切割裂开三角山墙剪影并故意错开不对称圆拱窗洞戏仿古典对称律；亭身最上方毫不避讳地高耸着一块尺度极度夸张、写满抽象波普符号的商业超级大招牌，泼洒出拉斯维加斯霓虹粉#E66C8C、装饰棚屋亮黄#F2C14E与铁艺轮廓炭黑#22252A的鲜活撞色，融汇古典罗马碑刻大字与街头粗壮字体碰撞的机智幽默",
+      "prompt_en": "Original American Postmodern architectural pavilion and playful flat-cut graphic installation inspired by Robert Venturi Less-is-a-bore philosophy (strictly NO Vanna Venturi House replica and NO Knoll Venturi Chippendale/Queen Anne chair replicas), a charming eclectic contemporary gallery facade pairing soft Philadelphia sage-gray green #9AB0A6 and warm classical cream #F2EBD9 flat cutout planes featuring an original split-gable geometric silhouette and asymmetrical off-center window cutouts playfully subverting classical symmetry, topped proudly like a Decorated Shed with a huge whimsical pop billboard sign bursting in Las Vegas neon pink #E66C8C, joyful mustard yellow #F2C14E and sharp charcoal black #22252A monumental Roman serif mixed with bold street sans typography, witty joyful postmodern afternoon sunlight",
+      "negative_prompt": "Vanna Venturi House replica, Knoll Venturi Chippendale chair, sterile austere all-glass Mies box, cold colorless depressing concrete prison, gloomy dark gothic horror ruins, authentic heavy sculpted baroque stone marble palace"
+    },
+    "spatial_product": {
+      "form_language": "高效省钱规整方盒空间内核 + 二维扁平切割历史符号彩漆门头切片 + 夸张超大超级霓虹看板门冠（全原创形态）",
+      "materials": "哑光涂装木纤维或铝塑板激光切割扁平切片、温和粉灰绿抹灰墙体、复古霓虹发光招牌灯箱及丝印波普饰面桌板",
+      "lighting_atmosphere": "博学随和、处处藏着对古典历史与街头市井文化会心微笑的大师级幽默现代文化沙龙"
+    }
+  },
+  "anti_patterns": [
+    "在商业建筑建模、软装或AI生图中违规复刻1964瓦纳住宅正立面或Knoll文丘里系列波普拼贴椅",
+    "真用厚重仿古欧式石膏罗马柱雕花金漆装满全屋沦为廉价土豪假古董（丢失了二维戏仿拍扁机智感）",
+    "抽掉学院派粉灰绿与奶油底色直接铺满刺眼大红大紫变成廉价低端洗浴城夜市招牌",
+    "放弃“装饰棚屋”常规好用内核结构导致空间既难用又视觉杂乱无章"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "埃托雷·索特萨斯",
+      "role_split": "文丘里装饰棚屋大看板与学院粉灰绿幽默 55% / 索特萨斯孟菲斯斜插积木图腾与碎花狂欢 45%",
+      "use_case": "双红去原型后现代双雄合体：新潮流商业街区旗舰门店、潮流博物馆文创与个性餐饮品牌站"
+    },
+    {
+      "partner": "保罗·兰德",
+      "role_split": "文丘里古典碑刻混搭街头大字的复杂矛盾趣味 55% / 保罗·兰德几何简化与视觉双关收束力 45%",
+      "use_case": "文丘里红区去原型：文化创意机构官网、当代独立出版物与高智商趣味零售品牌全案"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 罗伯特·文丘里馆藏档案检索",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "费城艺术博物馆 Philadelphia Museum of Art 罗伯特·文丘里文献",
+      "institution": "Philadelphia Museum of Art",
+      "url": "https://www.philamuseum.org/"
+    }
+  ],
+  "char_count": 7955,
+  "markdown_rel_path": "艺术家/10-后现代与多元化设计/罗伯特·文丘里.md"
+}

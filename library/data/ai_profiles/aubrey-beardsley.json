@@ -1,0 +1,174 @@
+{
+  "id": "aubrey-beardsley",
+  "name": "奥布里·比亚兹莱",
+  "english_name": "Aubrey Beardsley",
+  "aliases": [
+    "比亚兹莱",
+    "比尔兹莱",
+    "Aubrey Vincent Beardsley"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "英国唯美主义 / 世纪末颓废派与新艺术线描",
+  "era": "1872-1898（巅峰期 1893-1897）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1898年逝世已逾120年），极致黑白对比、积极留白与单线图腾语法可安全商用再创作。",
+  "one_liner": "借照相锌版直印技术彻底消灭中间灰调，将浮世绘非对称大留白、纯黑印度墨块与神经质极细单线融合的暗黑平面鬼才。",
+  "mood_tags": [
+    "暗黑哥特",
+    "妖冶颓废",
+    "极简锋利",
+    "反讽戏剧感",
+    "神秘悬疑"
+  ],
+  "form_tags": [
+    "绝对黑白二元对比",
+    "积极负空间留白",
+    "神经质钢笔单线",
+    "扁平浮世绘非对称"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "零中间灰调铁律：严禁灰阶渐变与交叉排线，画面仅由纯黑块、纯白纸和极细墨线组成",
+    "积极负空间：留白面积常占40%-60%，承担光线切割或白衣实体，而非空背景",
+    "神经质单线×珍珠圆点群：用极细鞭梢线勾勒并在边缘突发排列圆点纹饰（Dotwork）",
+    "浮世绘扁平非对称：消解透视深度，常采用边缘斜切裁断、人物偏居一角的剧场对峙",
+    "妖冶与冷峻的数学秩序：以极度冷静优雅的线条包裹暗黑、禁忌或反讽戏剧内核"
+  ],
+  "color_palette": [
+    {
+      "name": "印度浓墨黑",
+      "hex": "#0D0D0D",
+      "role": "主黑体块色",
+      "usage": "用于厚重披风、黑夜虚空、剪影人物与边框，黑度极深如黑漆"
+    },
+    {
+      "name": "象牙版画白",
+      "hex": "#F5F2EB",
+      "role": "积极负空间",
+      "usage": "大面积呼吸留白、皮肤与白袍本体，切忌死板纯荧光白"
+    },
+    {
+      "name": "炭墨微暖",
+      "hex": "#1F1D1B",
+      "role": "细部墨色",
+      "usage": "用于极高对比UI二级表面与微弱印刷碳墨质感过渡"
+    },
+    {
+      "name": "黄皮书芥末黄",
+      "hex": "#D8C66B",
+      "role": "特殊装帧底色",
+      "usage": "仅作书封/标签/特定氛围底色使用，严禁混入人物阴影"
+    },
+    {
+      "name": "暗夜猩红",
+      "hex": "#7A2021",
+      "role": "极罕见点缀",
+      "usage": "极偶尔点缀危险象征细节，面积不超过总画幅3%"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "瘦金体现代改版",
+      "方正大魏体",
+      "锐字真言体"
+    ],
+    "latin": [
+      "Bodoni Moda",
+      "Didot",
+      "Playfair Display"
+    ],
+    "notes": "适配竖粗横细的高反差优雅衬线体，标题字号可极端放大与大面积留白形成杂志式锐利碰撞。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "扁平二维舞台构图，正交定机位中远景、缓慢斜角推镜，保留浮世绘式人物边缘斜切",
+      "lighting_mood": "极端二元高反差硬光（No Midtones），画面只有纯黑死影与惨白高光面，无任何柔和灰调过渡",
+      "motion_texture": "极细墨水线条与珍珠圆点在白纸边缘缓慢生长蔓延，黑墨液体慢速滴落，伴随轻微版画纸纤维闪烁",
+      "pacing": "冷峻悬念停顿节奏，强烈推荐黑白图底反转硬切（白底黑影瞬间切换为黑底白线）",
+      "prompt_zh": "奥布里·比亚兹莱唯美主义黑白美学分镜，极端高反差纯印度墨黑与象牙白纸负空间，完全零中间灰阶与零3D模糊阴影，日本浮世绘扁平非对称舞台构图，纤细神经质钢笔墨线与珍珠圆点花纹像墨水般在画面边缘自行生长，冷峻、妖冶、极具戏剧压迫感的哥特优雅，缓慢定机位横移与黑白图底反转硬切。",
+      "prompt_en": "Aubrey Beardsley Aestheticism monochrome cinematography, stark flat solid India ink black masses against crisp ivory paper negative space, zero gray midtones or soft gradients, Japanese ukiyo-e asymmetrical theatrical framing, razor-thin nervous ink lines and pearl-dot floral tendrils organically growing along edges, cold decadent gothic elegance, slow lateral pan with stark figure-ground inversion cuts."
+    },
+    "ui_web": {
+      "aesthetic_direction": "锐利编辑杂志黑白主义：无渐变、无柔和投影、零圆角 1px 黑线硬切与60%积极负空间",
+      "layout_rules": "不对称分栏大留白，卡片仅用 1px #0D0D0D 边框分割，允许局部纤细SVG线描插画刺破边界线",
+      "micro_interaction": "悬停卡片触发干脆的黑白图底瞬间反转（Invert），配合极快切入缓动 cubic-bezier(0.85, 0, 0.15, 1)",
+      "css_tokens": ":root { --bg-paper: #F5F2EB; --bg-ink: #0D0D0D; --text-ink: #0D0D0D; --text-paper: #F5F2EB; --accent-yellowbook: #D8C66B; --border-razor: 1px solid #0D0D0D; --radius-sharp: 0px; --ease-whiplash: cubic-bezier(0.85, 0, 0.15, 1); }",
+      "best_for": [
+        "独立文学出版与先锋杂志站",
+        "暗黑奇幻游戏或剧场官网",
+        "建筑与艺术总监个人作品集",
+        "黑胶音乐厂牌官网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "极端不对称留白布局：大块纯净象牙白纸承载冷峻衬线大标题，一侧由纯黑剪影插画紧贴边界顶天立地",
+      "craft_finish": "高克重无涂布纯棉纸（如刚古纸）配极浓专色黑油墨实印；或哑光芥末黄特种纸单色黑丝网印刷（致敬《黄皮书》）",
+      "brand_fit": [
+        "独立精酿/黑金咖啡",
+        "暗黑香氛/哥特彩妆",
+        "戏剧音乐节主视觉",
+        "文学精装书封与黑胶唱片"
+      ],
+      "brief_template": "以比亚兹莱高反差黑白语法构建视觉：禁用灰色渐变，全图严守纯墨黑与象牙纸白二元世界，强制保留50%以上积极负空间，主体采用浮世绘非对称斜裁与极细单线配合纯黑实块，外围配1px双线框并允许线条局部破框，搭配高对比 Didot/瘦金风衬线字。"
+    },
+    "ai_image": {
+      "prompt_zh": "奥布里·比亚兹莱风格黑白印度墨水插画，纯粹死黑实块与大面积刺眼象牙白纸负空间强烈对冲，完全没有任何灰色过渡和交叉阴影线，极度纤细且带有神经质韵律的鞭梢单线与细密珍珠圆点纹饰，日本浮世绘式扁平非对称舞台构图，拉长冷艳的人物身姿与华丽抽象孔雀羽纹，极细双线边框，唯美主义暗黑哥特戏剧张力。",
+      "prompt_en": "In the style of Aubrey Beardsley, black and white India ink pen illustration, stark flat solid black silhouettes contrasting with vast active ivory-white negative space, strictly zero gray midtones, zero cross-hatching, razor-thin nervous whiplash lines and delicate pearl-dot stippling patterns, Japanese ukiyo-e flat asymmetrical framing, elongated decadent silhouette, thin double-line border, Aestheticism dark gothic elegance.",
+      "negative_prompt": "gray shading, pencil sketch, watercolor gradient, soft shadows, 3d render, photorealistic lighting, messy cross-hatching, colorful rainbow, blurred lines"
+    },
+    "spatial_product": {
+      "form_language": "纤细冷硬黑钢线性框架切割大面积纯净哑光白立面",
+      "materials": "哑光黑烤漆铁艺、纯白水磨石或雪花白石材、局部黑漆器面板与芥末黄丝绒",
+      "lighting_atmosphere": "高对比剧场黑匣子氛围或极净美术馆白空间配锋利黑框线条灯具"
+    }
+  },
+  "anti_patterns": [
+    "画面出现灰色渐变阴影或传统素描交叉排线，瞬间丧失锋利黑白印刷感",
+    "把线条和黑块铺满整个画面不留白，失去积极负空间的窒息张力",
+    "混入多色水彩或高饱和渐变色，破坏其纯墨极简主义基因",
+    "使用圆润可爱的现代扁平圆角框，与唯美主义冷艳格格不入"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "古斯塔夫·克里姆特",
+      "role_split": "比亚兹莱控非对称大留白与纯黑实块 70% / 克里姆特控极少局部真金箔点缀 30%",
+      "use_case": "暗黑高奢香水大片、悬疑史诗影视片头"
+    },
+    {
+      "partner": "阿尔丰斯·穆夏",
+      "role_split": "比亚兹莱控黑白二元结构 70% / 穆夏控拱门框架与细腻发丝曲线 30%",
+      "use_case": "哥特塔罗牌、暗黑奇幻插画与独立乐队视觉"
+    },
+    {
+      "partner": "郑曼陀",
+      "role_split": "比亚兹莱控极端黑白高反差边框与留白 70% / 郑曼陀控中心柔和东方仕女局部微彩 30%",
+      "use_case": "民国暗黑悬疑谍战海报、新中式先锋电影视觉"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "V&A 博物馆比亚兹莱特藏档案",
+      "institution": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk"
+    },
+    {
+      "title": "大英博物馆比亚兹莱版画馆藏",
+      "institution": "The British Museum",
+      "url": "https://www.britishmuseum.org"
+    },
+    {
+      "title": "大都会艺术博物馆比亚兹莱藏品",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org"
+    }
+  ],
+  "char_count": 5273,
+  "markdown_rel_path": "艺术家/03-新艺术运动/奥布里·比亚兹莱.md"
+}

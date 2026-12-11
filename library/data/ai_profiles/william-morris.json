@@ -1,0 +1,170 @@
+{
+  "id": "william-morris",
+  "name": "威廉·莫里斯",
+  "english_name": "William Morris",
+  "aliases": [
+    "莫里斯",
+    "威廉莫里斯",
+    "Morris & Co.",
+    "Kelmscott Press"
+  ],
+  "tier": "S",
+  "chapter": "第02章 工艺美术运动",
+  "movement": "英国工艺美术运动（Arts and Crafts Movement）",
+  "era": "1834-1896（巅峰期 1859-1896）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1896年逝世已逾130年），原版植物四方连续几何算法、天然靛蓝与茜草配色系统及凯尔姆斯科特版式比例全面可安全商用再创作；商业包装避开直接使用现代公司注册的“Morris & Co.”商业文字商标。",
+  "one_liner": "现代设计之父与英国工艺美术运动领袖，提出“家中不留无用或不美之物”，以《草莓小偷》天然靛蓝拔染纹样与凯尔姆斯科特版式立下诚实工艺魂魄。",
+  "mood_tags": [
+    "田园牧歌",
+    "天然匠心",
+    "哥特书卷气",
+    "丰富秩序",
+    "永恒温暖"
+  ],
+  "form_tags": [
+    "四方连续平面植物纹样",
+    "严禁假三维透视的纯平面感",
+    "密织繁花装饰书框",
+    "红砖尖顶诚实结构"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "平面图案零虚假3D透视铁律：织物、壁纸与版式花纹坚持二维纯平面交织，拒绝对表面画立体投影",
+    "秩序中的丰饶对称骨架：看似野花鸟雀满盈，实则严密遵循中轴镜像或S形对角四方连续网格",
+    "天然植物染缸色域：坚守默顿靛蓝、茜草砖红、鼠尾草绿与亚麻底，严禁刺眼化学荧光色",
+    "凯尔姆斯科特黄金边距版式：双对开页保持“内窄→顶→外→底最宽”比例，黑墨密排配木刻植物边框",
+    "诚实于材料与功能结构：暴露红砖本色、实木榫卯与棉麻纹理，绝不做塑料假冒木石表面"
+  ],
+  "color_palette": [
+    {
+      "name": "默顿靛蓝",
+      "hex": "#264059",
+      "role": "天然主基底蓝",
+      "usage": "源自天然发酵靛蓝染缸，用于主背景及主要对称植物轮廓，沉稳耐看"
+    },
+    {
+      "name": "茜草砖红",
+      "hex": "#9B3D2C",
+      "role": "温暖点睛红",
+      "usage": "源自天然茜草染料与红屋清水砖，用于草莓野果、花卉重心与徽章"
+    },
+    {
+      "name": "森林鼠尾草绿",
+      "hex": "#5E734A",
+      "role": "自然叶片主绿",
+      "usage": "用于缠枝叶片、茎蔓交织与柔和平衡全盘冷暖色调"
+    },
+    {
+      "name": "手工亚麻米",
+      "hex": "#EBE1CE",
+      "role": "手工纸与布底",
+      "usage": "未经漂白的亚麻棉布与手工棉纸质感底色，承载UI与包装大留白"
+    },
+    {
+      "name": "凯尔姆斯科特墨黑",
+      "hex": "#231E1A",
+      "role": "木刻版画浓墨",
+      "usage": "用于厚重黑墨正文字块、木刻边框线条与极深印刷锚点"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪玄宋",
+      "方正雕版复古宋体",
+      "正大黑配人文楷宋"
+    ],
+    "latin": [
+      "ITC Golden Type",
+      "EB Garamond",
+      "Crimson Pro"
+    ],
+    "notes": "讲究排版黑度均匀扎实、减少词间白洞，遵从凯尔姆斯科特内窄外宽黄金比例。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "垂直俯拍手工织物与古籍展开平推（Top-Down Artisan Flat-Lay Pan），或穿过红屋彩窗进室内工作台",
+      "lighting_mood": "2800K-3200K 英国乡间午后窗光搭配壁炉柔暖侧光，清晰擦亮粗棉麻纤维与木刻版画凹凸纹理",
+      "motion_texture": "天然靛蓝拔染木版套印逐层显影生长动画（先靛蓝底→拔白→茜草红点果），伴随微弱阳光木屑浮尘",
+      "pacing": "翻开典雅精装书页般的沉稳匠心节奏（3-5秒/镜），擅用古籍对开翻页转场或植物蔓藤遮罩",
+      "prompt_zh": "威廉·莫里斯英国工艺美术运动美学分镜，红砖与橡木构筑的温暖“红屋”手工作坊光景，俯拍微距镜头缓缓扫过天然靛蓝拔染木版印花亚麻织物与凯尔姆斯科特精装古籍，严格二维平面化、严禁虚假3D透视的对称植物莨苕叶、茜草红草莓与画眉鸟图案如木刻套印般逐层显影生长，天然默顿靛蓝、茜草砖红与鼠尾草绿碰撞温暖手工亚麻纸底，2800K午后窗光凸显粗犷棉麻织物纤维与木版刻痕质感，沉静诗意田园匠心氛围。",
+      "prompt_en": "William Morris Arts and Crafts cinematography, warm Red House oak-and-brick artisanal studio lighting, smooth top-down macro pan across Merton Abbey indigo-discharge woodblock-printed linen textiles and Kelmscott Press illustrated spreads, strictly flat 2D symmetrical acanthus foliage, madder-red strawberries and songbirds emerging layer by layer like hand-stamped woodcuts with zero 3D illusion, natural dye palette of deep indigo blue, terracotta madder red, sage green and cream linen, 2800K warm afternoon window light highlighting tactile woven fibers."
+    },
+    "ui_web": {
+      "aesthetic_direction": "凯尔姆斯科特人文编辑 UI：手工亚麻米底色、内窄外宽出版级留白、黑墨衬线密排与局部木刻对称叶脉装饰边条",
+      "layout_rules": "用干净的实心色块与木刻线条边框代替浮夸投影，严格控制繁密图案占比不超过30%留足70%呼吸纸面",
+      "micro_interaction": "厚重书页落定般踏实稳健 cubic-bezier(0.25, 0.8, 0.25, 1)，悬停植物符号切换茜草砖红温和点亮",
+      "css_tokens": ":root { --bg-linen: #EBE1CE; --bg-cream: #F6F0E3; --ink-kelmscott: #231E1A; --ink-sage: #5E734A; --accent-indigo: #264059; --accent-madder: #9B3D2C; --border-woodcut: 2px solid #231E1A; --border-indigo: 1px solid rgba(38, 64, 89, 0.4); --radius-craft: 2px; --ease-folio: cubic-bezier(0.25, 0.8, 0.25, 1); }",
+      "best_for": [
+        "独立精品出版社与长阅读专栏",
+        "高定有机茶饮/手工饼干/精酿酒庄官网",
+        "英国田园风手工家居品牌站",
+        "非遗手工艺电商市集"
+      ]
+    },
+    "poster_brand": {
+      "composition": "两种高雅母版：A-四方连续靛蓝茜草满印盒身配极净亚麻白矩形贴标；B-凯尔姆斯科特黑墨木刻植物宽边框围合中心人文衬线大字",
+      "craft_finish": "300g-350g 天然亚麻纹或长纤维刚古纯棉纸，专色实印靛蓝与茜草红配合 Letterpress 凸版深压凹，严禁覆亮光塑膜",
+      "brand_fit": [
+        "高端茶点与伴手礼盒",
+        "有机精油与手工皂",
+        "精酿果酒与百年出版物",
+        "质感居家香薰蜡烛"
+      ],
+      "brief_template": "以威廉·莫里斯英国工艺美术精神设计包装（严禁使用现存商业字标）：严守纯平面零虚假3D投影法则，围绕“默顿靛蓝+茜草砖红+鼠尾草绿+手工亚麻米”天然染缸四色打造对称四方连续植物花鸟纹样（仅占视觉30%-40%防杂乱），其余保留素净纸感呼吸并配 Letterpress 压凹人文衬线大字。"
+    },
+    "ai_image": {
+      "prompt_zh": "威廉·莫里斯英国工艺美术运动传世美学插画，极具默顿修道院木版印花织物（参考《草莓小偷》风格）与凯尔姆斯科特手工艺质感，严格的二维纯平面装饰语言、绝对没有任何虚假3D立体阴影与空间透视，以严谨对称镜像网格编织出缠绕生长的莨苕叶片、野草莓浆果与灵动画眉鸟雀，采用古法天然植物矿物色系：深沉默顿靛蓝、温润茜草砖红、鼠尾草橄榄绿与手工亚麻米白底，清晰可辨的木刻版画套印肌理与棉麻布纹质感，温暖诚实而永恒。",
+      "prompt_en": "In the style of William Morris, British Arts and Crafts Movement masterpiece pattern and book arts, flat two-dimensional seamless symmetrical botanical design strictly without 3D perspective illusion or realistic shading, intricate intertwining acanthus leaves, wild strawberries and songbirds nested inside an orderly mirror-symmetry lattice, authentic natural vegetable dye palette of Merton Abbey deep indigo blue, madder terracotta red, sage olive green on warm unbleached linen cream ground, crisp woodblock print texture and tactile woven cotton fibers.",
+      "negative_prompt": "3d perspective illusion, photographic drop shadow, synthetic neon aniline pink or purple, glossy plastic vinyl texture, messy chaotic unaligned doodle, modern minimalist blank grid, cyber futuristic glow"
+    },
+    "spatial_product": {
+      "form_language": "诚实榫卯外露与朴素实用家具原型，墙面织物以二维几何对称植物图案柔化硬朗原木构造",
+      "materials": "天然木蜡油英国橡木、赤红烧结清水砖、手工铅条彩绘玻璃格窗、天然亚麻棉织物与手工羊毛挂毯",
+      "lighting_atmosphere": "温暖祥和的英伦乡间书斋与手工烘焙茶室氛围，靠壁炉暖光与格窗日光营造永恒归属感"
+    }
+  },
+  "anti_patterns": [
+    "给花鸟植物强加 3D 立体阴影与透视，违背莫里斯“忠于二维平面”铁律",
+    "使用化学刺眼荧光蓝、亮粉红等合成染料色，毁掉天然植物染缸的温润感",
+    "满屏铺满琐碎花纹却没有任何素色留白喘息区，退化为廉价碎花床单",
+    "在商业项目中直接使用现代企业持有的“Morris & Co.”注册文字商标"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "徐咏青",
+      "role_split": "莫里斯控凯尔姆斯科特黄金边距与靛蓝木刻书框 70% / 徐咏青控清润江南水彩山水画心 30%",
+      "use_case": "世界顶级人文出版装帧、高端国茶伴手礼与跨文化视觉"
+    },
+    {
+      "partner": "约瑟夫·霍夫曼",
+      "role_split": "霍夫曼控1:1现代极简正方形网格 70% / 莫里斯控局部纯平面靛蓝木刻植物嵌格 30%",
+      "use_case": "既有现代极简高级感又有手工田园温度的品牌UI与礼盒"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "伦敦 V&A 博物馆莫里斯《草莓小偷》与绿色餐厅",
+      "institution": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk"
+    },
+    {
+      "title": "英国威廉·莫里斯美术馆数字总库",
+      "institution": "William Morris Gallery",
+      "url": "https://www.wmgallery.org.uk"
+    },
+    {
+      "title": "纽约大都会博物馆莫里斯织物与书籍典藏",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org"
+    }
+  ],
+  "char_count": 6508,
+  "markdown_rel_path": "艺术家/02-工艺美术运动/威廉·莫里斯.md"
+}

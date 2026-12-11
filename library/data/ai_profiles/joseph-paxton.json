@@ -1,0 +1,168 @@
+{
+  "id": "joseph-paxton",
+  "name": "约瑟夫·帕克斯顿",
+  "english_name": "Joseph Paxton",
+  "aliases": [
+    "Sir Joseph Paxton",
+    "水晶宫缔造者",
+    "英国现代预制装配式建筑先驱",
+    "仿生大跨度温室结构鼻祖"
+  ],
+  "tier": "S",
+  "chapter": "第02章 工艺美术运动",
+  "movement": "工业革命工程建筑革新 / 仿生结构与模数化预制建造 / 1851年伦敦世博会水晶宫",
+  "era": "1803–1865（活跃期 1826–1865）",
+  "copyright_level": "green",
+  "copyright_guardrail": "约瑟夫·帕克斯顿逝世于1865年（距今已逾160年），其开创的标准化玻璃模数建造体系、王莲放射肋骨仿生结构、脊沟玻璃采光屋顶与空心铸铁排水柱等设计法则已全面进入国际公有领域（Public Domain），可放心用于商业视觉创作与空间工业衍生；唯避免直接商用V&A或Chatsworth官网带有独立摄影版权的高清馆藏摄影原照。",
+  "one_liner": "在吸墨纸上用九分钟画出现代建筑黎明：以单一玻璃片为全尺模数、以王莲叶脉为仿生桁架，建成全螺栓可拆迁的透明‘水晶宫’。",
+  "mood_tags": [
+    "晶莹通透",
+    "理性秩序",
+    "工业雄心",
+    "轻盈宏阔",
+    "阳光漫溢"
+  ],
+  "form_tags": [
+    "标准化玻璃模数网格",
+    "纤细铸铁柱与锻铁桁架",
+    "王莲仿生放射肋骨构架",
+    "脊沟式玻璃锯齿采光顶",
+    "可拆卸螺栓预制套件"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "单一材料模数铁律（Kit-of-Parts Modularity）：以一张标准平板玻璃尺寸作为总公约数，整座巨构的所有铸铁柱距、桁架跨度与网格单元严格按整数模数统一生成，如精密积木般螺栓速装与可逆拆迁",
+    "去物质化透明无墙空间（Dematerialized Daylight Vault）：废除笨重挡光实墙，空心铸铁柱兼作排水暗管，脊沟玻璃锯齿屋顶引入无边界漫射天光甚至将大树直接罩入室内",
+    "植物放射肋骨仿生桁架（Victoria Amazonica Biomimicry）：汲取亚马逊巨型王莲叶背放射主肋配细横筋的轻量悬臂力学智慧，让极轻薄钢玻框架跨越大尺度穹顶"
+  ],
+  "color_palette": [
+    {
+      "name": "水晶宫透明玻璃天青",
+      "hex": "#D9E8EE",
+      "role": "灵魂通透主调",
+      "usage": "带有早期平板玻璃微泛青蓝清澈光感的玻璃透射反光与天幕底色"
+    },
+    {
+      "name": "预制铸铁桁架灰蓝",
+      "hex": "#4A5560",
+      "role": "精密结构骨架",
+      "usage": "纤细空心铸铁柱与锻铁网架表面冷灰蓝耐候结构涂装色"
+    },
+    {
+      "name": "海德公园漫射天光白",
+      "hex": "#F2EFE9",
+      "role": "均质漫射光场",
+      "usage": "清朗无死角自然天光空气背景，衬托一切器物与植物色"
+    },
+    {
+      "name": "查茨沃斯王莲生态绿",
+      "hex": "#3B6E4C",
+      "role": "自然生命对比",
+      "usage": "玻璃天穹罩护下蓬勃生长的老榆树冠与热带水莲苍翠绿意"
+    },
+    {
+      "name": "维多利亚盛会铜金",
+      "hex": "#C49B54",
+      "role": "时代荣耀点睛",
+      "usage": "博展会铜金徽章、结构节点铭牌与图纸制图金属点缀色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Medium/Light 搭配方正雅宋/思源宋体 Bold",
+      "构建轻盈工程格线与展陈仪式感"
+    ],
+    "latin": [
+      "Clarendon",
+      "Baskerville",
+      "Akzidenz-Grotesk",
+      "DIN 1451"
+    ],
+    "notes": "采用 1px 发丝结构模数玻璃方格网，保持 60% 以上空气清透留白并辅以精细开间编号标尺"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "无尽模数玻璃铁艺长廊一点透视匀速前推，至十字穹顶下方昂首垂直仰拍脊沟锯齿玻璃天顶与室内大树",
+      "lighting_mood": "极具工业浪漫诗意的银白漫射天光穿过微微泛蓝波纹玻璃折出万道柔美光柱，水雾微光浮游",
+      "motion_texture": "游云光影划过脊沟玻璃天顶、室内大榆树叶微风轻晃、两旁等距铸铁立柱如琴弦般规律退去",
+      "pacing": "流畅恒定、带有精密装配节拍韵律的 3–5 秒空间巡航长镜头",
+      "prompt_zh": "19世纪工业革命工程美学与仿生玻璃建筑奇观电影短片，稳定一点透视中轴前推转仰拍。晶莹通透的全玻璃铸铁展示大殿内部，抛弃厚重砖石墙，由数千根按严格模数等距排布的冷灰蓝铸铁空心立柱（#4A5560）与王莲放射肋骨状锻铁桁架精密组成。锯齿波浪状玻璃脊沟采光顶（#D9E8EE）洒下银白自然漫射阳光（#F2EFE9），照亮室内生长的老树冠与王莲浮叶（#3B6E4C），边缘点缀微弱铜金铭牌（#C49B54），8K 写实电影摄影质感。",
+      "prompt_en": "Architectural heritage film of a monumental 19th-century modular glass-and-iron pavilion in Joseph Paxton's spirit, steady one-point perspective dolly-in tilting up to the central vault. Slender slate-blue cast-iron columns (#4A5560) and Victoria-lily lattice trusses replace masonry walls entirely. Overhead, a serrated ridge-and-furrow glass canopy (#D9E8EE) floods the space with luminous silver daylight (#F2EFE9), illuminating towering living trees and aquatic foliage (#3B6E4C) inside, accented by subtle brass plaques (#C49B54), 8k photorealistic."
+    },
+    "ui_web": {
+      "aesthetic_direction": "清透玻璃模数网格与轻型工业工程 UI（Crystal Modular Lattice）：天光素白配冰青半透明玻璃卡与 1px 铸铁发丝栅格线",
+      "layout_rules": "严格等比例整数倍玻璃模数网格（Modular Pane Grid）、十字轴线准星（+）与开间编号标尺、高通透低阴影层叠",
+      "micro_interaction": "模块切入采用轻金属桁架直线阻尼滑入，悬停玻璃面产生斜向清冽天光反射扫光",
+      "css_tokens": "--jp-daylight-bg: #F2EFE9; --jp-glass-tint: #D9E8EE; --jp-iron-truss: #4A5560; --jp-lily-green: #3B6E4C; --jp-expo-brass: #C49B54; --jp-font-serif: 'Clarendon', 'Baskerville', 'Source Han Serif CN', serif;",
+      "best_for": [
+        "参数化建造与现代建筑工程 SaaS 平台",
+        "大型自然科学博物馆与线上植物数字展馆",
+        "智慧温室生态科技（AgriTech）数据仪表盘",
+        "高通透效率工具与文化展览导览站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "按水晶宫玻璃立面制图模数将版面均匀分割成清晰等比方格，产品与植物插图隐现于网格后方",
+      "craft_finish": "素棉白底盒（#F2EFE9）外覆半透明天青高克重硫酸描图纸套（#D9E8EE），精细冷灰蓝（#4A5560）工程线条丝印配局部哑光铜金（#C49B54）模数徽章",
+      "brand_fit": [
+        "植物精萃透明玻璃瓶护肤品与香水",
+        "精酿植物风味金酒",
+        "建筑艺术双年展主视觉与科学工艺礼品"
+      ],
+      "brief_template": "为[品牌/产品]制定‘水晶宫模数玻璃’包装视觉（不直接使用博物馆摄影原照）：海德公园漫射天光白内盒（#F2EFE9）外罩天青半透明高克重硫酸纸套（#D9E8EE），外层印刷冷灰蓝（#4A5560）严格等距玻璃模数格网透出内层深翠王莲植萃插画（#3B6E4C），配以细巧铜金（#C49B54）工程标尺腰封，通透理智而典雅。"
+    },
+    "ai_image": {
+      "prompt_zh": "19世纪中叶工业革命仿生与预制工程建筑摄影级原创重构，约瑟夫·帕克斯顿‘水晶宫’与大温室精神典范。清晨阳光照耀宏伟无比却晶莹轻盈的原创玻璃铁艺植物展览大厅：彻底无砖石挡光墙，由严格遵循标准玻璃片模数无限延伸的冷灰蓝纤细空心铸铁柱（#4A5560）与王莲叶脉放射状锻铁格构桁架精密螺栓装配。连续锯齿波浪状玻璃脊沟采光屋顶（#D9E8EE）接引银白漫射阳光（#F2EFE9），宏大透明空间内自由生长着老树冠与池中巨型王莲叶盘（#3B6E4C），点缀维多利亚铜金仪器铭牌（#C49B54），空气透亮、微带平板玻璃波纹折射，8K 建筑写实摄影。",
+      "prompt_en": "Photorealistic architectural masterpiece in Joseph Paxton's 19th-century modular glass-and-iron engineering and botanical biomimicry spirit, original composition. Bathed in crisp morning daylight stands a monumental weightless transparent conservatory pavilion with zero solid masonry walls. An endless one-point nave of slender slate-blue hollow cast-iron columns (#4A5560) and Victoria-lily-inspired wrought-iron lattice trusses follows strict modular proportions. Above, a serrated ridge-and-furrow glass canopy (#D9E8EE) diffuses luminous silver daylight (#F2EFE9) over towering living trees and giant water-lily pads (#3B6E4C) inside, accented by Victorian brass plaques (#C49B54), 8k photography.",
+      "negative_prompt": "heavy gothic stone cathedral walls, opaque brick fortress, dark claustrophobic dungeon, baroque gilded plaster, cheap modern plastic greenhouse tarp, uneven crooked struts, neon purple glow, blurry contrast"
+    },
+    "spatial_product": {
+      "form_language": "严格统一开间单元的纤细金属框架装配系统（Kit-of-Parts）、直观显露式六角螺栓接头、锯齿折面长虹/超白压花玻璃采光顶与展陈箱体",
+      "materials": "哑光冷灰蓝喷涂细口径铸铁或铝合金圆方管 + 锯齿波浪超白玻璃 + 外露精加工黄铜螺栓连接件 + 防潮白松木结构槽 + 生态绿植箱系统",
+      "lighting_atmosphere": "高空或背部营造 5000K–5600K 均质漫射柔光天幕模拟户外日光玻璃罩，局部极克制暖金点光源提亮金属螺栓节点"
+    }
+  },
+  "anti_patterns": [
+    "严禁画成厚重砖石砌墙、只开几个小窗户的传统火车站或维多利亚古堡，彻底丢失无墙透明去物质化精髓",
+    "严禁画成柱距混乱、无严格标准模数秩序的廉价塑料温室或杂乱现代异形玻璃曲面",
+    "严禁将铁艺骨架通体漆成廉价炫目亮银镀铬或土豪金，应保持克制冷灰蓝与哑光工业涂层感",
+    "严禁直接商用V&A或查茨沃斯庄园受独立版权保护的馆藏档案原片或现代商业3D复原成图"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "诺曼·福斯特",
+      "role_split": "帕克斯顿确立标准模数预制套件、玻璃透明表皮与植物共生理念；福斯特注入当代高技派超轻钢索拉力网架、双层节能幕墙与生态空气动力学",
+      "use_case": "国际大型生态空港航站楼、未来植物科普馆与碳中和玻璃总部园区"
+    },
+    {
+      "partner": "理查德·罗杰斯",
+      "role_split": "帕克斯顿提供空心柱水电结构合一与可拆卸工业构件范式；罗杰斯将全部机械管道、彩涂钢架接头与电梯彻底推向表皮外部暴露呈现",
+      "use_case": "城市工业遗址文化综合体、可快速整体拆装复用的博览会模块化快闪馆"
+    },
+    {
+      "partner": "菲利普·韦布",
+      "role_split": "韦布筑起由内而外生长、壁炉温暖的本色红砖橡木乡土起居主宅；帕克斯顿在其南侧无缝接出一座晶莹透明的模数钢玻采光大花房餐厅",
+      "use_case": "顶级英伦复合文化庄园酒店（红砖私密住宿 + 日光玻璃植物园公共大厅）"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Victoria and Albert Museum (V&A) — Great Exhibition & Crystal Palace Collection",
+      "institution": "V&A Museum",
+      "url": "https://www.vam.ac.uk/collections"
+    },
+    {
+      "title": "Chatsworth House — Joseph Paxton & Victorian Conservatory Archive",
+      "institution": "Chatsworth House Archive",
+      "url": "https://www.chatsworth.org/"
+    }
+  ],
+  "char_count": 7293,
+  "markdown_rel_path": "艺术家/02-工艺美术运动/约瑟夫·帕克斯顿.md"
+}

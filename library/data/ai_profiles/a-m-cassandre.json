@@ -1,0 +1,171 @@
+{
+  "id": "a-m-cassandre",
+  "name": "卡桑德尔",
+  "english_name": "A. M. Cassandre",
+  "aliases": [
+    "阿道夫·穆龙·卡桑德尔",
+    "卡桑德",
+    "A. M. Cassandre",
+    "Adolphe Jean-Marie Mouron"
+  ],
+  "tier": "S",
+  "chapter": "第04章 装饰艺术运动",
+  "movement": "装饰艺术运动（Art Deco）平面与字体设计巅峰",
+  "era": "1901-1968（巅峰期 1925-1939）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "谨慎衍生（1968年逝世距今58年，在70年保护期法域仍受家族版权代理保护）；仅提取其蚁视巨物仰角、喷枪几何渐变与时间连环构图语法做原创设计，严禁直接二改原版海报图像或复刻相关品牌商标。",
+  "one_liner": "装饰艺术运动海报之王，提出“海报是面向移动路人的电报”，以极低仰角巨物压迫感、立体派喷枪渐变与自研 Peignot 字体缔造工业史诗。",
+  "mood_tags": [
+    "机械雄伟",
+    "速度压迫",
+    "现代浪漫",
+    "工业史诗",
+    "锐利几何"
+  ],
+  "form_tags": [
+    "极低仰角巨物透视",
+    "立体派喷枪渐变",
+    "汇聚铁轨透视线",
+    "字图建筑一体化"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "蚂蚁仰视巨兽尺度差：核心主体低机位放大到极限，角落配置微缩海鸥等参照物制造100:1史诗震撼",
+    "硬边几何轮廓×丝滑喷枪渐变：外部轮廓刀削锐利，块面内部用空气喷枪喷出金属与云霞渐变",
+    "立体派视角×未来主义速度线：用高速汇聚的铁轨或射线瞬间把路人视网膜吸进核心",
+    "文字筑底建筑基座：采用全大写几何稳重无衬线字垫在底部如大楼基石，与图形成为一体",
+    "移动路人1秒电报律：一幅画面只死磕一个高度提纯的核心符号，消灭一切冗余闲笔"
+  ],
+  "color_palette": [
+    {
+      "name": "午夜铁船蓝",
+      "hex": "#172230",
+      "role": "巨物暗部主色",
+      "usage": "用于钢铁船首、机车主体与沉稳文字基座，占约35%"
+    },
+    {
+      "name": "锅炉朱红",
+      "hex": "#C84B31",
+      "role": "动力视觉爆点",
+      "usage": "用于吃水线、烟囱高光或杜邦内酒红点缀，引爆情绪温度"
+    },
+    {
+      "name": "机械暖琥珀",
+      "hex": "#E6B34B",
+      "role": "黎明金属高光",
+      "usage": "用于日出天际线、铁轨反光与核心关键大字提亮"
+    },
+    {
+      "name": "蒸汽米灰",
+      "hex": "#D8D1C5",
+      "role": "云烟喷枪亮底",
+      "usage": "用于几何云雾烟柱与高光柔和过渡基底"
+    },
+    {
+      "name": "暮色钢青",
+      "hex": "#3E5C76",
+      "role": "渐变桥梁色",
+      "usage": "衔接深蓝与浅米灰之间的金属冷调渐层"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪尚巍手书粗硬版",
+      "方正超粗黑（切角几何修整）",
+      "站酷酷黑"
+    ],
+    "latin": [
+      "Peignot",
+      "Bifur",
+      "Futura Display",
+      "Montserrat Black"
+    ],
+    "notes": "偏爱全大写、字重厚实、具有明显Art Deco建筑感与大小字母混高节奏的展示字体。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极低蚁视超广角仰拍巨物推进（Worm's-Eye Monumental Approach），配合汇聚透视线高速追踪及三格递进剪辑",
+      "lighting_mood": "5600K 冷钢青暗调托住金属巨兽，斜侧打一束 2800K 暖金低角度日光扫出丝滑喷枪渐变高光柱",
+      "motion_texture": "钢铁表面丝缎金属渐变反光流动，以及几何切片般有序向后拉丝飘散的蒸汽烟雾",
+      "pacing": "蒸汽活塞般有力三连击节奏（2-3秒/镜），擅用《杜邦内酒》式三步状态递增切镜",
+      "prompt_zh": "1930年代装饰艺术运动卡桑德尔（Cassandre）机械史诗美学分镜，极端蚁视低机位仰拍巨型黑色流线火车头或远洋邮轮钢铁船首如山岳般直插天际，画面下方对比极微小的飞鸟与汇聚铁轨消失点，平滑细腻的Art Deco立体派喷枪金属渐变阴影（无杂乱笔触），钢铁冷灰蓝、锅炉朱红与暖金蒸汽晨曦强烈碰撞，底部压着厚重建筑级几何大字基座，高速推近与机械切镜，震撼雄浑机械时代浪漫感。",
+      "prompt_en": "A. M. Cassandre 1930s Art Deco epic cinematography, dramatic worm's-eye low-angle shot of colossal streamlined ocean liner bow or locomotive towering like a steel monument, tiny white seagulls in lower corner for monumental scale contrast, crisp Cubist geometric planes rendered with silky smooth airbrush metallic gradients, strong converging perspective speed lines, deep midnight navy, boiler vermilion red and golden amber against smoky cream vapor, bold architectural sans-serif base, monumental machine-age grandeur."
+    },
+    "ui_web": {
+      "aesthetic_direction": "机械史诗渐变 UI：午夜钢铁蓝黑底、平滑斜角大气渐层背景、全大写建筑基座超大标题与锐利直角硬切容器",
+      "layout_rules": "利用大幅渐层几何对角线切出强烈透视纵深，主体英雄区极大占比，按钮呈刚硬矩形配高反差朱红",
+      "micro_interaction": "列车发力后稳重刹车缓动 cubic-bezier(0.16, 1, 0.3, 1)，多层次色块呈高速汇聚视差滚动",
+      "css_tokens": ":root { --bg-midnight: #172230; --bg-steel: #3E5C76; --surface-vapor: #D8D1C5; --text-vapor: #F2EEE6; --accent-boiler: #C84B31; --accent-amber: #E6B34B; --gradient-sky: linear-gradient(160deg, #172230 0%, #3E5C76 58%, #D8D1C5 100%); --radius-sharp: 0px; --ease-train: cubic-bezier(0.16, 1, 0.3, 1); }",
+      "best_for": [
+        "新能源超跑与航空/邮轮出行官网",
+        "硬核重工科技与能源旗舰站",
+        "豪华男士腕表/音响品牌官网",
+        "工业题材游戏/电影宣发站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "极端低机位巨物单核视觉（75%）+ 微缩海鸥/人影比例锚点（5%）+ 全宽建筑级大字基座（20%）",
+      "craft_finish": "350g+ 光滑哑面厚白卡或金属银卡，采用超高平滑度专色梯级渐变印刷配厚重朱红及亮银丝网叠印",
+      "brand_fit": [
+        "高端烈酒与机械腕表",
+        "精品汽车用品与咖啡机",
+        "交通出行与音乐节海报",
+        "男性香氛礼盒"
+      ],
+      "brief_template": "以 Art Deco 大师卡桑德尔语法打造视觉（严禁直接复刻原版海报与商标）：使用蚁视极低仰角将单一主体放大为遮天巨物，配极小参照物拉出 100:1 史诗反差，用立体派硬边几何切割包裹极平滑喷枪渐变金属光泽，底部置厚重全大写建筑几何大字基座。"
+    },
+    "ai_image": {
+      "prompt_zh": "1930年代法国装饰艺术运动（Art Deco）大师卡桑德尔（Cassandre）风格商业招贴插画，极其震撼的低机位蚁视仰角构图，巨型钢铁流线火车头或远洋邮轮船首如摩天巨兽般直插云霄，下角点缀几只极微小的白色海鸥制造强烈尺度反差，严谨的立体派几何硬边切面内部呈现丝绒般平滑细腻的喷枪金属渐变阴影（Airbrush Modeling），汇聚向远方的透视速度直线，午夜铁船蓝、锅炉朱红、暖琥珀与蒸汽米灰对比配色，底部配厚重建筑级全大写无衬线大字基座。",
+      "prompt_en": "In the style of A. M. Cassandre, iconic 1930s Art Deco lithograph poster, extreme low-angle worm's-eye monumental view of a colossal streamlined ship bow or locomotive towering skyward, tiny seagulls below for dramatic epic scale contrast, sharp Cubist geometric facets shaded internally with silky smooth airbrush gradients, strong converging railway perspective speed lines, bold architectural sans-serif display lettering anchored across the bottom, palette of midnight navy, boiler vermilion, golden amber and smoky cream.",
+      "negative_prompt": "messy organic floral curls, tiny cluttered descriptive text, rough shaky sketch lines, flat dull vector without gradient, muddy brown dirt, modern glossy 3d cgi plastic"
+    },
+    "spatial_product": {
+      "form_language": "流线金属大曲面配合几道干脆利落的机械阶梯凹槽（Speed Stripes），无琐碎外露杂件",
+      "materials": "拉丝抛光不锈钢、深午夜蓝烤漆金属板、局部红铜锅炉红点缀与磨砂乳白线型光带",
+      "lighting_atmosphere": "豪华远洋邮轮头等舱大堂与超跑概念展厅质感，利用汇聚型线性灯光引导宏大空间轴线"
+    }
+  },
+  "anti_patterns": [
+    "使用未经提纯的普通写实照排版，失去立体派几何切片与喷枪金属质感",
+    "缺少极小比例参照物导致巨物失去了史诗震慑感",
+    "堆满小号说明文字违背“面向移动路人的1秒电报律”",
+    "直接照搬《诺曼底号》《北方快车》原画面或现存商业品牌字标"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "奥托·瓦格纳",
+      "role_split": "卡桑德尔控极低仰角巨物透视与喷枪渐变 70% / 瓦格纳控铝银节点与高技玻璃细节 30%",
+      "use_case": "超级交通工具概念大片、新能源旗舰发布会与未来工程官网"
+    },
+    {
+      "partner": "勒内·拉利克",
+      "role_split": "卡桑德尔控建筑几何比例与史诗构图 70% / 拉利克控磨砂蛋白石玻璃折射肌理 30%",
+      "use_case": "1930s巴黎 Art Deco 顶奢酒水包装与时尚盛典视觉"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "纽约 MoMA 卡桑德尔馆藏真迹",
+      "institution": "MoMA",
+      "url": "https://www.moma.org"
+    },
+    {
+      "title": "法国国家图书馆 Gallica 卡桑德尔海报全集",
+      "institution": "Bibliothèque nationale de France",
+      "url": "https://gallica.bnf.fr"
+    },
+    {
+      "title": "伦敦 V&A 博物馆 Art Deco 招贴馆藏",
+      "institution": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk"
+    }
+  ],
+  "char_count": 5893,
+  "markdown_rel_path": "艺术家/04-装饰艺术运动/卡桑德尔.md"
+}

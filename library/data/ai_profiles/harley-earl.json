@@ -1,0 +1,162 @@
+{
+  "id": "harley-earl",
+  "name": "哈利·厄尔",
+  "english_name": "Harley Earl",
+  "aliases": [
+    "厄尔",
+    "哈里·厄尔",
+    "哈利·J·厄尔"
+  ],
+  "tier": "S",
+  "chapter": "第07章 工业设计的兴起与美国流线型",
+  "movement": "美国汽车造型之父 / 底特律喷气时代与计划废止制（Detroit Styling / Jet Age）",
+  "era": "1893-1969（GM 巅峰期 1927-1959）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1969年逝世，70年版权保护延至2039年底，且其主导设计的Buick Y-Job、Cadillac Eldorado、Chevrolet Corvette等经典车型外观及品牌商标受通用汽车GM严密保护；商单与AI生图严禁复刻上述具名车型或车标，可安全自由运用工业油泥低宽长雕塑比例、水鸭绿/奶油白双色漆、镀铬飞矛亮条与全景曲面玻璃等经典汽车视觉语法",
+  "one_liner": "美国汽车造型之父与全球首位设计副总裁；发明全尺寸油泥雕塑与概念车制度，以“更低、更宽、更长”镀铬尾鳍点燃1950年代美国黄金梦幻消费时代",
+  "mood_tags": [
+    "更低更宽更长",
+    "喷气火箭尾鳍",
+    "油泥曲面雕塑",
+    "镀铬黄金狂欢",
+    "梦想概念车"
+  ],
+  "form_tags": [
+    "工业油泥流线双曲面",
+    "全景环绕玻璃前风挡",
+    "双色烤漆镀铬亮饰条",
+    "战斗机灵感升空尾鳍"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "更低、更宽、更长（Lower, Wider, Longer）：压缩纵向高度、拉伸前后悬与宽体姿态，制造贴地猎豹般蓄势冲刺视觉",
+    "1:1工业油泥饱满双曲面（Clay Sculpting）：消除死板平直铁皮，用丰盈连续凹凸肌肉曲面滚出如水银流淌的高光带",
+    "喷气时代航空尾鳍（Jet-Age Tailfins）：将战斗机双尾翼与涡轮圆形红灯融进流线腰线尾部，颂扬冷战航天乐观精神",
+    "糖果双色漆×镜面镀铬飞矛切分：用一根耀眼闪亮的镀铬金属长条，优雅劈开水鸭绿松石与奶油白等双色烤漆体面",
+    "全景环绕无死角玻璃风挡：让透明曲面弧线优雅包卷至侧面，彻底打开驾驶者与观众视野"
+  ],
+  "color_palette": [
+    {
+      "name": "水鸭绿松石金属漆",
+      "hex": "#4CA39B",
+      "role": "主潮色漆",
+      "usage": "占30%，最具1950年代复古繁荣感与热带清新度的标志双色车漆"
+    },
+    {
+      "name": "奶油复古白",
+      "hex": "#F3EDE0",
+      "role": "双色配顶",
+      "usage": "占25%，车顶漆、白边轮胎与极舒适高光暖白版式基底"
+    },
+    {
+      "name": "喷气镜面镀铬银",
+      "hex": "#DDE2E6",
+      "role": "灵魂金属银",
+      "usage": "占20%，保险杠、腰线镀铬飞矛与手写立体字标的耀眼高光银辉"
+    },
+    {
+      "name": "凯迪拉克樱桃红",
+      "hex": "#B8292F",
+      "role": "尾灯高潮红",
+      "usage": "占15%，子弹头透光玻璃尾灯、启动按钮与激进热力碰撞点"
+    },
+    {
+      "name": "底特律柏油黑",
+      "hex": "#181A1E",
+      "role": "接地暗底",
+      "usage": "占10%，深色轮胎胶圈、公路路面底影与强烈衬托金属反光的暗墨"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪尚巍手书",
+      "思源黑体 Heavy 斜体"
+    ],
+    "latin": [
+      "Futura Condensed Bold",
+      "Brush Script",
+      "Eurostile"
+    ],
+    "notes": "主标喜用飞扬金属手写斜体（仿镀铬铭牌字）配紧凑粗犷几何无衬线，体现豪华与疾驰速度感"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴地极低机位与车轮平行高速滑轨追踪100%原创双色流线概念车腰线镀铬反光，切尾鳍尾灯特写（严禁原厂真车及车标）",
+      "lighting_mood": "4200K美国西部莫哈韦沙漠黄金日落斜阳擦亮车身多层清漆双曲面，碰撞5500K复古汽车店冷蓝霓虹微光",
+      "motion_texture": "高光清漆表面流淌的夕阳倒影带、路面热浪、微扬沙漠轻尘以及红宝石玻璃尾灯透亮辉光",
+      "pacing": "美式摇滚黄金年代饱满快节奏（2-3.5秒/镜），采用亮银镀铬飞矛横向扫屏擦除（Chrome Spear Wipe）及红色尾灯光晕切镜",
+      "prompt_zh": "哈利·厄尔 1950 年代底特律喷气时代“镀铬与尾鳍”美式汽车美学原创演绎分镜（严禁出现别克 Y-Job、凯迪拉克 Eldorado、雪佛兰科尔维特等现存车型外观及通用品牌车标），4200K美国西部莫哈韦沙漠黄金日落斜阳照在一辆100%原创、低趴修长（Lower, Wider, Longer）的1950年代复古喷气概念双色敞篷车上——车身采用经典水鸭绿松石金属漆(#4CA39B)拼奶油复古白(#F3EDE0)双色涂装，顺滑油泥双曲面上飞掠过一条耀眼镜面镀铬飞矛饰条(#DDE2E6)，车尾扬起战斗机灵感对称流线尾鳍配发光樱桃红(#B8292F)玻璃尾灯，贴地极低机位滑轨飞驰跟拍，好莱坞复古公路商业大片。",
+      "prompt_en": "Original 1950s American Jet Age retro-futuristic automotive cinema inspired by Harley Earl Detroit clay-modeling styling (strictly NO Buick Y-Job, NO Cadillac Eldorado, NO Corvette replica, NO GM logos), 4200K Mojave desert golden sunset grazing a 100% original ultra-low wide and long sculptural concept convertible painted in two-tone metallic teal turquoise #4CA39B and vintage cream white #F3EDE0 split by a gleaming mirror chrome spear trim #DDE2E6, panoramic wrap-around windshield, graceful twin aviation tailfins glowing with ruby cherry red #B8292F jet exhaust taillights, low-angle wheel-level tracking dolly shot."
+    },
+    "ui_web": {
+      "aesthetic_direction": "双色烤漆横切面板 × 镜面镀铬飞矛分界条美式复古潮流界面",
+      "layout_rules": "上下分区采用奶油复古白 #F3EDE0 与水鸭绿松石 #4CA39B 双色拼色，交界处贯穿 3px 金属光泽镀铬分隔条，按钮采用不对称尾鳍斜切胶囊弧度 border-radius: 20px 6px 20px 6px",
+      "micro_interaction": "V8发动机加速饱满缓动 cubic-bezier(0.22, 1, 0.36, 1)，悬停触发按钮镀铬边线闪过斜扫太阳高光及樱桃红信号灯点亮",
+      "css_tokens": ":root { --he-cream: #F3EDE0; --he-teal: #4CA39B; --he-red: #B8292F; --he-chrome: #DDE2E6; --he-black: #181A1E; --he-radius-fin: 20px 6px 20px 6px; }",
+      "best_for": [
+        "复古潮流家电与音响官网",
+        "汽车文化与改装社区站",
+        "美式精酿苏打与潮牌电商",
+        "赛车游戏车库与涂装系统"
+      ]
+    },
+    "poster_brand": {
+      "composition": "中腰斜冲一道亮银镀铬飞矛条劈开上下水鸭绿与奶油白双色区域，产品主图与斜体金属铭牌大字横卧在镀铬锋芒之上",
+      "craft_finish": "350g高光镜面特种白卡或局部厚UV亮漆卡，采用“立体高浮雕热烫极亮镀铬银箔（3D Chrome Foil）”做腰线飞矛与铭牌字，点缀红宝石透明滴胶圆点",
+      "brand_fit": [
+        "复古潮流桌面音响与咖啡小家电",
+        "美式精酿啤酒、苏打汽水与潮流周边",
+        "高端汽车模型与户外机车生活礼盒"
+      ],
+      "brief_template": "运用哈利·厄尔 1950 年代美式镀铬双色美学打造包装（严禁复制真车外形及通用商标）：水鸭绿松石（#4CA39B）拼奶油复古白（#F3EDE0）双色分区，腰部热烫立体凸起镜面镀铬银飞矛条（#DDE2E6）并嵌樱桃红（#B8292F）圆点光油标，散发极具消费欢愉感的复古未来魅力。"
+    },
+    "ai_image": {
+      "prompt_zh": "哈利·厄尔 1950 年代美式喷气时代汽车造型与油泥雕塑流线美学启发（绝对禁止生成别克 Y-Job、凯迪拉克 Eldorado、雪佛兰科尔维特等现存车型或通用车标文字），纯原创极低极宽极长（Lower, Wider, Longer）复古未来主义流线概念车或复古桌面家电：饱满连续的油泥双曲面车身采用水鸭绿松石金属漆#4CA39B拼接奶油复古白#F3EDE0双色涂装，腰线顺滑穿过耀眼镜面镀铬亮银飞矛条#DDE2E6，全景环绕曲面风挡玻璃配对称航空战斗机灵感流线小尾鳍及樱桃红#B8292F玻璃指示尾灯，4200K美国西部黄金沙漠夕阳柏油路#181A1E质感，商业级高光车漆摄影",
+      "prompt_en": "Original 1950s American Jet Age retro-futuristic automotive styling concept inspired by Harley Earl Detroit clay-modeling and Dream Car philosophy (strictly NO Buick Y-Job, NO Cadillac Eldorado, NO Corvette replica, NO GM logos), an original ultra-low wide and long sculptural concept car with seamless full-bodied compound curves finished in two-tone metallic teal turquoise #4CA39B and vintage cream white #F3EDE0 separated by a gleaming mirror-polished chrome spear trim #DDE2E6, panoramic wrap-around windshield, graceful twin aviation-inspired tailfins with glowing cherry red #B8292F jet exhaust taillights, cruising on asphalt road #181A1E at 4200K golden desert sunset, dramatic automotive commercial photography",
+      "negative_prompt": "Cadillac logo, Buick logo, Chevrolet Corvette, Buick Y-Job, Cadillac Eldorado replica, sharp boxy 1980s sedan, matte rusty dirty scrapyard car, cyberpunk purple neon rain, Victorian floral swirls, flat boring overcast lighting, modern generic plastic crossover SUV"
+    },
+    "spatial_product": {
+      "form_language": "低宽长饱满双曲面烤漆外壳（类Smeg饱和圆润曲线精神同源）+ 亮银镀铬防撞腰线包边 + 弧形玻璃全景橱窗与发光玻璃尾灯状指示细节",
+      "materials": "高光多层清漆金属漆壳体、电镀镜面不锈钢圆弧饰条、防眩曲面透明玻璃、樱桃红透光亚克力/玻璃信号灯珠与水磨石地面",
+      "lighting_atmosphere": "热烈明快、极具好莱坞盛世欢愉气息与消费吸引力的美式复古餐吧、潮鞋店与生活美学空间"
+    }
+  },
+  "anti_patterns": [
+    "缺乏多层烤漆通透高光与镀铬镜面反光，沦为软弱哑光塑料廉价儿童玩具色",
+    "生硬凸出两块方板子充当尾鳍，未借油泥雕塑曲面将尾翼自然融入整车流线腰身",
+    "忽视奶油白缓冲留白，高饱和糖果色堆满画面显得刺眼喧闹",
+    "在商单、3D建模或AI生图中违规复制别克Y-Job、凯迪拉克Eldorado、科尔维特原貌及通用汽车商标"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "雷蒙德·罗维",
+      "role_split": "哈利·厄尔油泥双曲面与双色镀铬复古潮流感 65% / 罗维MAYA实用收敛尺度 35%",
+      "use_case": "网红复古小家电、蓝牙音箱、潮流饮料及跨界汽摩生活品牌"
+    },
+    {
+      "partner": "诺曼·贝尔·盖迪斯",
+      "role_split": "哈利·厄尔低宽长肌肉与全景曲面玻璃 60% / 盖迪斯航空银与深空夜航乌托邦 40%",
+      "use_case": "概念汽车全球发布会大片、科幻竞速游戏车库与未来出行体验馆"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "亨利·福特博物馆美国汽车设计典藏",
+      "institution": "The Henry Ford Museum",
+      "url": "https://www.thehenryford.org/"
+    },
+    {
+      "title": "通用汽车历史遗产官方档案",
+      "institution": "General Motors Heritage",
+      "url": "https://www.gm.com/"
+    }
+  ],
+  "char_count": 6769,
+  "markdown_rel_path": "艺术家/07-美国工业设计与流线型/哈利·厄尔.md"
+}

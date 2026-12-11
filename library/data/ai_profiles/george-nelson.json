@@ -1,0 +1,161 @@
+{
+  "id": "george-nelson",
+  "name": "乔治·尼尔森",
+  "english_name": "George Nelson",
+  "aliases": [
+    "乔治·尼尔森",
+    "尼尔森"
+  ],
+  "tier": "S",
+  "chapter": "第07章 工业设计的兴起与美国流线型",
+  "movement": "美国战后有机波普现代主义与系统化办公家具设计之父",
+  "era": "1908-1986（巅峰期 1945-1972）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1986年逝世，70年版权延至2056年底，Herman Miller与Vitra对其全系核心器物（球形挂钟Ball Clock、太阳钟、棉花糖沙发、椰壳椅、蚕丝泡沫吊灯、Nelson Bench及Action Office原部件）维权极严；商用与AI生图绝对严禁出现上述具名产品外观与名称，仅安全调用离散圆形模块构型、墙体格子系统与战后明朗波普色彩节奏",
+  "one_liner": "缔造Herman Miller战后设计王朝的超级伯乐与系统设计先驱；用储物墙、行动办公系统与欢快离散彩色圆片把现代主义变成阳光明媚的积木剧场",
+  "mood_tags": [
+    "离散圆片欢快",
+    "战后明朗波普",
+    "模块化墙面律",
+    "色彩几何跳动",
+    "现代生活剧场"
+  ],
+  "form_tags": [
+    "独立圆形色片阵列",
+    "细黑金属纤腿悬浮",
+    "放射状抽象时间无字盘",
+    "建筑墙体嵌入式模块格"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "离散独立单元（Discrete Units）：打散厚重整块包覆，靠极细黑金属丝凌空串联起互相保持呼吸间隙的圆片糖豆阵",
+    "去数字抽象时间节奏：砍去繁琐文字刻度，仅凭圆点色彩位置与空间方位直觉传递节拍",
+    "中世纪明朗暖色调碰撞：用奶油米白与美式胡桃木稳稳托底，大胆撒进珊瑚橘、芥末黄与复古薄荷青",
+    "建筑墙面系统化网格（Storage Grid）：让墙体进化为可随时插拔重组的立体功能方格机器",
+    "严守红色版权零复刻：绝对避开球形钟、棉花糖沙发、椰壳椅及泡沫吊灯造型与商标，仅提取抽象系统逻辑"
+  ],
+  "color_palette": [
+    {
+      "name": "奶油米白",
+      "hex": "#F4F0E8",
+      "role": "阳光主底色",
+      "usage": "占40%，亲和温润的中世纪建筑墙面与日光画布"
+    },
+    {
+      "name": "美式胡桃木",
+      "hex": "#6C4931",
+      "role": "结构压舱石",
+      "usage": "占20%，北美核桃木温润直线纹理框架，稳住活泼彩色不轻飘"
+    },
+    {
+      "name": "波普珊瑚橘",
+      "hex": "#E35B3A",
+      "role": "明媚主角亮色",
+      "usage": "占15%，热情跳跃的高饱和复古珊瑚橘红圆形聚焦模块"
+    },
+    {
+      "name": "阳光芥末黄",
+      "hex": "#E9C338",
+      "role": "创意活力亮色",
+      "usage": "占15%，带一丝复古暖奶油感的明朗鹅黄波普点缀"
+    },
+    {
+      "name": "复古薄荷青",
+      "hex": "#5AA396",
+      "role": "冷暖平衡点睛",
+      "usage": "占10%，爽朗治愈的复古青绿，化解暖色过腻"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正兰亭圆",
+      "思源黑体 Regular"
+    ],
+    "latin": [
+      "Futura",
+      "Avant Garde Gothic",
+      "Gill Sans"
+    ],
+    "notes": "几何圆满的Futura与兰亭圆最具战后美国杂志与黑胶唱片般的友好机智气质"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "轻快富有爵士四拍弹性的水平横移推镜，掠过纯原创胡桃木模块化储物格墙与悬空离散彩色圆片雕塑（绝对避开钟表沙发吊灯原品）",
+      "lighting_mood": "4500K加州明媚斜射日光铺满奶油米白墙面，投射出清爽跳跃的圆点与格子光影",
+      "motion_texture": "抽屉格子如积木般磁吸清脆归位、彩色圆片微微轻转折射阳光、轻松愉悦的现代生活气息",
+      "pacing": "明快跳跃如现代爵士乐节奏（每镜1.5-2.5秒），采用彩色圆片放大遮罩切或格子点亮转场",
+      "prompt_zh": "乔治·尼尔森战后美国有机波普现代主义与模块化美学原创概念分镜（绝对严禁出现 Ball Clock 球形钟、太阳钟、棉花糖沙发、椰壳椅及泡沫吊灯原型），阳光明媚的1950年代现代主义设计工作室内，奶油米白(#F4F0E8)建筑墙面上安装着一套纯原创美式胡桃木(#6C4931)模块化立体格栅收纳系统，一旁悬空排列着一组纯原创抽象可拆卸圆形几何色片轻雕塑——跳跃出波普珊瑚橘(#E35B3A)、阳光芥末黄(#E9C338)与复古薄荷青(#5AA396)的明快节奏，被极纤细黑钢丝支撑于空中，4500K 明亮斜射日光在墙面上拉出灵动几何圆点影戏，轻快灵动的爵士节奏横移推镜，极具机智、阳光与模块化自由组配感。",
+      "prompt_en": "Original American Mid-Century Modern cheerful modular cinematography inspired by George Nelson systemic philosophy (strictly NO Ball Clock, NO Sunburst Clock, NO Marshmallow Sofa, NO Coconut Chair, NO Bubble Lamp shapes), inside a sun-drenched 1950s architectural workspace with warm cream white walls #F4F0E8 featuring an original American walnut #6C4931 modular storage grid system and an original playful kinetic wall relief of discrete flat circular geometric discs in pop coral orange #E35B3A, mustard yellow #E9C338 and retro mint teal #5AA396 suspended on ultra-thin matte black steel rods, crisp golden morning sunlight casting rhythmic circular shadows, brisk upbeat rhythmic lateral dolly move."
+    },
+    "ui_web": {
+      "aesthetic_direction": "离散彩色圆片矩阵 × 储物墙模块化格栅的阳光效率美学 UI",
+      "layout_rules": "以奶油米白 #F4F0E8 为阳光画布，用1px黑细线与胡桃木棕 #6C4931 构建可自由插拔的格子容器，标签和进度状态采用珊瑚橘 #E35B3A、芥末黄 #E9C338 与薄荷青 #5AA396 独立圆片呈现",
+      "micro_interaction": "积木磁吸弹性缓动 cubic-bezier(0.34, 1.56, 0.64, 1) (280ms)，卡片拖拽时呈现精确模数对齐格线",
+      "css_tokens": ":root { --gn-bg: #F4F0E8; --gn-walnut: #6C4931; --gn-coral: #E35B3A; --gn-mustard: #E9C338; --gn-mint: #5AA396; --gn-font: 'Futura', 'Avant Garde Gothic', sans-serif; }",
+      "best_for": [
+        "模块化协作与效率白板SaaS工具",
+        "黑胶与播客音乐电台应用",
+        "现代家居生活方式杂志官网",
+        "创意设计团队展示站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "1950年代黑胶唱片封面式的明朗结构：奶油底纸拉出极简格子线，用三四颗高饱和彩色圆片沿细黑连杆精准跳跃排布，大方透气（严禁原钟表沙发造型）",
+      "craft_finish": "温润奶油无涂布特种卡纸配复古棕色木纹内盒，采用平凹模切透窗露底或立体哑光厚印彩色圆片与极细黑线",
+      "brand_fit": [
+        "精品咖啡与快乐休闲零食礼盒",
+        "黑胶唱片文创与创意文具",
+        "现代设计生活方式联名包装"
+      ],
+      "brief_template": "抽象提取乔治·尼尔森“离散彩色圆片与模块化墙格”精神打造原创礼盒（绝对禁止使用球形钟、棉花糖沙发与泡沫吊灯造型及商标）：采用奶油米白（#F4F0E8）特种纸配胡桃木棕（#6C4931）极细网格分界，盒面模切出几个圆形透窗亮出珊瑚橘（#E35B3A）、芥末黄（#E9C338）与复古薄荷青（#5AA396）的明媚圆点，呈现机智轻快的波普现代感。"
+    },
+    "ai_image": {
+      "prompt_zh": "乔治·尼尔森战后美国有机波普现代主义与模块化美学哲学启发（绝对禁止生成 Ball Clock 球形钟、Sunburst Clock 太阳钟、Marshmallow Sofa 棉花糖沙发、Coconut Chair 椰壳椅及 Bubble Lamp 泡沫吊灯原貌），纯原创1950年代明媚现代主义室内设计或扁平波普矢量艺术插画：以奶油米白#F4F0E8为干净明亮背景，搭建一套由美式胡桃木#6C4931构成的可自由拼装模块化墙面展示书格，上方装饰一组纯原创离散几何圆形色片艺术壁饰，由波普珊瑚橘#E35B3A、阳光芥末黄#E9C338和复古薄荷青#5AA396圆片通过极纤细哑光黑金属杆轻巧悬浮串接，明亮温暖的午后斜阳投下俏皮清晰的圆点网格几何影子，构图工整灵动",
+      "prompt_en": "Original American Mid-Century Modern cheerful modular design still-life and interior inspired by George Nelson systemic philosophy (strictly NO Ball Clock, NO Sunburst Clock, NO Marshmallow Sofa, NO Coconut Chair, NO Bubble Lamp shapes), a bright sun-drenched architectural studio with cream white walls #F4F0E8 featuring an original walnut wood #6C4931 modular architectural wall grid and playful abstract sculptural kinetic relief composed of discrete suspended circular geometric discs in pop coral orange #E35B3A, mustard yellow #E9C338 and retro mint teal #5AA396 linked by slender matte black steel rods, crisp warm afternoon sunlight casting joyful geometric shadows",
+      "negative_prompt": "Ball Clock, Sunburst Clock, Marshmallow Sofa, Coconut Chair, Bubble Lamp, George Nelson replica furniture, gloomy dark cyberpunk dungeon, Victorian dusty heavy velvet, messy chaotic wire spaghetti, over-saturated neon rave, low quality"
+    },
+    "spatial_product": {
+      "form_language": "可插拔模块化墙体系统 + 离散圆润几何分块 + 细瘦黑钢支架凌空托举（全部原创形态）",
+      "materials": "天然直纹北美黑胡桃木皮与实木框架、哑光黑粉末涂装纤细钢脚、高哑光亮色漆木圆片与粗纺混色羊毛布艺",
+      "lighting_atmosphere": "明媚阳光透进屋里、机智灵巧又井井有条的快乐创意生活剧场"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目中违规使用、仿制或生成球形钟、太阳钟、棉花糖沙发、椰壳椅与泡沫吊灯等维权产品原型",
+    "抽离了奶油米白留白与胡桃木压舱色而堆砌大红大黄导致沦为廉价游乐场塑料感",
+    "忘记纤细黑金属线连接与圆片间的呼吸间隙导致造型笨重糊成一团",
+    "把轻盈凌空的纤腿架家具画成厚重贴地的老式笨柜子"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "保罗·克利",
+      "role_split": "乔治·尼尔森明朗离散圆片与模块格栅 60% / 保罗·克利诗意彩色小方块与音乐线韵律 40%",
+      "use_case": "独立音乐平台、创意教育App与极具审美幽默感的文创盲盒包装"
+    },
+    {
+      "partner": "迪特·拉姆斯",
+      "role_split": "乔治·尼尔森战后模块效率与明媚色标 55% / 迪特·拉姆斯精密洁净理性操作面板 45%",
+      "use_case": "双红去原型结合：打造兼顾好用工具严谨度与生活愉悦感的顶级模块化SaaS界面"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Vitra Design Museum 乔治·尼尔森研究与档案",
+      "institution": "Vitra Design Museum",
+      "url": "https://www.design-museum.de/en/"
+    },
+    {
+      "title": "MoMA 乔治·尼尔森馆藏目录",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6652,
+  "markdown_rel_path": "艺术家/07-美国工业设计与流线型/乔治·尼尔森.md"
+}

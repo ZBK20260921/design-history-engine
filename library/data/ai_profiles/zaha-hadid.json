@@ -1,0 +1,169 @@
+{
+  "id": "zaha-hadid",
+  "name": "扎哈·哈迪德",
+  "english_name": "Zaha Hadid",
+  "aliases": [
+    "Dame Zaha Mohammad Hadid",
+    "曲线女王 (Queen of the Curve)",
+    "参数化主义先驱",
+    "ZHA 创始人"
+  ],
+  "tier": "S",
+  "chapter": "第10章 后现代主义与多元化设计",
+  "movement": "解构主义 / 参数化主义 (Parametricism) / 液态流体设计",
+  "era": "1950–2016（活跃期 1983–2016）",
+  "copyright_level": "red",
+  "copyright_guardrail": "扎哈·哈迪德于2016年逝世（保护至2086年），ZHA与ZHD权益严格受保护。严禁1:1复刻盖达尔·阿利耶夫中心、广州大剧院、大兴机场、望京SOHO或ZHD鞋履餐具等既有造型；仅抽象调用零直角连续流体拓扑、参数化梯度等高线肋条、至上主义对角线推力与液态瓷白未来银美学。",
+  "one_liner": "消除地面、墙面与屋顶的一切直角界限，以算法编织如液态瓷白丝绸般连续起伏的反重力流体空间。",
+  "mood_tags": [
+    "液态未来",
+    "速度流线",
+    "科幻圣洁",
+    "反重力悬浮",
+    "参数化秩序"
+  ],
+  "form_tags": [
+    "零直角流体壳体",
+    "地形与屋面无缝连续",
+    "参数化等高线百叶",
+    "至上主义斜切飞翼",
+    "双曲面玻璃钢蒙皮"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "地面、墙面与天花板彻底无缝连续坍缩，杜绝 90° 硬角、踢脚线或普通垂直立柱破坏流动感",
+    "参数化等高线渐进切分：大面积平滑白壳上配以算法疏密渐变的肋条或凹槽光缝，兼顾力量与精细度",
+    "至上主义对角动势：整体流线哪怕极为柔美，仍保留一根强烈的对角线俯冲加速矢量，拒绝松散软塌"
+  ],
+  "color_palette": [
+    {
+      "name": "参数化液态瓷白",
+      "hex": "#F4F5F7",
+      "role": "绝对主导色",
+      "usage": "GFRC、白色可丽耐等双曲流体表皮的无暇丝光主色"
+    },
+    {
+      "name": "流体阴影未来银",
+      "hex": "#B5BDC7",
+      "role": "曲面过渡色",
+      "usage": "双曲面弧度背光处自然滑出的丝缎银灰明暗渐层"
+    },
+    {
+      "name": "至上主义深空炭",
+      "hex": "#16191E",
+      "role": "骨感反衬色",
+      "usage": "深邃结构阴影槽与早期至上主义绘画构图的深黑底色"
+    },
+    {
+      "name": "赛博流体冰青",
+      "hex": "#75B8C8",
+      "role": "科技冷光色",
+      "usage": "夜间肋骨暗槽内溢出的高冷线性氛围光与未来感数据点缀"
+    },
+    {
+      "name": "爆裂先锋炽红",
+      "hex": "#D63230",
+      "role": "早期画魂色",
+      "usage": "极小面积用于致敬早期马列维奇对角矢量张力的锐利视觉爆点"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 ExtraLight / Light",
+      "兰亭细黑",
+      "适度拉宽字距凸显悬浮失重感"
+    ],
+    "latin": [
+      "Eurostile Extended",
+      "Helvetica Neue Light/Thin",
+      "定制流体可变无衬线体"
+    ],
+    "notes": "文案行块沿地形等高线弧度阶梯渐进排列，保留 60% 以上纯粹银白负空间呼吸"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "无重力超平滑悬浮长镜头（Zero-G Floating Glide）顺连续白坡壁画弧穿行，伴随液态丝绸溶叠转场",
+      "lighting_mood": "白昼圣洁散射穹顶天光平滑过渡为夜间夹缝线性冰青微光与纯白反光渐层",
+      "motion_texture": "参数化表皮百叶如鱼鳃般依序波浪开合，丝缎银白表面呈现出如水银滑动的高光变化",
+      "pacing": "零卡顿的无缝流体连续节奏，营造星际未来船舱失重体感",
+      "prompt_zh": "电影级参数化未来主义空间漫游，超平滑无重力悬浮长镜头穿行在一座全新原创的零直角连续液态纯白艺术厅堂。地板如纯白瓷器无缝向上拱起翻卷成光滑扭转的墙壁与流线天窗穹顶，表面排列着由疏到密的参数化凹槽肋骨，暗槽内散发圣洁冰青色线性微光，天光洒出牛奶丝缎般银灰渐层阴影，8K 极简科幻电影质感。",
+      "prompt_en": "Cinematic parametric futurist space walkthrough, ultra-smooth zero-gravity floating camera gliding through an original zero-right-angle continuous porcelain-white hall. Matte liquid-white floor seamlessly sweeps upward into twisted double-curved walls and cantilevered skylight vaults, textured with subtle algorithmic contour ribs and recessed icy-cyan linear light slots, soft silver-grey gradient shading, 8k sci-fi architectural film."
+    },
+    "ui_web": {
+      "aesthetic_direction": "参数化液态白银交互：利用高曲率有机水滴形圆角、丝滑浅银软阴影与等高线滚动视差取代传统方正卡片",
+      "layout_rules": "连续弧线导向流式排版，大面积纯白负空间配合斜切等高线背景与精细脉冲导光线",
+      "micro_interaction": "悬停与拖拽时相邻元素产生微妙粘滞形态融合（Gooey Morphing），伴随冰青细流光划过轮廓",
+      "css_tokens": "--zh-porcelain-white: #F4F5F7; --zh-liquid-silver: #B5BDC7; --zh-void-charcoal: #16191E; --zh-cyber-cyan: #75B8C8; --zh-font-display: 'Eurostile', 'Helvetica Neue', 'Source Han Sans CN', sans-serif;",
+      "best_for": [
+        "新能源超跑数字座舱 HMI",
+        "前沿科技/量子计算发布官网",
+        "旗舰智能穿戴产品体验站",
+        "3D 数字艺术虚拟展馆"
+      ]
+    },
+    "poster_brand": {
+      "composition": "在深炭或纯白底面铺陈数道高速斜插的等高线参数化矢量丝带，将极简无衬线字沿等高线弧度逐行排布",
+      "craft_finish": "无直角模压纯白环保纸浆一体成型胶囊外盒（Molded Pulp），压印算法渐进凹凸肋纹，配冰青微字烫印",
+      "brand_fit": [
+        "旗舰未来主义香氛/护肤品",
+        "高端降噪耳机与穿戴硬件",
+        "超跑品牌手册",
+        "前沿科技设计奖项"
+      ],
+      "brief_template": "为[品牌/产品]开发抽象参数化流体包装（严禁复刻既有知名建筑或 ZHD 在售产品）：取消纸盒直角棱边，采用无缝压模哑光白流线胶囊结构，表面压印算法渐进等高线凹槽，启合缝处点缀赛博冰青微细装饰带与宽字距轻量字体。"
+    },
+    "ai_image": {
+      "prompt_zh": "未来主义参数化液态美学，全新原创的零直角连续双曲面纯白文化沙龙空间，哑光瓷白地面无缝向上拱起化为流线夹层桥与悬浮穹顶，没有任何立柱或垂直墙角，壳体刻有优美的参数化算法渐进等高线纹路并透出微弱赛博冰青线光，前景摆有一张流线悬浮一体成型复合树脂桌，极简圣洁科幻建筑摄影，8K。",
+      "prompt_en": "Futurist parametric fluid aesthetics, interior perspective of an original zero-right-angle continuous double-curved porcelain-white salon. Matte liquid-white floor transitions uninterruptedly into swirling cantilevered mezzanine ribbons and curved skylight vaults without columns. Algorithmic topographic contour ribs emit faint icy-cyan slot light, foreground holds an organic monolithic white desk, museum sci-fi photography, 8k.",
+      "negative_prompt": "Heydar Aliyev Center, Guangzhou Opera House, Beijing Daxing Airport, Wangjing SOHO, Zaha Hadid shoes, 90 degree sharp corners, vertical columns, Victorian ornament, rustic wood, brick, cluttered cozy decor, chandeliers"
+    },
+    "spatial_product": {
+      "form_language": "所有展台、座椅与照明似乎直接从连续地面平滑隆起生长出的一体式拓扑结构，依靠三点非对称斜切支撑创造失重感",
+      "materials": "无缝热弯拼接白色可丽耐人造石、GFRC 玻璃纤维水泥、双曲面超白钢化玻璃与喷砂哑光钛合金",
+      "lighting_atmosphere": "完全隐藏灯具实体，依靠嵌在曲面肋骨凹槽中的中性白光与微冰青线性漫反射照明塑造无影科幻纯境"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复制巴库盖达尔阿利耶夫中心、广州大剧院、大兴机场或 Zaha Hadid Design 在售鞋履与家具",
+    "严禁画成毫无矢量骨骼与等高线理性的软塌肥皂团或劣质发泡塑料蠕虫",
+    "严禁高饱和霓虹大红大绿跑马灯破坏液态瓷白的高冷圣洁感",
+    "严禁在流线空间中突兀出现直角踢脚线、垂直立柱或传统悬挂吊灯"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "埃尔·利西茨基",
+      "role_split": "利西茨基定早期俄国至上主义对角线失重推力与锐利红黑碰撞；扎哈将其拉升为三维液态白瓷流线壳体",
+      "use_case": "全球科技大会主视觉片头、航天先驱主题未来展陈视觉"
+    },
+    {
+      "partner": "原研哉",
+      "role_split": "扎哈定零直角无缝流体外壳与等高线科技秩序；原研哉定极致纯白留白呼吸感与细腻材质微触",
+      "use_case": "高端极简护肤旗舰店、前沿超薄消费电子外观与包装"
+    },
+    {
+      "partner": "维纳·潘顿",
+      "role_split": "扎哈定参数化拓扑非对称悬浮造型；潘顿注入多巴胺高纯度糖果光泽表面涂装",
+      "use_case": "潮流艺术先锋品牌快闪空间、年轻化未来概念展"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Pritzker Architecture Prize — Zaha Hadid (2004)",
+      "institution": "The Hyatt Foundation",
+      "url": "https://www.pritzkerprize.com/"
+    },
+    {
+      "title": "MoMA Collection — Zaha Hadid Drawings & Models",
+      "institution": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 5089,
+  "markdown_rel_path": "艺术家/10-后现代与多元化设计/扎哈·哈迪德.md"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "raymond-hood",
+  "name": "雷蒙德·胡德",
+  "english_name": "Raymond Hood",
+  "aliases": [
+    "Raymond Mathewson Hood",
+    "洛克菲勒中心首席总建筑师",
+    "现代摩天楼退台大师",
+    "黑金摩天楼先驱"
+  ],
+  "tier": "S",
+  "chapter": "第04章 装饰艺术运动",
+  "movement": "装饰艺术运动 (Art Deco) / 现代摩天楼主义 / 立体都市综合体",
+  "era": "1881–1934（活跃期 1922–1934）",
+  "copyright_level": "green",
+  "copyright_guardrail": "雷蒙德·胡德逝世于1934年已逾90年，其核心建筑美学（黑金煤炭意象、石灰石退台薄片、蓝绿釉陶横带与城中之城综合体逻辑）已进入国际公有领域。可自由提取衍生，仅提醒商用避开 Rockefeller Center、Chicago Tribune 等现代商业机构的注册商标文字及特定雕像原照商用。",
+  "one_liner": "以煤炭黑砖配火焰金冠、蓝绿釉陶横带与高耸石灰石刀片退台群构筑起 Art Deco 时代最有戏剧魄力的‘城中之城’。",
+  "mood_tags": [
+    "黑金凛冽",
+    "垂直雄伟",
+    "都市乌托邦",
+    "实用浪漫",
+    "现代跃迁"
+  ],
+  "form_tags": [
+    "纽约区划阶梯退台",
+    "黑砖配金箔煤炭火焰顶",
+    "竖向刀片平板摩天体",
+    "釉面陶土横向带窗",
+    "下沉广场与立体城中之城"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "85:15 煤炭黑砖配灼金冠顶：下区以深邃哑光黑砖吸融窗框构成完整玄武岩碑体，顶层退台绽放耀眼火焰真金箔装饰",
+    "竖向薄片刀片退台群（Stepped Slab Towers）：摒弃呆板方盒与繁复柱头，靠高度逐层阶梯退缩的石灰石竖立切片打造管风琴般天际线韵律",
+    "立体城中之城人文尺度：将高耸竖向塔群、蓝绿釉陶现代色带与阳光下沉广场有机缝合，既有雄浑纪念碑性又极具街头活力"
+  ],
+  "color_palette": [
+    {
+      "name": "散热器大厦煤炭黑砖",
+      "hex": "#1B1B1D",
+      "role": "黑金雕塑主底",
+      "usage": "哑光吸光煤炭黑砖主底，消解立面零碎感凸显整块方碑雕塑感"
+    },
+    {
+      "name": "火焰金箔装饰顶冠",
+      "hex": "#C9A23F",
+      "role": "点睛荣光灼金",
+      "usage": "顶部火焰雕塑金冠、镀金折线镶边与排版权威金线高光"
+    },
+    {
+      "name": "麦格劳-希尔蓝绿釉陶土",
+      "hex": "#2A7B76",
+      "role": "现代工业亮色",
+      "usage": "摩登清爽的孔雀蓝绿釉面陶土横向带色块，注入现代工业鲜活感"
+    },
+    {
+      "name": "洛克菲勒石灰石退台灰",
+      "hex": "#B8B4AC",
+      "role": "都会建筑骨架色",
+      "usage": "印第安纳浅暖灰石灰石壁肋柱身，构建清朗雄伟的垂直阴影节奏"
+    },
+    {
+      "name": "曼哈顿阳光砂岩米",
+      "hex": "#D8CEBD",
+      "role": "明亮采光过渡色",
+      "usage": "下沉公共广场砂岩铺地及排版温润高可读衬底"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源宋体 Heavy 配合方正正粗黑",
+      "多做垂直竖向拉长或阶梯并列排版"
+    ],
+    "latin": [
+      "Futura Bold",
+      "Gill Sans Heavy",
+      "Neutraface",
+      "Kabel"
+    ],
+    "notes": "页面布局采用三至五道高度依次阶梯退台的竖直矩形切片分栏，黑底烫金配单道蓝绿陶色腰线"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "从阳光下沉水景广场起幅缓慢仰摇，沿着垂直管风琴般石灰石壁肋高速攀升，高空切换至夜幕黑金塔冠灼灼生辉",
+      "lighting_mood": "日间清澄直线壁柱阴影对抗夜间哑黑砖墙顶端 2700K 投光点亮的金色烈焰冠冕",
+      "motion_texture": "石灰石竖向沟槽如琴弦随视点划过、黑砖吸光面上金色雕刻棱线随仰角渐变发光、釉陶横带映射霓虹湿润微光",
+      "pacing": "雄浑厚重、层层叠进的都市交响管风琴推进步调",
+      "prompt_zh": "1930年代美式装饰艺术运动摩天建筑与立体都市主义电影大片，宏大稳健的仰视垂直升空航拍。镜头从阳光温暖的下沉式花岗岩水景雕塑广场缓慢仰升，沿着原创阶梯退台印第安纳石灰石（#B8B4AC）垂直刀片摩天楼高速爬升，壁肋拉出管风琴般深邃阴影；高空切入暮色中的黑金地标塔楼——煤炭黑砖（#1B1B1D）塔身似沉默黑碑，顶冠覆满闪耀火焰金箔（#C9A23F）熠熠生辉，远侧伴以蓝绿釉陶土横带（#2A7B76）现代大楼轮廓，8K 胶片质感。",
+      "prompt_en": "1930s American Art Deco metropolis cinematic showcase, sweeping crane tilt-up ascending into an aerial skyline glide. Starting from a sunlit sunken granite plaza, camera climbs rapidly along original stepped-setback Indiana limestone (#B8B4AC) slab skyscrapers whose fluted vertical piers cast pipe-organ shadows. Transitioning to twilight reveals a dramatic matte coal-black brick tower (#1B1B1D) topped by gleaming fire-gold leaf crowns (#C9A23F), juxtaposed nearby with teal-green glazed terracotta bands (#2A7B76), 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "都会黑金权威与阶梯退台网页：运用垂直高度错落的窄栏切片与煤炭黑砖配火焰金线框，展现不可撼动的历史底蕴",
+      "layout_rules": "绝对直角（0px）、顶部模拟三阶退台收缩边沿、竖直密集壁柱分割线与一至两条鲜明蓝绿釉陶色横带贯通",
+      "micro_interaction": "滚动浏览时各面板如搭高速电梯般垂直顺滑切入视口，悬停时暗黑金属边框亮起温暖灼金渐进流光",
+      "css_tokens": "--rh-coal-black: #1B1B1D; --rh-flame-gold: #C9A23F; --rh-terracotta-teal: #2A7B76; --rh-limestone-grey: #B8B4AC; --rh-sandstone-cream: #D8CEBD; --rh-font-display: 'Futura', 'Gill Sans', 'Source Han Sans CN Bold', sans-serif;",
+      "best_for": [
+        "高端城市综合体与商业地产官网",
+        "百年金融资管与法律机构品牌站",
+        "大型建筑工程与出版传媒门户",
+        "豪华精品都会酒店数字礼宾端"
+      ]
+    },
+    "poster_brand": {
+      "composition": "把正立面做成一座浓缩黑金方碑或三级阶梯退台切角立面，底部 80% 粗哑纯黑吸光稳重奠基，顶冠 20% 密布灼金火焰射线文字",
+      "craft_finish": "粗矿砂煤炭黑染透高克重特种艺术纸，顶部重施高隆起立体击凸暗金箔热烫（#C9A23F），腰身环绕一条高光釉面 UV 蓝绿陶土腰封（#2A7B76）",
+      "brand_fit": [
+        "顶奢商务雪茄与高年份威士忌白兰地盒",
+        "都市定制男装精品盒",
+        "琥珀煤炭木质调高定香薰",
+        "顶级建筑年鉴函套"
+      ],
+      "brief_template": "为[品牌/产品]打造 Art Deco 黑金方碑主题礼盒：采用三级阶梯顶盖真退台结构的黑砂特种艺术纸硬盒，下半部保持吸光哑黑矿砂触感，顶部两厘米密集立体击凸烫印灼金几何饰纹，中腰横穿一道亮釉UV蓝绿陶色（#2A7B76）腰封，尽显 1930s 都会权贵魄力。"
+    },
+    "ai_image": {
+      "prompt_zh": "1930年代纽约装饰艺术运动黑金摩天建筑美学摄影，三分之二侧仰视角构图。一座全新原创设计的爵士时代都会纪念碑式大楼：下部塔身由深沉吸光的哑光煤炭黑锰铁砖（#1B1B1D）砌出整饬垂直壁肋，把深色窗洞融为玄武岩碑体般的整体感；向上经过严谨三级阶梯退台后，塔冠如同煤炭上方腾起烈焰般绽放出璀璨雕刻金箔（#C9A23F）几何冠冕；底层连接浅灰印第安纳石灰石（#B8B4AC）阳光下沉水景广场，远处陪衬装饰有蓝绿釉陶横带（#2A7B76）的现代大楼，日落斜阳对比极强，8K 超清。",
+      "prompt_en": "1930s New York Art Deco black-and-gold skyscraper photography, low three-quarter perspective of an original Jazz Age metropolitan monument. Lower shaft clad in light-absorbing matte coal-black brick (#1B1B1D) with crisp vertical piers merging dark windows into a monolithic obelisk; rising through three stepped zoning setbacks, the crown erupts with sculptural gilded gold-leaf details (#C9A23F). At street level, sunlit Indiana limestone (#B8B4AC) frames a serene sunken plaza, with a secondary teal-green terracotta banded tower (#2A7B76) nearby. Sunset glow, 8k.",
+      "negative_prompt": "American Radiator Building exact copy, Rockefeller Center exact Prometheus, Chicago Tribune Tower, commercial neon logos, cheap glossy plastic, cyberpunk neon haze, curly Art Nouveau flowers, crumbling ruins"
+    },
+    "spatial_product": {
+      "form_language": "大型商业中庭主动辟出低两三级踏步的温暖下沉聚会区（致敬洛克菲勒人文下沉广场），四周墙立面竖立如管风琴般匀称挺拔的石灰石壁柱，重点吧台配黑钢炭黑底坐与灼金折线灯",
+      "materials": "哑光吸光锰铁黑质感岩板/砖、印第安纳浅暖灰拉丝石灰石竖条、真金做旧黄铜几何线脚与高光孔雀蓝绿釉面陶板",
+      "lighting_atmosphere": "下沉休闲区维持 3000K 温暖人文水波反光照明，上方高耸垂直石材壁肋与顶冠则用窄角向上扫射聚光，拉开深邃纵向威仪"
+    }
+  },
+  "anti_patterns": [
+    "严禁商用复制洛克菲勒广场普罗米修斯雕塑或芝加哥论坛报大厦具体注册地标商标",
+    "严禁把 85:15 庄严的黑金对比画成满身金色大贴纸的庸俗夜总会风",
+    "严禁遗失下沉公共空间或阳光绿地的亲切人文温度，只剩下冰冷压抑的高楼压迫感",
+    "严禁将流畅有序的蓝绿釉陶横带画成零碎杂乱的花瓷砖拼接"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "威廉·范·阿伦",
+      "role_split": "胡德奠定立体城市退台切片群落、煤炭黑金底气与下沉广场人文尺度；范·阿伦注入镜面不锈钢太阳拱顶与机械飞翼狂想",
+      "use_case": "1930s 复古大都会全案视觉、顶级都市旗舰商业综合体设定"
+    },
+    {
+      "partner": "密斯·凡·德·罗",
+      "role_split": "胡德定黑砖与石灰石竖向退台雕塑纪念碑气势；密斯净化表面为极其严谨冷冽的黑钢工字柱与大跨度通透玻璃秩序",
+      "use_case": "当代新古典现代主义金融总部大楼、高冷奢华男装极简旗舰空间"
+    },
+    {
+      "partner": "卡桑德尔",
+      "role_split": "胡德提供真实厚重黑砖金箔与蓝绿釉陶立体架构；卡桑德尔赋予极端仰视气动几何构图与喷绘渐变平面大片张力",
+      "use_case": "百年都市文化艺术大展海报、经典高端商务生活方式出版主视觉"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA Collection — Modernist Skyscrapers & International Style",
+      "institution": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "The Metropolitan Museum of Art — Art Deco Urbanism Archive",
+      "institution": "The Met",
+      "url": "https://www.metmuseum.org/art/collection"
+    }
+  ],
+  "char_count": 5608,
+  "markdown_rel_path": "艺术家/04-装饰艺术运动/雷蒙德·胡德.md"
+}

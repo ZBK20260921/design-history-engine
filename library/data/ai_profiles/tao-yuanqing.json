@@ -1,0 +1,167 @@
+{
+  "id": "tao-yuanqing",
+  "name": "陶元庆",
+  "english_name": "Tao Yuanqing",
+  "aliases": [
+    "陶璇卿",
+    "鲁迅“御用”书籍装帧宗师",
+    "中国现代新文艺装帧先驱",
+    "元庆园主人"
+  ],
+  "tier": "S",
+  "chapter": "第99章 中国近现代商业设计扩展",
+  "movement": "中国现代书籍装帧艺术奠基 / 五四新文化运动平面美学 / 中西融合表现主义版画感",
+  "era": "1893–1929（活跃期 1923–1929）",
+  "copyright_level": "green",
+  "copyright_guardrail": "陶元庆逝于1929年已近百年，其生前所有原创书籍封面装帧与艺术创作已全面进入国际公有领域（Public Domain）。可自由提炼三色版画象征构图、残阳赭朱配民国毛边纸温润底及题签合一风格语言；仅建议原创重绘，不直接翻拍商用当代出版社发行的实物图书照片。",
+  "one_liner": "以“新的形、新的色，而又仍是中国的魂”开创五四新文艺书衣体系，借版画剪影、残阳赭红与魏碑题签铸就东方书香象征诗。",
+  "mood_tags": [
+    "凄艳沉郁",
+    "五四哲思",
+    "书卷诗心",
+    "悲怆有力",
+    "简练凝重"
+  ],
+  "form_tags": [
+    "极简木刻版画式剪影",
+    "残阳余晖斜切留白",
+    "宋词意境仕女线描",
+    "书画题签一体共生布局",
+    "古汉画像石几何凝重块"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "新的形色、中国的向内之魂：用西方表现主义木刻版画的极简变形与刚劲块面去表达汉画像石般的民族苍凉凝重与宋词幽意",
+    "极限克制的三色装帧法：在温暖民国毛边道林书纸黄之上，仅用沉厚墨黑构骨、再选残阳赭朱红或青瓷幽绿一色定调情绪，绝不花哨杂乱",
+    "书画题签共生留白：将充满魏碑金石风韵的竖排手书题名融入大块无染天头留白，与象征性主图形隔空对吟"
+  ],
+  "color_palette": [
+    {
+      "name": "《彷徨》残阳赭朱红",
+      "hex": "#C94A32",
+      "role": "灵魂情绪爆点",
+      "usage": "宛若西沉残阳般的凄艳赭朱红，聚焦情绪主象征与印鉴"
+    },
+    {
+      "name": "五四版画深沉墨黑",
+      "hex": "#1E2226",
+      "role": "版画骨感主色",
+      "usage": "仿碑拓与木刻油墨的深沉蓝黑剪影、刚劲线条与书名题签"
+    },
+    {
+      "name": "民国毛边道林书纸黄",
+      "hex": "#D6C7A9",
+      "role": "温暖年代底色",
+      "usage": "温和带纤维手感的旧书纸米黄底，消除现代惨白工业冷气"
+    },
+    {
+      "name": "朝花夕拾青瓷幽绿",
+      "hex": "#4F6D6A",
+      "role": "宋词清幽点染",
+      "usage": "冷隽文雅的东方青瓷灰绿，平衡赭红苍凉传递江南幽思"
+    },
+    {
+      "name": "古汉画砖拓焦茶褐",
+      "hex": "#8C6239",
+      "role": "金石岁月中间阶",
+      "usage": "用于木椅桌案、土地轮廓及线装书脊等历史沉淀中间过渡色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "魏碑笔意手书感题签（方正苏新诗柳楷/汉仪魏碑）竖排配古雅方正书宋正文"
+    ],
+    "latin": [
+      "Garamond Premier",
+      "Baskerville",
+      "Optima"
+    ],
+    "notes": "绝不给标题套俗艳花边金框，让清朗竖排书法与下方极简象征版画隔着宽阔空白纸面深情对话"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "粗糙毛边道林书纸纹理微距缓推接二维木刻线条绘出孤影与西沉残阳赭红投射长影",
+      "lighting_mood": "民国五四书斋午后苍凉斜阳或孤灯夜读侧光，伴极微弱 16mm 岁月胶片粒与宣纸纤维透气感",
+      "motion_texture": "版画油墨咬入纸面的微渗透毛感、魏碑手书墨字随纸纤微晕显影、青瓷幽绿修竹轻拂暗影",
+      "pacing": "深沉悠长、伴大提琴独奏与微弱纸页摩挲声响的 4–6 秒文学沉思节奏",
+      "prompt_zh": "五四新文化运动书籍装帧美学与东方现代版画诗意短片，微距缓推接二维木刻纸艺视差动画。在带有粗糙纤维和毛边触感的民国道林书纸黄（#D6C7A9）纸面上，简练凝重如汉代画像石与表现主义木刻结合的深沉墨黑（#1E2226）线条缓缓绘出孤寂小径与文人行旅背影剪影，远方地平线悬挂一轮凄艳沉郁的残阳赭朱红（#C94A32）圆日缓缓下沉并投下长影，微溶出青瓷幽绿（#4F6D6A）竹影与竖排魏碑手书字迹，8K 凸版印墨质感。",
+      "prompt_en": "1920s Chinese May Fourth literary bookbinding aesthetics and poetic woodcut film, ultra-slow macro push-in transitioning to tactile 2D print animation. On uncoated deckle-edged vintage paper (#D6C7A9), bold simplified charcoal woodcut lines (#1E2226) evoking Han stone reliefs trace an original solitary scholar silhouette before a poignant setting sun in terracotta-vermilion (#C94A32), dissolving gently with muted celadon-teal (#4F6D6A) bamboo shadows and vertical calligraphy brushwork, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "东方文学杂志与长文思辨数字书房：以温润民国书纸浅米黄护眼铺底，用极其克制的三色木刻小象征画与竖排章节书签缔造安静思考空间",
+      "layout_rules": "模仿传统线装书的天头地脚宽阔呼吸留白、竖排细墨导航标签、文章首部配三色象征木刻头图",
+      "micro_interaction": "翻页模拟毛边软质书页的轻盈柔顺渐进微晃，悬停文章标题旁浮现一粒小小残阳赭朱印或书签角折",
+      "css_tokens": "--tyq-paper-vintage: #D6C7A9; --tyq-paper-light: #EFE7D6; --tyq-sunset-vermilion: #C94A32; --tyq-woodcut-ink: #1E2226; --tyq-celadon-teal: #4F6D6A; --tyq-font-calligraphy: 'Source Han Serif CN', 'Garamond', serif;",
+      "best_for": [
+        "人文精品出版社与深度长文阅读杂志站",
+        "独立书店与文艺播客音频平台",
+        "高校人文历史研究档案馆",
+        "新中式精品茗茶与香道生活网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "保留大量纯洁无染的天头书纸空间，仅于下方黄金焦点落一幅高度概括的双色或三色象征版画剪影，左上角竖排题签无边框",
+      "craft_finish": "本色大地棉纸或模拟手工毛边（Deckle-Edge）高厚纤维宣卡，采用凸版重压（Letterpress Bite）将墨黑与赭朱线条深压入纸胎，配棉线绑绳与纸书签",
+      "brand_fit": [
+        "人文精品绿茶普洱岩茶文化礼盒",
+        "高格调独立文创笔记本函套",
+        "文艺电影/话剧珍藏手册",
+        "东方文人香篆具"
+      ],
+      "brief_template": "为[品牌/产品]打造五四书香装帧风礼盒：采用带天然纤维的毛边特种宣卡（#D6C7A9），摒弃一切亮金花边，正面采用凸版压凹（Letterpress）深深印入深沉墨黑（#1E2226）配残阳赭朱（#C94A32）或青瓷绿（#4F6D6A）抽象象征版画剪影，上方空白处配素雅竖排魏碑手书签条及素麻细线装帧。"
+    },
+    "ai_image": {
+      "prompt_zh": "1920年代中国五四新文化书籍装帧艺术与现代版画风格平面海报，展现陶元庆‘凄艳简练、新的形色中国的魂’诗意意境。在带有天然纤维和毛边呼吸感的民国毛边道林书纸黄（#D6C7A9）纸面之上，运用极其克制凝练的三色版画美学呈现全新原创东方象征画：五四版画深沉墨黑（#1E2226）以简练刚劲带有汉画像石拙气的线条勾出一叶孤舟或文人眺望剪影，天际悬挂一轮浓郁沉郁的残阳赭朱红（#C94A32）圆日，辅以一缕清幽青瓷绿（#4F6D6A）水色晕染，左上大留白竖排魏碑书名与微小朱印，真实凸版印刷质感 8K。",
+      "prompt_en": "1920s Chinese May Fourth literary book cover design and minimalist modernist woodcut poster art fusing Western Expressionist simplicity with ancient Han stone relief soul. On textured vintage uncoated paper cream (#D6C7A9), three restrained inks build an original poetic symbol: charcoal woodcut black (#1E2226) traces a simplified solitary boat or scholar silhouette beneath sparse pines against a poignant terracotta-vermilion (#C94A32) setting sun circle and celadon-teal (#4F6D6A) wash. Generous serene upper negative space with vertical brush title, letterpress bite, 8k.",
+      "negative_prompt": "Lu Xun Wandering exact cover, Grave coffin exact cover, Dawn Blossoms exact cover, shiny gold foil luxury, bright neon cyberpunk, busy decorative borders, 3d realistic plastic CGI, cute cartoon anime"
+    },
+    "spatial_product": {
+      "form_language": "人文茶室或独立书店采用和纸裱糊的素面直屏风、炭黑烧杉木极简书架与保留古朴汉画倒角的红陶/青瓷素器，呈现安静可亲的民国文人雅集空间",
+      "materials": "本色再生毛边绵纸墙面/灯罩、熏黑老杉木或哑光黑胡桃木、粗犷红陶（赭朱）与青瓷（灰绿）素烧器皿、青麻线与黑铁书标",
+      "lighting_atmosphere": "2700K–3000K 局域聚光暗调书斋氛围，在展画或书桌桌面投下如残阳余晖与孤灯阅读区般的温暖聚焦光圈"
+    }
+  },
+  "anti_patterns": [
+    "严禁退化成毫无西方现代构成块面力度的传统呆板国画花鸟，或低端网络电脑飞白水墨特效",
+    "严禁在同一画面混入五六种高饱和亮艳彩色，丢失三色装帧的苍凉凝练度",
+    "严禁给书名题签随意套用俗气的金边花框或大面积塞满商业推销小字",
+    "严禁直接将现代商业书社近年再版的实物扫描照当作免版税原图搬运"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "奥布里·比亚兹莱",
+      "role_split": "比亚兹莱定哥特戏剧黑白极端正负互咬与锋利线律；陶元庆注入东方五四凄艳诗心、民国毛边宣纸温润质感与残阳赭朱点睛",
+      "use_case": "东方暗黑文学精装典藏系列、文艺悬疑电影黑胶与戏剧主视觉"
+    },
+    {
+      "partner": "索尔·巴斯",
+      "role_split": "巴斯提供现代电影级剪纸象征符号的精准提炼与片头动态推演；陶元庆转译为汉画像石木刻版画骨感与三色文学幽意",
+      "use_case": "华语经典文艺电影/纪录片片头设计、深度人文艺术节视觉识别"
+    },
+    {
+      "partner": "原研哉",
+      "role_split": "原研哉定超宽裕‘空’之留白结构与精细特种纸张物理选材；陶元庆在留白聚焦点献上直击心灵的一抹残阳赭红版画象征与金石墨迹",
+      "use_case": "高端东方文化名茶与古法文房器物礼盒、顶级独立文学空间全案"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "中国美术馆 (NAMOC) — 陶元庆画作与装帧档案",
+      "institution": "中国美术馆",
+      "url": "https://www.namoc.org/"
+    },
+    {
+      "title": "中国美术学院（原国立艺术院）先贤史料库",
+      "institution": "中国美术学院",
+      "url": "https://www.caa.edu.cn/"
+    }
+  ],
+  "char_count": 5625,
+  "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/陶元庆.md"
+}

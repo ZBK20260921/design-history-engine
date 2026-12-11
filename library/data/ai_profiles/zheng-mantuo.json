@@ -1,0 +1,168 @@
+{
+  "id": "zheng-mantuo",
+  "name": "郑曼陀",
+  "english_name": "Zheng Mantuo",
+  "aliases": [
+    "郑耀先",
+    "曼陀花馆主",
+    "擦笔水彩鼻祖"
+  ],
+  "tier": "S",
+  "chapter": "第99章 中国近现代商业设计扩展",
+  "movement": "中国近现代月份牌商业美术 / 擦笔水彩画派",
+  "era": "1888-1961（月份牌革新巅峰期 1914-1930）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "谨慎衍生（1961年逝世已过50年保护期），但须严格调用其技法、光影与构成语法做原创设计，禁止直接扫描复刻现代出版修复底本或现存老字号注册商标。",
+  "one_liner": "中国月份牌广告画泰斗与擦笔水彩画法鼻祖，以炭精擦笔打底融合透明水彩罩染出“白里透红”柔焦质感，铸就清润含蓄的海派商业美学。",
+  "mood_tags": [
+    "民国清润",
+    "温婉含蓄",
+    "海派摩登",
+    "粉妆柔光",
+    "商业亲和力"
+  ],
+  "form_tags": [
+    "擦笔炭精柔焦塑形",
+    "透明水彩罩染",
+    "含情直视视线互动",
+    "中西骨相融合"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "炭精柔焦+透明水彩：阴影由细腻炭精擦抹渐变完成，绝无油画硬黑暗部与粗犷笔触",
+    "白里透红的东方式正面柔光：削弱面部明暗交界线反差，保证肤质清润透亮不发脏",
+    "含情视线互动机制：主体通过温柔微斜或直视观众的目光建立极强商品亲和力",
+    "古典骨相×海派摩登器物：保持东方鹅蛋瓜子脸清雅气质，融入旗袍与近代都市物件",
+    "清雅主体与淡雅景深分工：主体人物精细立体，背景退为柔和淡彩园林或月门框景"
+  ],
+  "color_palette": [
+    {
+      "name": "凝脂粉桃",
+      "hex": "#F2CFC2",
+      "role": "主肤与柔光色",
+      "usage": "用于人物肌肤、受光柔粉高光与东方温润基调，占约35%"
+    },
+    {
+      "name": "胭脂海棠红",
+      "hex": "#D98479",
+      "role": "气色焦点色",
+      "usage": "用于唇妆、颊彩、丝绸滚边与海棠花点缀，温柔克制不俗艳"
+    },
+    {
+      "name": "民国湖石青绿",
+      "hex": "#7E9A8B",
+      "role": "园林辅色",
+      "usage": "用于背景湖石、门窗框线与中和暖粉色系的清冷书卷气"
+    },
+    {
+      "name": "宣纸米绢白",
+      "hex": "#F6EFE2",
+      "role": "底色与透光层",
+      "usage": "模拟透明水彩下方透出的温润纸光与UI纯净呼吸背景"
+    },
+    {
+      "name": "淡墨炭灰",
+      "hex": "#5A473E",
+      "role": "炭精深调锚点",
+      "usage": "替代纯黑用于发髻深处、红木家具与正文温和文字墨色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪民国体",
+      "方正小标宋",
+      "华康仿宋（配竖排）"
+    ],
+    "latin": [
+      "Cormorant Garamond",
+      "Libre Baskerville"
+    ],
+    "notes": "适合竖排标题搭配小号朱红印章元素，字距微松显清雅书卷感，避免现代厚重黑体。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "温婉近景肖像或透过月亮门/轻纱帘幕的缓慢优雅推镜，人物轻盈顾盼回眸，忌急促晃动",
+      "lighting_mood": "正面超大柔光散射天光（Large Diffused Frontal Beauty Light），彻底消除生硬侧光黑影，突出透亮柔粉肌理",
+      "motion_texture": "画面带有极其细微的炭精粉纸纹颗粒与透明水彩润泽感，伴随香篆轻烟或丝绸轻摆",
+      "pacing": "舒缓东方诗意节奏（3-4秒/镜），适配圆形月亮窗叠化或水彩晕染擦除转场",
+      "prompt_zh": "1920年代上海民国月份牌郑曼陀擦笔水彩美学分镜，正面柔和散射天光几乎消除面部硬阴影，人物呈现如瓷玉般白里透红的炭精柔焦与透明水彩润泽肌肤，穿着丝绸改良旗袍含情回眸注视镜头，背景为淡雅清润的民国园林月门与洋房柱廊，低饱和凝脂粉桃、胭脂海棠红与湖石青绿配色，微风轻拂丝绸衣角与柔和香篆轻烟，缓慢优雅推镜，泛微暖宣纸绢本微粒质感。",
+      "prompt_en": "1920s Shanghai Republic of China vintage Yuefenpai aesthetic cinematography inspired by Zheng Mantuo's charcoal-rubbed watercolor technique, large diffused frontal beauty lighting eliminating harsh shadows, luminous translucent rosy-porcelain skin texture, graceful lady in silk qipao gently turning to gaze softly into camera, muted celadon garden moon-gate and colonial veranda softly blurred in background, gentle silk movement and delicate incense smoke, slow poetic dolly-in on warm aged cream paper grain."
+    },
+    "ui_web": {
+      "aesthetic_direction": "海派温润沙龙美学：宣纸暖米底色、极细湖石青绿与海棠红双线窗格边框、优雅衬线混排",
+      "layout_rules": "使用适度圆角或月亮门拱形视觉容器，保持大面积清爽宣纸留白，文字用深茶褐墨色代替死黑",
+      "micro_interaction": "温和如水彩晕开般的过渡曲线 cubic-bezier(0.25, 0.8, 0.25, 1)，悬停产生柔焦微光浮现",
+      "css_tokens": ":root { --bg-silk: #F6EFE2; --bg-paper: #EFE5D3; --ink-charcoal: #5A473E; --accent-peach: #F2CFC2; --accent-begonia: #D98479; --accent-celadon: #7E9A8B; --border-haipai: 1px solid rgba(126, 154, 139, 0.45); --radius-moongate: 18px; --ease-watercolor: cubic-bezier(0.25, 0.8, 0.25, 1); }",
+      "best_for": [
+        "东方高端护肤与香氛官网",
+        "新中式精品茶饮品牌站",
+        "海派文化与艺术展数字馆",
+        "东方精品度假酒店官网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "海派双细线画报外框 + 中心柔焦水彩主视觉 + 竖排楷宋落款区，保留清雅呼吸留白",
+      "craft_finish": "微米色棉感特种纸或温润触感哑光纸，配局部珠光柔粉专色与极细哑金箔压线，严禁高反光亮膜",
+      "brand_fit": [
+        "新中式高端护肤品",
+        "东方花果茶/精品白酒",
+        "海派文化联名礼盒",
+        "复古年代文艺电影海报"
+      ],
+      "brief_template": "以郑曼陀早期擦笔水彩语法构建主视觉：采用宣纸米白+凝脂粉桃+海棠红+湖石青绿清润四色，人物或产品以正面柔焦无硬暗部光影呈现，外围加设极细双线八角或月亮门海派线框，配竖排小标宋/民国体标题。"
+    },
+    "ai_image": {
+      "prompt_zh": "1920年代民国海派画家郑曼陀擦笔水彩风格插画，炭精粉细擦柔焦立体打底结合透明清润水彩罩染，几乎无生硬黑阴影的正面温柔漫反射光照，肌肤呈现细腻的白里透红凝脂质感，身着丝绸旗袍的温婉东方式女子含情注视观者，背景清雅虚化的湖石青绿园林月门与洋房，低饱和泛暖宣纸米白底色，凝脂粉桃与海棠红点缀，雅俗共赏的海派商业招贴质感。",
+      "prompt_en": "In the style of Zheng Mantuo, 1920s Shanghai vintage Yuefenpai poster illustration, charcoal-rubbed watercolor technique (Cabi Shuicai), soft diffused frontal beauty lighting with zero harsh dark shadows, luminous translucent porcelain skin with rosy peach cheeks, graceful Republic of China lady in silk qipao gazing warmly at viewer, delicate ink-and-wash celadon garden pavilion background, muted pastel palette of peach, begonia rose, celadon green on warm aged cream paper.",
+      "negative_prompt": "harsh chiaroscuro, heavy dark black shadows, thick oil impasto, oversaturated neon pink, modern digital glossy 3d skin, western cartoon style, cyberpunk"
+    },
+    "spatial_product": {
+      "form_language": "温润圆融的曲面结合月亮门、八角窗棂等东方框景穿插，器物自带瓷罐与民国粉饼盒般的柔雅收腰",
+      "materials": "磨砂乳白玉玻璃、仿青玉温润材质、做旧黄铜细配件、海棠压花玻璃与米色亚麻丝绸",
+      "lighting_atmosphere": "穿过半透纱窗与压花玻璃的漫射暖天光，静谧温柔、极具海派公馆书卷情调"
+    }
+  },
+  "anti_patterns": [
+    "误用后期商业月份牌高饱和大红大绿撞色，丢失郑曼陀早期的清雅书卷粉彩感",
+    "打上强烈西洋侧逆黑阴影，违背擦笔水彩弱化暗部交界线的东方柔和美学",
+    "套用粗俗大字喜庆边框且不留白，瞬间滑向廉价民俗年画",
+    "直接扫描复刻带现存老字号商标的印刷画册"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "阿尔丰斯·穆夏",
+      "role_split": "穆夏控拱门框架与细腻线描 70% / 郑曼陀控擦笔柔焦透明肤质 30%",
+      "use_case": "高端新中式美妆大片、唯美东方仙侠/复古动画"
+    },
+    {
+      "partner": "奥布里·比亚兹莱",
+      "role_split": "比亚兹莱控极端黑白留白边框 70% / 郑曼陀控中心局部柔光微彩仕女 30%",
+      "use_case": "民国谍战悬疑剧海报、暗黑海派文化视觉"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "中国近现代新闻出版博物馆（上海）",
+      "institution": "中国近现代新闻出版博物馆",
+      "url": "https://www.publishingmuseum.net"
+    },
+    {
+      "title": "书格数字档案（老月份牌文献索引）",
+      "institution": "Shuge Digital Library",
+      "url": "https://www.shuge.org"
+    },
+    {
+      "title": "开放博物馆 Open Museum 近现代东亚图像档案",
+      "institution": "Open Museum",
+      "url": "https://openmuseum.tw"
+    }
+  ],
+  "char_count": 5452,
+  "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/郑曼陀.md"
+}

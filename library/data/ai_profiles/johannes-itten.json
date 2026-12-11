@@ -1,0 +1,162 @@
+{
+  "id": "johannes-itten",
+  "name": "约翰内斯·伊顿",
+  "english_name": "Johannes Itten",
+  "aliases": [
+    "伊顿",
+    "约翰尼斯·伊顿",
+    "约翰内斯·伊腾"
+  ],
+  "tier": "S",
+  "chapter": "第06章 包豪斯",
+  "movement": "包豪斯基础课创立者 / 现代色彩理论宗师（Bauhaus Vorkurs）",
+  "era": "1888-1967（包豪斯巅峰期 1919-1923、理论集成期 1961）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1967年逝世，70年保护期延至2037年底；《色彩艺术》1961/1973出版物具体图文图版及画作原貌受出版社及遗产方严格保护，严禁扫描复用原书色星图版或复制原画；客观通用的“七大色彩对比原理、歌德面积比例公式与双材质对比教学法”可完全安全用于全新商业创作",
+  "one_liner": "百年设计学院基础课（Vorkurs）与《色彩艺术》缔造者；以“七大色彩对比”、歌德面积比例天平与极端材质肌理训练彻底解放现代设计师的色彩与触觉感官",
+  "mood_tags": [
+    "七大色彩对比",
+    "肌理感官觉醒",
+    "神秘灵性初阶",
+    "面积精密均衡",
+    "四季主观色谱"
+  ],
+  "form_tags": [
+    "十二色相环几何星阵",
+    "歌德明度面积比格栅",
+    "双材质极端触感拼贴",
+    "同心方格视觉震颤矩阵"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "七大色彩对比精准诊断法：依据项目诉求精准调动色相、明暗、冷暖、补色、同时、纯度与面积七大对比武器",
+    "歌德面积比例天平（3:4:6:6:8:9）：高亮度黄/橙只能占极小焦点面积，暗度深紫/蓝必须占超大面积才能达致平衡",
+    "极反差肌理并置（Vorkurs材质练习）：在同框内将粗粝铁丝/麻布与丝滑生丝/镜面玻璃硬碰硬并列激发感官觉醒",
+    "同时对比生理错觉（Simultaneous）：把纯中性灰嵌入高饱和纯色中心，激发人眼自发产生补色微光呼吸感",
+    "纯度反差防俗定律：用80%低饱和雅致浊灰/深暗色承托20%高纯度亮点色，杜绝满屏饱和原色撞击导致的刺眼俗气"
+  ],
+  "color_palette": [
+    {
+      "name": "深紫对比基色",
+      "hex": "#4B2E73",
+      "role": "重面积基调",
+      "usage": "依歌德比例占据大片暗调区域，以稳重承托小块亮黄焦点"
+    },
+    {
+      "name": "原色钴蓝",
+      "hex": "#1D56A3",
+      "role": "冷调主力",
+      "usage": "建立冷暖空间退远感与理智静谧层次"
+    },
+    {
+      "name": "原色朱红",
+      "hex": "#D63329",
+      "role": "暖调主对比",
+      "usage": "炽热中心锚点与补色翠绿产生强力张力互锁"
+    },
+    {
+      "name": "补色翠绿",
+      "hex": "#2E8B57",
+      "role": "补色平衡",
+      "usage": "与朱红构筑精准补色平衡并制造生机呼吸"
+    },
+    {
+      "name": "原色镉黄",
+      "hex": "#F2C522",
+      "role": "高光焦点",
+      "usage": "亮度最高，必须严格控制为极小面积（5%-15%）的一击即亮焦点"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Medium",
+      "方正清刻本悦宋"
+    ],
+    "latin": [
+      "Futura",
+      "Univers",
+      "Gill Sans"
+    ],
+    "notes": "图表与色彩数据使用冷静清晰的无衬线体，美学哲思导语可搭配清雅人文宋体形成对比"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "先用极微距贴面滑轨拍摄极端反差材质表面，随后拉远切入宏观几何色彩空间做平稳旋转展示冷暖光影互动",
+      "lighting_mood": "6500K冰冷蓝紫光与2700K温暖橙红光两侧强力对冲照亮中性灰核心墙面，触发奇妙同时对比彩色微光错觉",
+      "motion_texture": "生丝颤动、氧化金属丝刺光闪烁、光滑冷玻璃表面水流与高纯色光斑精准切换",
+      "pacing": "强反差对比跳切（Contrast Cut），从大面积极幽暗微距直切爆发出一小颗夺目高纯度明黄亮光瞬间",
+      "prompt_zh": "约翰内斯·伊顿包豪斯基础课（Vorkurs）与《色彩艺术》七大色彩对比美学分镜，极度精密而充满仪式感的色彩与材质对比实验剧场，开场用极微距滑轨扫过粗糙铁丝网与丝滑生丝的触觉材质碰撞，随后切入遵循严格歌德面积比例的纯粹几何光影空间——3/4大面积深沉紫蓝(#4B2E73 / #1D56A3)稳重包裹着1/4精准发光的高纯度明黄(#F2C522)与暖朱红(#D63329)，中间嵌套的中性灰墙在6500K冷光与2700K暖光对冲照射下产生“同时对比”微妙补色光晕呼吸。",
+      "prompt_en": "Johannes Itten Bauhaus Vorkurs sensory awakening and Seven Color Contrasts aesthetic cinema, opening with extreme macro tracking across stark tactile material opposites of raw oxidized wire mesh colliding with lustrous raw silk, transitioning into a geometric architectural light theater obeying strict Goethe extension proportions where vast deep royal violet #4B2E73 and cobalt blue #1D56A3 fields frame a concentrated glowing focal square of pure cadmium yellow #F2C522 and vermilion red #D63329, neutral gray center subtly shimmering under opposing 6500K cool and 2700K warm directional studio lights."
+    },
+    "ui_web": {
+      "aesthetic_direction": "精准面积对比与纯度缓冲的高阶色彩交互界面",
+      "layout_rules": "严禁高纯度颜色均分页面！70%-80%采用中性灰或深沉紫蓝基底，仅将4%-10%极小精准面积留给高亮明黄#F2C522或朱红#D63329核心按钮与数据重点",
+      "micro_interaction": "饱满敏锐缓动 cubic-bezier(0.25, 1, 0.5, 1)，悬停由低纯度雅灰平滑转为高纯度冷暖对比焦点高亮",
+      "css_tokens": ":root { --ji-bg: #E6E7E8; --ji-violet: #4B2E73; --ji-blue: #1D56A3; --ji-red: #D63329; --ji-yellow: #F2C522; --ji-green: #2E8B57; --ji-gray: #8C8E90; --ji-radius: 0px; }",
+      "best_for": [
+        "专业调色与视觉修图软件",
+        "高定美妆与个人四季色彩测试应用",
+        "创意设计教育与交互实验室",
+        "高端品牌色彩系统展示"
+      ]
+    },
+    "poster_brand": {
+      "composition": "按歌德面积比法典精确规划色块权重（例如大面积紫蓝衬托极小块亮黄商标），结合方格阶梯对比排版（严禁抄录原书色轮插画）",
+      "craft_finish": "同一包装盒大胆拼接两种极端触感材料（如粗粝原浆麻纹纸拼合镜面镀银箔或高亮厚UV漆面），采用专色高纯度平印严防脏灰",
+      "brand_fit": [
+        "高端美妆与个人香氛定制",
+        "美术颜料与顶级文创设计工具",
+        "艺术生活方式与精品茶叶礼盒"
+      ],
+      "brief_template": "运用伊顿“面积对比比例与极端肌理并置”法则打造原创包装（严禁复制原书插图）：以大面积深紫蓝（#4B2E73）吸光粗纹纸搭配不到15%面积的高光亮黄（#F2C522）局部瓷漆铭牌，用双材质触感撞击唤醒开盒感官。"
+    },
+    "ai_image": {
+      "prompt_zh": "约翰内斯·伊顿包豪斯基础课与色彩理论启发的现代抽象构成及材质拼贴（严禁直接出现出版原书色环图页），严格遵循歌德面积比例对比的纯粹平面方格阵列：75%大面积深沉高贵紫蓝#4B2E73与钴蓝#1D56A3包裹小面积高纯度发光镉黄#F2C522与朱红#D63329焦点方块，中心置入中性纯灰#8C8E90触发微妙同时对比光感，画面同时并置粗粝麻布、金属铁网、光滑磨砂玻璃的极致触感肌理对撞，5200K标准画室白光，硬边极简美学",
+      "prompt_en": "Original modernist color-theory and tactile material study inspired by Johannes Itten Bauhaus Vorkurs and Seven Contrasts of Color (strictly NO copied book color-wheel illustrations), precise architectural balance following Goethe extension proportions (vast area of deep royal violet #4B2E73 and cool cobalt blue #1D56A3 balancing a small concentrated focal square of luminous cadmium yellow #F2C522 and vermilion red #D63329), flanked by neutral gray #8C8E90 zones inducing simultaneous chromatic vibration, juxtaposed extreme textures of coarse woven burlap, brushed copper mesh, and smooth frosted glass, crisp 5200K studio daylight",
+      "negative_prompt": "original published color star book page scan, childish messy rainbow scribble, equal-sized chaotic rainbow blocks, cheap neon rave glow, soft dreamy pastel blur, Victorian floral motifs, traditional portrait illustration"
+    },
+    "spatial_product": {
+      "form_language": "色域空间冷暖景深构建法 + 物理触觉反差材质分段组合器物造型",
+      "materials": "高吸收性哑光矿物彩灰墙漆、粗麻绳编织面板、拉丝冰冷不锈钢网、透光磨砂彩色夹胶玻璃与羊绒织物",
+      "lighting_atmosphere": "通过精准的冷暖光效与面积配比营造令人头脑清醒、感官敏锐且极具情绪平衡力的创意实验与美育空间"
+    }
+  },
+  "anti_patterns": [
+    "无视面积对比公式将十多种高饱和颜色均分铺满整个页面或产品表面，造成严重视觉呕吐感",
+    "忽视黑白明暗跨度检验，导致高彩度色块混成一团模糊灰糊",
+    "将材质肌理对立练习做成杂乱无章的垃圾废品堆砌，缺乏清晰几何边界统筹",
+    "直接扫描、复制《色彩艺术》出版原书的十二色星轮插图页用于商业出版或周边设计"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "瓦尔特·格罗皮乌斯",
+      "role_split": "伊顿七大对比面积配比与双材质感官触碰 65% / 格罗皮乌斯极简白灰黑钢框秩序 35%",
+      "use_case": "高端美妆旗舰体验店、专业创意软件官网与艺术院校数字馆"
+    },
+    {
+      "partner": "保罗·克利",
+      "role_split": "伊顿冷暖纯度对比控盘 60% / 克利复调网格与诗意散步细线 40%",
+      "use_case": "人文香氛、精品茶礼、儿童高端美育与诗歌出版物"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "柏林包豪斯档案馆 Vorkurs 文献",
+      "institution": "Bauhaus-Archiv Berlin",
+      "url": "https://www.bauhaus.de/en/"
+    },
+    {
+      "title": "MoMA 约翰内斯·伊顿馆藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6325,
+  "markdown_rel_path": "艺术家/06-包豪斯/约翰内斯·伊顿.md"
+}

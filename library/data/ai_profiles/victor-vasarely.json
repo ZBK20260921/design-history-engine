@@ -1,0 +1,162 @@
+{
+  "id": "victor-vasarely",
+  "name": "维克托·瓦萨雷里",
+  "english_name": "Victor Vasarely",
+  "aliases": [
+    "维克托·瓦萨雷里",
+    "瓦萨雷利",
+    "维克多·瓦萨雷里"
+  ],
+  "tier": "S",
+  "chapter": "第09章 丰裕社会、国际主义与波普设计",
+  "movement": "欧普艺术（Op Art / 光效应视幻艺术）之父 / “造型字母表”计算美学先驱",
+  "era": "1906-1997（巅峰期 1955-1985）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1997年逝世（国际版权延续至2067年底），Fondation Vasarely联合ADAGP/ARS/VEGAP对其《Vega织女星》《Zebra斑马》《Hommage à l'Hexagone》等具名画作原构图严格维权，雷诺菱形亦属注册商标；商用设计、织物印花及AI生图绝对严禁复刻上述原画构图与雷诺商标，仅可安全抽象提取“数学双曲网格凸起/凹陷视错觉算法+黑白高对比波浪条纹+《造型字母表》方套圆/菱形模块化色阶编码”进行100%原创",
+  "one_liner": "比电脑显卡还早二十年用纸笔跑通“造型字母表”算法的欧普艺术之父；用严密数学网格膨胀变形与黑白震颤条纹骗过大脑皮层制造宇宙球体幻境",
+  "mood_tags": [
+    "视网膜震颤迷幻",
+    "数学球体膨胀",
+    "造型字母模块化",
+    "光效应冷峻炫目",
+    "算法生成前驱"
+  ],
+  "form_tags": [
+    "透视网格凸起球体错觉",
+    "黑白高对比平行波浪线",
+    "菱形正方嵌入圆点矩阵",
+    "渐进阶梯色阶明度过渡"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "数学网格球面畸变视错觉：不打素描明暗阴影，直接按连续双曲线把中心方格撑胖、边缘压扁造出三维球体凸感",
+    "《造型字母表》模块化单元编码：以“方框背景色+内嵌圆/菱形几何色”作为视觉像素模块系统编程拼组",
+    "黑白100%极端反差条纹高频震颤：平行黑白线条同步折弯激发视网膜微颤动感",
+    "色阶明度阶梯跃迁深度感：沿着鼓起曲线精确步进提亮至中心金黄极值，制造发光星球纵深",
+    "严守2067欧洲红色版权防线：绝对不复刻Vega织女星、Zebra斑马原构图及雷诺菱形车标"
+  ],
+  "color_palette": [
+    {
+      "name": "视幻深空纯黑",
+      "hex": "#0C0D10",
+      "role": "宇宙吸光纯黑",
+      "usage": "占30%，极纯净深空边缘暗色与黑白震颤条纹基础对比黑"
+    },
+    {
+      "name": "光效应高纯白",
+      "hex": "#F5F6F8",
+      "role": "视网膜激发白",
+      "usage": "占25%，与纯黑撞出极强光效应脉冲的极净高光纯冷白"
+    },
+    {
+      "name": "织女星钴蓝",
+      "hex": "#1A4FD6",
+      "role": "算法宇宙主蓝",
+      "usage": "占18%，冷艳深邃带有电子脉冲气质的视幻球体主蓝阶梯"
+    },
+    {
+      "name": "视网膜炽红",
+      "hex": "#E32636",
+      "role": "高频对撞正红",
+      "usage": "占15%，与亮钴蓝直接交错排列激发视网膜强烈震颤的高纯度红"
+    },
+    {
+      "name": "光学渐变金黄",
+      "hex": "#F5C400",
+      "role": "凸起顶点高光",
+      "usage": "占12%，位于网格膨胀球体核心最高处如恒星爆发的耀眼明黄"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Bold",
+      "汉仪旗黑"
+    ],
+    "latin": [
+      "Univers",
+      "Futura",
+      "Eurostile"
+    ],
+    "notes": "采取极简精准、不破坏视幻格子频率的高科技无衬线排版，文字区应留纯色安全框"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "正交精密推拉凝视平整模块化棋盘格阵，按电子脉冲参数顺滑鼓胀成双曲三维波浪凸面与凹陷黑洞（禁Vega/Zebra原画及雷诺标）",
+      "lighting_mood": "零写实投影的绝对均质电子荧光屏平光，全靠网格形变与钴蓝-炽红-金黄阶梯明度差爆发立体感",
+      "motion_texture": "内嵌圆点菱形按斐波那契波纹逐圈翻转角度、黑白平行条纹随高频声波形成丝滑干涉波浪",
+      "pacing": "精确数字电子脉冲踩点（每镜1.5-3秒），采用几何单元矩阵逐行翻牌反转擦除切",
+      "prompt_zh": "维克托·瓦萨雷里欧普视幻艺术（Op Art）与“造型字母表”算法美学原创概念分镜（绝对严禁出现《Vega 织女星》《Zebra 斑马》原版画作构图及雷诺菱形汽车标志），纯原创高精度计算生成几何动态视幻剧场：无边际的视幻深空纯黑(#0C0D10)与光效应高纯白(#F5F6F8)精密模块化方形网格舞台之上，每个方格严格内嵌简洁纯粹的纯原创圆形与菱形视觉单元，随着精密电子合成器脉冲，平坦如纸的数学网格骤然向上平滑吹胀凸起为波浪起伏的纯原创双曲三维几何阵与凹陷旋涡，同时网格内色彩沿着曲面隆起高度逐级按算法明度阶梯跳亮——织女星钴蓝(#1A4FD6)渐变过渡到视网膜炽红(#E32636)及光学渐变金黄(#F5C400)，零笔触杂质的纯正数学几何畸变奇观。",
+      "prompt_en": "Original 1960s Op Art parametric optical illusion motion graphics inspired by Victor Vasarely Plastic Alphabet philosophy (strictly NO Vega painting replica, NO Zebra painting copy and NO Renault diamond logo), across an infinite flat precision grid of identical crisp squares enclosing nested geometric circles and diamonds in deep pure black #0C0D10 and dazzling optical white #F5F6F8, the flat mathematical mesh suddenly swells and ripples outward smoothly like a fluid parametric wave into an original convex hyperboloid optical dome and concave vortex with zero realistic shadows; each modular tile smoothly steps through exact algorithmic color-scale gradations of vibrant cobalt blue #1A4FD6, intense retinal crimson #E32636 and luminous optical yellow #F5C400, razor-sharp zero-brushwork cybernetic rhythm."
+    },
+    "ui_web": {
+      "aesthetic_direction": "0px锐利极净画布 × 光标引力网格膨胀交互与《造型字母表》单元矩阵 UI",
+      "layout_rules": "以深空纯黑 #0C0D10 与光效应白 #F5F6F8 筑就高反差骨架，Hero区植入随鼠标移动径向轻微膨胀变形的纯原创方套圆矢量网格，状态与等级阶梯使用 #1A4FD6 -> #E32636 -> #F5C400",
+      "micro_interaction": "数学函数插值顺滑跟随 cubic-bezier(0.22, 1, 0.36, 1) (260ms)，悬停方块触发内嵌圆/菱形 45° 反转切换",
+      "css_tokens": ":root { --vv-black: #0C0D10; --vv-white: #F5F6F8; --vv-blue: #1A4FD6; --vv-red: #E32636; --vv-gold: #F5C400; --vv-radius: 0px; --vv-font: 'Univers', 'Eurostile', sans-serif; }",
+      "best_for": [
+        "WebGL创意编程与生成式艺术站",
+        "人工智能算力与芯片算法官网",
+        "前沿电音节与数字交互门户",
+        "极客科技产品数字作品集"
+      ]
+    },
+    "poster_brand": {
+      "composition": "彻底丢掉实物照片！直接让盒子表面化成一张通过数学曲线向外膨胀拉伸的纯原创方形单元矩阵视幻图，不需真凸起即可产生扑面立体冲击（禁原画作及雷诺标）",
+      "craft_finish": "超高平滑度重磅哑光涂布特种白/黑卡纸（保证极微几何边毫发不毛刺），采取高线数多专色平涂配视错觉顶点局部光油UV虚实对比",
+      "brand_fit": [
+        "AI硬件数码外设与前沿潮玩盒",
+        "黑胶电子音乐专辑与设计书盒",
+        "高科技跑鞋与潮流时尚包装"
+      ],
+      "brief_template": "抽象提炼维克托·瓦萨雷里“数学网格球面畸变视错觉与造型字母表模块化渐变”设计本款包装及海报（严禁复刻Vega织女星、Zebra斑马原画及雷诺商标）：选用高平滑哑光特种卡纸，画面排布由纯原创“方框套圆/菱形”构成的精密矩阵，按数学平滑曲线向中心鼓胀变形，色彩从深空纯黑（#0C0D10）与织女星钴蓝（#1A4FD6）向核心光效应白（#F5F6F8）、炽红（#E32636）及光学金黄（#F5C400）步进过渡，造就极强未来科技幻象质感。"
+    },
+    "ai_image": {
+      "prompt_zh": "维克托·瓦萨雷里欧普艺术(Op Art)光学视错觉与“造型字母表”计算几何哲学启发（绝对严禁生成《Vega 织女星》原版画作构图、《Zebra 斑马》原条纹图或雷诺汽车菱形商标），纯原创 1960 年代视幻几何艺术海报与算法矩阵插画：整幅纯平二维画布由数百个精密对齐的等大正方形几何单元构成，每个方格内嵌简洁干净的小圆点或倾角菱形基元；中心区域网格按照精密数学双曲线函数向外平滑鼓胀放大、四周逐渐压扁收密，在毫无手绘笔触或写实光影的平坦平面上制造出仿佛一颗巨大透明星球正在向观众扑面鼓起的震撼三维视错觉；色彩沿网格畸变曲线顺畅呈现严密的色阶阶梯渐变，冲撞视幻深空纯黑#0C0D10、光效应高纯白#F5F6F8、织女星钴蓝#1A4FD6、视网膜炽红#E32636与光学渐变金黄#F5C400，刀锋般锐利清晰边缘",
+      "prompt_en": "Original 1960s Op Art optical illusion geometric artwork inspired by Victor Vasarely Plastic Alphabet mathematical grid philosophy (strictly NO Vega painting replica, NO Zebra painting copy and NO Renault diamond logo), an original crisp ultra-precise modular mosaic grid composition featuring hundreds of identical crisp square tiles enclosing nested geometric circles and diamonds arranged to simulate a dramatic mathematical convex spherical bulge rising organically out of a flat plane, smoothly shifting color saturation and brightness across deep space pure black #0C0D10, dazzling optical white #F5F6F8, vibrant Vega cobalt blue #1A4FD6, intense retinal crimson #E32636 and luminous optical yellow #F5C400, razor-sharp edges, mesmerizing zero-brushwork algorithmic precision",
+      "negative_prompt": "Vasarely Vega replica, Vasarely Zebra painting, Renault car logo, soft blurry watercolor paint stains, rustic wood cabin texture, messy hand-drawn sketch smudges, Victorian antique filigree curls, uneven sloppy distorted hand outlines, photorealistic dirty stone"
+    },
+    "spatial_product": {
+      "form_language": "建筑百米巨幅《造型字母表》模块化铝砖立面 + 黑白高频波浪干涉长廊 + 声光互动参数模块壁（全原创矩阵）",
+      "materials": "CNC精密切边哑光氟碳烤漆铝单板模块（严控六阶色差）、黑白高对比压克力光栅条及可编程嵌入式点阵背光LED",
+      "lighting_atmosphere": "宛如走入法国艾克斯瓦萨雷里基金会圣殿——无需VR眼镜仅凭几何数学便令人产生失重膨胀感"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目中违规复刻《Vega织女星》《Zebra斑马》原画作构图或雷诺车标",
+    "用液化工具胡乱拉歪格子毫无对称数学双曲线规律，沦为坏掉的马赛克图",
+    "画蛇添足地加入3D写实阴影斜角浮雕彻底破除纯二维几何平面欺骗眼睛的魔力",
+    "把细碎阅读文字直接硬压在高频黑白条纹视幻区上面导致读者眼花无法阅读"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约瑟夫·米勒-布罗克曼",
+      "role_split": "瓦萨雷里数学网格畸变视幻视觉 60% / 米勒-布罗克曼12栏瑞士安全文字框格 40%",
+      "use_case": "瓦萨雷里红区去原型：人工智能算力大会主视觉、前端科技站与先锋电音节数字平台"
+    },
+    {
+      "partner": "安迪·沃霍尔",
+      "role_split": "瓦萨雷里黑白波浪震颤与方套圆矩阵 55% / 沃霍尔糖果荧光撞色与街头丝网酷感 45%",
+      "use_case": "双红去原型：高能潮流运动鞋服限量包装、青年滑板视觉与潮玩数字艺术"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Fondation Vasarely 法国艾克斯瓦萨雷里基金会官网",
+      "institution": "Fondation Vasarely",
+      "url": "https://www.fondationvasarely.org/"
+    },
+    {
+      "title": "MoMA 维克托·瓦萨雷里及《Responsive Eye》馆藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 7523,
+  "markdown_rel_path": "艺术家/09-丰裕社会与波普设计/维克托·瓦萨雷里.md"
+}

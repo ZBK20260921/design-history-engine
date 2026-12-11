@@ -1,0 +1,170 @@
+{
+  "id": "philip-webb",
+  "name": "菲利普·韦布",
+  "english_name": "Philip Webb",
+  "aliases": [
+    "Philip Speakman Webb",
+    "英国现代乡土住宅之父",
+    "红屋总建筑师",
+    "工艺美术建筑奠基人"
+  ],
+  "tier": "S",
+  "chapter": "第02章 工艺美术运动",
+  "movement": "工艺美术运动 (Arts and Crafts Movement) / 英国乡土住宅革新 / 建筑功能由内而外",
+  "era": "1831–1915（活跃期 1858–1900）",
+  "copyright_level": "green",
+  "copyright_guardrail": "菲利普·韦布逝于1915年逾110年，其生前建筑理念（由内而外自由平面、红砖本色诚实暴露、明榫橡木壁炉与吹制绿玻璃美学）已全面进入国际公有领域（Public Domain）。可安心衍生使用；唯避免直接商用National Trust或V&A带有独立摄影版权的馆藏实物高精摄影原照。",
+  "one_liner": "用‘红屋’颠覆千年对称假面具：坦然裸露本色烧结红砖与陡坡红瓦，首创依据室内采光与居住动线‘由内而外’自由生长的功能平面。",
+  "mood_tags": [
+    "笃实温厚",
+    "乡土诗意",
+    "质朴真诚",
+    "归园田居",
+    "坚毅长存"
+  ],
+  "form_tags": [
+    "本色裸露烧结红砖墙",
+    "由内而外不对称 L 形布局",
+    "陡峭红瓦尖顶与烟囱立柱",
+    "明榫粗犷橡木屋架与壁炉",
+    "建筑融入果园藤蔓景观"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "由内而外不对称布局（Inside-Out Plan）：彻底放弃假希腊神庙死板对称，依房间采光、楼梯动线与生活舒适让房子如大树般自由长出 L 形高低错落体量",
+    "绝不掩饰的本色真材（Honest Brickwork）：撕掉白色假石膏饰面，直接用当地窑变粘土红砖、红陶瓦和粗木明榫构筑笃实暖意，砖缝与结构毫无遮掩",
+    "与自然果园共生的炉火之家：以低位温暖红砖壁炉（Inglenook）为空间灵魂中心，铅条格子窗外紧拥苹果树枝与攀墙常春藤绿意"
+  ],
+  "color_palette": [
+    {
+      "name": "红屋裸露本色烧结红砖",
+      "hex": "#9E4233",
+      "role": "灵魂本真主色",
+      "usage": "窑变自然深浅、微砂颗粒感浓郁的本色粘土烧结红砖墙色"
+    },
+    {
+      "name": "乡土手工橡木梁柱褐",
+      "hex": "#6B4C35",
+      "role": "坚实架构木色",
+      "usage": "室内露明手斧粗壮橡木梁柱与沉稳家具的原木深褐调"
+    },
+    {
+      "name": "英伦庄园花园藤蔓绿",
+      "hex": "#4A5D46",
+      "role": "生态背景主绿",
+      "usage": "果园、常春藤及韦布招牌手吹淡绿玻璃器皿的沉稳森绿"
+    },
+    {
+      "name": "手工抹灰石膏内墙米",
+      "hex": "#E7DFCF",
+      "role": "室内温和衬底",
+      "usage": "手抹微起伏石灰石膏内墙、温暖衬托炉火与家具的素雅米白"
+    },
+    {
+      "name": "铸铁暖炉与铅框窗格灰",
+      "hex": "#3A3D3B",
+      "role": "结构细节深灰",
+      "usage": "壁炉锻铁火罩、铅条花窗框及雨后石板炭灰细节色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正大标宋",
+      "思源宋体 SemiBold/Bold 配朴素方正书宋",
+      "排版结实端方如砖石错缝"
+    ],
+    "latin": [
+      "Golden Type",
+      "Caslon Bold",
+      "Cloister Old Style",
+      "Gill Sans"
+    ],
+    "notes": "采用砖墙错缝（Running-Bond Brick Offset）交错栅格布局，辅以干净建筑剖面手绘图作背景衬底"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "穿过常春藤苹果园缓步推进绕看 L 形错落红砖坡顶住宅，推门步入粗橡木明榫大梁与暖橘红砖壁炉室微距光影",
+      "lighting_mood": "肯特郡秋日午后极其厚实温暖的斜阳照耀红砖表面与庭院绿蔓，室内转为 2700K 炉火跳动微光与手吹绿玻璃窗影",
+      "motion_texture": "墙面常春藤叶片微风摇曳碎影、手吹淡绿玻璃杯水光微漾、壁炉里噼啪跳动的木柴火光映红手抹白墙",
+      "pacing": "沉稳笃实、充满家园归宿感与建筑漫步呼吸的 4–6 秒厚重叙事转场",
+      "prompt_zh": "英国工艺美术运动建筑美学与乡土诗意生活主题电影质感短片，平稳人眼步入推镜。午后金黄温煦斜阳穿过苹果园常春藤（#4A5D46），照耀着全新原创设计的英伦乡土红砖住宅转角——由内而外自由生长的不对称 L 形错落体量，坦诚裸露窑变烧结红砖（#9E4233）配粗糙石灰勾缝、陡峭红陶瓦顶及高低跳跃的铅条格子窗。推开实木门步入，粗犷明榫橡木梁（#6B4C35）下是素灰泥内墙（#E7DFCF）与燃烧暖橘火焰的红砖壁炉，桌上置手吹淡绿玻璃壶，8K 胶片写实，无红屋完全复刻。",
+      "prompt_en": "British Arts and Crafts architectural heritage film, steady human-scale dolly walk. Golden autumn sunlight filters through green orchard apple trees and ivy (#4A5D46) onto an original asymmetrical L-plan country house built on inside-out functional principles. Honest unpainted terracotta red brickwork (#9E4233) with textured lime mortar rises into steep clay-tile roofs, tall brick chimneys, and staggered leaded casement windows. Inside reveals exposed oak beams (#6B4C35), hand-troweled plaster walls (#E7DFCF), a glowing brick hearth, and a hand-blown pale green glass pitcher, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "乡土红砖错缝与诚实家居官网（Running-Bond Craft UI）：手抹米白底配红砖陶红与橡木暖褐，图文卡呈砖石错缝交错栅格排列传递百年信赖感",
+      "layout_rules": "错半格砖石瀑布/栅格阵列（Brick-Offset Grid）、2px 结实橡木色阴影框、建筑手绘剖面底纹辅以清晰铅条方窗框导航",
+      "micro_interaction": "悬停与切换时模块呈如窑砖稳稳咬合归位般的沉实阻尼动效，边缘闪出细腻炉火暖红光边",
+      "css_tokens": "--pw-plaster-bg: #E7DFCF; --pw-kiln-brick: #9E4233; --pw-oak-beam: #6B4C35; --pw-orchard-green: #4A5D46; --pw-iron-slate: #3A3D3B; --pw-font-serif: 'Caslon', 'Source Han Serif CN', serif;",
+      "best_for": [
+        "英伦田园庄园民宿与复古酒店官网",
+        "精酿啤酒厂/手工威士忌酒庄与本土面包房站",
+        "乡土建筑事务所与老房活化设计官网",
+        "百年实木手工家居与建材选品电商"
+      ]
+    },
+    "poster_brand": {
+      "composition": "按红砖错缝构图分成不对称三大笃实模块，正中置简洁铅条方格窗或陡坡红瓦几何线稿框，字体结实有力",
+      "craft_finish": "带着粗粝矿砂触感的烧结红砖色无涂布厚卡纸（#9E4233）做主盒，盒面施深沉立体压凹（Debossing）出砖石错缝肌理，配手抹石膏米白（#E7DFCF）纸质产地腰封",
+      "brand_fit": [
+        "手工烘焙曲奇与精品黑巧礼盒",
+        "传统苹果酒/精酿/乡村威士忌酒盒",
+        "木香炉火调高级香薰蜡烛",
+        "独立建筑书店礼品"
+      ],
+      "brief_template": "为[品牌/产品]打造‘红屋真材实料’主题礼盒（严禁直接盗用红屋历史实景商业照片）：采用无塑料覆膜的粗糙矿砂红砖色特种厚卡纸（#9E4233），正面深压凹出抽象砖块错缝肌理与极简斜坡方窗格框，配以手抹石膏米白纸质（#E7DFCF）及铸铁墨字产地标签腰封，手感沉稳笃实、令人安心。"
+    },
+    "ai_image": {
+      "prompt_zh": "19世纪中期英国工艺美术运动建筑美学摄影，菲利普·韦布‘红屋’由内而外真材实料精神原创重塑（绝不1:1抄袭红屋原外貌）。午后金黄温暖斜阳洒在隐于青翠苹果园与常春藤（#4A5D46）间的全新原创乡土住宅上：抛弃僵化古典对称与假白腻子装饰，依循采光与动线自由长出极其生动的 L 形高低错落体量与陡峭倾斜红陶瓦屋顶，外墙坦诚裸露窑变深浅真实、纹理粗糙的本色烧结粘土红砖（#9E4233）配米白石灰砂浆勾缝，浑厚红砖高烟囱、深凹砖砌尖拱门洞与高低跳跃的白色铅条橡木（#6B4C35）方格窗，隐约透出室内灰泥墙面（#E7DFCF）温暖炉火微光，归园田居诗意建筑摄影，8K 超清砖石纹理。",
+      "prompt_en": "Mid-19th-century British Arts and Crafts domestic architecture photograph embodying Philip Webb's truth to materials (never copying Red House verbatim). Bathed in golden autumn afternoon sunlight amidst lush orchard apple trees and climbing ivy (#4A5D46) stands an original English country house built on a lively asymmetrical inside-out L-plan layout. Free of fake classical stucco symmetry, walls proudly reveal variably fired terracotta red brickwork (#9E4233) with lime mortar joints, steep red clay-tile roofs, tall sculptural brick chimneys, a deep recessed brick porch, and staggered leaded casement windows framed in aged oak (#6B4C35) with cozy hearth light peeking inside, 8k.",
+      "negative_prompt": "exact Red House Bexleyheath replica, classical Greek Palladian white stucco symmetry, sleek modern glass skyscraper curtain wall, cheap plastic siding, neon cyberpunk, dark horror haunted mansion, baroque gold curls, blurry smooth surface"
+    },
+    "spatial_product": {
+      "form_language": "摒弃平铺直叙石膏假吊顶，用本色窑烧红砖砌出深凹稳重的半圆或尖拱门廓与温暖壁炉矮坐区（Inglenook），天花露明粗犷手工橡木明榫直梁，黑灰铸铁铅条分格窗直面庭园，厚实原木桌椅不涂假漆",
+      "materials": "本色本地烧结素面红砖、手抹微起伏温暖白灰泥内墙、未重度漆饰的实心英国白橡木明榫件、黑灰锻打铸铁五金与手吹淡绿波纹玻璃器皿",
+      "lighting_atmosphere": "2700K–3000K 壁炉火光级低位温暖壁灯洗亮红砖凹凸肌理，白天充分由铅条格窗引入庭园绿光漫射"
+    }
+  },
+  "anti_patterns": [
+    "严禁画成假对称的廉价欧式贴假红砖皮别墅，丢失‘由内而外自由不对称功能平面’与结构诚实核心",
+    "严禁把内部装修成光滑如镜的大白乳胶石膏板盒子，彻底丧失砖木梁柱的手工温度",
+    "严禁剥离苹果园、常春藤与花园景观包围，把砖房孤零零摆在柏油马路上",
+    "严禁直接商用 National Trust 或 V&A 带有独立摄影版权的高分辨率实景照片"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "威廉·莫里斯",
+      "role_split": "韦布掌舵建筑 L 形自由功能布局、本色红砖坡顶与明榫橡木壁炉空间；莫里斯填满内部自然卷草壁纸、彩绘玻璃与手织挂毯（历史原配黄金搭档！）",
+      "use_case": "顶级英伦庄园民宿与文学茶室全案、百年经典家居文化生活空间"
+    },
+    {
+      "partner": "弗兰克·劳埃德·赖特",
+      "role_split": "韦布定由内而外自由平面、诚实砖木暴露与壁炉核心之家；赖特将高陡坡屋顶压平拉长成极度舒展的美国草原水平大悬挑大屋檐",
+      "use_case": "当代自然主义山林隐居度假住宅、砖木混合现代生态有机建筑"
+    },
+    {
+      "partner": "约翰·拉斯金",
+      "role_split": "拉斯金确立‘真实之灯、记忆时间金斑’道德美学宪法；韦布将其转译为真实可居住、可烤火、诚实而安全的砖木实体家园",
+      "use_case": "百年红砖古窑址非遗村落改造、可持续手工匠人生活聚落设计"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Victoria and Albert Museum (V&A) — Philip Webb Archive",
+      "institution": "V&A Museum",
+      "url": "https://www.vam.ac.uk/collections"
+    },
+    {
+      "title": "National Trust — Red House & Standen Heritage Archive",
+      "institution": "National Trust",
+      "url": "https://www.nationaltrust.org.uk/"
+    }
+  ],
+  "char_count": 5586,
+  "markdown_rel_path": "艺术家/02-工艺美术运动/菲利普·韦布.md"
+}

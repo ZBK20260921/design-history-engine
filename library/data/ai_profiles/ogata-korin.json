@@ -1,0 +1,170 @@
+{
+  "id": "ogata-korin",
+  "name": "尾形光琳",
+  "english_name": "Ogata Kōrin",
+  "aliases": [
+    "法桥光琳",
+    "青青堂",
+    "日本江户琳派集大成宗师",
+    "红白梅图屏风与燕子花图屏风缔造者"
+  ],
+  "tier": "S",
+  "chapter": "第98章 纯艺视觉源头扩展",
+  "movement": "日本江户“琳派 (Rinpa)”平面装饰美学 / 金箔屏风无地平线抽象构成与“溜込”湿墨技法",
+  "era": "1658–1716（活跃期 1690–1716）",
+  "copyright_level": "green",
+  "copyright_guardrail": "尾形光琳逝世于1716年（距今已逾310年），其创立完善之日本琳派纯金箔平面构成、酸化银箔几何水纹及溜込湿墨技法已全面进入国际公有领域（Public Domain），可安心用于高端商业设计、空间美陈与AI衍生；仅避免直接商用MOA美术馆、根津美术馆等机构带独立摄影版权的国宝馆藏数码摄影原照。",
+  "one_liner": "将屏风抹平为没有地平线的纯金宇宙：在微闪方格金箔上劈出氧化银箔流纹与湿墨滴彩老梅，三百年直通克里姆特与田中一光。",
+  "mood_tags": [
+    "绚烂孤高",
+    "金箔华贵",
+    "极简韵律",
+    "流动玄幽",
+    "东方诗禅"
+  ],
+  "form_tags": [
+    "纯金箔无地平线抽象背景",
+    "氧化泛黑银箔几何流纹",
+    "溜込湿墨水彩渗化苔纹",
+    "高饱和矿物群青与石绿平涂",
+    "左右对开二曲屏风动态剪裁"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "零地平线纯金箔天地（Horizonless Gold Leaf Field）：彻底消除传统山水远近透视与天空边界，让花卉与枝干凌空悬浮在带着微弱手贴接缝网格的暖纯金箔大地上",
+    "图案化银箔流纹配没骨矿彩（Stylized Metallic Flow & Outline-Free Pigments）：以氧化泛黑银箔绘出波普般流畅涡卷水纹，花朵叶片不勾黑轮廓直接用纯平群青朱砂厚涂",
+    "溜込湿墨滴融树干与极简破框（Tarashikomi & Edge Bleed）：趁底色未干精准滴入不同浓淡墨彩形成自然苔斑斑驳感，枝干大胆从屏风两侧边界破框斜入再回首"
+  ],
+  "color_palette": [
+    {
+      "name": "琳派屏风纯金箔",
+      "hex": "#D4AE52",
+      "role": "灵魂神圣宇宙底",
+      "usage": "带手工方格贴箔微纹接缝的暖温亚光纯金箔大地底色"
+    },
+    {
+      "name": "燕子花矿物质群青蓝",
+      "hex": "#1B3D78",
+      "role": "极艳孤高点睛主色",
+      "usage": "青金石矿物研磨出浓艳不透光纯平涂高级深邃群青蓝"
+    },
+    {
+      "name": "氧化银箔流纹曜黑",
+      "hex": "#1B1C1E",
+      "role": "神秘重彩几何锚",
+      "usage": "氧化发黑银箔呈现的冷金属幽暗曜黑及传统大漆镜面色"
+    },
+    {
+      "name": "红梅朱砂沉红",
+      "hex": "#B8322A",
+      "role": "典雅生命高潮红",
+      "usage": "高雅朱砂红梅花朵与印章点缀红，华美孤傲绝不俗艳"
+    },
+    {
+      "name": "石绿菖蒲叶片青",
+      "hex": "#3D6E47",
+      "role": "生机锐利平衡绿",
+      "usage": "孔雀石矿物石绿绘就的锋利剑叶与溜込青苔点缀调"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正大标宋",
+      "思源宋体 SemiBold/ExtraBold 搭配方正清刻本悦宋或思源黑体 Light",
+      "兼具古典雅韵与田中一光式现代构成张力"
+    ],
+    "latin": [
+      "Didot",
+      "Bodoni",
+      "Cinzel",
+      "Optima",
+      "Gotham Light"
+    ],
+    "notes": "模仿二曲/六曲竖向折屏长卷分栏布局，以优雅涡卷光琳流纹切分主题，植物装饰大胆从版面边缘破框斜探而出"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "多折纯金屏风横向徐徐横移滑轨，流过盘旋旋转的黑曜银箔涡卷溪流，伴随湿墨滴彩枝梢朵朵绽开",
+      "lighting_mood": "暗室华贵博物馆聚光加金箔自漫射温润暖金光晕，极度庄严华美而毫不喧嚣刺眼",
+      "motion_texture": "方格贴金箔表面随镜面角度柔和流转暖金光泽、黑银流水波纹缓慢循环旋动、树干湿墨微晕扩开定格",
+      "pacing": "庄重奢华、带着日本和乐雅拍般从容起伏与静态爆发力的 4–6 秒长卷横移",
+      "prompt_zh": "日本江户琳派金箔平面装饰美学电影短片，博物馆级稳重横向屏风横移摄影机推镜。彻底消除远近透视与天空地平线，化为一片广袤华美、带着手贴方格接缝微光的纯金箔（#D4AE52）抽象大地。中央一道如波普几何涡卷般流畅旋转的氧化黑曜银箔（#1B1C1E）流水波纹缓缓涌动；两侧屏风边界斜斜探入苍古湿墨滴晕（Tarashikomi）苔斑树干，枝头毫无黑框地绽出饱满矿物群青蓝（#1B3D78）花朵或朱砂沉红（#B8322A）梅瓣及锋利石绿剑叶（#3D6E47）。丝绒岩彩配温和金箔光晕，奢华孤高，4K 电影美学。",
+      "prompt_en": "Poetic art cinema in the opulent decorative spirit of Edo-period Rinpa master Ogata Kōrin, slow horizontal folding-screen tracking glide. Eliminating horizon lines and perspective depth, the expanse glows as hand-applied warm gold leaf (#D4AE52) with subtle square-foil grid seams. Cutting dramatically down the center, a stylized swirling river of oxidized obsidian silver leaf (#1B1C1E) flows with rhythmic wave patterns. Emerging from opposing screen edges are mossy branches textured with organic tarashikomi ink-pooling, bursting with outline-free matte mineral azurite irises (#1B3D78), vermilion accents (#B8322A), and sharp malachite leaves (#3D6E47), 4k luxury cinema."
+    },
+    "ui_web": {
+      "aesthetic_direction": "暗黑大漆金箔与群青高奢画廊 UI（Rinpa Gold-Foil & Azurite Luxury UI）：曜黑大漆底配纯金箔线框与群青点睛，或暖金底折屏长卷",
+      "layout_rules": "多曲折屏纵向竖排长卷栏（Folding Screen Panels）、SVG 光琳水纹优雅曲线分割、边缘破框斜伸抽象植萃装饰",
+      "micro_interaction": "滚动如展开折叠大屏风般微角度透视翻展，金箔边框随鼠标位置流过柔和真金漫反射高光扫带",
+      "css_tokens": "--ok-gold-foil: #D4AE52; --ok-obsidian-silver: #1B1C1E; --ok-azurite-blue: #1B3D78; --ok-vermilion-plum: #B8322A; --ok-malachite-leaf: #3D6E47; --ok-font-serif: 'Didot', 'Bodoni MT', 'Source Han Serif CN', serif;",
+      "best_for": [
+        "东方超高端金箔抗老护肤品、高定珠宝与名表官网",
+        "国际拍卖行东方古董漆器与名画特展交互门户",
+        "高端日料怀石料理与当代茶道文化空间官网",
+        "国家级博物馆限量藏品文创数字站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "按二曲屏风极简留白重构包装正面，中央穿一道氧化黑银几何涡卷流纹，两隅探出一两枝零黑边矿物群青或朱砂花叶，清高绝尘",
+      "craft_finish": "大漆触感曜黑卡纸（#1B1C1E）或方形细格亚光金色特种纸（#D4AE52），叠施大面积哑光真金热烫印配局部高亮流纹 UV 与螺钿七彩微光冷烫/厚浆矿物蓝丝印",
+      "brand_fit": [
+        "殿堂级限量年份清酒/威士忌",
+        "金箔鱼子酱抗衰高奢面霜",
+        "御用武夷岩茶与顶级真丝丝巾礼盒"
+      ],
+      "brief_template": "为[品牌/产品]定制‘琳派金箔与八桥螺钿’高奢典藏包装（严禁直接复制《红白梅图》或《燕子花图》完整原画截图）：承袭尾形光琳无地平线抽象平面与大漆跨材哲学，采用大漆曜黑特种卡纸（#1B1C1E）结合手贴格纹感亚光真金烫印（#D4AE52），中央穿流现代波普感局部亮光银黑流纹，侧角斜探出毫无黑框线的天然岩彩群青（#1B3D78）或朱砂沉红（#B8322A）抽象花形并辅以螺钿冷烫微闪点睛，华美孤高。"
+    },
+    "ai_image": {
+      "prompt_zh": "18世纪初日本江户琳派最高装饰艺术美学原创作品，尾形光琳金箔平面构成哲学当代重构（绝不照搬原有屏风构图）。整幅画彻底摒弃地平线与三维透视远近，化作一片广袤庄严、带着细微手贴方形金箔网格接缝的纯金箔（#D4AE52）温暖宇宙。画面正中一条如波普图案般蜿蜒盘旋流动的氧化黑曜银箔（#1B1C1E）抽象涡卷流纹溪水劈开黄金大地；左右两侧边缘大胆斜斜破框长出运用‘溜込’湿墨滴彩技法的苍古斑驳树干，上面绝不画黑轮廓线地盛放出质感厚重纯平的天然研磨矿石群青蓝（#1B3D78）燕子花群或朱砂沉红（#B8322A）梅朵及锐利石绿（#3D6E47）剑叶，博物馆国宝级奢华孤高东方美学，8K 清晰金属箔与矿物颜料质感。",
+      "prompt_en": "Original Japanese Edo-period Rinpa decorative art masterpiece embodying Ogata Kōrin's gold-leaf planar abstraction and tarashikomi ink-pooling philosophy (never copying Red and White Plum Blossoms or Irises verbatim). Totally flattened without horizon or perspective depth, the composition unfolds across luminous warm gold leaf (#D4AE52) with subtle square-foil grid seams. Sweeping boldly down the center is a stylized graphic swirling river rendered in oxidized dark-silver leaf (#1B1C1E). Emerging asymmetrically from opposite edges are ancient mossy trunks textured via wet-on-wet tarashikomi pigment pooling, bearing outline-free flat-painted blossoms in velvety mineral azurite blue (#1B3D78), vermilion crimson (#B8322A), and sharp malachite sword leaves (#3D6E47), 8k.",
+      "negative_prompt": "exact Red and White Plum Blossoms copy, verbatim Nezu Museum Irises copy, Western 3d landscape horizon and sky clouds, cheap glossy chrome yellow paint, modern neon glow, anime style, cluttered houses, muddy dark smudges"
+    },
+    "spatial_product": {
+      "form_language": "自由折迭手贴亚光真金箔高大屏风隔断、嵌氧化发黑金属抽象流纹浮雕饰面、大漆曜黑木胎撞锤纹锡/铅金属托架配螺钿蓝瓷器皿",
+      "materials": "手贴四方格亚光真金箔墙面或屏风饰板 + 酸化发黑铜/银流纹雕刻件 + 传统曜黑天然大漆木件 + 哑光灰锡/铅锤锻装饰件 + 矿石群青手绘釉瓷",
+      "lighting_atmosphere": "拒绝大白平光，使用暗场 2700K–3000K 超低位洗墙与点射金箔聚光，激发金箔面自行漫放出沉静奢华暖金色光晕"
+    }
+  },
+  "anti_patterns": [
+    "严禁画成贴满俗气亮黄铜色亮膜配立体浮雕牡丹的廉价土豪风，琳派金箔核心在于极高比例的疏朗呼吸留白、微哑手贴方箔温度及零黑框纯平花瓣",
+    "严禁强行添入远山、天空云朵和透视地平线，破坏无地平线抽象悬浮神性",
+    "流水必须呈极其图案化的‘光琳波涡卷’，不可画成乱溅写实水花",
+    "严禁直接商用日本MOA美术馆、根津美术馆或东京国立博物馆带有独立摄影版权的国宝超清扫描原照"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "古斯塔夫·克里姆特",
+      "role_split": "光琳奠定琳派纯金箔无地平线大地、氧化水纹大结构与极简植物疏密韵律；克里姆特融汇维也纳分离派金箔镶嵌马赛克与浓烈浪漫人物神性",
+      "use_case": "超奢华东方新艺术高定礼服秀场、传世典藏级香水与宫廷文化酒店视觉"
+    },
+    {
+      "partner": "田中一光",
+      "role_split": "光琳贡献千年京都金箔岩彩配色宪法与淋漓屏风剪裁精神；田中一光彻底译解成极其精准纯粹的国际主义现代几何圆三角与无衬线海报",
+      "use_case": "国际顶级日本/东方美术大展、当代高端消费品与文化出版标志系统"
+    },
+    {
+      "partner": "原研哉",
+      "role_split": "光琳提供珍贵金箔、生漆、氧化银与岩彩的极高东方物质华贵底蕴；原研哉以极致清冷克制的‘白与空’剔除多余繁华，留存呼吸静境",
+      "use_case": "全球化殿堂级东方高端护肤品与建筑级茶空间全案视觉系统"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "The Metropolitan Museum of Art — Ogata Kōrin & Rinpa Collection",
+      "institution": "The Met",
+      "url": "https://www.metmuseum.org/art/collection"
+    },
+    {
+      "title": "MOA Museum of Art — Red and White Plum Blossoms Archive",
+      "institution": "MOA Museum of Art",
+      "url": "https://www.moaart.or.jp/en/"
+    }
+  ],
+  "char_count": 6780,
+  "markdown_rel_path": "艺术家/98-纯艺视觉源头扩展/尾形光琳.md"
+}

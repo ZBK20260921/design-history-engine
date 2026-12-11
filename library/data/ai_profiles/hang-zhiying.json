@@ -1,0 +1,169 @@
+{
+  "id": "hang-zhiying",
+  "name": "杭稚英",
+  "english_name": "Hang Zhiying",
+  "aliases": [
+    "杭穉英",
+    "稚英画室",
+    "杭氏画室",
+    "Hang Zhiying"
+  ],
+  "tier": "S",
+  "chapter": "第99章 中国近现代商业设计扩展",
+  "movement": "中国近现代月份牌巅峰 / 海派商业广告流水线（稚英画室）",
+  "era": "1901-1947（巅峰期 1922-1945）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "谨慎衍生（1947年逝世，但画室多为集体协作署名且直接绑定“双妹牌”等现存老字号商业IP与商标）；严禁二改原画扫图或复刻旧商标，仅安全抽取其迪士尼高饱和海派色彩、擦笔喷枪柔光肤质与Art Deco构图语法做原创设计。",
+  "one_liner": "月份牌画坛一代盟主与近代首个商业设计事务所“稚英画室”创办人，将擦笔水彩结合喷枪与迪士尼高饱和色彩，缔造“嗲甜糯嫩”海派摩登巅峰。",
+  "mood_tags": [
+    "海派摩登",
+    "娇甜明艳",
+    "十里洋场",
+    "喜庆丰盈",
+    "阳光娇媚"
+  ],
+  "form_tags": [
+    "擦笔结合喷枪晕染",
+    "迪士尼好莱坞高饱和设色",
+    "修长旗袍摩登双姝",
+    "弧形繁花商品展示框"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "擦笔+喷枪丝绒柔光：在炭精擦笔底上用喷枪柔和晕染，塑造蜜桃般饱满发光肤质",
+    "迪士尼好莱坞级高饱和撞色：用海棠洋红、孔雀翡翠绿与鎏金黄大胆对撞，瞬间夺目",
+    "“嗲甜糯嫩”阳光健美人设：人物面若桃花、自信明媚、烫波浪卷发、富含现代都市活力",
+    "并蒂双姝与繁花饱和构图：围绕鲜花与Art Deco弧形框营造琳琅满目的丰裕商品感",
+    "海派商业转化排版：预留清晰现代美术体广告字牌与立体制品展示区，兼顾高审美与高转化"
+  ],
+  "color_palette": [
+    {
+      "name": "海派海棠洋红",
+      "hex": "#E04F5F",
+      "role": "焦点高饱和主色",
+      "usage": "用于鲜花、唇腮红与暖调旗袍高光，明艳娇媚而不俗艳"
+    },
+    {
+      "name": "孔雀翡翠绿",
+      "hex": "#2A7B76",
+      "role": "十里洋场高级绿",
+      "usage": "用于阴丹士林蓝绿丝缎旗袍及高级背景底，极度衬肤色"
+    },
+    {
+      "name": "霓虹鎏金黄",
+      "hex": "#F2C14E",
+      "role": "节日喜庆亮光",
+      "usage": "用于背景太阳光晕、Art Deco几何线框与品牌高光点睛"
+    },
+    {
+      "name": "蜜桃柔光肤",
+      "hex": "#F8DFD4",
+      "role": "喷枪丝绒主调",
+      "usage": "展现白里透红、白皙丰润的擦笔喷枪柔光质感与UI奶油底"
+    },
+    {
+      "name": "十里洋场墨黑",
+      "hex": "#241E20",
+      "role": "摩登发丝重音",
+      "usage": "用于微带光泽的烫发卷与深邃眼眸正文字墨"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪民国体（加粗配立体阴影）",
+      "方正正黑海派修整版",
+      "华康海报体"
+    ],
+    "latin": [
+      "Poiret One",
+      "Futura Bold",
+      "Limelight"
+    ],
+    "notes": "讲究1930s上海百乐门立体字牌感，常带有轻微斜切弧度、双层轮廓勾边或立体投影。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "好莱坞明星式近景柔光推镜，随后拉远揭示繁花与Art Deco拱框环绕的华丽海派沙龙",
+      "lighting_mood": "3200K 高明度好莱坞三点美颜柔光（High-key Technicolor Glamour），背后打一束暖黄发丝轮廓光",
+      "motion_texture": "喷枪丝绒般光滑肌理、真丝织锦流动反光，伴随微弱金色香槟星芒与花瓣轻落",
+      "pacing": "明快欢乐爵士华尔兹节奏（2-3.5秒/镜），擅用 Art Deco 扇形几何擦除转场",
+      "prompt_zh": "1930年代上海十里洋场杭稚英稚英画室海派摩登美学分镜，吸取早期迪士尼彩色动画与好莱坞画报般的明艳高饱和色彩——海棠洋红、孔雀翡翠绿与鎏金明黄碰撞暖蜜桃肤色，人物采用擦笔水彩叠加丝绒喷枪柔光打亮，面若桃花且活力四射的烫发旗袍新女性含笑对视镜头，背景布满华丽海派洋房沙龙、鲜花与装饰艺术几何拱框，3200K饱满明亮商业片柔亮布光，极具“嗲甜糯嫩”海派繁华电影感。",
+      "prompt_en": "Hang Zhiying 1930s Shanghai Haipai glamour cinematography, vibrant technicolor palette inspired by early Disney animation and Hollywood posters, vivid begonia magenta, peacock teal green and sunlit gold contrasting with luminous rosy-peach airbrushed skin texture, radiant joyful modern Shanghai lady in shimmering silk qipao smiling warmly at camera, Art Deco sunburst geometric arches and lush floral accents in background, bright high-key 3200K glamour softbox lighting, smooth cheerful dolly shot."
+    },
+    "ui_web": {
+      "aesthetic_direction": "海派霓虹繁华商业 UI：奶油暖白与孔雀翡翠绿基底、海棠洋红高转化行动按钮、Art Deco 鎏金细拱门框",
+      "layout_rules": "饱满热情的礼盒式视觉分区，融入1930s放射线与阶梯倒角（20px 20px 6px 6px），大字显眼有喜气",
+      "micro_interaction": "明媚俏皮弹性反馈 cubic-bezier(0.34, 1.4, 0.64, 1)，悬停点亮金色边线与柔粉光晕",
+      "css_tokens": ":root { --bg-cream: #FBF6EE; --bg-teal: #2A7B76; --ink-noir: #241E20; --accent-magenta: #E04F5F; --accent-gold: #F2C14E; --accent-peach: #F8DFD4; --border-deco: 1.5px solid #F2C14E; --radius-haipai: 20px 20px 6px 6px; --ease-glamour: cubic-bezier(0.34, 1.4, 0.64, 1); }",
+      "best_for": [
+        "新国潮高热度彩妆护肤电商",
+        "高端海派糕点与节日礼盒站",
+        "复古潮流饮品营销活动H5",
+        "海派文化与主题乐园官网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "饱满中心人物或产品视觉 + 孔雀绿与洋红高纯度撞色 + Art Deco 几何阶梯拱框 + 立体阴影海派美术字",
+      "craft_finish": "珠光感或触感特种卡纸配孔雀绿/洋红高饱和专色印刷 + 局部亮金箔烫印与高光UV突出丰裕华美",
+      "brand_fit": [
+        "新国潮彩妆与花果香氛",
+        "年节伴手礼与海派糕点",
+        "潮流气泡茶酒",
+        "喜庆商业联名快闪店"
+      ],
+      "brief_template": "以杭稚英海派高饱和月份牌美学打造原创包装（严禁复刻任何老字号现存商标与原画）：采用孔雀翡翠绿+海棠洋红+鎏金黄+奶油白明艳撞色，以擦笔喷枪柔亮光影塑造丰盈甜美主视觉，外围配 Art Deco 几何拱门花框与海派立体字标。"
+    },
+    "ai_image": {
+      "prompt_zh": "1930年代海派月份牌大师杭稚英（稚英画室）商业海报风格插画，大胆融合迪士尼早期彩色动画与好莱坞画报的高饱和明艳色彩体系，结合细腻炭精擦笔与喷枪柔光晕染技法，肌肤呈现饱满甜美白里透红的蜜桃丝绒质感，一位烫着精致波浪卷发、身穿亮丽孔雀翡翠绿印花旗袍的阳光自信摩登女子面向镜头灿烂微笑，四周环绕海棠洋红鲜花与鎏金黄Art Deco装饰艺术几何拱框，光线明亮丰盈，繁华海派商业奢华感。",
+      "prompt_en": "In the style of Hang Zhiying, 1930s Shanghai Haipai Yuefenpai commercial poster illustration, combining fine charcoal-rubbed airbrush watercolor with early Walt Disney vibrant technicolor saturation, luminous glowing rosy-peach velvet skin, joyful confident modern Shanghai woman in shimmering peacock-teal silk qipao with finger-wave curls smiling brightly at camera, framed by begonia magenta blossoms and gilded Art Deco sunburst geometric borders, bright high-key glamour lighting, exuberant festive Shanghai luxury.",
+      "negative_prompt": "gloomy dark depression, pale sickly ghost face, dull muddy grey colors, heavy thick black ink shadows, minimalist empty white void, rough unfinished pencil sketch, modern cheap glossy 3d plastic"
+    },
+    "spatial_product": {
+      "form_language": "丰盈流线倒角结合1930s Art Deco 放射与阶梯圆角，器物自带精致化妆镜匣般的华美仪式感",
+      "materials": "孔雀绿亮漆金属烤瓷、抛光亮黄铜镶边、海棠粉丝绒与放射切割玻璃镜面",
+      "lighting_atmosphere": "高照度暖亮十里洋场复古百货与精品甜品沙龙，金碧热闹而洋气时髦"
+    }
+  },
+  "anti_patterns": [
+    "直接照搬村姑大红大绿而没有喷枪柔光过渡，沦为廉价土味年画",
+    "画出阴郁苦相或冷淡黑影人脸，丧失“嗲甜糯嫩”的海派消费快乐感",
+    "直接扫描或复刻包含双妹牌、阴丹士林等现存注册老商标及原画造型"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "勒内·拉利克",
+      "role_split": "杭稚英控高饱和海派色彩与明媚人像框架 70% / 拉利克控蛋白石水晶瓶与Art Deco羽翼浮雕 30%",
+      "use_case": "顶奢新国潮彩妆与香水年度爆款礼盒"
+    },
+    {
+      "partner": "朱尔斯·谢雷特",
+      "role_split": "谢雷特控对角线腾空舞动动态 70% / 杭稚英控喷枪柔光甜美肤色与海派配色 30%",
+      "use_case": "欢快节庆大型商业推广短片与主题活动海报"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "中国近现代新闻出版博物馆（稚英画室档案）",
+      "institution": "中国近现代新闻出版博物馆",
+      "url": "https://www.publishingmuseum.net"
+    },
+    {
+      "title": "开放博物馆 Open Museum 海派月份牌图像档案",
+      "institution": "Open Museum",
+      "url": "https://openmuseum.tw"
+    },
+    {
+      "title": "书格数字档案民国老月份牌文献",
+      "institution": "Shuge Digital Library",
+      "url": "https://www.shuge.org"
+    }
+  ],
+  "char_count": 6006,
+  "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/杭稚英.md"
+}

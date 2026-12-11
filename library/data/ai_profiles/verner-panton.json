@@ -1,0 +1,163 @@
+{
+  "id": "verner-panton",
+  "name": "维纳·潘顿",
+  "english_name": "Verner Panton",
+  "aliases": [
+    "维纳·潘顿",
+    "维尔纳·潘顿",
+    "潘顿"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "丹麦波普未来主义与沉浸式单件模塑色彩洞穴革命宗师（Pop Space-Age Organic Modernism）",
+  "era": "1926-1998（巅峰期 1958-1978）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1998年逝世（保护至2068年底），Verner Panton Design AG联合Vitra（有欧洲工业版权经典胜诉判例）、&Tradition（Flowerpot灯）与Louis Poulsen（Panthella灯）对其Panton S形椅、Cone Chair、Living Tower及两款灯具执行全球最强级无容忍维权；商用项目、软装建模与AI生图绝对严禁复刻上述具名单品造型与商品名，仅安全抽象提取“红-洋红-橘-紫光谱级渐变淹没+高光无缝一体聚合物波浪曲面+软包洞穴连续地形+同心隐藏漫射光晕”",
+  "one_liner": "以高饱和光谱炸碎“北欧性冷淡木头神话”的丹麦叛逆顽童；联手Vitra实现单件注塑悬臂神话并在Visiona把房子变成波浪色彩狂欢洞穴",
+  "mood_tags": [
+    "炽焰光谱迷幻",
+    "波浪色彩洞穴",
+    "无缝流体高光",
+    "反叛木头性冷淡",
+    "太空波普狂欢"
+  ],
+  "form_tags": [
+    "一体连续S形流动性",
+    "连续隧道软包波浪墙",
+    "嵌套同心半球漫反射",
+    "高饱和全光谱递变矩阵"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "单一材料无缝一体液态成型：彻底砍掉拼缝和四条支持脚，利用连续光滑反弧靠自身塑料张力悬空立定",
+    "全光谱邻近渐变色彩淹没法：抛弃小心翼翼点缀，让炽焰红-洋红-橘-电光紫沿着全空间连续波段轰炸",
+    "无边界波浪有机洞穴地景：打破墙面与地板边界，将地面墙面软包化作可以随意躺卧攀爬的立体彩色珊瑚景观",
+    "遮蔽嵌套同心圆漫射光晕：绝不裸露刺眼灯头，用光滑嵌套曲面滤出饱满太空飞碟般色彩渐层光影",
+    "严守2068欧洲判例级红色防线：绝对不复刻Panton Chair、Flowerpot、Panthella、Cone Chair及Living Tower任何原貌"
+  ],
+  "color_palette": [
+    {
+      "name": "潘顿炽焰波普红",
+      "hex": "#D62828",
+      "role": "全光谱爆破主色",
+      "usage": "占30%，热烈如高光汽车漆般令人心跳加快的正红多巴胺主轴"
+    },
+    {
+      "name": "太空迷幻洋红",
+      "hex": "#B51763",
+      "role": "光谱浪漫中继",
+      "usage": "占25%，浓烈梦幻带有60年代摇滚未来激素感的过渡玫瑰洋红"
+    },
+    {
+      "name": "未来主义橘光",
+      "hex": "#F06423",
+      "role": "暖调活力爆点",
+      "usage": "占20%，向暖端极速升温的高饱和明亮橘光色彩波段"
+    },
+    {
+      "name": "洞穴电光紫",
+      "hex": "#4E2A84",
+      "role": "隧道深邃催眠底",
+      "usage": "占15%，随沉浸隧道纵深渐进沉淀出的奇幻深邃宇宙紫"
+    },
+    {
+      "name": "高光漆白",
+      "hex": "#F4F2EE",
+      "role": "聚合物镜面亮光",
+      "usage": "占10%，高反光无缝塑胶雕塑体量亮面与清澈反光焦点，托起全盘饱和艳色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪尚巍手书圆体",
+      "站酷酷圆体",
+      "思源黑体 Bold"
+    ],
+    "latin": [
+      "Avant Garde Gothic",
+      "Futura Extra Bold",
+      "Helvetica Rounded"
+    ],
+    "notes": "饱满富有现代流线弹性的圆体与1960年代杂志招牌Avant Garde最能承接波普太空质感"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "失重飞船般极度丝滑的向前穿行隧道推镜，穿透全光谱红-橘-洋红-紫连续软包波浪通道与高光漆白无缝展台（禁复刻潘顿椅及两款名灯）",
+      "lighting_mood": "高饱和光谱级红洋红-深紫沉浸氛围染色光碰撞高光漆白流体雕塑上的清澈长条镜面反光",
+      "motion_texture": "波浪软包墙壁随着低音合成器轻轻呼吸起伏、光滑曲面流淌绚烂彩色反光带、隐藏环槽渐层光晕明暗脉动",
+      "pacing": "如电子脉冲浪潮般迷幻连贯（每镜2-3.5秒），采用高饱和光谱色相融解切或曲线穿行转场",
+      "prompt_zh": "维纳·潘顿丹麦波普未来主义与迷幻光谱色彩洞穴美学原创概念分镜（绝对严禁出现 Panton Chair S形椅、Flowerpot 花苞灯、Panthella 蘑菇灯、Cone Chair 圆锥椅及 Living Tower 原型造型），纯原创 1960 年代末太空未来主义沉浸式艺术波浪长廊内，四壁、天花与坡道地面彻底融合成一体无缝起伏的柔软弹力毛圈软包隧道景观，色彩沿着长廊纵深上演极度饱和炽热的全光谱平滑渐变——从近景烈焰般的潘顿炽焰波普红(#D62828)与未来主义橘光(#F06423)无缝流淌至太空迷幻洋红(#B51763)与深邃洞穴电光紫(#4E2A84)，隧道中错落点缀高光漆白(#F4F2EE)无缝抛光液态聚合物抽象波浪展台与全遮蔽无炫光环状漫射光晕，失重飞船般丝滑前推穿梭运镜，充满超级多巴胺未来奇观。",
+      "prompt_en": "Original 1960s Danish Space-Age Pop futuristic chromatic cave cinematography inspired by Verner Panton philosophy (strictly NO Panton S-Chair, NO Flowerpot lamp, NO Panthella lamp, NO Cone Chair and NO Living Tower replicas), inside an original utopian immersive tunnel interior where floors, walls and ceilings merge seamlessly into undulating upholstered sculptural wave ridges bathed in a rich saturated chromatic gradient progressing from fiery pop red #D62828 and vibrant futuristic orange #F06423 into luminous space magenta #B51763 and deep cave electric purple #4E2A84, anchored by high-gloss lacquered seamless pure white #F4F2EE fluid polymer pedestals and concealed halo indirect rim illumination, dreamy zero-gravity forward tunnel glide."
+    },
+    "ui_web": {
+      "aesthetic_direction": "全光谱多巴胺渐变淹没背景 × 高光漆白无缝液态胶囊视差 UI",
+      "layout_rules": "以炽焰红 #D62828 至洋红 #B51763 再至电光紫 #4E2A84 光谱渐变全铺视口，配合波浪SVG层次与高光漆白 #F4F2EE 无缝胶囊交互容器，悬停点亮未来橘 #F06423 光晕",
+      "micro_interaction": "弹力泡棉果冻回弹缓动 cubic-bezier(0.34, 1.48, 0.56, 1) (420ms)，页面滚屏同步驱使光谱渐层色彩流淌演化",
+      "css_tokens": ":root { --vp-red: #D62828; --vp-magenta: #B51763; --vp-orange: #F06423; --vp-purple: #4E2A84; --vp-white: #F4F2EE; --vp-bg: linear-gradient(135deg, #F06423, #D62828, #B51763, #4E2A84); --vp-font: 'Avant Garde Gothic', 'Futura', sans-serif; }",
+      "best_for": [
+        "先锋潮牌与高饱和美妆新品官网",
+        "电音节与数字沉浸式艺术展门户",
+        "年轻多巴胺生活方式创意站",
+        "流媒体音乐动态可视化平台"
+      ]
+    },
+    "poster_brand": {
+      "composition": "彻底甩开保守白底留白恐惧！整张盒面化作红-橘-洋红-紫连续推进的光谱波浪迷宫，正中央悬停饱满高光的无缝漆白立体微标或圆润大字（禁椅灯原形）",
+      "craft_finish": "六色专色高饱和光谱渐变胶印配镜面亮UV与局部植绒波浪对比，叠加同心圆/连续波浪3D立体击凸与高光白色滴胶立体贴徽",
+      "brand_fit": [
+        "高饱和多巴胺先锋美妆与彩妆礼盒",
+        "潮流饮料、潮玩盲盒与黑胶音乐专辑",
+        "时尚快闪活动与艺术跨界限量礼盒"
+      ],
+      "brief_template": "抽象提取维纳·潘顿“光谱色彩沉浸淹没、连续波浪有机隧道与高光无缝聚合物碰撞软绒”设计本款高饱和潮流礼盒（绝对严禁出现Panton Chair、Flowerpot灯、Panthella灯原型与Vitra等品牌商标）：外盒铺满未来橘（#F06423）、炽焰波普红（#D62828）、太空洋红（#B51763）至洞穴电光紫（#4E2A84）丝滑光谱渐变波纹，施以同心波浪立体击凸搭配局部植绒触感，主标采用饱满高光漆白（#F4F2EE）厚UV亮面处理，引爆街头绝对吸睛多巴胺磁场。"
+    },
+    "ai_image": {
+      "prompt_zh": "维纳·潘顿丹麦1960年代波普未来主义与沉浸式色彩洞穴哲学启发（绝对严禁生成 Panton Chair S形塑料椅、Flowerpot 花苞灯、Panthella 蘑菇灯、Cone Chair 圆锥椅以及 Living Tower 生命塔等任何具名作品原型），纯原创 1960 年代末太空时代乌托邦室内与无缝色彩波浪隧道艺术摄影：一个彻底消灭冰冷直角与传统墙壁界限的连续波浪流体有机空间洞穴，四壁、坡道地面与起伏顶棚全由弹性柔软的几何波浪软包覆盖，通体浸润在浓郁饱满得宛如发光珊瑚海的光谱色彩渐变之中——从烈焰饱和的潘顿炽焰波普红#D62828与未来主义橘光#F06423流淌过渡到太空迷幻洋红#B51763和深沉洞穴电光紫#4E2A84；空间中央摆放着一件纯原创、完全无缝一体成型、有着高光汽车清漆般反光的纯白#F4F2EE液态抽象展台雕塑，周围散布隐藏光源的柔和同心圆光晕",
+      "prompt_en": "Original 1960s Danish Space-Age Pop futuristic chromatic cave architecture inspired by Verner Panton philosophy (strictly NO Panton S-Chair, NO Flowerpot lamp, NO Panthella lamp, NO Cone Chair and NO Living Tower replicas), an original immersive psychedelic sculptural interior landscape formed entirely of seamless undulating padded organic wave tunnels glowing in an enveloping saturated color spectrum transitioning seamlessly from fiery pop red #D62828 and bright futuristic orange #F06423 into vivid space magenta #B51763 and deep cave electric purple #4E2A84, anchored by a high-gloss lacquered seamless pure white #F4F2EE fluid organic sculpture plinth with concealed concentric halo indirect lighting, dazzling futuristic utopian joy",
+      "negative_prompt": "Panton Chair S-shape replica, Flowerpot lamp replica, Panthella mushroom lamp, Heart Cone chair, Living Tower, Vitra catalog, drab beige office, dusty gray wooden floorboards, dull Victorian antique wallpaper, cold sterile hospital fluorescent white, rusty scrap iron"
+    },
+    "spatial_product": {
+      "form_language": "彻底打破墙地界限的连续软包波浪景观 + 单一高聚物高光无缝流体结构 + 无裸灯丝遮蔽同心圆光晕装置（全原创形态）",
+      "materials": "高弹力无缝包覆阻燃弹力针织面料与模塑高回弹泡棉、高光泽聚丙烯/玻璃钢烤漆一体造型面及渐变漫射透光亚克力曲面",
+      "lighting_atmosphere": "宛如踏入1970年飘荡于莱茵河上的高饱和红紫光环未来宇宙方舟，彻底解放感官与想象力"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目、软装采买或AI生图中违规复刻Panton Chair、Flowerpot灯、Panthella灯、Cone Chair及Living Tower等欧洲强判例维权原品",
+    "违背同光谱渐进法则乱搭互冲脏绿丑棕变成乡下充气城堡色",
+    "暴露刺眼低端LED颗粒灯珠与粗笨金属螺丝拼缝摧毁“液态一体无缝波浪魔法”",
+    "在应该大胆狂欢的色彩画面里缩手缩脚留满胆怯枯燥大灰白框"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约瑟夫·米勒-布罗克曼",
+      "role_split": "维纳·潘顿高饱和全光谱波浪视觉淹没 55% / 米勒-布罗克曼12栏瑞士数学网格定海神针 45%",
+      "use_case": "潘顿红区去原型：当代先锋时尚杂志封面、电子音乐节主视觉与高阶潮流数字网站"
+    },
+    {
+      "partner": "埃罗·沙里宁",
+      "role_split": "维纳·潘顿迷幻色彩隧道景观与隐藏光晕 60% / 沙里宁无柱混凝土薄壳流线空间宏伟张力 40%",
+      "use_case": "双红去原型梦幻组合：未来主义顶奢潮玩旗舰展厅、沉浸式体验快闪空间与科幻商业空间"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Vitra Design Museum 维纳·潘顿档案及Visiona研究入口",
+      "institution": "Vitra Design Museum",
+      "url": "https://www.design-museum.de/en/"
+    },
+    {
+      "title": "Designmuseum Danmark 维纳·潘顿丹麦现代设计馆藏",
+      "institution": "Designmuseum Danmark",
+      "url": "https://designmuseum.dk/en/"
+    }
+  ],
+  "char_count": 7458,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/维纳·潘顿.md"
+}

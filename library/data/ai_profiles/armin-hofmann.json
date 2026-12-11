@@ -1,0 +1,161 @@
+{
+  "id": "armin-hofmann",
+  "name": "阿明·霍夫曼",
+  "english_name": "Armin Hofmann",
+  "aliases": [
+    "阿明·霍夫曼",
+    "阿尔敏·霍夫曼"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "瑞士国际主义平面设计巴塞尔学派（Basel School of Design）创始人与终极美学教头",
+  "era": "1920-2020（巅峰期 1947-1986）",
+  "copyright_level": "red",
+  "copyright_guardrail": "2020年逝世，国际70年著作权保护直达2090年底！其《Giselle 吉赛尔》《Wilhelm Tell》《Stadt Theater Basel》等剧院海报具体构图及《Graphic Design Manual》原教学图版均受遗产方及苏黎世设计博物馆严厉版权保护；商用、海报设计及AI生图绝对严禁复刻上述现有历史海报构图，仅可安全抽象调用“巴塞尔点线面极限黑白反差+柔焦粗颗粒动态影对撞锋利90度垂直无衬线字+正负形互咬”进行100%原创",
+  "one_liner": "百岁写就《平面设计手册》的瑞士巴塞尔学派灵魂教父；以高颗粒动态摄影猛撞剃刀般垂直无衬线黑字，在黑白正负碰撞间炸出戏剧张力",
+  "mood_tags": [
+    "巴塞尔黑白锋芒",
+    "虚焦动撞锐硬字",
+    "正负形互咬呼吸",
+    "戏剧暗房银盐感",
+    "点线面极限哲学"
+  ],
+  "form_tags": [
+    "柔焦高颗粒动态影",
+    "垂直刀锋粗黑无衬线",
+    "极致黑白高反差比",
+    "正负形互切留白"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "点线面极限对撞（Elemental Contrast）：拒绝温吞中间灰，营造大黑撞大白、微弱细线撞沉重黑块的剧烈冲突",
+    "动感柔焦银盐×剃刀硬边无衬线：图像带有高速抓拍晃动感与暗房粗颗粒，文字却如铁铸般锋利笔直",
+    "正负形互咬穿透（Figure-Ground Interplay）：白色留白与黑色实体同等重要，字块半踩白半隐黑引发视觉张力",
+    "戏剧化90度垂直轴线：将主标题竖直立成纪念碑黑柱紧紧贴合切割动态视觉边界",
+    "严守2090红色版权防线：绝对不复刻《Giselle》舞者等现存海报构图，仅用原创抽象动态对比原理"
+  ],
+  "color_palette": [
+    {
+      "name": "巴塞尔剧场纯黑",
+      "hex": "#0E0F11",
+      "role": "舞台吸光极黑",
+      "usage": "占40%，浓郁石版墨黑大块面与暗房深邃舞台底色"
+    },
+    {
+      "name": "银盐高光纸白",
+      "hex": "#F3F2EE",
+      "role": "反差刺亮底",
+      "usage": "占35%，高洁无光艺术白纸正负互咬呼吸亮面"
+    },
+    {
+      "name": "胶片暗房银灰",
+      "hex": "#7A7D82",
+      "role": "动态颗粒过渡",
+      "usage": "占12%，35mm高速抓拍虚焦人影与胶片显影粒子湿润中间灰"
+    },
+    {
+      "name": "戏剧冷铅灰",
+      "hex": "#36383D",
+      "role": "结构铅字暗灰",
+      "usage": "占8%，深层文字边界与冷峻钢铝结构过渡阶"
+    },
+    {
+      "name": "巴塞尔点睛朱红",
+      "hex": "#C92A2A",
+      "role": "极克制焦点色",
+      "usage": "占5%，全黑白为主基调下仅在关键核心微点释放的凝练舞台正红"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Heavy",
+      "思源黑体 Light"
+    ],
+    "latin": [
+      "Akzidenz-Grotesk",
+      "Univers",
+      "Helvetica Condensed"
+    ],
+    "notes": "强调极高挑垂直感无衬线字体，经常以90°竖排或紧密字距贴近垂直切割轴制造碑石权威感"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "高颗粒黑白慢门动态拍摄撞击垂直硬切落位的90°文字屏，结合正负黑白闪切反相（禁复刻吉赛尔或剧院原海报）",
+      "lighting_mood": "单一硬质舞台追光劈进全黑暗房（Chiaroscuro），突出高反差明暗锋芒与真实胶片颗粒闪烁",
+      "motion_texture": "35mm粗糙银盐粒子呼吸流动、抽象纱幕慢快门飘逸残影碰撞垂直铁柱黑字干脆猛降",
+      "pacing": "冷峻强戏剧急刹（每镜1.5-3秒），运用正负形瞬间反转切与垂直字柱刮擦转场",
+      "prompt_zh": "阿明·霍夫曼瑞士巴塞尔学派戏剧极简与黑白对比美学原创概念分镜（绝对严禁复刻《Giselle 吉赛尔》舞者足尖海报或任何现存巴塞尔剧院原版海报画面），纯黑(#0E0F11)丝绒般吸光的先锋剧场暗房舞台上，一束强烈的银盐高光纸白(#F3F2EE)舞台单侧硬追光猛然劈下，捕捉到一块纯原创抽象轻纱或几何光影极速抛扬时留下的高颗粒 35mm 胶片慢快门虚焦动感残影(#7A7D82)；同一秒左侧屏幕沿着严格垂直轴线如铁柱般骤然定格落入极其锋利锐直的 90° 竖排硬边无衬线纯白纯黑字块，正负空间互相咬合穿透，一闪而过的戏剧冷铅灰(#36383D)与极克制一丝巴塞尔点睛朱红(#C92A2A)细线切割，胶片银盐粗颗粒呼吸感撞击干脆瞬切节奏。",
+      "prompt_en": "Original Basel School Swiss Style theatrical monochrome cinematography inspired by Armin Hofmann Graphic Design Manual philosophy (strictly NO Giselle ballet poster replica and NO existing Basel theater posters), inside a pitch-black matte darkroom stage #0E0F11, a razor-sharp beam of pure silver-halide white #F3F2EE theatrical spotlight reveals an original abstract swirling fabric or kinetic light-trail caught with dramatic 35mm high-grain slow-shutter motion blur #7A7D82, violently juxtaposed against razor-clean 90-degree vertical monumental sans-serif typography slamming lock-tight along a strict vertical edge with positive-negative figure-ground inversion cuts and a fleeting hairline accent in Basel vermilion #C92A2A, stark sublime theatrical austerity."
+    },
+    "ui_web": {
+      "aesthetic_direction": "极端80:20二元黑白正负反相切换 × 90°垂直碑柱大字导航 UI",
+      "layout_rules": "以剧场纯黑 #0E0F11 与银盐纸白 #F3F2EE 构筑强反差双主题瞬间切换，左侧采用 vertical-rl 竖排紧密巨型导航字柱，卡片0px直角叠压高颗粒动态影像",
+      "micro_interaction": "剧院幕布骤切缓动 cubic-bezier(0.8, 0, 0.2, 1) (200ms)，悬停引发黑白正负100%瞬间互换",
+      "css_tokens": ":root { --ah-black: #0E0F11; --ah-white: #F3F2EE; --ah-silver: #7A7D82; --ah-slate: #36383D; --ah-red: #C92A2A; --ah-radius: 0px; --ah-font: 'Akzidenz-Grotesk', 'Univers', sans-serif; }",
+      "best_for": [
+        "当代先锋时装秀场与大牌官网",
+        "国际艺术剧院与现代舞团门户",
+        "黑白独立摄影画廊",
+        "前沿设计学院数字作品集"
+      ]
+    },
+    "poster_brand": {
+      "composition": "彻底剥离庸俗艳色！全幅仅黑与白极限对抗，垂直中轴对位咬合一面高颗粒动态抽象肌理与一组90°竖排锋利无衬线字柱，至多点缀1mm朱红序号（禁用原海报）",
+      "craft_finish": "无涂布纯吸光深黑特种卡纸拼裱高白纯棉纸，采用厚实哑光绒感炭黑丝网印刷配锐利模切露白穿透窗",
+      "brand_fit": [
+        "高端黑白美学沙龙香氛与高定服饰礼盒",
+        "当代摄影画册与艺术剧院季刊",
+        "先锋建筑设计出版物"
+      ],
+      "brief_template": "严格遵循阿明·霍夫曼“巴塞尔点线面极限黑白反差与动静碰撞”原则设计本款高定包装与画册（严禁复刻吉赛尔芭蕾海报等任何现存巴塞尔历史海报）：全盒以巴塞尔剧场纯黑（#0E0F11）碰撞银盐高光纸白（#F3F2EE），以纯原创高颗粒胶片运动抽象暗纹贴身撞击90°垂直紧密无衬线标题字柱，角落仅留一毫米巴塞尔朱红（#C92A2A）索引细节，选用无涂布吸光黑卡配厚墨丝网，呈献震慑人心的崇高黑白美学。"
+    },
+    "ai_image": {
+      "prompt_zh": "阿明·霍夫曼瑞士国际主义巴塞尔学派与《平面设计手册》点线面对比哲学启发（绝对禁止生成《Giselle 吉赛尔》芭蕾海报或任何现存巴塞尔剧院原版海报画面构图），纯原创极简主义黑白当代艺术戏剧海报版画：充满极致戏剧正负对比张力的极简二元空间，巴塞尔剧场纯黑#0E0F11浓墨背景与银盐高光纸白#F3F2EE高对比分割交界处，右侧呈现一段由35mm高感光粗颗粒胶片抓拍出的纯原创抽象飞扬白色丝绸或光流虚焦动态残影#7A7D82；左侧沿着垂直纵轴如钢铁纪念碑柱般紧密咬合竖立着刀锋般锐利清晰的90度竖排纯黑与纯白无衬线几何排版字母块，点缀戏剧冷铅灰#36383D渐次点阵与一条细如手术刀的巴塞尔点睛朱红#C92A2A微线",
+      "prompt_en": "Original Basel School Swiss Style minimalist monochrome poster composition inspired by Armin Hofmann Graphic Design Manual philosophy (strictly NO Giselle ballet poster replica and NO existing Basel theater posters), dramatic stark contrast between pure theater matte black #0E0F11 and bright silver-halide paper white #F3F2EE, pairing an original abstract blurred high-grain 35mm motion-trail darkroom silhouette #7A7D82 on one side with razor-sharp vertical 90-degree rigid Akzidenz-Grotesk sans-serif letterforms locked tightly along a central vertical axis, negative and positive shapes interlocking cleanly, subtle cool slate #36383D tone and a single razor-thin Basel vermilion #C92A2A line accent, sublime theatrical austerity",
+      "negative_prompt": "Giselle ballet poster replica, dancer legs copy, Basel theater replica, colorful rainbow watercolor, soft cheesy airbrush gradients, baroque floral scrolls, rounded cartoon bubble font, cluttered messy background, neon glowing cyberpunk"
+    },
+    "spatial_product": {
+      "form_language": "黑白极限门厅比例切割 + 垂直竖立吸光黑钢导视碑体 + 极窄高耸强光门缝空间剧场（全原创形态）",
+      "materials": "哑光吸光碳黑氧化钢板、雪白磨砂超白发光亚克力墙缝、粗颗粒黑白银盐织物巨幅喷绘及锐利金属无衬线字牌",
+      "lighting_atmosphere": "冷峻崇高、彻底隔绝俗世浮躁的莱茵河畔当代先锋黑白色彩圣殿"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目或AI生图中违规复刻《Giselle 吉赛尔》等受2090保护红线的巴塞尔历史海报构图",
+    "明暗对比妥协平庸、沦为糊成一团脏灰的普通黑白印刷通知单",
+    "把硬边字体也模糊柔化导致全画面失去刚柔对撞的一根钢铁定海神针",
+    "胡乱堆砌浮夸彩色花纹摧毁巴塞尔单色二元哲学尊严"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约瑟夫·米勒-布罗克曼",
+      "role_split": "霍夫曼黑白正负对比与动态摄影撞竖排字 60% / 米勒-布罗克曼12栏数学秩序网格 40%",
+      "use_case": "红区去原型：当代顶尖美术馆数字空间、高级时装秀官网与大师级艺术出版画册"
+    },
+    {
+      "partner": "亚历山大·罗德琴科",
+      "role_split": "霍夫曼银盐黑白色阶正负呼吸 55% / 罗德琴科构成主义激进大斜角穿透动力 45%",
+      "use_case": "独立电影节主视觉海报、暗黑工业潮流厂牌与先锋音乐空间"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "苏黎世设计博物馆 阿明·霍夫曼海量馆藏检索",
+      "institution": "Museum für Gestaltung Zürich",
+      "url": "https://museum-gestaltung.ch/en/"
+    },
+    {
+      "title": "MoMA 阿明·霍夫曼馆藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6989,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/阿明·霍夫曼.md"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "henry-van-de-velde",
+  "name": "亨利·凡·德·威尔德",
+  "english_name": "Henry van de Velde",
+  "aliases": [
+    "凡德维尔德",
+    "凡·德·威尔德",
+    "亨利·范·德·维尔德",
+    "van de Velde"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "比利时新艺术 / 德意志制造联盟 / 魏玛工艺美术学校（包豪斯前身）",
+  "era": "1863-1957（巅峰理论与教育期 1895-1914）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "谨慎衍生（1957年逝世距今69年，临近70年全面公有）；其抽象力学曲线语法、无花纹动势构成与色彩系统可安全商用；实体产品请做原创设计，避免1:1复制其原版银器与特定家具单品。",
+  "one_liner": "提出“线条即力量”的比利时设计枢纽大师，剥除植物花卉装饰，创办包豪斯前身魏玛工艺美术学校，打通新艺术与现代工业流线的历史关节。",
+  "mood_tags": [
+    "力量流动",
+    "理智优雅",
+    "结构律动",
+    "先锋启蒙",
+    "有机张力"
+  ],
+  "form_tags": [
+    "抽象无花纹力学线",
+    "流线型动力学弧度",
+    "总体艺术无缝衔接",
+    "过渡期理性体块"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "抽象无花卉纯力量线：彻底删掉花瓣藤蔓，只保留表达受力方向与速度张力的几何流体弧线",
+    "线条即力量（A line is a force）：曲线必须具备弓弦般的蓄力、爆发与连续惯性传导感",
+    "器物与生活连续统一：同一股力流曲线无缝贯穿建筑、家具、金属件直到平面排版",
+    "温润硬木与精铸金属载体：偏爱桃花心木与拉丝黄铜在抛光后呈现的雕塑肌肉脊线反光",
+    "个性动势与工业理性的枢纽：既拥抱机械大生产可能，又反对死板纯直角冷漠"
+  ],
+  "color_palette": [
+    {
+      "name": "桃花心木棕",
+      "hex": "#5C3A28",
+      "role": "主雕塑曲体色",
+      "usage": "用于家具流体曲面、海报强劲力量色带与核心视觉骨架，占约35%"
+    },
+    {
+      "name": "精铸黄铜金",
+      "hex": "#C89B4F",
+      "role": "能量导流色",
+      "usage": "用于流线金属嵌条、门把手与《Tropon》式暖金动势线条"
+    },
+    {
+      "name": "魏玛石膏米",
+      "hex": "#E9E2D2",
+      "role": "学院背景底色",
+      "usage": "用于建筑墙面、陶瓷釉面及UI温暖透气底板"
+    },
+    {
+      "name": "学院青灰绿",
+      "hex": "#3C4F4A",
+      "role": "理智平衡冷调",
+      "usage": "用于织物、地毯与中和暖木棕的沉稳学院气质"
+    },
+    {
+      "name": "油墨炭黑",
+      "hex": "#1C1A18",
+      "role": "极简边界重音",
+      "usage": "用于文字排版核心与深部锐利转折阴影"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪玄宋",
+      "方正风雅宋（微斜切动势）",
+      "流畅现代细黑体"
+    ],
+    "latin": [
+      "Futura",
+      "Cormorant Garamond",
+      "Van de Velde Kinetic Display"
+    ],
+    "notes": "文字需具备弹性走势感，常作为连续动态线条的视觉延续嵌入整体流场。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "沿力流脊线丝滑加速滑行运镜（Dynamic Force-Line Tracking），紧贴曲线曲面轨迹做向量匹配转场",
+      "lighting_mood": "4000K 细条形柔光灯（Strip Softbox）沿曲面擦过，在桃花心木与黄铜边缘拉出连续的速度脊线高光",
+      "motion_texture": "抛光实木缎面反光、精铸黄铜金属冷光与抽象流线色带弹性汇聚，零花哨植物粒子",
+      "pacing": "弹性加速度节奏（Slow-Fast-Slow），擅用矢量曲线匹配切镜（Vector Curve Match Cut）",
+      "prompt_zh": "亨利·凡·德·威尔德“线条即力量”动力学美学分镜，彻底摒弃植物花瓣，画面由几条如拉满弓弦般的纯粹抽象动势曲线贯穿空间与器物，桃花心木温润抛光曲面与精铸黄铜流畅流线在3600K斜侧暖光下呈现肌肉般的张力反光，镜头沿连续力流曲线丝滑高速滑行衔接，魏玛工艺美术学院级的现代前夜优雅质感。",
+      "prompt_en": "Henry van de Velde 'a line is a force' kinetic modernism cinematography, completely stripped of floral ornaments, pure abstract dynamic sweeping structural curves flowing across sculpted mahogany wood, brushed brass and warm Weimar ivory plaster surfaces, 4000K linear strip softbox grazing light creating continuous aerodynamic highlight spines along edges, silky velocity-curve dolly tracking shot, early Werkbund precision industrial elegance."
+    },
+    "ui_web": {
+      "aesthetic_direction": "力学流线现代 UI：魏玛米白底色、SVG 连续力量贝塞尔分隔线、非对称流线圆角卡片（28px 4px 28px 4px）",
+      "layout_rules": "用大跨度能量曲率线连接区块，摒弃千篇一律直角胖卡片，保留舒展学院派呼吸间距",
+      "micro_interaction": "蓄力加速度缓动曲线 cubic-bezier(0.65, 0, 0.35, 1)，悬停触发黄铜细线沿边界快速流过",
+      "css_tokens": ":root { --bg-weimar: #E9E2D2; --bg-surface: #F4EFE4; --ink-mahogany: #5C3A28; --ink-carbon: #1C1A18; --accent-brass: #C89B4F; --accent-slate: #3C4F4A; --border-force: 2px solid #5C3A28; --radius-aero: 28px 4px 28px 4px; --ease-force: cubic-bezier(0.65, 0, 0.35, 1); }",
+      "best_for": [
+        "高端工业设计与汽车概念站",
+        "声学精密科技硬件官网",
+        "设计学院与战略咨询机构",
+        "动态交互式品牌故事页"
+      ]
+    },
+    "poster_brand": {
+      "composition": "《Tropon》式纯抽象能量图腾：仅用2-3条蓄力撞击、交织汇聚的粗细抽象色带构建主视觉，零写实花卉",
+      "craft_finish": "350g 魏玛米白哑面触感卡，主体流线做亮铜烫印叠加平滑压凹滑槽，强化手指触摸流动感",
+      "brand_fit": [
+        "高端能量饮品与运动营养",
+        "精密声学/桌面硬件包装",
+        "汽车联名与工业设计年鉴",
+        "先锋品牌VI升级"
+      ],
+      "brief_template": "以亨利·凡·德·威尔德“线条即力量”美学主导设计：禁用任何花草叶子装潢，全画通过 2-3 条纯粹抽象、富有力流加速度的连续粗细曲线表达能量重心，色域锁定桃花心木棕、精铸黄铜、魏玛米白与学院青灰绿。"
+    },
+    "ai_image": {
+      "prompt_zh": "亨利·凡·德·威尔德抽象新艺术与现代工业前夜美学设计，完美诠释“线条即力量（A line is a force）”，画面彻底没有任何花朵与植物叶子，完全依靠极具肌肉张力与流体加速度感的抽象双曲线构筑整体造型与空间，精雕细琢的抛光桃花心木曲面与精铸拉丝黄铜流畅接续，衬以温暖的魏玛石膏米白与学院青灰绿，条形高光擦亮流畅边缘脊线，兼具温润手工艺与现代流线型速度感。",
+      "prompt_en": "In the style of Henry van de Velde, pioneering abstract Art Nouveau and early Werkbund industrial modernism, pure visual embodiment of 'a line is a force', completely free of floral petals or botanical leaves, dynamic tension-filled sweeping structural curves uniting sculpted polished mahogany wood and brushed cast brass, warm Weimar ivory plaster and muted slate-green backdrop, sleek continuous specular edge highlights, refined aerodynamic craftsmanship.",
+      "negative_prompt": "ornate floral patterns, pretty roses, fairytale vines, cluttered messy Victorian borders, cheap plastic neon colors, rigid dull 90-degree boxy cube"
+    },
+    "spatial_product": {
+      "form_language": "平滑包圆的人体工学流线曲面与连续无断点动势框架，彻底去除割手直角",
+      "materials": "整木雕琢抛光桃花心木/核桃木、拉丝铸造黄铜、象牙白釉面陶瓷与魏玛浅米石灰墙",
+      "lighting_atmosphere": "高端汽车概念展厅与现代学院美术馆氛围，利用长条形隐藏洗墙灯带勾勒空间流体弧度"
+    }
+  },
+  "anti_patterns": [
+    "在曲线上偷加玫瑰花瓣、树叶或蝴蝶结（直接背叛“剔花留力”的核心理论）",
+    "线条软塌无力像煮熟的面条，没有绷紧蓄力与速度方向感",
+    "使用廉价荧光塑料材质代替温润实木与精铸黄铜"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "勒内·拉利克",
+      "role_split": "凡·德·威尔德控抽象流线脊骨 70% / 拉利克控磨砂乳白透光材质 30%",
+      "use_case": "超前新能源概念车、高端声学硬件发布大片"
+    },
+    {
+      "partner": "奥托·瓦格纳",
+      "role_split": "瓦格纳控实用工程骨架与铆钉秩序 70% / 凡·德·威尔德控动态流线转折 30%",
+      "use_case": "现代工业品牌空间、精密机械与建筑设计系统"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "魏玛包豪斯大学（原魏玛工艺美术学校遗址）",
+      "institution": "Bauhaus-Universität Weimar",
+      "url": "https://www.uni-weimar.de"
+    },
+    {
+      "title": "纽约现代艺术博物馆 MoMA《Tropon》等藏品",
+      "institution": "MoMA",
+      "url": "https://www.moma.org"
+    },
+    {
+      "title": "纽约大都会博物馆凡·德·威尔德馆藏",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org"
+    }
+  ],
+  "char_count": 5733,
+  "markdown_rel_path": "艺术家/03-新艺术运动/亨利·凡·德·威尔德.md"
+}

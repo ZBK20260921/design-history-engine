@@ -1,0 +1,161 @@
+{
+  "id": "richard-hamilton",
+  "name": "理查德·汉密尔顿",
+  "english_name": "Richard Hamilton",
+  "aliases": [
+    "理查德·汉密尔顿",
+    "汉密尔顿"
+  ],
+  "tier": "S",
+  "chapter": "第09章 丰裕社会、国际主义与波普设计",
+  "movement": "英国“波普艺术之父” / 伦敦独立团体（Independent Group）核心思想家",
+  "era": "1922-2011（巅峰期 1952-1992）",
+  "copyright_level": "red",
+  "copyright_guardrail": "2011年逝世（国际版权延续至2081年底），Estate of Richard Hamilton及DACS/ARS对1956《今日家庭》原拼贴、披头士White Album及系列版画维权极严，且1956拼贴含诸多企业商标；商用、拼贴海报及AI生图绝对严禁复刻1956原构图、白专版式或盗用任何第三方品牌照片/商标，仅可针对100%原创自制元素安全提取“一点透视居家线框+硬边剪刀切纸蒙太奇+反讽尺度错位+1950s旧杂志网点色调”",
+  "one_liner": "比沃霍尔更早竖起波普大旗并立下11项波普铁律的英国波普鼻祖；用严谨建筑透视线框框住杂志硬剪纸拼贴，把消费时代的狂欢化作冷静机智的反讽寓言",
+  "mood_tags": [
+    "英伦反讽波普",
+    "杂志硬切蒙太奇",
+    "丰裕消费堆砌",
+    "11项波普宣言",
+    "现代荒诞并置"
+  ],
+  "form_tags": [
+    "粗剪照片硬边拼贴透视",
+    "高反差杂志印刷网点质感",
+    "超现实尺度错位室内拼图",
+    "极简盲压白底冷幽默对比"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "杂志硬边剪贴一点透视：保留清晰锐利剪刀切口，把跨媒介碎片硬塞进严谨的一点透视现代房间架构",
+    "波普11戒消费智识幽默：用年轻、机智、量产、大生意的流行消费符号构筑讽刺时代镜面",
+    "反比例尺度错位戏剧感：将寻常日常消费物件夸张放大塞入正常居家比例制造超现实幽默冲突",
+    "战后旧铜版杂志印刷色与CMYK粗网点：摒弃假软渐变，用海报红、奶油黄、电视青蓝撞黑墨影印灰",
+    "严守2081英国红色版权及母图禁区：绝不复刻1956原构图与白专封套，且一切拼贴切片必须源出100%原创无版权图源"
+  ],
+  "color_palette": [
+    {
+      "name": "新闻铜版纸白",
+      "hex": "#F2EFE9",
+      "role": "画报暖纸底",
+      "usage": "占35%，1950年代欧美彩色生活画报微泛暖白的印刷基底"
+    },
+    {
+      "name": "影印剪贴墨黑",
+      "hex": "#1A1B1E",
+      "role": "透视与网墨黑",
+      "usage": "占25%，一点透视建筑线框、粗网点报纸摄影暗部与硬边阴影墨"
+    },
+    {
+      "name": "伦敦消费海报红",
+      "hex": "#D93829",
+      "role": "商品诱惑焦点",
+      "usage": "占15%，战后大众传媒消费广告中最具冲击力的高纯红切块"
+    },
+    {
+      "name": "杂志拼贴奶油黄",
+      "hex": "#F4D35E",
+      "role": "家庭画报暖黄",
+      "usage": "占15%，带复古四色胶印油墨厚度的家庭装潢明快奶油黄切面"
+    },
+    {
+      "name": "客厅电视青蓝",
+      "hex": "#3A7CA5",
+      "role": "荧光屏冷蓝",
+      "usage": "占10%，早期阴极电视蓝光与战后家电金属釉面的冷静冷蓝对比色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正正大黑",
+      "思源宋体 Regular"
+    ],
+    "latin": [
+      "Futura",
+      "Helvetica",
+      "Courier"
+    ],
+    "notes": "适合模拟复古广告标题字配冷峻等宽打字机编号数字形成波普反讽对比"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "定格动画台面一点透视客厅线框前，100%原创日常物体剪纸碎片沿锐利剪刀边缘12fps咔哒翻折立起并故意错位尺度（禁1956原拼贴与外部商标）",
+      "lighting_mood": "5000K均质平视定格棚平光，突出0.5mm叠纸投影与四色CMYK印刷半调网点质感",
+      "motion_texture": "剪纸片Pop-Up立体折起、黑白影印噪点与红黄蓝彩片定格切换、局部放大镜扫过网格",
+      "pacing": "机智英伦摇滚快切顿挫（每镜1-2.5秒），采用剪刀裁切线硬边掀页切",
+      "prompt_zh": "理查德·汉密尔顿英国早期波普艺术与杂志硬边拼贴蒙太奇美学原创概念分镜（绝对严禁出现 1956《究竟是什么使今日家庭如此不同》原拼贴客厅布局、禁用 Tootsie Pop/Ford 等任何商业商标及披头士白色专辑封套），纯原创复古英伦消费时代定格剪纸动画短片：在铺着新闻铜版纸白(#F2EFE9)底纹的立体空间台面上，以影印剪贴墨黑(#1A1B1E)勾勒出一座严谨的一点透视极简现代居家线框模型，伴随轻快英伦摇滚节拍，数十片 100% 原创日常物体摄影剪纸碎片（无商标复古家电、几何座椅、胶片符号及复古印刷网点色块）带着锐利清晰的剪刀切纸边缘与微薄投影，在 12fps 定格节奏中咔哒翻折飞入房间构成故意放大错位的机智超现实尺度碰撞，点缀伦敦消费海报红(#D93829)、杂志拼贴奶油黄(#F4D35E)与客厅电视青蓝(#3A7CA5)色块，洋溢冷峻幽默的英伦早期波普潮流智识感。",
+      "prompt_en": "Original 1950s British Pop Art magazine cut-out collage stop-motion cinematography inspired by Richard Hamilton Independent Group philosophy (strictly NO 1956 Just-what-is-it collage replica, NO corporate trademarks and NO White Album cover copy), inside a tabletop stage lined in glossy vintage newsprint off-white #F2EFE9 structured with crisp photocopier black #1A1B1E one-point perspective architectural wireframes; snapped to crisp 12fps stop-motion cadence, 100% original surreal oversized cut-paper everyday objects and halftone print geometric fragments with sharp scissor-trimmed edges pop upright dynamically into place, flashing vintage poster crimson #D93829, cream yellow #F4D35E and television steel-blue #3A7CA5 color blocks with clever British ironic wit."
+    },
+    "ui_web": {
+      "aesthetic_direction": "新闻铜版纸画报底 × 3px硬边叠卡剪纸拼贴与冷幽默编号徽标 UI",
+      "layout_rules": "以新闻铜版纸白 #F2EFE9 为画布，借 clip-path 赋予卡片锐利手工折角切边并配 3px 3px 0 #1A1B1E 硬投影，辅以冷静机械流水编码徽标撞击红 #D93829/黄 #F4D35E/蓝 #3A7CA5 切片标签",
+      "micro_interaction": "实体纸卡拍合翻折 steps(3, end) (200ms)，悬停微移露现底层CMYK印刷微网点底纹",
+      "css_tokens": ":root { --rh-bg: #F2EFE9; --rh-ink: #1A1B1E; --rh-red: #D93829; --rh-yellow: #F4D35E; --rh-blue: #3A7CA5; --rh-shadow: 3px 3px 0 #1A1B1E; --rh-font: 'Futura', 'Helvetica Neue', sans-serif; }",
+      "best_for": [
+        "英伦复古潮流买手店电商",
+        "态度鲜明的独立流行文化杂志站",
+        "独立播客与黑胶电台平台",
+        "机智创意广告营销工作室官网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "以一点透视建筑框定住空间秩序，内填100%原创自摄产品的硬剪纸尺度错位幽默插画，配醒目CMYK网点与冷静机械编号标（禁1956原拼贴与白专版式）",
+      "craft_finish": "微光铜版画报纸拼配未涂布卡纸，采取故意微粗化的四色CMYK玫瑰网点印制工艺配右下角无墨深击凸流水序列编码",
+      "brand_fit": [
+        "青年潮流休闲零食与精酿饮品礼盒",
+        "黑胶选集与文化潮流周边配件",
+        "创意潮流策划书礼"
+      ],
+      "brief_template": "抽象提炼理查德·汉密尔顿“一点透视杂志硬边拼贴蒙太奇与英伦波普11项冷幽默特质”设计本款创意礼盒（绝对严禁复刻1956原拼贴布局、披头士White Album及任何外部广告商标）：选用新闻铜版纸白（#F2EFE9）构造透视框格，将100%原创自制产品素材做成锐利剪纸硬边与粗四色网点并做反比例尺度幽默拼搭（点缀海报红 #D93829、奶油黄 #F4D35E、电视蓝 #3A7CA5与影印黑 #1A1B1E），附机械编号标签，极具英伦文化潮流辨识度。"
+    },
+    "ai_image": {
+      "prompt_zh": "理查德·汉密尔顿英国早期波普艺术与伦敦独立团体(Independent Group)杂志硬边拼贴哲学启发（绝对严禁生成 1956《究竟是什么使今日家庭如此不同》原拼贴客厅布局、禁用健美男子与棒棒糖等原人物道具、严禁出现 Ford/Tootsie 等任何商业商标及披头士白专封套），纯原创 1950 年代英伦现代消费幽默艺术拼贴海报：一张新闻铜版纸白#F2EFE9高质感美术画报底之上，以影印剪贴墨黑#1A1B1E细线架起严谨的一点透视现代居室线框结构，里面以手工剪刀硬切边缘错落拼贴进数件 100% 原创自制奇趣日常现代物件（例如夸张巨大化的复古小台灯、超现实比例水果切片、复古单色几何电视机剪纸与波普网格地毡碎片），色彩带有浓郁的 1950 年代旧杂志胶印粗网点肌理，巧妙冲撞伦敦消费海报红#D93829、杂志拼贴奶油黄#F4D35E与客厅电视青蓝#3A7CA5",
+      "prompt_en": "Original 1950s British Pop Art architectural room collage and magazine cut-out montage artwork inspired by Richard Hamilton Independent Group philosophy (strictly NO 1956 Just-what-is-it living room replica, NO Tootsie Pop, NO Ford, NO external corporate trademarks and NO White Album copy), a crisp one-point perspective minimalist modern living room interior printed on vintage glossy newsprint paper #F2EFE9 filled playfully with 100% original surreal oversized cut-out objects—vintage everyday appliances, abstract graphic waves and geometric chairs with razor-sharp scissor-trimmed paper cut edges and coarse halftone magazine ink grain in photocopier black #1A1B1E, poster crimson #D93829, cream yellow #F4D35E and television steel-blue #3A7CA5, witty mid-century consumer irony collage aesthetic",
+      "negative_prompt": "Just what is it collage replica, bodybuilder holding lollipop, Tootsie Pop, Ford logo, Beatles White Album, sloppy blurry Gaussian soft smudge brush, ornate baroque oil painting canvas, dark horror haunted house, neon cyber grid, messy chaotic scrap pile without perspective"
+    },
+    "spatial_product": {
+      "form_language": "一点透视细方管空间线框展架 + 超现实比例反差放大原创日常物雕塑 + 工业机械钢印序列号标牌（全原创内容）",
+      "materials": "哑光烤漆细铁线框、UV高清硬切彩色亚克力立牌、粗网点印刷定制壁纸以及金属打号流水铝牌",
+      "lighting_atmosphere": "既像消费时代彩色梦幻客厅橱窗、又散发英式学院派机智冷静反讽微笑的独立团体展览空间"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目、拼贴海报或AI生图中违规复刻1956《今日家庭》原拼贴构图、白专封套或直接剪切他人商业广告商标",
+    "用软橡皮擦羽化边缘把硬切剪纸做成模糊脏污幽灵混图失去杂志刀锋质感",
+    "抛弃一点透视建筑空间约束沦为毫无空间深度和章法的杂乱废纸堆",
+    "只做无脑消费堆砌却抽走冷幽默反讽尺度张力变成庸俗百货打折单"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "福田繁雄",
+      "role_split": "汉密尔顿一点透视杂志硬切蒙太奇 60% / 福田繁雄正负形图底反转与悖论幽默 40%",
+      "use_case": "双红去原型：高智商文化杂志封面、态度洞察短片与脑洞创意广告机构官网"
+    },
+    {
+      "partner": "约瑟夫·米勒-布罗克曼",
+      "role_split": "汉密尔顿英伦复古印刷网点与波普拼贴趣味 55% / 米勒-布罗克曼12栏瑞士严格排印骨架 45%",
+      "use_case": "独立潮牌画册、现代先锋设计百货官网与精品文化刊物数字平台"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Tate 理查德·汉密尔顿与独立团体专题藏品",
+      "institution": "Tate",
+      "url": "https://www.tate.org.uk/"
+    },
+    {
+      "title": "MoMA 理查德·汉密尔顿馆藏索引",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 7419,
+  "markdown_rel_path": "艺术家/09-丰裕社会与波普设计/理查德·汉密尔顿.md"
+}

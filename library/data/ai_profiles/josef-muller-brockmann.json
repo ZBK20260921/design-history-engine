@@ -1,0 +1,162 @@
+{
+  "id": "josef-muller-brockmann",
+  "name": "约瑟夫·米勒-布罗克曼",
+  "english_name": "Josef Müller-Brockmann",
+  "aliases": [
+    "约瑟夫·米勒-布罗克曼",
+    "米勒-布罗克曼",
+    "约瑟夫·穆勒-布罗克曼"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "瑞士国际主义平面设计风格（Swiss Style / International Typographic Style）绝对圣经宗师",
+  "era": "1914-1996（巅峰期 1951-1985）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1996年逝世（常规保护至2066年底），具体《Musica Viva》系列等历史原版海报具体画面版式及书籍原插图受瑞士设计博物馆及遗产机构保护；而其创立的“多栏数学网格系统+无衬线齐左不齐右法则+等比数列抽象视觉文法”属通用现代平面科学方法论，商用应全新推演网格几何构图，禁止照搬现有原海报布局",
+  "one_liner": "建立全球现代平面排印与网页CSS Grid共同祖庭的瑞士风格总宗师；用数学网格与抽象几何弧线为冷冰冰的纸墨吹进交响乐般的秩序灵魂",
+  "mood_tags": [
+    "瑞士网格圣经",
+    "交响声波数学",
+    "客观排印精准",
+    "齐左不齐右律",
+    "非对称大留白"
+  ],
+  "form_tags": [
+    "多栏严谨数学栅格",
+    "渐进放大几何圆弧",
+    "无衬线大字撞极微字",
+    "对角线45度动力切割"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "数学栅格至高无上：一切文字、图片与色块边线必须严丝合缝卡在8栏或12栏数学网格线交界点",
+    "齐左不齐右无衬线秩序：坚决使用Akzidenz-Grotesk/Helvetica左对齐右参差，杜绝僵化居中与强拉词距",
+    "抽象数列可视化音律：用斐波那契或等比数列递增的纯几何圆弧/矩形阵传达抽象声音与速度节拍",
+    "极端字号大小反差：巨型破边粗黑大字直接撞击冷静工整的8pt-10pt微缩无衬线信息列",
+    "非对称40%呼吸留白×高纯瑞士红点睛：大量留出纸白空间并用45°斜切或纯红蓝块激发张力"
+  ],
+  "color_palette": [
+    {
+      "name": "瑞士纸库微暖白",
+      "hex": "#F5F4F0",
+      "role": "非对称呼吸底",
+      "usage": "占45%，极洁净但毫无廉价荧光感的高级无涂布胶印纸白"
+    },
+    {
+      "name": "印刷油墨纯黑",
+      "hex": "#111214",
+      "role": "重磅骨架墨",
+      "usage": "占25%，厚实锐利的纯黑无衬线大字块与主干几何大弧形"
+    },
+    {
+      "name": "瑞士海报红",
+      "hex": "#D92B23",
+      "role": "核心动力亮色",
+      "usage": "占15%，纯正浓烈如瑞士国旗般的朱红专色聚焦块面与关键条带"
+    },
+    {
+      "name": "苏黎世交响蓝",
+      "hex": "#1A539C",
+      "role": "冷静智识辅色",
+      "usage": "占10%，理性冷峻的现代派钴蓝几何对照色"
+    },
+    {
+      "name": "客观中立灰",
+      "hex": "#5E6166",
+      "role": "网格辅助线色",
+      "usage": "占5%，1px显性栅格参考细线与黑白纪实摄影冷静灰阶"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正兰亭黑",
+      "思源黑体 Regular"
+    ],
+    "latin": [
+      "Akzidenz-Grotesk",
+      "Helvetica",
+      "Univers"
+    ],
+    "notes": "纯粹无衬线客观现代几何字体，注重极端字号反差与严密行高基线对齐"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "正交绝对水平/垂直滑轨平移或45°对角线步进跳切，仿佛摄像机直接架设于巨型瑞士网格坐标尺之上（禁抄袭原海报画面）",
+      "lighting_mood": "5500K清晰均质平面摄影棚无影柔光，不带脏污雾气，突出专色色块与文字的极高对比锋芒",
+      "motion_texture": "细微网格辅助线精准闪烁定位、等比递增几何圆弧随交响节拍逐格生长、巨型无衬线字母干脆踩点定格",
+      "pacing": "节拍器般分毫不差（每镜1-2.5秒），直角网格百叶窗步进切或红黑几何条块全屏横扫转场",
+      "prompt_zh": "约瑟夫·米勒-布罗克曼瑞士国际主义平面风格与数学网格动态排版原创概念分镜（严禁抄袭《Musica Viva》等原版海报具体构图），纯原创高精度瑞士动态排版与几何视觉短片：在瑞士纸库微暖白(#F5F4F0)的纯粹清晰平面画布上，若隐若现的极细数学十二栏网格辅助线精准闪烁定位，紧接着一组纯原创按照等比数列逐级展开的印刷油墨纯黑(#111214)、瑞士海报红(#D92B23)与苏黎世交响蓝(#1A539C)抽象几何圆弧及45°对角线矩形条，随严密精准的交响节拍同步切入排列，极巨大粗黑的 Helvetica 无衬线巨型字母与极细腻工整的左对齐小字列瞬间形成强烈比例碰撞，正交精密平移运镜与踩点步进转场，散发极度清醒客观的瑞士排印交响美。",
+      "prompt_en": "Original Swiss International Typographic Style kinetic motion design inspired by Josef Muller-Brockmann Grid Systems philosophy (strictly NO copies of Musica Viva or existing historical posters), set on a crisp off-white paper canvas #F5F4F0 where faint razor-thin mathematical 12-column grid guides briefly snap into place, launching an original rhythmic progression of pure printing black #111214, Swiss poster red #D92B23 and Zurich blue #1A539C geometric arcs and 45-degree tilted modular bars marching to a sharp metronomic beat, colliding bold oversized Helvetica typography against clean flush-left micro typographic columns, brisk orthogonal tracking motion, pure objective graphic precision."
+    },
+    "ui_web": {
+      "aesthetic_direction": "可见1px裸露数学栅格线 × 极端字号反差 × 零圆角直角主义的瑞士排印 UI",
+      "layout_rules": "在微暖白 #F5F4F0 画布上用 1px 中立灰 #5E6166 暴露多栏严谨栅格，0px 直角组件，巨型标题搭配极细微齐左说明列，核心交互用瑞士红 #D92B23 与交响蓝 #1A539C",
+      "micro_interaction": "印刷机械校对尺般精准定格 cubic-bezier(0.19, 1, 0.22, 1) (220ms)，悬停整格瞬间干脆反色（#F5F4F0 秒切 #111214 或 #D92B23）",
+      "css_tokens": ":root { --jmb-bg: #F5F4F0; --jmb-ink: #111214; --jmb-red: #D92B23; --jmb-blue: #1A539C; --jmb-gray: #5E6166; --jmb-radius: 0px; --jmb-font: 'Helvetica Neue', 'Akzidenz-Grotesk', sans-serif; }",
+      "best_for": [
+        "当代建筑与设计机构官网",
+        "深度编辑文化杂志与艺术展馆门户",
+        "极简科研数据情报平台",
+        "设计系统文档网站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "大胆保留40%瑞士微暖白纸呼吸留白，用8/12栏严格左对齐极简字块矩阵碰撞一道全新计算的渐进圆弧或45°斜条，高冷高级（禁用原海报图）",
+      "craft_finish": "高克重纯质哑光无涂布艺术纸，做三色专色胶印平涂（纯黑+潘通红+潘通蓝），确保极微小6pt文字锋利不糊墨并配精准斜切腰封",
+      "brand_fit": [
+        "高水准文化艺术节/音乐季主视觉与周边",
+        "独立建筑设计画册与精品出版",
+        "高智识科技硬件或极简咖啡礼盒"
+      ],
+      "brief_template": "严格遵循米勒-布罗克曼瑞士国际主义网格系统打造本款礼盒与海报（严禁照搬Musica Viva等现有原版海报结构）：采用微暖瑞士白（#F5F4F0）哑光艺术纸搭建8栏非对称网格，全部中英文字选用Helvetica+思源黑体做齐左不齐右对齐与大小极端对比；主视觉仅用纯黑（#111214）配瑞士红（#D92B23）或交响蓝（#1A539C）作全新渐进几何序列图形，体现理性秩序高峰。"
+    },
+    "ai_image": {
+      "prompt_zh": "约瑟夫·米勒-布罗克曼瑞士国际主义平面设计风格与网格系统美学启发（绝对禁止抄袭《Musica Viva》音乐会海报或任何现存已知原版海报画面构图），纯原创瑞士风格现代抽象几何艺术海报与编排插画：干净厚实的瑞士纸库微暖白#F5F4F0底纸上隐藏着严谨精密的数学十二栏网格秩序与45°倾斜动力轴线，画面中央构筑一组按数学等比数列依次放大递变的纯原创印刷纯黑#111214与瑞士海报红#D92B23极简抽象弧形带与矩形条带，右上方与左下角错落排布着干净锐利、齐左不齐右的现代无衬线字体柱阵以及一点沉稳苏黎世交响蓝#1A539C方块，毫无多余立体炫光渐变，呈现纯正胶印平涂极简纸墨质感",
+      "prompt_en": "Original Swiss International Typographic Style geometric poster artwork inspired by Josef Muller-Brockmann grid systems philosophy (strictly NO Musica Viva or existing poster layout copies), an original clean crisp off-white paper canvas #F5F4F0 structured on a strict mathematical 45-degree diagonal and multi-column invisible grid, showcasing a rhythmic original progression of pure matte printing black #111214 and vibrant Swiss poster red #D92B23 geometric arcs and modular square bars juxtaposed with bold oversized Helvetica-style sans-serif typography and razor-sharp small left-aligned Swiss blue #1A539C typographic columns, pristine flat graphic print texture, timeless objective clarity",
+      "negative_prompt": "Musica Viva replica, Beethoven poster replica, hand-drawn calligraphy brush flourishes, Victorian floral borders, cheesy 3D glossy bubble buttons, blurry watercolor smears, messy cluttered collage, neon dark cyberpunk, distorted unreadable gibberish letters"
+    },
+    "spatial_product": {
+      "form_language": "三维空间导视墙网格一体化（Architectural Wayfinding Grid）+ 严格正交模数块阵展陈系统，全室共一条数学比例基准线",
+      "materials": "哑光丝网印刷氧化白铝板导视牌、高纯度专色烤漆钢方柱与超白磨砂背漆玻璃墙面拼板",
+      "lighting_atmosphere": "清晰透明、令人焦虑一扫而空且充满智识秩序美感的瑞士博物馆及交通中心质感"
+    }
+  },
+  "anti_patterns": [
+    "全版面文字尺寸平均平庸毫无对比，陷入死板密密麻麻大字报感",
+    "混入花哨毛笔字、衬线雕花框或可爱立体阴影毁掉瑞士风格客观冷峻灵魂",
+    "粗暴照搬《Musica Viva》等原版经典海报圆弧布局只改几个字既侵权又欠缺原创网格思维",
+    "强行两端对齐把文字拉出一条条丑陋白色破洞，违背齐左不齐右核心铁律"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "迪特·拉姆斯",
+      "role_split": "米勒-布罗克曼瑞士12栏排印数学秩序 50% / 拉姆斯信号暖灰功能极简控制面 50%",
+      "use_case": "专业数字系统UI、高端设计规范站、工业白皮书出版与高冷极简品牌官网"
+    },
+    {
+      "partner": "索尔·巴斯",
+      "role_split": "米勒-布罗克曼严密客观栅格骨架 60% / 索尔·巴斯手撕纸心理暗喻高潮焦点 40%",
+      "use_case": "独立电影节主视觉海报、悬疑剧场宣传与极具张力的文化出版物封面"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "苏黎世设计博物馆 米勒-布罗克曼海量原版海报检索",
+      "institution": "Museum für Gestaltung Zürich",
+      "url": "https://museum-gestaltung.ch/en/"
+    },
+    {
+      "title": "MoMA 约瑟夫·米勒-布罗克曼馆藏索引",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6752,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/约瑟夫·米勒-布罗克曼.md"
+}

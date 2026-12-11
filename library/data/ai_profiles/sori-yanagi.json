@@ -1,0 +1,160 @@
+{
+  "id": "sori-yanagi",
+  "name": "柳宗理",
+  "english_name": "Sori Yanagi",
+  "aliases": [
+    "柳宗理",
+    "Yanagi Sori"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "日本现代工业设计之父 / “民艺与机械工业融合”用之美宗师",
+  "era": "1915-2011（巅峰期 1952-1990）",
+  "copyright_level": "red",
+  "copyright_guardrail": "2011年逝世（国际版权保护直达2081年底），柳工业设计研究会、天童木工(Tendo Mokko)与Vitra对其蝴蝶凳Butterfly Stool S-0521、大象凳及具名不锈钢锅具/餐具实施极严维权打击；商用家具打样、厨具开模、软装及AI生图绝对严禁复刻上述具名单品原型与名称，仅安全抽象提取“手捏石膏顺滑人体曲线造物法+民艺匿名用之美+对称曲木配黄铜细杆平衡力学+丝缎哑光拉丝不锈钢”进行100%原创",
+  "one_liner": "日本现代工业设计之父与“用之美”民艺传承者；拒画冰冷电脑空想图，坚持手捏1:1石膏模寻觅掌心温度，将日常厨具与曲木升华成无名诗篇",
+  "mood_tags": [
+    "用之美民艺魂",
+    "手捏石膏温度",
+    "蝴蝶双翅对称",
+    "哑光不锈谦逊",
+    "东方日常诗意"
+  ],
+  "form_tags": [
+    "镜像对称弧面双片曲木",
+    "极简黄铜横杆互锁点",
+    "贴合手掌无锐角弧度",
+    "温润哑光拉丝金属锅体"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "先手触再图纸（Hand-Molded Plaster First）：一切曲线必须经由石膏与纸片手工捏塑顺滑贴合掌心，零割手硬角",
+    "匿名谦逊的用之美：删掉炫耀商标与刺眼镜面镀铬，让日常用品如老友般静谧融入三餐生活",
+    "对称双瓣曲木配黄铜细杆：利用两片镜像压弯胶合曲木与一根极细黄铜横撑搭出东方神社平衡诗意",
+    "柔雾丝缎哑光18-8不锈钢：以耐刮不留手印的温和拉丝金属替代廉价炫光亮铁皮",
+    "严守2081长周期红色底线：绝对不复刻蝴蝶凳、大象凳及具名经典锅具水壶原貌，仅提取造物哲学"
+  ],
+  "color_palette": [
+    {
+      "name": "民艺器物素白",
+      "hex": "#F3EFE6",
+      "role": "石膏手模底",
+      "usage": "占38%，温和带暖的石膏试用胚与日本素雅粗白瓷基底"
+    },
+    {
+      "name": "哑光厨具拉丝钢",
+      "hex": "#B8BDC2",
+      "role": "日常金属魂",
+      "usage": "占25%，温和内敛、不留手印如月色丝缎般的18-8拉丝不锈钢色"
+    },
+    {
+      "name": "天童玫瑰曲木",
+      "hex": "#7A462B",
+      "role": "热弯曲木主调",
+      "usage": "占18%，天童木工深沉温润带有东方漆韵红棕的玫瑰弯木色调"
+    },
+    {
+      "name": "民艺铁器墨炭",
+      "hex": "#2B2D2F",
+      "role": "铸铁稳重基",
+      "usage": "占12%，南部铁器磨砂铸铁盘与质朴电木手把深炭主墨"
+    },
+    {
+      "name": "榫接微暖黄铜",
+      "hex": "#C59B56",
+      "role": "细节点睛金",
+      "usage": "占7%，仅在两瓣对称曲木下方咬合衔接的一根内敛细黄铜杆色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正正纤黑",
+      "思源黑体 Regular"
+    ],
+    "latin": [
+      "Helvetica Light",
+      "Akzidenz-Grotesk Light"
+    ],
+    "notes": "温和安静、如传统生活好物纸签般极简可读的低调无衬线体"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴面温和顺滑推轨：抚过手捏素白石膏试模曲线、镜像玫瑰曲木黄铜杆平衡构架及丝缎不锈钢器皿顺滑倒茶不滴水特写（禁蝴蝶凳/大象凳/原锅具）",
+      "lighting_mood": "4600K柔和温暖东京清晨厨房纱窗散射光，温柔在拉丝不锈钢表面化开月光般柔晕",
+      "motion_texture": "顺滑不挂壁的茶水倾泻水柱、热气微散、指尖抚过平滑白石膏测试曲面微微粉尘感",
+      "pacing": "如温暖日常记录片般惬意从容（每镜3-5秒），采用手感曲线轮廓匹配剪辑",
+      "prompt_zh": "柳宗理日本现代民艺与“手捏石膏用之美”工业哲学原创概念分镜（绝对严禁出现蝴蝶凳 Butterfly Stool、大象凳 Elephant Stool 及具名经典不锈钢锅具/水壶原型），清晨 4600K 柔和温暖透进东京极简木构工坊与日常厨房的纱窗光影之内，微距推镜温柔抚过一只纯原创先经手工搓揉打磨出完美贴合掌心顺滑曲率的民艺器物素白(#F3EFE6)石膏测试模型，随曲线匹配切向一片纯原创采用天童玫瑰曲木(#7A462B)镜像双瓣弯合、中间穿以一根细长隼接微暖黄铜(#C59B56)横撑连杆的极简雕塑木托，以及一旁静静安放在民艺铁器墨炭(#2B2D2F)台面上闪烁柔雾丝缎光泽的纯原创哑光拉丝不锈钢(#B8BDC2)容器顺滑倒水绝不滴挂的慢镜瞬间，充满东方日常美学。",
+      "prompt_en": "Original Japanese Mingei industrial craft cinematography inspired by Sori Yanagi hand-molded utility philosophy (strictly NO Butterfly Stool S-0521, NO Elephant Stool and NO iconic Yanagi cookware or kettle replicas), inside a warm tranquil Tokyo workshop and minimalist home kitchen washed in 4600K soft filtered morning daylight, macro dolly glides along a pure tactile hand-sculpted warm plaster white #F3EFE6 ergonomic mold prototype before matching smoothly to an original twin-symmetrical rosewood bent-plywood support #7A462B joined gracefully with one slender brass rod #C59B56, and an original smooth matte satin brushed stainless steel vessel #B8BDC2 resting on cast-iron charcoal #2B2D2F pouring clear warm tea smoothly with zero drips, humble everyday warmth."
+    },
+    "ui_web": {
+      "aesthetic_direction": "匿名谦逊素白画布 × 18px手捏温润弧角与丝缎钢银微边日常 UI",
+      "layout_rules": "以民艺器物素白 #F3EFE6 铺开温润纸底，采用 18px 毫无锋利刺角的大圆角容器配拉丝钢银 #B8BDC2 细框，主行动钮选用玫瑰曲木 #7A462B 搭配微暖黄铜 #C59B56 细节，字体墨炭 #2B2D2F 谦逊可读",
+      "micro_interaction": "倾水顺滑阻尼回馈 cubic-bezier(0.25, 0.9, 0.35, 1) (320ms)，悬停泛出柔雾拉丝金属斜光",
+      "css_tokens": ":root { --sy-bg: #F3EFE6; --sy-wood: #7A462B; --sy-steel: #B8BDC2; --sy-iron: #2B2D2F; --sy-brass: #C59B56; --sy-radius: 18px; --sy-font: 'Source Han Sans SC', 'Helvetica Neue Light', sans-serif; }",
+      "best_for": [
+        "东方厨具与茶咖生活器皿电商",
+        "极简居家好物与慢食谱App",
+        "手作温度生活杂志网站",
+        "讲究零打扰体验的工具产品"
+      ]
+    },
+    "poster_brand": {
+      "composition": "朴实低调的环保素白纸面上极克制地展示柔和顺滑的曲线压印与低调商品规格说明书风字样，不放大Logo、不铺满金箔炫富（禁蝴蝶凳及原锅具造型）",
+      "craft_finish": "无荧光漂白环保棉浆特种纸或素白原浆瓦楞硬盒（拒绝覆塑料亮膜），施以如掌心按压般的宽大柔和无墨深凹凸击凸，卡扣处仅印一抹亚光拉丝古铜细封条",
+      "brand_fit": [
+        "高品质日常餐厨锅碗与随行保温器",
+        "手作调味品与日常东方茶礼盒",
+        "环保极简家居日用单品包装"
+      ],
+      "brief_template": "抽象提炼柳宗理“民艺用之美、手捏石膏无锐角温度与哑光拉丝谦逊质感”打造本款生活礼盒（严禁复刻蝴蝶凳、大象凳与经典不锈钢锅具原造型）：采用无覆膜民艺器物素白（#F3EFE6）原生环保纸配铁器墨炭（#2B2D2F）极简说明风黑体排印，封面作掌心压弧般的温和无墨深击凸，开盒搭扣轻缀拉丝钢银（#B8BDC2）与微暖黄铜（#C59B56）细标及玫瑰木色（#7A462B）衬底，越看越有信赖温度。"
+    },
+    "ai_image": {
+      "prompt_zh": "柳宗理日本现代工业设计与“民艺用之美、手捏石膏试模”哲学启发（绝对严禁生成蝴蝶凳 Butterfly Stool S-0521、大象凳 Elephant Stool、南部铁器原款锅及柳宗理经典弯嘴水壶/平底锅具名原型），纯原创现代日本东京极简日常造物工坊静物摄影：在 4600K 清晨柔和微暖自然窗光照射下的民艺器物素白#F3EFE6木石工作台上，静静陈列着一只先以纯手工揉捏推敲出完美顺滑掌心贴合曲线的白色石膏手工原型，旁边摆放一件纯原创由两片天童玫瑰曲木#7A462B镜像对称弯曲成型、中间靠一根纤细精致的榫接微暖黄铜#C59B56横杆互锁平衡的小型抽象桌面木构，以及一只轮廓极其简练流畅、毫无刺眼反光的柔雾哑光拉丝不锈钢#B8BDC2极简日常器具和民艺铁器墨炭#2B2D2F磨砂铸铁盘，处处绝无锐利割手死角",
+      "prompt_en": "Original Japanese Mingei folk-craft meets industrial design still-life inspired by Sori Yanagi hand-molded utility philosophy (strictly NO Butterfly Stool S-0521, NO Elephant Stool and NO iconic Yanagi kettle or cookware replicas), a serene sunlit Tokyo modern craft studio on warm off-white plaster surface #F3EFE6 featuring a hand-sculpted tactile smooth white plaster ergonomic prototype model resting gently beside an original minimalist twin-curved rosewood bent plywood architectural sculptural object #7A462B joined gracefully at the center by one slender warm brass dowel rod #C59B56, paired with an original smooth matte satin brushed stainless steel vessel #B8BDC2 and cast-iron charcoal #2B2D2F plate, calm soft morning daylight, humble everyday beauty",
+      "negative_prompt": "Butterfly Stool S-0521 replica, Elephant Stool replica, Yanagi kettle replica, mirror chrome shiny tacky stainless steel, sharp jagged futuristic cyberpunk metal spikes, ornate baroque golden rococo carvings, loud garish neon plastic colors, messy cluttered workshop junk"
+    },
+    "spatial_product": {
+      "form_language": "1:1石膏手触人机推敲法 + 去锐角全圆滑流体包容截面 + 匿名谦逊隐退标志外型（全原创形态）",
+      "materials": "细微丝缎哑光18-8不锈钢、多层热压弯曲天然玫瑰曲木/白桦（露木端纹）、南部细粒砂纹铸铁及无荧光未漂白素陶/素纸",
+      "lighting_atmosphere": "温暖真实、不装腔作势且让每一寸物品都甘愿温柔服务日常三餐的东京极简家庭生活室"
+    }
+  },
+  "anti_patterns": [
+    "在商业家居、厨具打样或AI生图中违规复刻Butterfly Stool蝴蝶凳、大象凳或柳宗理具名经典锅具原型",
+    "使用贼亮刺眼又容易沾满油污指印的镜面电镀假银金属彻底背离丝缎哑光谦逊原则",
+    "在产品与包装正中央硕大嚣张地贴满炫耀商标字样破坏匿名民艺之善",
+    "用生硬机器直线和割手直角去模仿其实是用手捏出来的温和日常器具曲线"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "迪特·拉姆斯",
+      "role_split": "柳宗理手捏石膏温润手感与哑光日常亲和度 60% / 拉姆斯功能诚实信号灰精密编码 40%",
+      "use_case": "双红去原型王炸：智能厨房家电、咖啡机电子秤、现代人本智能消费硬件及极简生活工具UI"
+    },
+    {
+      "partner": "野口勇",
+      "role_split": "柳宗理玫瑰曲木黄铜平衡与丝缎器皿温度 55% / 野口勇2700K和纸秋月光与玄武岩静气 45%",
+      "use_case": "双红去原型：东方顶奢禅意茶器空间、日式高奢生活方式杂志与静谧生活美学电商"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "柳工业设计研究会 Yanagi Design 官方资料",
+      "institution": "Yanagi Industrial Design Institute",
+      "url": "https://www.yanagi-design.or.jp/"
+    },
+    {
+      "title": "MoMA 柳宗理设计馆藏索引",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 7277,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/柳宗理.md"
+}

@@ -1,0 +1,170 @@
+{
+  "id": "hector-guimard",
+  "name": "埃克托·吉马德",
+  "english_name": "Hector Guimard",
+  "aliases": [
+    "吉马德",
+    "赫克托·吉马德",
+    "巴黎地铁风格",
+    "Style Guimard",
+    "Hector Guimard"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "法国新艺术运动建筑与模块化工业铸铁（Style Guimard）",
+  "era": "1867-1942（巅峰期 1895-1910）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1942年逝世已逾80年），巴黎地铁仿生模块体系、流体字标韵律与铜绿琥珀配色语法均可安全商用再创作。",
+  "one_liner": "法国新艺术建筑最高代表，将生物植物骨骼曲线分解为标准化模块化铸铁零件，锻造出永恒的巴黎地铁铜绿拱门与铃兰花灯图腾。",
+  "mood_tags": [
+    "生物脉络",
+    "巴黎地铁浪漫",
+    "奇幻铸铁",
+    "优雅张力",
+    "有机工业化"
+  ],
+  "form_tags": [
+    "模块化铸铁骨骼拼装",
+    "蜻蜓翼玻璃雨棚",
+    "铃兰花蕾琥珀灯",
+    "流体新艺术字标"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "生物骨骼×模块化铸铁：重复拼装带关节微膨大的有机曲线铁骨，兼顾自然美感与工业量产",
+    "巴黎地铁铜绿涂装铁律：用氧化灰苔铜绿取代冰冷死黑，令钢铁仿佛从街区生长出来",
+    "铃兰暖灯×蜻蜓玻璃翼：弯折探出的铁茎托起2400K暖琥珀花蕾灯，下方配扇形透光玻璃顶棚",
+    "流体骨节定制字标：字母笔画中段收细、两端骨节微膨并带波浪拖尾，与结构线浑然一体",
+    "多材质非对称混搭：立面大胆拼合毛石、红砖、蓝绿釉陶与弯曲铁艺，节奏活泼自由"
+  ],
+  "color_palette": [
+    {
+      "name": "巴黎地铁铜绿",
+      "hex": "#4C6F5C",
+      "role": "标志建筑主色",
+      "usage": "用于铸铁框架、骨骼拱门与核心品牌识别绿，优雅而具复古质感"
+    },
+    {
+      "name": "铃兰灯琥珀",
+      "hex": "#E8A642",
+      "role": "魔法暖光焦点",
+      "usage": "用于发光花蕾玻璃灯、核心按钮与冷绿铁艺间的戏剧冷暖点亮"
+    },
+    {
+      "name": "贝朗热砂岩米",
+      "hex": "#D6C5A9",
+      "role": "巴黎石墙底色",
+      "usage": "用于传统石灰岩墙面背景与UI温润透气画布"
+    },
+    {
+      "name": "陶土褐红",
+      "hex": "#7C4B3B",
+      "role": "釉面砖平衡色",
+      "usage": "用于红砖纹理、地铁盾牌釉板与暖调过渡"
+    },
+    {
+      "name": "深铸铁墨绿",
+      "hex": "#1A221E",
+      "role": "深部阴影锚点",
+      "usage": "用于铸铁内凹暗部与正文高对比度墨色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪尚巍手书",
+      "造字工房韵圆（骨节微膨修整）",
+      "流动感艺术楷黑"
+    ],
+    "latin": [
+      "Guimard / Metropolitain Display",
+      "Arnold Boecklin (Modernized)",
+      "Cormorant Garamond"
+    ],
+    "notes": "字形需带有生物节间膨胀感与植物弯曲弹力，严禁僵硬工业等宽字体配新艺术铁艺框架。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "雨夜湿润石板路低机位仰拍慢推（Low-Angle Rainy Dolly-In），直指发光铃兰花灯与铜绿拱门",
+      "lighting_mood": "5600K 冷调暮色细雨雾气托住铜绿铁架，局部由 2400K 铃兰玻璃灯发出强烈温暖琥珀散射光晕",
+      "motion_texture": "氧化铜绿铸铁表面雨珠反光、半透明磨砂玻璃雨棚折射、石板路水洼倒影与细雨雾气",
+      "pacing": "法式电影抒情流动节奏（3-5秒/镜），擅用暖琥珀灯光虚焦光斑匹配转场",
+      "prompt_zh": "埃克托·吉马德1900年巴黎地铁新艺术美学分镜，暮色细雨中的巴黎林荫大道街头，氧化铜绿涂装的模块化铸铁仿生骨骼立柱托起蜻蜓展翅般的半透明玻璃雨棚，两根优雅弯折如花茎的铸铁灯臂顶端亮起2400K暖琥珀色铃兰玻璃花蕾灯，悬垂流体曲线感金属铭牌，冷调湿润石板地面倒映暖金灯影与铜绿铁影，低机位仰拍缓慢推进，法式魔幻浪漫时代电影质感。",
+      "prompt_en": "Hector Guimard Style Guimard 1900 Paris Metro cinematography, atmospheric rainy twilight Parisian boulevard, modular verdigris-patina green cast-iron biomorphic skeletal archway supporting a translucent dragonfly-wing glass canopy, twin curving stalk arms glowing with warm 2400K amber lily-of-the-valley glass globes, flowing organic display plaque, wet cobblestone reflections mixing cool blue-hour mist and warm amber light, slow low-angle push-in."
+    },
+    "ui_web": {
+      "aesthetic_direction": "巴黎生物浪漫 UI：贝朗热浅砂岩底色、铜绿骨骼微膨边线SVG框架、铃兰琥珀内发光核心按钮",
+      "layout_rules": "利用不对称生物流线框（22px 8px 22px 8px）和流体展示字体建立强法式浪漫气质",
+      "micro_interaction": "花茎柔韧弹摆缓动 cubic-bezier(0.25, 1, 0.5, 1)，悬停点亮琥珀暖玻璃光晕",
+      "css_tokens": ":root { --bg-paris: #EFEAE0; --bg-sand: #D6C5A9; --surface-metro: #4C6F5C; --ink-iron: #1A221E; --ink-terra: #7C4B3B; --accent-amber: #E8A642; --border-guimard: 2px solid #4C6F5C; --radius-bio: 22px 8px 22px 8px; --ease-stalk: cubic-bezier(0.25, 1, 0.5, 1); }",
+      "best_for": [
+        "法式精品生活/咖啡与餐酒官网",
+        "城市文旅与地铁探索数字应用",
+        "生物奇幻概念游戏门户",
+        "法式独立艺术画廊"
+      ]
+    },
+    "poster_brand": {
+      "composition": "以铜绿铸铁对称/半对称生物骨骼拱框锁住画面，顶角弯折伸出两枚铃兰暖灯图腾，中心放置流体字标",
+      "craft_finish": "320g+ 贝朗热砂岩纹棉卡，专色铜绿做立体压凹，铃兰灯泡位做高光暖琥珀滴胶或橘金箔点睛",
+      "brand_fit": [
+        "法式精品咖啡与苦艾/利口酒",
+        "复古香氛与植物洗护",
+        "艺术电影节海报",
+        "文创书店与地铁联名"
+      ],
+      "brief_template": "以埃克托·吉马德“吉马德风格”打造法式品牌视觉：摒弃游客铁塔符号，用铜绿模块化骨骼曲线勾勒拱门框景，顶角点亮两颗铃兰琥珀暖灯符号，色系锁定地铁铜绿、铃兰琥珀、砂岩米与褐红，搭配骨节感流体展示标题字。"
+    },
+    "ai_image": {
+      "prompt_zh": "埃克托·吉马德（Style Guimard）1900年巴黎新艺术建筑与工业美学，经典巴黎地铁入口铸铁构造，氧化铜绿色的模块化铸铁骨骼框架向上盘旋生长，连接节点如生物骨节般微微膨大，顶部伸出弯折优雅的花茎灯臂吊着发光的暖琥珀色铃兰花蕾玻璃灯，下方支撑起蜻蜓展翅般的半透明斜坡玻璃雨棚，搭配流体曲线感定制法式字体铭牌，冷清巴黎细雨石板路倒映温暖橘黄灯影，绝佳奇幻浪漫美学。",
+      "prompt_en": "In the style of Hector Guimard, Style Guimard 1900 Parisian Art Nouveau architecture, iconic Paris Metro cast-iron entrance pavilion, modular verdigris green cast-iron biomorphic skeletal columns with subtle bone-joint swellings supporting a translucent dragonfly-wing glass canopy, twin curving organic stalk arms glowing with warm amber lily-of-the-valley glass lamps, flowing Art Nouveau Metropolitain typography plaque, atmospheric rainy Parisian street reflections.",
+      "negative_prompt": "brutalist gray concrete box, sterile white hospital glass, cheap gold bling clutter, rigid 90-degree square grid, overly cute anime cartoon style"
+    },
+    "spatial_product": {
+      "form_language": "可拆卸拼装的仿生骨骼关节支架系统，结合花苞透光玻璃与波浪雨棚曲线",
+      "materials": "哑光氧化铜绿铸铁/铸铝、磨砂琥珀吹制花苞玻璃灯罩、波浪半透钢化玻璃与蓝绿釉陶板",
+      "lighting_atmosphere": "浪漫法式街头露台与微醺地下通道氛围，靠弯折花茎暖灯点亮局部暖意"
+    }
+  },
+  "anti_patterns": [
+    "把铸铁涂成刺眼大绿或纯黑铁笼（精髓是氧化灰苔铜绿 Verdigris）",
+    "忘记放入铃兰琥珀暖灯光源点亮冷绿金属，导致画面冰冷阴森",
+    "用呆板工整电脑黑体字搭配流淌骨骼架构"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "阿尔丰斯·穆夏",
+      "role_split": "吉马德控铜绿铸铁骨骼拱门与花灯 70% / 穆夏控柔粉曲线人物与精美细节 30%",
+      "use_case": "纯正法式美好年代巅峰海报、精品咖啡与餐酒品牌视觉"
+    },
+    {
+      "partner": "奥托·瓦格纳",
+      "role_split": "吉马德控仿生模块铸铁骨 70% / 瓦格纳控暴露银铝铆钉与玻璃地面 30%",
+      "use_case": "蒸汽/生物科技未来主义交通枢纽与影视大片"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "纽约 MoMA 巴黎地铁入口原件及吉马德藏品",
+      "institution": "MoMA",
+      "url": "https://www.moma.org"
+    },
+    {
+      "title": "巴黎奥赛博物馆吉马德设计典藏",
+      "institution": "Musée d'Orsay",
+      "url": "https://www.musee-orsay.fr"
+    },
+    {
+      "title": "美国国家美术馆吉马德专题档案",
+      "institution": "National Gallery of Art",
+      "url": "https://www.nga.gov"
+    }
+  ],
+  "char_count": 5470,
+  "markdown_rel_path": "艺术家/03-新艺术运动/埃克托·吉马德.md"
+}

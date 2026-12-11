@@ -1,0 +1,163 @@
+{
+  "id": "alexander-rodchenko",
+  "name": "亚历山大·罗德琴科",
+  "english_name": "Alexander Rodchenko",
+  "aliases": [
+    "罗德琴科",
+    "亚历山大·米哈伊洛维奇·罗德琴科",
+    "Aleksandr Rodchenko"
+  ],
+  "tier": "S",
+  "chapter": "第05章 现代主义设计的萌起",
+  "movement": "俄国构成主义与生产主义（Constructivism / Productivism）",
+  "era": "1891-1956（巅峰期 1921-1935）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1956年逝世，2026年正处死后70年版权保护尾声且家族档案馆严格控制经典摄影与《Lengiz书籍》海报原图授权；商单与AI生图严禁复刻原版摄影作品或历史人物肖像，只可安全转译红黑米白配色、极端仰俯对角摄影视角及扇形构成主义排版语法",
+  "one_liner": "终结传统架上绘画转投商业海报与摄影的前卫宗师，以45度斜轴、极端仰俯“罗德琴科视角”与红黑蒙太奇定义了现代潮流平面与动感剪辑基因",
+  "mood_tags": [
+    "视觉轰炸",
+    "极端仰俯角",
+    "先锋反叛",
+    "生产主义铁血",
+    "高对比张力"
+  ],
+  "form_tags": [
+    "30-45度强烈对角线",
+    "扇形爆发扩音射线",
+    "红黑米白硬切色块",
+    "极端虫视与鸟瞰摄影"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "向肚脐眼平视开战：强力使用75度贴地虫视仰拍或高空垂直俯瞰，配合30-45度对角线倾斜破坏视觉惯性",
+    "45度动态对角矢量：将建筑阶梯、铁杆阴影与大号标题斜切过画面中心线，制造奔涌向前的速度感",
+    "信号红×浓炭黑×新闻纸米三色子弹：用极端纯粹的三色撞击替代柔美中间调，制造0.5秒视网膜冲击",
+    "硬边摄影蒙太奇叠加扇形射线：将高反差黑白照片做锋利几何硬切后直接撞击爆发出的纯色大字楔块",
+    "实用可折叠功能主义家具思维：用直线方木与功能铰链取代一切软装雕花"
+  ],
+  "color_palette": [
+    {
+      "name": "泛黄新闻纸米",
+      "hex": "#EAE0CC",
+      "role": "底色",
+      "usage": "占40%，未漂白粗糙商业印刷纸底色与网页暖灰基底"
+    },
+    {
+      "name": "印刷浓炭黑",
+      "hex": "#151515",
+      "role": "主色",
+      "usage": "占30%，粗黑大标题、结构框线、硬切投影与黑白摄影深暗部"
+    },
+    {
+      "name": "构成主义信号红",
+      "hex": "#CC2924",
+      "role": "辅色",
+      "usage": "占20%，核心煽动色，用于扇形扩音楔块、圆形徽章与高亮状态"
+    },
+    {
+      "name": "铅版深灰",
+      "hex": "#4E4D4A",
+      "role": "辅助灰",
+      "usage": "占5%，粗网点黑白摄影的过渡中间灰度"
+    },
+    {
+      "name": "辅助警戒黄",
+      "hex": "#D9A12B",
+      "role": "点缀",
+      "usage": "占5%，部分海报撞色第三点缀色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正大黑",
+      "汉仪粗黑",
+      "思源黑体 Heavy"
+    ],
+    "latin": [
+      "Futura Extra Bold",
+      "Druk Wide",
+      "Bebas Neue"
+    ],
+    "notes": "字形厚重极简、极度紧凑字距，善用梯形缩放、斜轴排布与粗箭头惊叹号视觉导引"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴地75度极端仰拍（Worm-eye）与屋顶俯冲鸟瞰交替，配30-45度荷兰角倾斜（Dutch Tilt）与急速变焦推进",
+      "lighting_mood": "5500K强烈午后直射硬光在水泥台阶与栏杆上切出锋利黑白斑马条纹阴影，胶片高反差黑白穿插高饱和单红抽色层",
+      "motion_texture": "银盐胶片粗颗粒微闪、硬切剪纸蒙太奇翻页抖动、扇形红黑遮罩高速推开",
+      "pacing": "极高密度鼓点式强力硬切（0.3-1.2秒/镜），标题粗黑大字瞬间爆裂满屏",
+      "prompt_zh": "亚历山大·罗德琴科俄国构成主义高能影视剪辑分镜，彻底摒弃平视，交替使用贴近地面75度极端仰拍与高楼垂直俯拍的35度荷兰角倾斜构图，强烈硬直射阳光在水泥阶梯与城市建筑上切割出刀锋般锐利的黑色几何斜纹阴影，高反差银盐黑白胶片颗粒画面穿插纯粹信号红(#CC2924)与泛黄新闻纸(#EAE0CC)扇形几何蒙太奇撞色转场及粗黑大字冲击，先锋潮牌或极限科技预告片质感。",
+      "prompt_en": "Alexander Rodchenko Constructivist avant-garde cinema, radical camera angles alternating between extreme low-angle worm-eye tilt and dramatic overhead diagonal bird-eye shots at a 35-degree Dutch angle, harsh midday sunlight slicing sharp black geometric shadow stripes across architectural stairs, high-contrast black-and-white silver gelatin film grain interrupted by flat signal red #CC2924 and aged cream #EAE0CC radiating wedge graphic cutouts, rapid rhythmic montage hard cuts."
+    },
+    "ui_web": {
+      "aesthetic_direction": "先锋潮牌、音乐节与硬核文化媒体的高反差红黑硬切界面",
+      "layout_rules": "0px 锋利直角配 2px 粗黑分隔线，Hero区使用15-30度斜切导流带与超大溢出屏框标题，产品图做黑白硬边抠像叠红圆盘",
+      "micro_interaction": "迅猛急刹动效 cubic-bezier(0.19, 1, 0.22, 1)，悬停将黑白摄影切为红黑双色调（Duotone）并弹出实心三角形指引角标",
+      "css_tokens": ":root { --ar-bg: #EAE0CC; --ar-ink: #151515; --ar-red: #CC2924; --ar-gray: #4E4D4A; --ar-yellow: #D9A12B; --ar-radius: 0px; }",
+      "best_for": [
+        "潮流服饰独立站",
+        "独立音乐节与黑胶厂牌官网",
+        "先锋摄影与设计工作室作品集",
+        "硬核青年文化媒体"
+      ]
+    },
+    "poster_brand": {
+      "composition": "35度倾斜对角线打破规整矩形，用放射状三角形扩音楔块连接硬切黑白实拍图与特大号粗黑口号字",
+      "craft_finish": "未漂白粗糙新闻纸或无涂布米黄特种纸，采用厚实专色红+浓黑丝网/凸版实印配粗网点摄影套印，禁用亮面覆膜",
+      "brand_fit": [
+        "街头潮牌与球鞋联名盒",
+        "独立精酿啤酒与咖啡罐装",
+        "音乐节与当代文化出版特刊"
+      ],
+      "brief_template": "运用罗德琴科构成主义语法设计全新潮流包装：严守新闻纸米（#EAE0CC）+炭黑（#151515）+信号红（#CC2924）三色硬切，用35度斜角与实心箭头引导视觉爆破，严禁直接照搬历史原版人物肖像。"
+    },
+    "ai_image": {
+      "prompt_zh": "亚历山大·罗德琴科俄国构成主义平面与先锋摄影美学，极端低机位仰拍或高空俯冲45度对角线斜角构图，高反差黑白银盐胶片人物或现代极简建筑阶梯剪影，硬边剪纸蒙太奇风格碰撞纯平信号红#CC2924三角形楔块与浓炭黑#151515几何条带，泛黄粗糙新闻纸米底#EAE0CC，粗颗粒印刷网点质感，锐利硬光条纹阴影，零柔光渐变，全新原创主体",
+      "prompt_en": "Alexander Rodchenko Russian Constructivism graphic poster and avant-garde photography style, extreme worm-eye low angle or dramatic bird-eye overhead 45-degree diagonal tilt composition, stark geometric sunlight shadow stripes across modern stairs or architecture, high-contrast black-and-white halftone film grain photomontage colliding with flat Constructivist signal red #CC2924 radiating wedge shapes and heavy carbon black #151515 bars on aged cream newsprint #EAE0CC background, razor-sharp cutout edges, zero soft gradients, original contemporary subject",
+      "negative_prompt": "flat eye-level composition, soft dreamy bokeh, gentle pastel colors, glossy 3D plastic render, ornate Victorian floral borders, Soviet hammer and sickle propaganda copy, Lilya Brik face copy, blurred smooth airbrush skin, messy watercolor wash, warm golden glitter"
+    },
+    "spatial_product": {
+      "form_language": "1925工人俱乐部式可折叠、旋转与高密度模块化直线条结构，消除软体臃肿",
+      "materials": "清漆或哑光信号红/深炭黑/工业灰涂装的松木/桦木方柱与胶合板、黑色折边铁皮五金铰链、粗帆布软垫",
+      "lighting_atmosphere": "强聚光划分高反差公共功能区域，结合墙面大块红黑斜切几何漆面，激发青年热血直白的行动力"
+    }
+  },
+  "anti_patterns": [
+    "滥用假俄语翻转字母（Faux Cyrillic）或政治红星徽章，沦为低俗旅游纪念品套路",
+    "保留端端正正的平视视角只套红黑配色，丢失最核心的45度斜轴与仰俯视点张力",
+    "在图形中加入柔光羽化、发光投影或3D塑料圆润反光，毁掉硬切剪刀感",
+    "直接复刻《书籍！》等受控原版海报或经典摄影原作中的人物构图"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "特奥·凡·杜斯伯格",
+      "role_split": "罗德琴科红黑米白硬切摄影视角 70% / 杜斯伯格45度元素主义色块延展 30%",
+      "use_case": "潮流街头品牌发布、电子音乐节主视觉与动态视频广告"
+    },
+    {
+      "partner": "卡桑德尔",
+      "role_split": "罗德琴科极端仰俯对角构图 65% / 卡桑德尔Art Deco喷枪渐变质感 35%",
+      "use_case": "汽摩竞速文化海报、重磅潮流饮品包装与电影片头"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 罗德琴科馆藏档案",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "盖蒂博物馆罗德琴科摄影收藏",
+      "institution": "J. Paul Getty Museum",
+      "url": "https://www.getty.edu/art/collection/"
+    }
+  ],
+  "char_count": 6313,
+  "markdown_rel_path": "艺术家/05-现代主义萌起/亚历山大·罗德琴科.md"
+}

@@ -1,0 +1,181 @@
+{
+  "id": "alphonse-mucha",
+  "name": "阿尔丰斯·穆夏",
+  "english_name": "Alphonse Mucha",
+  "aliases": [
+    "慕夏",
+    "穆夏",
+    "Alphonse Maria Mucha",
+    "Alfons Mucha"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "新艺术运动（法国巴黎 / 捷克装饰风格）",
+  "era": "1860-1939（巅峰期 1894-1906）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1939年逝世已逾70年），构图、线描与色域语法可安全商用再创作；注意避免直接复刻现代商业实体仍持有的注册商标图样。",
+  "one_liner": "用等宽棕褐轮廓线、拜占庭圆形光环背板与柔和低饱和植物粉彩，将商业海报升华为面向大众的神圣仪式感美学。",
+  "mood_tags": [
+    "神圣华丽",
+    "唯美优雅",
+    "自然浪漫",
+    "仪式感",
+    "梦幻"
+  ],
+  "form_tags": [
+    "有机曲线",
+    "圆形光环背板",
+    "等宽粗轮廓线",
+    "拱门对称框架",
+    "字体图形一体化"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "拜占庭光环定锚：主体背后设置同心圆、星盘或尖拱门框锁定视觉神圣感",
+    "双级等宽墨线：外廓采用稳定深褐墨线锁形，发丝与花瓣内部走极细次级线，不用素描交叉排线",
+    "莫兰迪柔和高雅粉彩：主控羊皮纸米、鼠尾草绿、烟粉与香槟金，严禁刺眼荧光色",
+    "文字即装饰骨架：文字必须嵌套入顶部或底部拱形铭文带（Cartouche），拒绝生硬贴片",
+    "中心静、四周动：人物面容柔和微写实近乎无暗部阴影，长发丝绸与蔓草呈S形韵律环绕"
+  ],
+  "color_palette": [
+    {
+      "name": "香槟哑金",
+      "hex": "#C8A96A",
+      "role": "主装饰色",
+      "usage": "用于光环背板、拱门镶边与包装烫金点睛，占约25%-30%"
+    },
+    {
+      "name": "鼠尾草绿",
+      "hex": "#7A8C72",
+      "role": "自然辅色",
+      "usage": "用于植物藤蔓、枝叶纹样与中和暖金色的平衡调性"
+    },
+    {
+      "name": "烟灰蔷薇",
+      "hex": "#C98B84",
+      "role": "情绪点缀色",
+      "usage": "用于花卉、颊彩、丝带褶皱与视觉焦点提亮"
+    },
+    {
+      "name": "羊皮纸米",
+      "hex": "#EFE6D5",
+      "role": "大面积底色",
+      "usage": "模拟石版画纸张底色与UI呼吸留白基座，占约35%"
+    },
+    {
+      "name": "深焙咖啡墨",
+      "hex": "#3A2C27",
+      "role": "轮廓骨架墨色",
+      "usage": "代替纯黑用于全片主要外轮廓线与正文文字，保持温润古雅"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪尚巍手书细体",
+      "方正清刻本悦宋",
+      "思源宋体 Light（配定制卷草首字）"
+    ],
+    "latin": [
+      "Cinzel Decorative",
+      "Cormorant Garamond",
+      "Desire"
+    ],
+    "notes": "文字需居中或随拱门弧度排布，保留优雅字距与轻盈笔画，切忌使用粗钝工业黑体直接压在繁复纹样上。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "正交平视对称中近景、缓慢垂直仰摇（Slow Tilt-Up）或极慢匀速推进，禁止广角畸变与剧烈手持晃动",
+      "lighting_mood": "2800K-3200K 柔和漫反射暖金柔光，面部采用近乎无硬阴影的柔平受光，仅靠金属背板微光与发丝轮廓提亮",
+      "motion_texture": "2.5D 浅浮雕舞台纵深，发丝与丝绸做 0.5x 慢动作S形波浪飘浮，悬浮微弱金粉微尘与干花瓣粒子",
+      "pacing": "舒缓仪式感节奏（单镜 3-5 秒），适配柔和叠化或拱门/圆形虹膜转场",
+      "prompt_zh": "新艺术运动穆夏美学分镜，2.5D浅浮雕舞台空间，对称拱门与金色同心圆马赛克星盘背板，暖褐色等宽精细轮廓线结合柔和粉彩敷色，低饱和鼠尾草绿、烟粉与香槟金，人物长发与丝绸呈S形慢动作优雅流动，2800K柔平暖光近乎无硬阴影，悬浮微弱金粉尘埃，慢速垂直仰摇推镜，电影级细腻石版画纸张肌理。",
+      "prompt_en": "Alphonse Mucha Art Nouveau cinematography, 2.5D theatrical bas-relief depth, central symmetrical Byzantine mosaic halo backdrop, refined uniform sepia-brown linework with soft muted pastel washes in sage green, dusty rose, champagne gold and ivory, slow-motion undulating arabesque hair and silk drapery, soft diffused 2800K warm beauty lighting with minimal shadows, drifting gold leaf dust motes, slow vertical tilt-up dolly shot, fine lithographic paper grain."
+    },
+    "ui_web": {
+      "aesthetic_direction": "新古典浪漫数字策展美学：温暖羊皮纸底色、极细香槟金双层拱门边框与优雅衬线排版",
+      "layout_rules": "使用拱门遮罩（border-radius: 9999px 9999px 12px 12px）承载核心视觉，信息文本区保持大面积纯净暖米留白与高行高",
+      "micro_interaction": "严禁弹性跳动，采用丝滑减速曲线 cubic-bezier(0.22, 1, 0.36, 1) 与悬浮细金线描边微光反馈",
+      "css_tokens": ":root { --bg-parchment: #EFE6D5; --bg-surface: #F7F1E5; --ink-sepia: #3A2C27; --accent-gold: #C8A96A; --accent-sage: #7A8C72; --accent-rose: #C98B84; --border-hairline: 1px solid rgba(200, 169, 106, 0.55); --radius-arch: 9999px 9999px 12px 12px; --ease-arabesque: cubic-bezier(0.22, 1, 0.36, 1); }",
+      "best_for": [
+        "高奢美妆与香氛官网",
+        "精品茶饮酒水品牌站",
+        "非遗与文化数字展馆",
+        "东方奇幻游戏/塔罗活动专题页"
+      ]
+    },
+    "poster_brand": {
+      "composition": "外拱门与铭文边框锁定边界 + 中心圣像人物/产品 + 背板同心圆光环，通过局部留白区隔复杂花纹与阅读信息",
+      "craft_finish": "300g 以上米白蛋壳纹或棉质特种纸，哑光香槟金烫金与局部细线击凸，严禁覆亮光塑料膜",
+      "brand_fit": [
+        "高端茶礼盒",
+        "香氛化妆品",
+        "精品精酿/花果酒",
+        "音乐会与艺术展主视觉"
+      ],
+      "brief_template": "采用穆夏新艺术对称拱门与同心圆光环结构构建主视觉，全图统一用1.5pt深咖啡褐等宽线锁边，配色严控在羊皮纸米、鼠尾草绿、烟粉与香槟哑金四色内，主标题融入顶部定制拱形铭文带，材质指定哑光棉纸配局部香槟金烫印。"
+    },
+    "ai_image": {
+      "prompt_zh": "新艺术运动阿尔丰斯·穆夏风格插画，纵长对称拱门与同心圆马赛克光环背板，均匀流畅的深咖啡褐墨线外轮廓与精细发丝内线，中心主体呈S形优雅韵律，藤蔓花卉与丝绸呈波浪阿拉伯式曲线环绕，低饱和度莫兰迪粉彩配色（香槟金、鼠尾草绿、烟灰粉、象牙羊皮纸底），石版画平涂晕染质感，无厚重阴影，高雅神圣装饰感。",
+      "prompt_en": "In the style of Alphonse Mucha, Art Nouveau ornamental lithograph poster, tall symmetrical arch frame with Byzantine circular mosaic halo, crisp uniform dark sepia ink outlines and delicate secondary linework, flowing arabesque ribbons and stylized botanical tendrils, harmonious muted pastel palette of champagne gold, sage green, dusty rose, warm ivory parchment background, flat cel-shaded vintage print texture, timeless sacred elegance.",
+      "negative_prompt": "neon colors, oversaturated, harsh black shadows, 3d octane render, glossy plastic skin, messy cross-hatching, cyberpunk, brutalist, chaotic text, cheap glossy gold"
+    },
+    "spatial_product": {
+      "form_language": "G2/G3连续流动有机曲面、花瓣式收口与金属包边镶嵌结构",
+      "materials": "磨砂粉彩吹制玻璃、做旧拉丝黄铜、天然贝母镶嵌与温润胡桃木拼花",
+      "lighting_atmosphere": "通过半透彩绘玻璃或丝绸灯罩漫射蜂蜜般柔暖环境光，营造静谧优雅沙龙感"
+    }
+  },
+  "anti_patterns": [
+    "使用高饱和荧光纯色或刺眼廉价黄金色，瞬间退化为劣质页游海报",
+    "使用纯黑 #000000 粗线描边，破坏粉彩的温润古雅呼吸感",
+    "将现代小号正文直接叠加在繁杂藤蔓纹理上，导致商业信息完全不可读",
+    "强加 3D 体积高光、硬投影或赛博冷光，破坏 2.5D 石版浅浮雕质感"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约瑟夫·霍夫曼",
+      "role_split": "霍夫曼控几何网格骨架 70% / 穆夏控柔粉曲线与圆环肌理 30%",
+      "use_case": "现代高奢包装、高端UI网页改版，既稳重又不失艺术浪漫"
+    },
+    {
+      "partner": "奥布里·比亚兹莱",
+      "role_split": "比亚兹莱控非对称留白与张力构图 70% / 穆夏控精细线描与宝石微彩 30%",
+      "use_case": "悬疑奇幻动画片头、暗黑优雅插画与专辑视觉"
+    },
+    {
+      "partner": "古斯塔夫·克里姆特",
+      "role_split": "穆夏控拱门线描轮廓 70% / 克里姆特控金箔与几何螺旋肌理 30%",
+      "use_case": "节日盛典主视觉、舞台剧宣传大片"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Mucha Foundation 作品总库",
+      "institution": "The Mucha Foundation",
+      "url": "https://www.muchafoundation.org"
+    },
+    {
+      "title": "法国国家图书馆 Gallica 石版海报档案",
+      "institution": "Bibliothèque nationale de France",
+      "url": "https://gallica.bnf.fr"
+    },
+    {
+      "title": "V&A 博物馆新艺术招贴馆藏",
+      "institution": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk"
+    },
+    {
+      "title": "大都会艺术博物馆新艺术馆藏",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org"
+    }
+  ],
+  "char_count": 5661,
+  "markdown_rel_path": "艺术家/03-新艺术运动/阿尔丰斯·穆夏.md"
+}

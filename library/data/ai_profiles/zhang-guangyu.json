@@ -1,0 +1,169 @@
+{
+  "id": "zhang-guangyu",
+  "name": "张光宇",
+  "english_name": "Zhang Guangyu",
+  "aliases": [
+    "东方毕加索",
+    "《大闹天宫》造型总设计",
+    "《西游漫记》作者",
+    "中国现代漫画与装饰艺术奠基人"
+  ],
+  "tier": "S",
+  "chapter": "第99章 中国近现代商业设计扩展",
+  "movement": "中国现代装饰艺术 / 民间戏曲立体主义融合 / 现代动漫与商业美术先驱",
+  "era": "1900–1965（活跃期 1918–1965）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "张光宇逝于1965年，部分国际法域70年期至2035年，且《大闹天宫》最终定稿动画角色形象及影片归属上海美术电影制片厂严格保护。严禁1:1复刻《大闹天宫》孙悟空/玉帝/二郎神原造型及《西游漫记》原页翻拍商用；须创造全新原创角色/神兽，抽象调用“毕加索＋城隍庙”立体几何变形、铁线描轮廓与民间朱黄石青重彩基因。",
+  "one_liner": "以“毕加索＋城隍庙”的绝妙熔炉，用铁线描刚劲几何轮廓、戏曲夸张比例与年画重彩缔造出中国现代装饰与动画视觉基石。",
+  "mood_tags": [
+    "奇幻瑰丽",
+    "东方狂想",
+    "辛辣诙谐",
+    "庙会神采",
+    "刚劲装饰"
+  ],
+  "form_tags": [
+    "立体几何戏曲脸谱重构",
+    "铁线描夸张轮廓变形",
+    "年画木版强对比块面",
+    "民间皮影剪纸镂空节奏",
+    "东方云纹与火焰几何化"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "立体主义＋城隍庙变形法则：舍弃平庸写实解剖，以锐利倒三角、方鼓几何夸张重塑东方人物性格神采，兼具西方立体构成感与民间亲和度",
+    "刚劲匀净“铁线描”兜住大色块：外轮廓如铁丝铸就般连贯果断、毫无虚弱毛边，牢牢统摄饱满浓烈的民间矿物质平涂色面",
+    "红黄青黑温润平衡：大面积庙会朱砂红与琉璃杏黄之上，必配沉稳戏曲石青蓝与古宣旧米黄纸底，绝不沦为俗气乡镇大红大绿"
+  ],
+  "color_palette": [
+    {
+      "name": "庙会年画朱砂红",
+      "hex": "#D1322B",
+      "role": "民族情绪主色",
+      "usage": "带着矿物质朱砂厚重感的正统东方红，主掌核心袍服、印章与标题块"
+    },
+    {
+      "name": "琉璃杏黄神佛金",
+      "hex": "#F2B705",
+      "role": "戏剧高光贵色",
+      "usage": "如寺庙琉璃与锦绣金线般的醒目暖杏黄，瞬间提亮神采与喜庆气韵"
+    },
+    {
+      "name": "戏曲石青青黛蓝",
+      "hex": "#1E5F74",
+      "role": "沉稳高雅冷衬",
+      "usage": "敦煌与戏曲蓝靛提取的高级冷调石青蓝，稳重压制红黄闹热感"
+    },
+    {
+      "name": "民间木刻铁线浓墨",
+      "hex": "#1F1C1A",
+      "role": "造型轮廓铁骨",
+      "usage": "刚劲均匀的铁线轮廓描边、皮影剪影与高对比画框线条"
+    },
+    {
+      "name": "古宣旧画报温润米黄",
+      "hex": "#EDE3CE",
+      "role": "呼吸底纸色",
+      "usage": "仿民国老画报与熟宣纸的温和怀旧底色，承载平面构图呼吸"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "海派民国摩登粗美术字",
+      "汉仪张光宇体风骨或方正粗雅宋配几何云头框"
+    ],
+    "latin": [
+      "Futura Bold",
+      "Kabel",
+      "Bifur",
+      "Neutraface Display"
+    ],
+    "notes": "用双线锈像画框（Cartouche Frame）装裱版心，角落置一方极简几何朱红印记"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "多层皮影戏横卷视差平推（Multi-Plane Parallax Pan）接京剧鼓点卡拍戏剧身段亮相定格",
+      "lighting_mood": "节日庆典般的均质明快矿物质水粉平涂光，只在冠冕与云纹折处点缀极克制暖金边光晕",
+      "motion_texture": "铁线墨线如水流畅游勾勒生长、几何云头与火焰如木版套印般逐色精准叠出、皮影山石平滑透叠",
+      "pacing": "明快幽默、铿锵有力，卡紧锣鼓节奏的定格亮相转场",
+      "prompt_zh": "东方现代装饰艺术与海派国潮动漫风格视觉大片，多层平面赛璐璐视差横移接戏剧定格亮相。在古宣米黄（#EDE3CE）横卷空间中，前景黑色皮影几何山石移开，展现全新原创设计的东方传统戏曲神将或瑞兽（融合西方立体几何块面与民间年画对称骨感，严禁复刻大闹天宫既有角色），均匀刚劲的浓墨铁线描（#1F1C1A）勾勒轮廓，服饰平涂朱砂红（#D1322B）、琉璃杏黄（#F2B705）与石青蓝（#1E5F74），随锣鼓节拍身后对称几何祥云与金光射线逐色绽放定格，8K 二维手绘水粉电影质感。",
+      "prompt_en": "Chinese modern decorative art and stylized 2D theatrical animation film, multi-plane cel parallax tracking shot. Against warm antique rice-paper cream (#EDE3CE), foreground black shadow-puppet mountain silhouettes part to reveal an original mythic guardian hero or auspicious creature fusing Cubist geometric faceting with Chinese folk woodblock symmetry (no Sun Wukong copy). Bold iron-wire black ink outlines (#1F1C1A) enclose flat mineral gouache planes of cinnabar red (#D1322B), glaze amber gold (#F2B705), and theatrical mineral teal (#1E5F74) as geometric clouds stamp outward synced to percussion beats, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "海派装饰戏台与国潮视觉站：摒弃俗套水墨，采用古宣米黄底、浓墨双线绣像框与朱砂石青几何切片呈现极具张力的新国潮站点",
+      "layout_rules": "明清绣像版式对称框线、模块转角嵌入云头直角几何切分、浓墨方正阴影卡片配朱砂印章式主 CTA 按钮",
+      "micro_interaction": "悬停卡片触发木版套色微错位回归锁紧（Print Registration Snap），页面切换如皮影屏风横向推拉展开",
+      "css_tokens": "--zgy-paper-scroll: #EDE3CE; --zgy-cinnabar-red: #D1322B; --zgy-glaze-yellow: #F2B705; --zgy-mineral-teal: #1E5F74; --zgy-iron-ink: #1F1C1A; --zgy-font-display: 'Source Han Serif CN Heavy', 'Futura Bold', serif;",
+      "best_for": [
+        "新国潮潮玩与东方动漫 IP 官网",
+        "国粹文化游戏与戏曲文创旗舰电商",
+        "高品质新派国茶与精酿白酒新品站",
+        "东方当代装饰艺术展演主页"
+      ]
+    },
+    "poster_brand": {
+      "composition": "四周以浓墨双线绘出几何云头与锯齿窗格古画框，内嵌全新原创立体主义民俗瑞兽神像，顶端大号海派美术字放入矩形彩条铭牌",
+      "craft_finish": "无光高纹路米黄棉麻特种宣卡，采用四至五色高精度专色丝网厚印（朱砂红/石青/杏黄/浓墨+古铜烫金），铁线轮廓局部微浮雕击凸",
+      "brand_fit": [
+        "新国潮中秋端午新春节庆礼盒",
+        "东方精酿啤酒与文化白酒",
+        "潮玩盲盒桌游",
+        "海派精品咖啡及名茶焕新"
+      ],
+      "brief_template": "为[品牌/产品]打造‘毕加索＋城隍庙’新国潮包装（严禁复刻《大闹天宫》孙悟空等既有角色或《西游漫记》原图）：选用怀旧古宣米黄特种卡纸（#EDE3CE），正中以浓墨双线锈像画框围合全新原创几何化民间瑞兽插画，铁线描勾勒，平涂朱砂红、石青蓝与杏黄专色丝印配局部微凸工艺。"
+    },
+    "ai_image": {
+      "prompt_zh": "1940年代中国海派现代装饰艺术与东方立体主义插画海报，融合西方立体主义几何切割块面、Art Deco 对称美学与中国京剧脸谱、木版年画、皮影戏韵味（毕加索＋城隍庙）。画面中央展现一位全新原创设计的抽象夸张东方神将或吉祥瑞兽（严禁出现孙悟空，肩阔腰细呈戏剧化几何轮廓），通体由均匀刚劲的浓墨铁线描（#1F1C1A）勾勒，内填矿物质平涂庙会朱砂红（#D1322B）、琉璃杏黄（#F2B705）与石青青黛蓝（#1E5F74）色块及对称几何云头，温润古宣米黄底（#EDE3CE）配双线古画框，8K 纯正手绘水印插画质感。",
+      "prompt_en": "1940s Chinese Shanghai modern decorative art poster artwork fusing Western Cubist geometric faceting and Art Deco symmetry with Chinese Peking Opera aesthetics, folk woodblock prints, and shadow puppetry. Center shows an original stylized mythic guardian hero or auspicious beast (no Sun Wukong) with expressive geometric proportions, crisp iron-wire black ink outlines (#1F1C1A), and flat mineral gouache planes in cinnabar red (#D1322B), glaze amber gold (#F2B705), and mineral teal (#1E5F74) on antique rice-paper cream (#EDE3CE) with ornamental cartouche borders, 8k.",
+      "negative_prompt": "Sun Wukong, Monkey King, Havoc in Heaven exact animation, Journey to the West comic copy, 3d realistic plastic CGI, soft airbrush anime, medieval gothic castle, cyberpunk neon, sloppy sketch, glossy photo"
+    },
+    "spatial_product": {
+      "form_language": "门面与展示空间采用黑胡桃木铁线描对称门拱嵌彩色压花水纹玻璃，配镂空黄铜民间皮影风屏风隔断，器物造型体现几何直切撞云头圆角",
+      "materials": "老榆木/黑胡桃木实木框架、朱砂红与石青蓝哑光烤漆板、彩色压花复古玻璃、镂空黄铜金属雕花屏风与米白硅藻泥墙面",
+      "lighting_atmosphere": "透光彩玻背光漫射配合 3000K–3500K 戏台指向聚光射灯，令矿物质高纯色块与镂空影雕宛如东方戏剧舞台"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻《大闹天宫》孙悟空、玉帝、二郎神等上美影定稿动画角色及《西游漫记》原图商用",
+    "严禁沦为缺乏冷蓝与古宣底平衡的乡镇俗艳大红大绿、或者页游式油腻 3D 发光仙侠风",
+    "严禁丢掉刚劲顿挫的均匀“铁线描”外轮廓，变成软塌无力的模糊水彩晕涂",
+    "严禁脱离古典绣像画框与东方装饰几何云头纹理的整体呼应"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "特奥·凡·杜斯伯格",
+      "role_split": "杜斯伯格定 45° 元素主义激进立体构成剖面骨架；张光宇注入京剧脸谱对称骨感、铁线黑描与民间朱黄石青东方神采",
+      "use_case": "国际先锋东方当代艺术大展主视觉、潮玩高定跨界系列"
+    },
+    {
+      "partner": "索尔·巴斯",
+      "role_split": "巴斯定极简剪纸片头动态调度与强烈图形暗喻；张光宇转译为东方传统戏曲人物剪影、祥云卷草与矿物质平涂色彩",
+      "use_case": "国产奇幻电影片头序列（Title Sequence）、新国风战略游戏开场动画"
+    },
+    {
+      "partner": "田中一光",
+      "role_split": "田中一光提供极简东亚纯圆、几何扇形纯净留白版式骨架；张光宇在视觉核心植入神采飞扬、幽默刚劲的民俗瑞兽/戏曲魂魄",
+      "use_case": "高端新中式精品名茶包装、东亚当代设计文化联名大师海报"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "中国美术馆 (NAMOC) — 张光宇作品馆藏与研究",
+      "institution": "中国美术馆",
+      "url": "https://www.namoc.org/"
+    },
+    {
+      "title": "清华大学美术学院（原中央工艺美院）历史名家档案",
+      "institution": "清华大学",
+      "url": "https://www.tsinghua.edu.cn/"
+    }
+  ],
+  "char_count": 5794,
+  "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/张光宇.md"
+}

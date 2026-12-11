@@ -1,0 +1,161 @@
+{
+  "id": "walter-gropius",
+  "name": "瓦尔特·格罗皮乌斯",
+  "english_name": "Walter Gropius",
+  "aliases": [
+    "格罗皮乌斯",
+    "沃尔特·格罗皮乌斯"
+  ],
+  "tier": "S",
+  "chapter": "第06章 包豪斯",
+  "movement": "包豪斯创始人 / 现代国际主义建筑（Bauhaus）",
+  "era": "1883-1969（巅峰期 1911-1933）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1969年逝世，70年保护期延至2039年，且Bauhaus商标与德绍建筑原始测绘图受基金会及企业商标严格监管；商业设计可安全调用风车功能分区、无柱转角透明玻璃幕墙与白灰黑红克制配色语法，严禁商用BAUHAUS字样及原建筑测绘图复刻",
+  "one_liner": "包豪斯缔造者与现代设计教育制度之父，以无角柱透明幕墙和德绍“风车形”功能建筑定鼎“艺术与技术新统一”百年现代主义宪法",
+  "mood_tags": [
+    "透明民主",
+    "艺术技术统一",
+    "风车功能分区",
+    "工业纯净白盒",
+    "现代设计圣殿"
+  ],
+  "form_tags": [
+    "无柱悬挑透明玻璃幕墙",
+    "非对称风车形平面",
+    "横跨街道行政天桥",
+    "垂直无衬线立面大字"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "消除死角与全透明玻璃幕墙：承重柱退入室内，外墙解放为绕过拐角的连续细钢框大透明玻璃皮囊",
+    "非对称风车形功能分区（Pinwheel Zoning）：按功能各自伸展独立体量，拒绝强行装进死板的假对称大楼",
+    "取消唯一主立面：从俯瞰、侧面、穿过底层或航拍，360度无死角保持严谨雕塑完整性",
+    "85%德绍白灰透光+10%细黑框+5%唯一正红：用极度克制的白黑灰建筑基底把包豪斯红点在入口要害处",
+    "垂直无衬线立面排版：将纯正无衬线大字垂直锚固在洁净白墙侧柱上，使字体成为建筑构件"
+  ],
+  "color_palette": [
+    {
+      "name": "德绍白灰泥",
+      "hex": "#F2F0EB",
+      "role": "底色",
+      "usage": "占45%，洁净抹灰外墙、建筑主体立方块与UI高呼吸净白背景"
+    },
+    {
+      "name": "钢框炭黑",
+      "hex": "#22252A",
+      "role": "主线色",
+      "usage": "占20%，细钢窗格竖梃、屋檐收边、1px网格框线与排版墨色"
+    },
+    {
+      "name": "幕墙天蓝灰",
+      "hex": "#8DA4B5",
+      "role": "辅色",
+      "usage": "占20%，通透三层玻璃幕墙反射出的清朗北方天空透视缓冲层"
+    },
+    {
+      "name": "裸露混凝土灰",
+      "hex": "#96999B",
+      "role": "辅助灰",
+      "usage": "占10%，架空天桥连廊底部结构与辅助灰阶文本"
+    },
+    {
+      "name": "包豪斯正红",
+      "hex": "#C43129",
+      "role": "点缀",
+      "usage": "占5%，极克制地用于主大门门框、关键开关与界面唯一焦点CTA"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Bold",
+      "方正正黑"
+    ],
+    "latin": [
+      "Futura",
+      "DIN 1451",
+      "Neue Haas Grotesk"
+    ],
+    "notes": "主标追求无衬线几何纯净感，善用垂直90度侧栏大字排布呼应德绍校舍立面视觉基因"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "高空俯瞰风车功能平面环绕接低机位水平滑轨推进，直接穿透无柱转角透明玻璃幕墙拍摄室内外双重空间层",
+      "lighting_mood": "5300K清冽通透德绍清晨自然漫射日光，反射出灰蓝天空光效；夜景切换为3200K室内透射暖灯，如巨大发光玻璃灯笼",
+      "motion_texture": "流云倒影缓慢划过三层钢框玻璃幕墙、师生活动剪影在透明工坊楼内穿行、微风轻拂草坪",
+      "pacing": "精准利落，采用细黑钢窗竖框直线划屏擦除（Mullion Wipe Cut）与隔窗同景别匹配剪辑",
+      "prompt_zh": "瓦尔特·格罗皮乌斯德绍包豪斯现代主义建筑美学分镜，清晨5300K高明度北方清朗日光穿透三层通高无拐角立柱的细黑钢框(#22252A)大跨度透明玻璃幕墙(#8DA4B5)，洁净白灰泥(#F2F0EB)立方体量建筑翼楼与跨越街道的玻璃行政天桥呈不对称“风车形”功能布局向四方伸展，裸露灰白混凝土质感与一扇极克制的包豪斯朱红(#C43129)主入口门框形成冷静张力，航拍俯冲接水平滑轨穿行底层架空通廊，透明、民主与工业化理性纪录片质感。",
+      "prompt_en": "Walter Gropius Dessau Bauhaus modernist architectural cinema, clear 5300K northern morning daylight illuminating an asymmetrical Pinwheel-plan white stucco #F2F0EB campus with an elevated concrete #96999B glass bridge, sweeping orbital drone transitioning into smooth eye-level dolly shot gliding past a three-story continuous transparent glass curtain wall #8DA4B5 supported by razor-slim matte black #22252A steel mullions wrapping around cornerless cantilevered corners, single crisp Bauhaus red #C43129 doorway accent."
+    },
+    "ui_web": {
+      "aesthetic_direction": "风车功能分区栅格 × 透明玻璃幕墙层级 × 垂直侧栏排版系统",
+      "layout_rules": "0px 锐利直角配 1px 细黑钢框线，左侧或右侧配置垂直竖排大号无衬线导航柱，核心功能板按风车非对称分布并适度引入半透磨砂玻璃叠加感",
+      "micro_interaction": "工程级干脆收尾曲线 cubic-bezier(0.16, 1, 0.3, 1)，悬停显影细腻钢窗网格并亮起唯一包豪斯红 #C43129 状态指示条",
+      "css_tokens": ":root { --wg-bg: #F2F0EB; --wg-surface: #FFFFFF; --wg-black: #22252A; --wg-glass: #8DA4B5; --wg-gray: #96999B; --wg-red: #C43129; --wg-radius: 0px; }",
+      "best_for": [
+        "Design System 规范与官网",
+        "科技与高等教育平台",
+        "建筑工程与空间管理SaaS",
+        "极简跨媒介创作工具"
+      ]
+    },
+    "poster_brand": {
+      "composition": "版面一侧划出15%-20%洁净白带置入垂直竖排无衬线品牌标，余下80%按细黑钢窗网格清晰分配图文与参数，单点正红压角",
+      "craft_finish": "350g以上德绍石灰白高挺度哑光卡纸结合“无框转角透明PET/硫酸纸开窗工艺”，配合哑光炭黑网格专色与小块正红压印",
+      "brand_fit": [
+        "极简工业与智能生活硬件",
+        "现代设计学院与学术出版",
+        "高端办公文具与模块化器物"
+      ],
+      "brief_template": "运用格罗皮乌斯“艺术与技术新统一”透明幕墙理念重塑外包装：德绍石灰白（#F2F0EB）厚卡搭配跨转角高透开窗工艺露出内部产品，采用细黑网格分割与垂直竖排几何字母，仅在开盖锁舌用包豪斯正红（#C43129）点睛，禁用Bauhaus受保护字样。"
+    },
+    "ai_image": {
+      "prompt_zh": "瓦尔特·格罗皮乌斯德绍包豪斯现代国际主义建筑美学，非对称“风车形”功能分区立方体建筑群，三层通高细黑钢框(#22252A)大跨度透明玻璃幕墙直接包裹悬挑无柱转角，洁净德绍白灰泥(#F2F0EB)实墙体量搭配裸露混凝土架空天桥，主入口唯一克制的包豪斯正红(#C43129)门框点睛，彻底无装饰雕花，5300K高明度清澈北方日光透照室内外，建筑摄影级极净构图与精确几何透视",
+      "prompt_en": "Walter Gropius early international modernist architecture aesthetic, asymmetrical Pinwheel functional building volumes in crisp white lime stucco #F2F0EB and concrete #96999B elevated skybridge, continuous three-story transparent glass curtain wall #8DA4B5 with ultra-slim matte black #22252A steel grid mullions wrapping smoothly around cornerless structural corners, single crisp Bauhaus red #C43129 accent doorway, zero ornament, bright 5300K clear architectural daylight revealing interior structure, museum architectural photography",
+      "negative_prompt": "Bauhaus logo text copy, classicist stone columns, ornate Victorian decoration, pitched tile roof, messy neon colors, cluttered rainbow primary triangles overload, rustic log cabin, dramatic dark shadows, blurred plastic 3D glow"
+    },
+    "spatial_product": {
+      "form_language": "工业标准化可组合方形模块 + 无拐角阻挡的通透玻璃分隔 + 如格罗皮乌斯门把手般的简洁直角几何五金语言",
+      "materials": "哑光矿物白灰泥墙、超窄断桥黑钢/阳极氧化铝框、高透低铁大平板玻璃、细腻水磨石与拉丝不锈钢五金",
+      "lighting_atmosphere": "日光毫无阻挡贯通全场的民主明亮空间，如同一个极具秩序感与透明度的现代研发创意工坊"
+    }
+  },
+  "anti_patterns": [
+    "满屏乱贴廉价高饱和红黄蓝积木，丢弃85%白灰黑透明建筑克制内核",
+    "缺失大跨度玻璃幕墙透光轻盈感，滑向压抑沉闷的灰色水泥筒子楼",
+    "在玻璃幕墙拐角处加上笨重砖柱，直接背叛法古斯厂取消转角柱革命",
+    "在商业项目中违规使用Bauhaus注册字标或直接临摹德绍校舍原版图纸"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "拉兹洛·莫霍利-纳吉",
+      "role_split": "格罗皮乌斯透明建筑骨架与白灰功能分区 70% / 莫霍利-纳吉动态光影折射与照片排印 30%",
+      "use_case": "科技总部品牌视觉、当代数字大展与高校设计学院系统"
+    },
+    {
+      "partner": "彼得·贝伦斯",
+      "role_split": "格罗皮乌斯风车透明网格布局 65% / 贝伦斯德系重工VI铭牌厚重尺度 35%",
+      "use_case": "高端智能制造品牌官网、能源工业园及B2B软件系统"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "德绍包豪斯基金会校舍与官方档案",
+      "institution": "Stiftung Bauhaus Dessau",
+      "url": "https://www.bauhaus-dessau.de/en/"
+    },
+    {
+      "title": "柏林包豪斯档案馆数字收藏",
+      "institution": "Bauhaus-Archiv Berlin",
+      "url": "https://www.bauhaus.de/en/"
+    }
+  ],
+  "char_count": 6939,
+  "markdown_rel_path": "艺术家/06-包豪斯/瓦尔特·格罗皮乌斯.md"
+}

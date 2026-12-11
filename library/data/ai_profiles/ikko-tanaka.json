@@ -1,0 +1,160 @@
+{
+  "id": "ikko-tanaka",
+  "name": "田中一光",
+  "english_name": "Ikko Tanaka",
+  "aliases": [
+    "田中一光"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "日本“琳派现代主义”平面设计宗师 / 无印良品(MUJI)创始艺术总监与东方极简精神立法者",
+  "era": "1930-2002（巅峰期 1965-2001）",
+  "copyright_level": "red",
+  "copyright_guardrail": "2002年逝世（国际版权延续至2072年底），遗产方及官方代理DNPartcom对其《Nihon Buyo 日本舞踊》《写乐二百年》《Japan》等具体海报构图严厉维权，MUJI(无印良品)商标亦受良品计画严格保护；商用及AI生图绝对严禁复刻上述具名海报脸谱原图或使用MUJI商标文字，只可安全抽象提取“圆/半圆/1/4扇形/矩形纯平涂构建东方意象的琳派解构法+朱砂樱粉松烟墨对比+无漂白本色牛皮纸简素留白哲学”进行100%原创",
+  "one_liner": "让江户琳派浮世绘与现代瑞士几何网格灵魂相拥的东方大师；既能用九个几何块拼出东方神韵，又能创立无印简素美学定义全球素颜极简潮流",
+  "mood_tags": [
+    "琳派现代解构",
+    "纯几何绘东方魂",
+    "无印简素克制",
+    "浮世绘撞瑞士网",
+    "朱砂樱粉和纸韵"
+  ],
+  "form_tags": [
+    "纯圆半圆矩形色块拼构",
+    "极高饱和纯平涂无渐变",
+    "原浆牛皮纸素色衬底",
+    "垂直居中静谧和风排版"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "琳派华彩×瑞士几何骨架：拒用繁琐手绘线，仅靠正圆、1/4扇形圆弧与矩形平涂拼构出东方自然诗意",
+    "浓烈撞色仍守东方式呼吸留白：以简素和纸白或本色牛皮留白托举高饱和朱砂红与樱粉，雅艳绝不堵闷",
+    "无印“简素（Simplicity）”素颜法则：砍去过度漂白与虚荣炫耀印刷，让未漂白再生原纸自己发光",
+    "无边线平涂边界即线条：颜色色块直接紧贴接壤产生木版画般锐利刀锋边缘，零廉价3D立体渐变",
+    "严守2072红色版权红线：绝对不复刻《日本舞踊》艺伎几何原图、《写乐》原海报及使用MUJI商标字样"
+  ],
+  "color_palette": [
+    {
+      "name": "简素和纸白",
+      "hex": "#F5F1E8",
+      "role": "禅意呼吸画布",
+      "usage": "占35%，如京都手抄和纸般温暖素雅不刺眼的空白留白底色"
+    },
+    {
+      "name": "无印本色牛皮",
+      "hex": "#C8A882",
+      "role": "环保简素纸感",
+      "usage": "占20%，未漂白原浆再生牛皮纸的诚实自然暖棕基层色调"
+    },
+    {
+      "name": "琳派朱砂红",
+      "hex": "#D63329",
+      "role": "东方印章主红",
+      "usage": "占20%，浓郁饱含江户木刻版画与传统朱泥印气息的东方正红"
+    },
+    {
+      "name": "江户松烟墨",
+      "hex": "#17181B",
+      "role": "传统墨锭深黑",
+      "usage": "占15%，厚实沉稳带一丝温润炭基调的浓重墨锭主黑色块"
+    },
+    {
+      "name": "浮世绘樱粉",
+      "hex": "#E8A2A8",
+      "role": "雅艳点睛粉",
+      "usage": "占10%，如三月初樱般克制柔美哑光灰粉，撞击朱红立刻生出绝美东韵"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源宋体 Regular",
+      "方正正大黑"
+    ],
+    "latin": [
+      "Futura",
+      "Helvetica Light",
+      "Garamond"
+    ],
+    "notes": "可按需求于简素细黑排印与厚重琳派古雅宋体竖排之间自由切换，并保大留白"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "画轴横展式正交平推镜头，呈现纯平涂圆与1/4扇形几何块拼合出东方山海或折扇抽象意象并定格和风竖排留白（禁日本舞踊原图及MUJI字样）",
+      "lighting_mood": "5000K如京都美术馆和室般的柔和均质散射天光，照亮精细植物纤维纸肌与哑光版画平涂墨色",
+      "motion_texture": "1/4折扇圆块沿圆心优雅展合、木版套色般精准叠合卡位、原浆牛皮纸纹理微妙微距呼吸",
+      "pacing": "能剧与茶道般张弛优雅（每镜2-4秒），采用1/4圆扇形展开擦除切或无影平推拼接切",
+      "prompt_zh": "田中一光日本“琳派现代主义”几何平涂与无印简素哲学原创概念分镜（绝对严禁出现《Nihon Buyo 日本舞踊》艺伎几何脸谱原构图、《写乐》原图及 MUJI 无印良品商标字样），纯原创高雅东方当代视觉动态画卷：一张质感细腻的简素和纸白(#F5F1E8)与天然未漂白本色牛皮纸(#C8A882)平面舞台之上，一组纯原创由纯粹正圆、四分之一扇形圆与干净矩形色块拼构成的东方山水风物或折扇抽象意象动画如精密木版画般层层落位——鲜艳典雅的琳派朱砂红(#D63329)、温婉柔和的浮世绘樱粉(#E8A2A8)与浓重沉稳的江户松烟墨(#17181B)零渐变纯平涂彼此紧咬衔接，配合右侧留白“间”隙中竖排落定的清雅宋体标题，5000K 温和散射纸光与扇形几何展开转场，散发出东方最高雅简素现代诗意。",
+      "prompt_en": "Original Japanese Rimpa Modernism kinetic poster animation inspired by Ikko Tanaka philosophy (strictly NO Nihon Buyo geisha face replica, NO Sharaku replica and NO MUJI logo text), set on a crisp tactile warm off-white Japanese washi paper #F5F1E8 and natural unbleached kraft tan #C8A882 canvas, an original minimalist abstract nature landscape and folding-fan motif built strictly from flat solid-color full circles, quarter-circle fan arcs and crisp rectangles with zero gradients snaps gracefully into woodblock-print alignment in vibrant Rimpa vermilion red #D63329, soft ukiyo-e sakura pink #E8A2A8 and dense pine soot ink black #17181B, flanked by calm vertical modernist typography, serene 5000K gallery lighting and quarter-circle fan wipe transitions."
+    },
+    "ui_web": {
+      "aesthetic_direction": "简素和纸与原浆牛皮禅意画布 × 1/4折扇圆弧纯平涂东方雅韵 UI",
+      "layout_rules": "以简素和纸白 #F5F1E8 与本色牛皮 #C8A882 筑就素净护眼浏览底，彻底去除廉价渐变阴影，专题卡片及装饰角采用 100% 0 0 0 扇形弧角配朱砂红 #D63329 与樱粉 #E8A2A8 纯平涂碰撞",
+      "micro_interaction": "折扇轻展静定缓动 cubic-bezier(0.22, 1, 0.36, 1) (320ms)，悬停犹如印章落纸般干净切换平涂底色",
+      "css_tokens": ":root { --it-bg: #F5F1E8; --it-kraft: #C8A882; --it-red: #D63329; --it-pink: #E8A2A8; --it-ink: #17181B; --it-fan: 100% 0 0 0; --it-font: 'Source Han Serif SC', 'Futura', serif; }",
+      "best_for": [
+        "东方茶饮清酒与非遗文创数字官网",
+        "无印简素系纯天然家居生活电商",
+        "当代东方文化剧场与展览指南",
+        "独立汉方香氛与精品书店数字站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "推行“外冷简素，内艳琳派”双重惊喜：外盒以未漂白牛皮留白配极简说明标签；打开内衬却如打开木版画册般亮出圆与半圆拼成的朱砂樱粉抽象风光（禁原舞踊图及MUJI字样）",
+      "craft_finish": "未漂白天然原浆牛皮特种纸配微纤维手抄和纸内插页（绝对不覆塑料亮膜），使用高纯度哑光三专色（朱砂、樱粉、墨）木刻平涂套印",
+      "brand_fit": [
+        "顶级东方茶食糕点与清酒礼盒",
+        "纯素简素生活日用品与线香精油",
+        "当代文化出版与艺术手账文创"
+      ],
+      "brief_template": "抽象提炼田中一光“琳派纯几何平涂东韵（圆/半圆/矩形）与无印本色简素哲学”设计本款礼盒（严禁复刻《日本舞踊》艺伎原构图、写乐海报及使用MUJI商标）：外盒采用未漂白本色牛皮纸（#C8A882）配简素和纸白（#F5F1E8）极简成分式标签，开启内衬展现零渐变平涂专色印制的纯原创圆扇山水几何图纹，配色琳派朱砂红（#D63329）、浮世绘樱粉（#E8A2A8）与松烟墨（#17181B），展现极致雅艳而不俗的东方品味。"
+    },
+    "ai_image": {
+      "prompt_zh": "田中一光日本现代主义平面设计“琳派几何平涂”与“无印简素”哲学启发（绝对严禁生成《Nihon Buyo 日本舞踊》艺伎几何脸谱原图、《写乐二百年》原版海报以及 MUJI 无印良品任何品牌商标文字），纯原创东方极简主义现代艺术海报矢量版画插画：一张干净富有微细植物纤维肌理的简素和纸白#F5F1E8与未漂白本色牛皮纸#C8A882拼接画纸上，完全由极度纯净平整、零三维渐变、零阴影的几何基础形状（正圆、半圆、四分之一折扇弧形与整齐直角矩形）像七巧板一样严谨拼合出一个优雅抽象的东方自然山水日出或折扇花木意象——高饱和却雅致的琳派朱砂红#D63329猛然碰撞娇柔哑光浮世绘樱粉#E8A2A8与沉稳浓郁的江户松烟墨#17181B，画面右侧大面积留出和风“间”静谧空白并配以一列克制典雅的竖排宋体字符",
+      "prompt_en": "Original Japanese Rimpa Modernism geometric flat graphic poster artwork inspired by Ikko Tanaka philosophy (strictly NO Nihon Buyo geisha face replica, NO Sharaku replica and NO MUJI logo text), clean crisp warm off-white Japanese washi paper #F5F1E8 and natural unbleached kraft tan #C8A882 canvas featuring an original minimalist abstract nature landscape and folding-fan motif constructed exclusively from crisp flat-printed pure geometric shapes—full circles, quarter-circle fan arcs, and vertical rectangles with zero gradients—in vibrant Rimpa vermilion red #D63329, soft ukiyo-e sakura pink #E8A2A8, and dense pine soot ink black #17181B, flanked by elegant vertical modernist typography spacing, pristine flat silkscreen print beauty",
+      "negative_prompt": "Nihon Buyo geisha poster replica, Sharaku poster replica, MUJI logo text, photorealistic 3D glossy gradients, fuzzy soft watercolor brush blobs, Victorian intricate lace filigree, messy chaotic neon cyberpunk, cliché Chinese dragon lantern clutter"
+    },
+    "spatial_product": {
+      "form_language": "90%极简原木原浆牛皮素颜空间秩序 + 10%端景琳派纯几何高纯度平涂抽象大型壁画屏风点睛（全原创形态）",
+      "materials": "未漂白天然杉木白蜡木、再生本色牛皮纸陈列牌、哑光白坯棉麻布帘及天然矿物质颜料（朱砂/胡粉/松烟）哑光饰面屏风",
+      "lighting_atmosphere": "宛如步入京都千年古寺旁一座最摩登的当代设计茶室——既简素放空心灵，又深藏令人惊艳的东方千年贵族诗意"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目、文创周边或AI生图中违规复刻《Nihon Buyo 日本舞踊》艺伎几何原图或盗用MUJI无印良品品牌文字",
+    "在平涂纯几何块里盲目塞入3D塑料高光渐层和发光阴影彻底毁掉木刻版画哑光质感",
+    "舍弃和纸留白把全屏涂满浓色造成视觉呼吸窒息与土味堆砌感",
+    "混杂西方街头乱涂线条忘记用圆/半圆/矩形严格几何重构的琳派秩序铁律"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "柳宗理",
+      "role_split": "田中一光琳派平涂东韵与本色牛皮简素美学 60% / 柳宗理手捏石膏日常器物温柔曲率 40%",
+      "use_case": "双红去原型日本黄金大师组合：顶奢茶食品牌包装、东方居家生活美学官网与文化电商"
+    },
+    {
+      "partner": "约瑟夫·米勒-布罗克曼",
+      "role_split": "田中一光1/4圆几何东韵与朱砂樱粉碰撞 55% / 米勒-布罗克曼12栏瑞士严格排印网格 45%",
+      "use_case": "当代东方文化大展主视觉、高端独立艺术刊物封面与高格调文创品牌系统"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 田中一光馆藏海报考证检索",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "大阪国立国际美术馆 NMAO 田中一光档案",
+      "institution": "National Museum of Art, Osaka",
+      "url": "https://www.nmao.go.jp/en/"
+    }
+  ],
+  "char_count": 7502,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/田中一光.md"
+}

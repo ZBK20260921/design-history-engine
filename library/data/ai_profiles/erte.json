@@ -1,0 +1,169 @@
+{
+  "id": "erte",
+  "name": "埃尔特",
+  "english_name": "Erté",
+  "aliases": [
+    "Romain de Tirtoff",
+    "装饰艺术运动之父",
+    "《Harper's Bazaar》传奇封面画师",
+    "剧场与时尚插画宗师"
+  ],
+  "tier": "S",
+  "chapter": "第04章 装饰艺术运动",
+  "movement": "装饰艺术运动 (Art Deco) / 剧场与高级时装插画 / 丝网版画奢华插画",
+  "era": "1892–1990（活跃期 1915–1990）",
+  "copyright_level": "red",
+  "copyright_guardrail": "埃尔特逝于1990年，欧盟及多国版权严格保护至2060年。严禁1:1复刻任何《Harper's Bazaar》杂志原版封面插画、名作《黑衣交响曲（Symphony in Black）》牵黑豹女郎原构图、原版《Alphabet（人体字母表）》或青铜雕塑原型；仅抽象调用9-10头身极简纤长舞台剪影、平行流苏放射扇面与午夜丝绒平涂烫金细线插画语法。",
+  "one_liner": "将人形夸张拉长为 9–10 头身戏剧舞台剪影，以午夜丝绒蓝黑平涂配精细金银平行流苏线谱写 Art Deco 巅峰梦幻。",
+  "mood_tags": [
+    "剧场魅惑",
+    "华丽修长",
+    "午夜神秘",
+    "爵士优雅",
+    "戏剧张力"
+  ],
+  "form_tags": [
+    "9-10 头身极简 S 形剪影",
+    "几何扇形放射珠链",
+    "高纯度水粉金线平涂",
+    "孔雀羽翎弧线阵列",
+    "戏剧舞台对称边框"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "9–10 头身反重力戏剧剪影：人物修长优雅如芭蕾雕塑，拒绝写实臃肿肌理，肢体顺畅化入几何弧线与对称舞台框之中",
+    "平涂哑光水粉撞极细烫金线条：底色采用绝对平坦的天鹅绒宝石深底（午夜蓝黑/祖母绿），其上以毫米不差的平行金丝线精雕流苏珠串",
+    "繁简绝对对峙：服饰羽翎珠翠沿着太阳放射线与同心圆高度繁密律动，四周留出 60% 纯净无染的深邃静谧舞台夜幕"
+  ],
+  "color_palette": [
+    {
+      "name": "午夜巴黎剧院丝绒蓝黑",
+      "hex": "#0E1726",
+      "role": "经典幽暗主底",
+      "usage": "富有夜空深蓝宝石底韵的哑光天鹅绒舞台背景主色"
+    },
+    {
+      "name": "装饰艺术奢华烫金",
+      "hex": "#D4AF37",
+      "role": "核心线条骨骼",
+      "usage": "精雕衣褶、放射扇形线、流苏珠链及双线舞台内框的金箔主线"
+    },
+    {
+      "name": "孔雀羽毛祖母绿",
+      "hex": "#0F6B5E",
+      "role": "异域华贵主色",
+      "usage": "保罗·波烈式宝石级深翠羽翎色块，散发浓烈异域高定魔力"
+    },
+    {
+      "name": "女神游乐厅丝绒绯红",
+      "hex": "#C4283B",
+      "role": "剧场焦点炽红",
+      "usage": "巴黎大剧场绒幕与艳丽丝带般高级炽烈的复古魅惑深红"
+    },
+    {
+      "name": "珍珠丝绸象牙白",
+      "hex": "#F5EFE6",
+      "role": "人物肤色与珠光",
+      "usage": "温润微暖珍珠象牙白，刻画纤细面部剪影及串珠高光点阵"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源宋体 ExtraLight",
+      "民国瘦长风美术细体",
+      "配合细金线延伸装饰框"
+    ],
+    "latin": [
+      "Didot / Bodoni Light",
+      "Bifur",
+      "Futura Light Condensed"
+    ],
+    "notes": "文字收敛压实于顶栏 12% 双金线细边框之内，轻盈纤细字距略宽，礼让下方核心戏剧舞台"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "双层 Deco 细金线舞台帷幕对称拉开接 2.5D 平涂金箔流苏与几何扇面羽翎优雅飘摆特写",
+      "lighting_mood": "剧场精准聚光柔晕搭配纯平天鹅绒午夜蓝黑哑光底，突出真实金箔微粒子闪光折射而非塑料 3D 光",
+      "motion_texture": "成百上千条平行发丝细金线如流体星河倾泻波动、孔雀绿扇形羽片依序舒展、珍珠微粒沿弧线顺滑点亮",
+      "pacing": "宛如爵士慢步华尔兹般曼妙舒缓、富有舞台定格身段韵味的浪漫转场",
+      "prompt_zh": "1920年代巴黎装饰艺术运动高定剧场扁平水粉与烫金动态动画大片，2.5D 纸艺金箔质感。午夜丝绒蓝黑（#0E1726）哑光背景上，双层极细烫金（#D4AF37）舞台几何边框滑开，全新原创的9头身极纤长优雅剪影舞者舒展手臂，孔雀祖母绿（#0F6B5E）与绯红（#C4283B）裙摆瞬间化作数百条平行闪亮金线流苏与放射几何扇面羽翎优雅波动倾泻，象牙珍珠沿弧线依次闪烁，绝无廉价 3D 塑料感，8K 电影质感。",
+      "prompt_en": "1920s Paris Art Deco theatrical fashion illustration in high-craft 2.5D flat gouache and metallic foil animation. Against a velvety midnight-blue backdrop (#0E1726), double hairline Art Deco gold borders (#D4AF37) part gracefully. An original ultra-elongated silhouette dancer extends poised arms, her gown cascading into hundreds of shimmering parallel gold tassels, peacock emerald-green (#0F6B5E) radial fan plumes, and crimson silk ribbons (#C4283B) sweeping in hypnotic symmetrical waves as ivory pearl dots sparkle, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "巴黎午夜高定沙龙剧场网页：中轴对称舞台台口构图、双线烫金矩形边框与拱门选项卡展现爵士时代奢华仪式感",
+      "layout_rules": "100% 对称居中核心视觉轴、3px 双细金框外廓、大弧度拱门/菱形按钮配细瘦 Didot 衬线字体",
+      "micro_interaction": "悬停按钮时金色细线沿 SVG 边框路径流光描边唤醒，页面转场呈左右拉开剧场红幕效果",
+      "css_tokens": "--er-midnight-blue: #0E1726; --er-deco-gold: #D4AF37; --er-emerald-peacock: #0F6B5E; --er-crimson-curtain: #C4283B; --er-pearl-ivory: #F5EFE6; --er-font-fashion: 'Didot', 'Bodoni MT', 'Source Han Serif CN', serif;",
+      "best_for": [
+        "高定礼服与时尚大秀品牌官网",
+        "奢华节庆限定美妆与香水活动页",
+        "高端歌剧院与经典剧院会员殿堂",
+        "复古奢华主题鸡尾酒廊官网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "修长竖版对称剧场框：中央为纤长戏剧扇面与几何孔雀羽装饰意象，双金线收束品名于极高贵的天地留白处",
+      "craft_finish": "午夜深蓝或孔雀祖母绿天鹅绒触感特种纸（Flock/Cotton）彻底消光吸光，配高精度真金箔热压与微浮雕凹凸压纹流苏",
+      "brand_fit": [
+        "高定节日限量口红眼影礼盒",
+        "法国复古沙龙香水与丝绸睡衣盒",
+        "歌剧院典藏黑胶唱片",
+        "高级定制甜点礼盒"
+      ],
+      "brief_template": "为[品牌/产品]打造 Art Deco 剧场华彩礼盒（严禁复刻《Harper's Bazaar》原封面、《黑衣交响曲》及《Alphabet》原图形）：外盒通体选用午夜深蓝（#0E1726）天鹅绒触感纸，正面采用高精度热压烫金（#D4AF37）微压印纯几何化放射孔雀羽扇面与平行流苏帘线，内衬复古绯红绒布配纤细 Didot 字体，开启宛若剧场大幕拉开。"
+    },
+    "ai_image": {
+      "prompt_zh": "1920年代装饰艺术运动高定舞台时尚插画艺术海报，纯净哑光水粉平涂配极致精细金银细线工艺美学。极净午夜巴黎剧院丝绒蓝黑（#0E1726）平面底上，一位全新原创的9头身极度纤长优雅舞蹈女郎剪影回眸舒展，身着对称几何化孔雀祖母绿（#0F6B5E）与绯红（#C4283B）流苏华服，成百上千条精准平行的耀眼烫金（#D4AF37）细线流苏、太阳放射几何扇形羽纹与象牙白珍珠珠串沿同心弧线倾泻而下，双层极细 Deco 金线舞台框架，绝无臃肿写实肌理与 3D 塑料渲染，8K 博物馆印刷品质。",
+      "prompt_en": "1920s Paris Art Deco luxury theatrical fashion illustration poster artwork, flat matte velvet gouache and razor-fine metallic ink style. Against an immaculate midnight-blue (#0E1726) matte backdrop framed by double Deco gold hairlines (#D4AF37), an original ultra-elongated 9-head stylized dancer silhouette poses gracefully in architectural peacock emerald-green (#0F6B5E) and rich crimson (#C4283B) geometric planes. Hundreds of razor-sharp parallel gold-leaf tassels, radial fan plumes, and ivory pearl arcs (#F5EFE6) cascade cleanly, crisp screen-print flatness, 8k.",
+      "negative_prompt": "Harpers Bazaar exact cover, Symphony in Black panther replica, Erte Alphabet, Erte signature, 3d plastic render, thick oil impasto texture, sloppy watercolor bleed, cyberpunk neon, clunky anatomy, watermark"
+    },
+    "spatial_product": {
+      "form_language": "精品空间把拱形门廊与包厢隔断打造成‘金属流苏垂帘舞台’——成排极细镀金黄铜垂链吊挂弧形帘幕，墙面敷贴午夜蓝/祖母绿真丝天鹅绒硬包嵌细铜线框",
+      "materials": "午夜深蓝与祖母绿高档真丝天鹅绒硬包、精密镀金细黄铜流苏垂链、绯红绒布几何卡座与刻花水晶弧形壁灯",
+      "lighting_atmosphere": "2400K 极低奢华环境光配剧场级精准顶部小束聚光灯，把丝绒深色压入邃暗，独令金丝垂帘与珠宝陈列烁烁生辉"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻《黑衣交响曲》牵黑豹女郎原构图、《Harper's Bazaar》原杂志封面、《Alphabet》人体字母表及在世授权青铜雕（保护至 2060 年）",
+    "严禁退化成粗笨肥胖的 3D 塑料厚涂或肌肉写实油画感，丢失 9 头身剪影扁平丝网高级格调",
+    "严禁脱离太阳放射、同心圆弧和平行流苏几何律动胡乱堆涂杂乱碎花纹",
+    "严禁混用廉价荧光撞色替代高雅厚重的宝石蓝黑、祖母绿、绯红与冷暖烫金"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "阿尔丰斯·穆夏",
+      "role_split": "穆夏提供柔和甜美新艺术派曲线花环与圆拱背景秩序；埃尔特注入 1920s 极修长戏剧剪影、午夜蓝黑金线流苏与利落几何奢华感",
+      "use_case": "高定浪漫礼服系列发布大秀主视觉、高端节日复古沙龙联名礼盒"
+    },
+    {
+      "partner": "奥布里·比亚兹莱",
+      "role_split": "比亚兹莱提供锐利冷酷的哥特黑白极端负空间戏剧构图；埃尔特融入宝石祖母绿/绯红绒面平涂与精密金属金线高贵优雅",
+      "use_case": "奢华暗黑系沙龙香水包装、先锋歌剧与文学经典黑胶唱片封套"
+    },
+    {
+      "partner": "让·杜南",
+      "role_split": "埃尔特定戏剧华美人体动态插画与舞台幕框节奏；杜南赋予天然大漆镜面曜黑深度、碎蛋壳渐变光与实体浮雕金器载体",
+      "use_case": "1925 巴黎沙龙风顶奢腕表珠宝展厅、高端文化艺术跨界典藏匣"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "The Metropolitan Museum of Art — Art Deco & Costume Collections",
+      "institution": "The Met",
+      "url": "https://www.metmuseum.org/art/collection"
+    },
+    {
+      "title": "Victoria and Albert Museum (V&A) — Erté Drawings & Theatre Archive",
+      "institution": "V&A Museum",
+      "url": "https://www.vam.ac.uk/collections"
+    }
+  ],
+  "char_count": 5260,
+  "markdown_rel_path": "艺术家/04-装饰艺术运动/埃尔特.md"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "naoto-fukasawa",
+  "name": "深泽直人",
+  "english_name": "Naoto Fukasawa",
+  "aliases": [
+    "无意识设计之父",
+    "±0 创始人",
+    "日本民艺馆馆长",
+    "MUJI 核心设计顾问"
+  ],
+  "tier": "S",
+  "chapter": "第10章 后现代主义与多元化设计",
+  "movement": "极简工业设计 / 无意识设计 (Without Thought) / 当代民艺化器物",
+  "era": "1956–（活跃期 1980–至今）",
+  "copyright_level": "red",
+  "copyright_guardrail": "深泽直人仍在世，NAOTO FUKASAWA DESIGN及MUJI/±0/Maruni/KDDI合作权益受严格保护。严禁1:1复刻MUJI壁挂拉绳CD机、±0加湿器、Maruni广岛椅或Infobar手机原型，严禁出现MUJI/±0商标；仅抽象调用溶于行为的直观原型、连续大微圆角、温润哑光材质与零噪音克制配色。",
+  "one_liner": "舍弃一切炫技与多余按键，精准捕捉人类下意识身体直觉，让器物以温润磨砂与柔和微圆角静静溶于生活日常。",
+  "mood_tags": [
+    "静谧亲和",
+    "直觉本能",
+    "温润哑光",
+    "克制留白",
+    "归于日常"
+  ],
+  "form_tags": [
+    "无意识直觉原型",
+    "连续大微圆角",
+    "零接缝一体化外壳",
+    "素雅磨砂树脂与原木",
+    "消隐冗余按键"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "无意识直觉触发（Without Thought）：动作与开关融为人类下意识习惯与日常物体隐喻，不用看说明书便自然上手",
+    "极温润连续微圆角与亲肤磨砂表面：坚决消除锐利刮手倒角与廉价亮面塑料感，如溪水打磨卵石般亲切安心",
+    "不多不少（±0）谦逊美学：让器物如空气般安静退居生活背景，低对比浅暖灰米色调与天然原木温润互衬"
+  ],
+  "color_palette": [
+    {
+      "name": "无印磨砂米白",
+      "hex": "#F3F1EC",
+      "role": "绝对温润基底",
+      "usage": "带微微暖意的哑光纸浆/树脂主基底色，柔和零刺眼"
+    },
+    {
+      "name": "柔雾浅灰白",
+      "hex": "#D8D5CE",
+      "role": "体块过渡灰",
+      "usage": "产品磨砂表壳分面、UI温柔分层底色与微弱柔和阴影层"
+    },
+    {
+      "name": "广岛椅山毛榉原木",
+      "hex": "#C9B194",
+      "role": "生命暖感色",
+      "usage": "原生态浅色未过度涂漆木纹质感，中和纯工业品的冷静"
+    },
+    {
+      "name": "哑光树脂暖炭黑",
+      "hex": "#383838",
+      "role": "克制结构深灰",
+      "usage": "温润炭灰取代死黑用于电源线、小号品名参数与结构细槽"
+    },
+    {
+      "name": "克制漆红",
+      "hex": "#A8382B",
+      "role": "点睛生机色",
+      "usage": "极小面积出现的日式陶釉棕红点睛按键或关键交互指示"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Regular/Light",
+      "兰亭黑或苹方常规细体",
+      "宽裕行距安静呼吸"
+    ],
+    "latin": [
+      "Helvetica Neue Regular/Light",
+      "Avenir",
+      "Univers"
+    ],
+    "notes": "去掉促销喧哗口号，只用小号灰黑细体陈述材质、克重与直观操作提示"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "固定机位微距静物观察配以极缓柔平滑推镜（Whisper-Slow Dolly），捕捉人手极自然顺手完成放置与轻触的仪式瞬间",
+      "lighting_mood": "上午九点透进白纱窗帘的散射自然日光（Warm Morning Diffused Daylight），勾勒柔和低对比灰白过渡影子",
+      "motion_texture": "纤细柔和的水雾漂浮、纱帘随风轻拂、树影在素墙面上极缓滑动与指尖轻按哑光硅胶的微弹性形变",
+      "pacing": "静音缓慢的 4–6 秒治愈级自然长镜头衔接，零剪辑冲击感",
+      "prompt_zh": "日系极简工业设计与无意识美学短片，缓推微距镜头。上午温和日光透入白纱窗，浅色山毛榉原木桌角摆放全新原创极简哑光米白圆润日常桌面器物（连续大微圆角、零多余按钮），人手下意识轻触边缘凹槽，暖光无声亮起。类陶瓷微磨砂质感搭配浅灰素墙与晃动树影，安静治愈 4K 电影摄影。",
+      "prompt_en": "Japanese minimalist 'Without Thought' product film, whisper-slow macro dolly shot. Morning light through sheer white curtains illuminates a pale beechwood table with an original seamless matte off-white desk object featuring soft rounded corners. A casual hand naturally triggers an intuitive curved indent, casting a gentle warm glow. Velvety matte finish, serene warm grey plaster wall, peaceful 4k cinema."
+    },
+    "ui_web": {
+      "aesthetic_direction": "零认知负担行为交互界面（Zero-Cognitive-Load UI）：消解复杂按钮堆砌，采用自然物理隐喻滑块与大微圆角米白温润面板",
+      "layout_rules": "高比例米白呼吸留白、18px 统一致柔连续圆角面板、用极其柔和的明度微差替代锐利边框线",
+      "micro_interaction": "模拟实体物理阻尼拨片与细腻回弹，柔和无噪点状态过渡，零闪烁高饱和警报动效",
+      "css_tokens": "--nf-bg-warm-white: #F3F1EC; --nf-surface-mist: #E7E4DC; --nf-wood-beech: #C9B194; --nf-text-charcoal: #383838; --nf-accent-urushi: #A8382B; --nf-font-sans: 'Helvetica Neue', 'PingFang SC', 'Source Han Sans CN', sans-serif;",
+      "best_for": [
+        "智能家居温控与中控 App",
+        "睡眠助眠与正念冥想应用",
+        "日式美学家居买手电商",
+        "纯净极简生活记录工具"
+      ]
+    },
+    "poster_brand": {
+      "composition": "画面 65% 为光线柔和的器物圆角局部大特写与素雅阴影，留白角落安静安放两行小号炭灰细黑体参数，零喧哗口号",
+      "craft_finish": "原色未漂白甘蔗渣环保压模纸浆盒（Molded Pulp）或带微绒肤感的天然棉纸，仅在启合处设计一个直觉拇指压凹盲压引导位",
+      "brand_fit": [
+        "居家洗护与天然香氛",
+        "极简日用小家电",
+        "精品保温水具",
+        "茶席器具与素雅文房手账"
+      ],
+      "brief_template": "为[品牌/产品]打造抽象无意识美学环保包装（严禁复刻 MUJI/±0 既有商业产品外形或商标）：采用边缘呈大微圆角的一体成型本色米白压模纸浆外盒，盒身在启合点设符合拇指本能推力的凹痕盲压位，正面仅配温和炭灰小号黑体陈述基本属性。"
+    },
+    "ai_image": {
+      "prompt_zh": "日本无意识极简工业设计静物摄影，全新原创的极简哑光米白色日常桌面小电器或温润家居单品，通体无缝连续流线配以非常圆润亲和的大微圆角，表面细腻如同仿陶瓷微磨砂触感，毫无多余装饰按钮，静卧在天然浅色山毛榉原木桌一隅，背景为柔和暖灰素墙，清晨纱窗散射柔光拉出细腻低对比暖影，日系现代民艺用之美，写实胶片感 8K。",
+      "prompt_en": "Japanese minimalist industrial design photography, an original seamless matte off-white daily home object featuring ultra-smooth continuous superellipse rounded edges and fine velvety ceramic-matte texture, devoid of superfluous flash or decorative buttons. Resting naturally on a light beechwood table corner against a serene warm mist-grey plaster wall under soft diffused morning light, modern folk craft warmth, 8k.",
+      "negative_prompt": "MUJI wall-mounted CD player, Plus Minus Zero donut humidifier, Maruni Hiroshima chair, KDDI Infobar, MUJI logo, chrome reflection, sharp razor box corners, neon RGB glow, complex button grid, clutter, high contrast dark mood"
+    },
+    "spatial_product": {
+      "form_language": "扶手、门把、展台边缘统一做顺滑到不伤手腕的连续圆角倒角，产品安静融入原木、棉麻日常家居切片之中，不用玻璃展柜隔绝人手触碰",
+      "materials": "细微磨砂再生 PP/ABS 树脂、未重度上漆浅色山毛榉或白橡木、柔光磨砂玻璃、素烧陶土与天然棉麻",
+      "lighting_atmosphere": "2700K–3500K 晨间或傍晚级柔和漫射暖光，避开刺眼射灯硬光，用低反差天鹅绒柔和浅影包裹曲线"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻 MUJI 壁挂拉绳 CD 机、±0 甜甜圈加湿器、Maruni 广岛椅、KDDI Infobar 原造型及 MUJI/±0 官方商标",
+    "严禁退化成尖角刮手、冷漠僵硬的亮面高反光白塑料几何死方盒",
+    "严禁为了追求形式极简而把必要指引藏得无影无踪，导致“必须靠猜才能开机”的反人类体验",
+    "严禁引入荧光霓虹高对比撞色或喧宾夺主的狂野电音视觉噪音"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "迪特·拉姆斯",
+      "role_split": "拉姆斯定德国精密比例网格与清晰功能分段秩序；深泽定极其亲肤的圆润轮廓与直观日常行为交互隐喻",
+      "use_case": "旗舰级极简客厅音响系统、高端医疗康养家用监测设备"
+    },
+    {
+      "partner": "原研哉",
+      "role_split": "原研哉定“白与空”的哲学留白氛围、微触觉纸纤维平面包装；深泽直人定实体器物零学习成本圆润造型",
+      "use_case": "高品质全套东方生活美学品牌（电商数字界面 + 包装 + 器物全链路）"
+    },
+    {
+      "partner": "汉斯·瓦格纳",
+      "role_split": "瓦格纳定经典实木力学骨感与榫卯结构尊严；深泽定现代人体工学连续曲面打磨与日常无压亲和度",
+      "use_case": "当代东方人文实木座椅、精品禅意度假村客房家具体系"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "NAOTO FUKASAWA DESIGN 官方网站与作品年表",
+      "institution": "Naoto Fukasawa Design",
+      "url": "https://naotofukasawa.com/"
+    },
+    {
+      "title": "MoMA Collection — Naoto Fukasawa Industrial Design",
+      "institution": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 5062,
+  "markdown_rel_path": "艺术家/10-后现代与多元化设计/深泽直人.md"
+}

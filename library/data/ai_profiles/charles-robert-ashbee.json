@@ -1,0 +1,168 @@
+{
+  "id": "charles-robert-ashbee",
+  "name": "查尔斯·罗伯特·阿什比",
+  "english_name": "Charles Robert Ashbee",
+  "aliases": [
+    "C. R. Ashbee",
+    "手工艺行会创始人",
+    "孔雀胸针与现代英国银器大师",
+    "Essex House Press 创始人"
+  ],
+  "tier": "S",
+  "chapter": "第02章 工艺美术运动",
+  "movement": "工艺美术运动 (Arts and Crafts Movement) / 合作社行会实践 / 爱德华时代先锋银艺珠宝",
+  "era": "1863–1942（活跃期 1888–1930）",
+  "copyright_level": "green",
+  "copyright_guardrail": "查尔斯·罗伯特·阿什比逝于1942年已逾80年，其生前银器珠宝及手工艺行会美学风格与独立历史原作均已全面进入国际公有领域（Public Domain）。可自由调用手锤银留白、纤细环形线把与孔雀绿松石蛋面镶嵌语言；仅勿直接挪用现代博物馆附带独立版权的馆藏实物摄影原片商用。",
+  "one_liner": "带领手工艺行会迁入田园乡村，用 85% 温润手锤素银留白、纤细环形银丝与孔雀绿松石蛋面宝石，重塑灵动轻盈的现代银艺与珠宝。",
+  "mood_tags": [
+    "灵动清雅",
+    "田园乌托邦",
+    "宝石手造",
+    "银光微温",
+    "诗意革新"
+  ],
+  "form_tags": [
+    "细银丝镂空孔雀扇尾",
+    "手锤微凹银质杯碗",
+    "蛋面素切宝石包镶",
+    "纤细三岔流线杯柄",
+    "新艺术过渡植物弧线"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "85/15 手锤素银大留白：坚决剥离维多利亚笨重雕花，保留如月光微澜般细匀的手工圆锤浅坑表面（Planishing），仅在结构交汇点嵌入少量宝石点睛",
+    "纤细通透环形银丝耳把：从饱满器身向外轻巧拉出两道富有弹性与空气穿行感的弧形银丝把手或孔雀翎羽扇框，彻底轻量化金属体量",
+    "天然蛋面素切与不完美珠贝：舍弃机械切割耀眼钻面，只用弧面光滑温润的绿松石脉矿、蛋白石、半透青蓝珐琅配不规则巴洛克珍珠"
+  ],
+  "color_palette": [
+    {
+      "name": "手锤亮银金属本色",
+      "hex": "#CFD6DC",
+      "role": "绝对主导基调",
+      "usage": "温和漫射月光微澜般的手工圆锤浅凹银面基调"
+    },
+    {
+      "name": "孔雀石绿松石珐琅",
+      "hex": "#2E8B8A",
+      "role": "灵魂自然亮色",
+      "usage": "带着矿脉或清澈半透明釉光的绿松石与景泰蓝珐琅焦点"
+    },
+    {
+      "name": "孔雀翎尾宝石靛蓝",
+      "hex": "#1F3A5F",
+      "role": "深邃对比宝石色",
+      "usage": "孔雀蓝蛋白石与深靛珐琅，深化珠宝的贵族幽深感"
+    },
+    {
+      "name": "淡金丝线镶爪金",
+      "hex": "#C9A45C",
+      "role": "珍贵细线骨骼",
+      "usage": "温柔淡雅的 15K/18K 古金线框与蛋面宝石包镶爪边"
+    },
+    {
+      "name": "埃塞克斯手工棉纸白",
+      "hex": "#F2EFE9",
+      "role": "典籍展陈留白",
+      "usage": "温暖洁净的手工棉纸底，极佳衬托冷银清辉与青绿宝石"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源宋体 Light/Regular 搭配方正聚珍新仿",
+      "辅以极细淡金或银丝几何外框点缀"
+    ],
+    "latin": [
+      "Caslon Old Face",
+      "Garamond",
+      "Centaur"
+    ],
+    "notes": "用极细发丝弧线（SVG Hairline Arcs）牵连版面留白，尽显银丝手工的轻盈呼吸感"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极近距微距缓慢绕行手锤纯银碗表面柔光，接纤细环形银丝耳把滑升定格于蛋面绿松石与巴洛克珍珠核心",
+      "lighting_mood": "科茨沃尔德乡村老石屋工坊晨间清澈漫射窗口光，纯洁宁静毫无工业尘嚣感",
+      "motion_texture": "细银丝线弯折出富有弹力的优雅曲线、半透明青蓝珐琅闪烁清冷透亮水光、巴洛克异形珍珠随角度转动泛起柔晕",
+      "pacing": "清灵婉约、仿佛竖琴与田园长笛交织的 3.5–5 秒精致长镜头过渡",
+      "prompt_zh": "英国工艺美术运动先锋银器与艺术珠宝诗意短片，极清微距缓慢环绕特写推镜。在铺有温和埃塞克斯手工棉纸白（#F2EFE9）老木工坊台面上，静静陈列着全新原创设计的田园极简流线纯银艺术器皿（严禁复刻阿什比孔雀胸针等馆藏既有单品）——碗身呈现细腻温润的手锤亮银（#CFD6DC）微凹坑肌理，零繁冗雕花，两侧伸出极其纤细柔韧的环形细银丝弧线把手，并嵌入淡金包边（#C9A45C）蛋面切割天然孔雀绿松石（#2E8B8A）、深靛蛋白石与巴洛克异形珍珠，科茨沃尔德柔净晨光扫过银光与宝石清辉，8K 微距实拍电影质感。",
+      "prompt_en": "British Arts and Crafts silverwork and artisanal jewelry poetic film, ultra-sharp macro orbit shot. On handmade cotton paper (#F2EFE9) over an oak countryside bench sits an original minimalist hand-wrought silver vessel featuring softly planished hammered surfaces (#CFD6DC) completely free of Victorian clutter. Delicate springy loop wire handles and pale-gold wirework (#C9A45C) frame luminous cabochon-cut turquoise matrix (#2E8B8A), deep sapphire enamel (#1F3A5F), and an organic baroque pearl under serene Cotswolds morning window light, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "英伦手造银艺沙龙与轻奢微光交互站：棉纸柔白铺底搭配微金属银灰分层，极细弧线框架牵引内容，核心聚焦绿松石蓝绿圆珠交互点",
+      "layout_rules": "85% 宽裕留白空间、极细淡金发丝弧线牵连元素结构、蛋面大圆角交互徽章与柔和微阴影",
+      "micro_interaction": "悬停时细银/淡金线条沿边丝滑流光勾勒，点击按钮宛如触及温润蛋面绿松石般荡出一圈清透青蓝水晕光波",
+      "css_tokens": "--ca-cotton-white: #F2EFE9; --ca-silver-hammered: #CFD6DC; --ca-peacock-teal: #2E8B8A; --ca-sapphire-indigo: #1F3A5F; --ca-pale-gold: #C9A45C; --ca-font-serif: 'Caslon', 'Garamond', 'Source Han Serif CN', serif;",
+      "best_for": [
+        "独立设计师纯银与艺术珠宝品牌官网",
+        "英伦田园高定香氛与草本茗茶电商",
+        "手工出版书店与设计博物馆周边站",
+        "小众美学陶瓷银器生活馆"
+      ]
+    },
+    "poster_brand": {
+      "composition": "85% 纯洁棉白保留呼吸感，正中用纤细冷烫银与淡金双弧线勾勒抽象环形耳饰或羽翎线骨，重心嵌一枚光亮高凸仿蛋面绿松石圆点",
+      "craft_finish": "无涂塑料膜的 350g 纯棉纸特种盒面，采用带微观锤击浅坑肌理的冷烫微凸银箔工艺，点睛圆点叠加高隆起滴胶厚光局部 UV 模拟蛋面绿松石触感",
+      "brand_fit": [
+        "独立设计师珠宝与银饰礼盒",
+        "高定精致英伦下午茶礼盒",
+        "小众艺术沙龙香氛",
+        "高端伴手礼与结婚定制喜礼"
+      ],
+      "brief_template": "为[品牌/产品]打造行会手锤银艺风礼盒（严禁复刻阿什比孔雀胸针及馆藏既有银碗造型）：选用埃塞克斯棉纸白特种厚卡（#F2EFE9），正面85%极净留白，中心以带细微锤击坑反光的冷烫银（#CFD6DC）与淡金细线（#C9A45C）压印全新原创对称环状流线弧饰，核心处施高隆起厚亮滴胶UV印就一颗深青绿松石圆珠焦点。"
+    },
+    "ai_image": {
+      "prompt_zh": "1900年代初英国工艺美术运动先锋手工银艺与艺术珠宝微距产品摄影，查尔斯·罗伯特·阿什比田园行会手造美学体现。埃塞克斯手工棉纸白（#F2EFE9）铺就的老实木桌面之上，展示一只全新原创设计的极其轻盈优雅的纯银高脚果盘或双耳小壶（严禁复刻阿什比孔雀胸针及馆藏原款）：主体表面呈现月光波纹般细腻温润的手工圆锤浅凹坑亮银（#CFD6DC）肌理，无繁琐巴洛克浮雕，两侧轻巧弯出两道极具韧性与通透感的纤细银丝环形把手，顶部及扇形交汇处包镶着淡金边框（#C9A45C）光滑蛋面天然绿松石（#2E8B8A）与深靛蛋白石配巴洛克异形珍珠，柔和乡村窗户晨光映射银面柔光，8K 博物馆收藏级写实微距。",
+      "prompt_en": "Turn-of-the-century British Arts and Crafts silverwork and artisanal jewelry macro photograph evoking Guild of Handicraft elegance. On handmade cotton paper (#F2EFE9) atop an oak table rests an original graceful hand-wrought silver pedestal bowl or twin-handled vessel with soft hand-planished dimpled hammer marks (#CFD6DC), free of heavy Victorian ornament. Ultra-slender swept loop wire handles and pale-gold bezel wirework (#C9A45C) highlight luminous cabochon turquoise matrix (#2E8B8A), deep sapphire enamel (#1F3A5F), and an organic baroque pearl under soft morning window light, 8k.",
+      "negative_prompt": "exact Ashbee peacock brooch replica, heavy ornate Victorian embossed baroque silver, cheap chrome plastic, shiny faceted diamond blitz, dark cyber neon, rusty steampunk junk, blurry"
+    },
+    "spatial_product": {
+      "form_language": "摒弃笨重冷硬全封闭高柜，在粗石灰浅墙与英国老橡木背景下用极其纤细的拉丝银色/白铜金属弧线环架陈列产品，偶嵌亮光烧制绿松石珐琅饰牌与手锤金属小托盘",
+      "materials": "本色浅色乡村石灰墙、手工轻敲磨砂纯银或白铜细框、绿松石蓝绿高温珐琅/陶瓷嵌片、异形珍珠贝壳及英国浅橡木",
+      "lighting_atmosphere": "3500K 清新透亮乡村工坊高窗漫射自然光，配局部柔和微距点光凸显手锤面细微水光与宝石内在晕彩"
+    }
+  },
+  "anti_patterns": [
+    "严禁退化成雕满繁缛大玫瑰、沉重浮夸的维多利亚暴发户式镀银大器皿",
+    "严禁在镶嵌中使用刺眼媚俗的现代工厂刻面人造水钻，务必坚守蛋面素切与自然矿脉宝石",
+    "严禁将细腻均匀温润的手工锤光（Planishing）做成粗糙破烂的大锤坑废铁块",
+    "严禁直接商用现代博物馆带独立摄影版权的馆藏实物高分辨率摄影原图"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "勒内·拉利克",
+      "role_split": "阿什比提供田园清新纯银留白、环形线把与绿松石蛋面质朴灵性；拉利克注入法式唯美透亮磨砂蛋白石玻璃与蜻蜓羽翅幻梦感",
+      "use_case": "顶级自然主义高定珠宝与艺术香水瓶全案设计"
+    },
+    {
+      "partner": "约瑟夫·霍夫曼",
+      "role_split": "霍夫曼定维也纳工坊 1:1 严整白色透空方格金属秩序与端方比例；阿什比软化边缘为温柔手锤面并嵌入孔雀绿松石与异形珍珠",
+      "use_case": "现代极简高级手工银器餐茶具系列、轻奢设计师首饰精品空间"
+    },
+    {
+      "partner": "威廉·莫里斯",
+      "role_split": "莫里斯定英国田园草木精神底座与古典手工印刷排印法则；阿什比将平面繁茂卷草轻盈立体化为微风吹拂的银丝绿松石器物首饰",
+      "use_case": "英伦百年手工艺复兴生态品牌、田园美学文创跨界全系列"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Victoria and Albert Museum (V&A) — C. R. Ashbee & Guild of Handicraft",
+      "institution": "V&A Museum",
+      "url": "https://www.vam.ac.uk/collections"
+    },
+    {
+      "title": "The Metropolitan Museum of Art — Arts and Crafts Metalwork",
+      "institution": "The Met",
+      "url": "https://www.metmuseum.org/art/collection"
+    }
+  ],
+  "char_count": 5780,
+  "markdown_rel_path": "艺术家/02-工艺美术运动/查尔斯·罗伯特·阿什比.md"
+}

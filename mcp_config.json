@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "artlib": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/mcp-server.mjs"
+      ],
+      "tools": {
+        "search_masters": {
+          "eager": true
+        },
+        "get_master_style": {
+          "eager": true
+        },
+        "mix_two_masters": {
+          "eager": true
+        },
+        "design_brief_planner": {
+          "eager": true
+        },
+        "craft_safe_image_prompt": {
+          "eager": false
+        },
+        "list_chapters": {
+          "eager": false
+        },
+        "rebuild_art_library": {
+          "eager": false
+        }
+      }
+    }
+  }
+}

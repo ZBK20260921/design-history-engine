@@ -1,0 +1,169 @@
+{
+  "id": "charles-rennie-mackintosh",
+  "name": "查尔斯·雷尼·麦金托什",
+  "english_name": "Charles Rennie Mackintosh",
+  "aliases": [
+    "麦金托什",
+    "查尔斯·麦金托什",
+    "CRM",
+    "Charles Rennie Mackintosh"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "英国/苏格兰格拉斯哥学派（Glasgow Style）",
+  "era": "1868-1928（巅峰期 1896-1910）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1928年逝世已逾95年），极简垂直格栅比例、黑白粉紫配色系统与平面字体美学全面可安全商用；实体家具工业量产应避开1:1复制现代受权复刻商品。",
+  "one_liner": "苏格兰格拉斯哥学派灵魂，将日本禅宗障子空间留白与极度瘦长垂直直线熔为一炉，在黑白冷峻格栅中藏入一朵温柔丁香紫玫瑰。",
+  "mood_tags": [
+    "诗意冷峻",
+    "东方禅意",
+    "高挑孤傲",
+    "黑白静谧",
+    "浪漫克制"
+  ],
+  "form_tags": [
+    "1:3极端修长垂直线",
+    "日式障子格栅光影",
+    "高背屏风椅子雕塑",
+    "几何格拉斯哥玫瑰"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "1:3极端垂直修长比例：窗格、门框、椅背与字形全部拔高拉瘦，确立向天际伸展的孤傲张力",
+    "日本障子屏风空间渗透：用高大垂直黑木格栅切割漫射天光并软性分隔空间",
+    "90%黑白极净禅意主导：柳树茶室哑光白墙碰撞黑檀染色橡木，构造绝对静默呼吸感",
+    "10%克制几何格拉斯哥玫瑰：仅在冷静直线顶端或中心点缀一朵高度抽象的粉紫玫瑰，严禁泛滥",
+    "刚硬石墙与纤细内构反差：厚重石材护壳包裹内部轻盈透光的木构与彩色玻璃灵魂"
+  ],
+  "color_palette": [
+    {
+      "name": "柳树茶室白",
+      "hex": "#F3F1EC",
+      "role": "禅意留白底色",
+      "usage": "用于哑光白粉墙、大面积纸张负空间与静默呼吸基底，占约45%"
+    },
+    {
+      "name": "黑檀木墨",
+      "hex": "#18171A",
+      "role": "垂直格栅主色",
+      "usage": "用于高背椅、垂直细木框架、铅条线与排版核心墨色，占约35%"
+    },
+    {
+      "name": "格拉斯哥丁香紫",
+      "hex": "#9E849F",
+      "role": "灵魂诗意冷紫",
+      "usage": "用于玫瑰瓣影、微透彩玻与UI悬停激活，面积必须严格克制"
+    },
+    {
+      "name": "几何粉玫瑰",
+      "hex": "#D9A7B0",
+      "role": "温柔情绪焦点",
+      "usage": "在黑白冷空间中唯一闪烁的粉嫩诗意微光，不超过5%"
+    },
+    {
+      "name": "莫兰迪苔灰绿",
+      "hex": "#768274",
+      "role": "植物茎叶过渡色",
+      "usage": "用于垂落直茎线条与柔和灰绿装饰细木"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正风雅宋（纵向瘦长微调）",
+      "汉仪文黑纤细版",
+      "瘦高竖排细宋体"
+    ],
+    "latin": [
+      "Mackintosh Lettering",
+      "Cormorant Garamond Narrow",
+      "Cinzel"
+    ],
+    "notes": "字母竖画极度修长、常将横杠故意拔高或拉低以强化纤细孤傲感，字间距拉开显高冷。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极静定机位长景别构图，或透过垂直黑木格栅缝隙极缓慢穿过推镜（Vertical Lattice Probe）",
+      "lighting_mood": "4800K 清冷柔和北窗漫射天光（Cool Northern Daylight），穿过格栅在白墙投下修长整齐灰黑线条影",
+      "motion_texture": "黑檀木哑光直纹、灰泥粉墙触感、垂直金属细吊灯极微摇曳，完全无浮躁花哨粒子",
+      "pacing": "极度克制自带留白气口的诗意节奏（4-6秒/镜），擅用垂直格栅划屏过渡",
+      "prompt_zh": "查尔斯·雷尼·麦金托什格拉斯哥诗意建筑美学分镜，极简纯洁的柳树茶室白粉墙室内空间，极具日本禅宗障子屏风韵味的极度瘦长垂直黑檀木格栅与高背希尔住宅椅，4800K 清冷柔和北窗漫射天光穿透木格栅投下整齐修长的几何影子，在90%黑白灰极净构图中唯一点缀一抹克制的丁香紫与粉玫瑰玻璃微光，极端1:3修长构图比例，极慢静谧穿行推镜，冷峻孤傲而深藏温柔。",
+      "prompt_en": "Charles Rennie Mackintosh Glasgow Style cinematography, serene minimalist Willow Tea Rooms white walls interior, extreme vertical rectilinear proportions featuring ebonized black oak Hill House high-backed lattice chairs and Japanese shoji-inspired wooden screens, 4800K cool diffused northern daylight casting crisp elongated linear shadows, 90% austere monochrome palette punctuated by a single delicate stylized lavender-and-pink Glasgow rose glass accent, slow contemplative tracking shot, poetic restraint."
+    },
+    "ui_web": {
+      "aesthetic_direction": "禅意高挑白黑排版 UI：温暖茶室白底、1px 高瘦垂直黑线栅格、瘦高竖向混排标题与微弱丁香紫玫瑰焦点",
+      "layout_rules": "偏好窄高瘦长卡片与不对称垂直分隔栏，保留大块白墙静默空间，绝不使用圆润胖卡片",
+      "micro_interaction": "日式障子拉门般无声平稳 cubic-bezier(0.22, 1, 0.36, 1)，悬停局部徽章微弱点亮丁香紫光",
+      "css_tokens": ":root { --bg-tea-white: #F3F1EC; --bg-chalk: #FAF9F6; --ink-ebony: #18171A; --ink-moss: #768274; --accent-lavender: #9E849F; --accent-rose: #D9A7B0; --border-shoji: 1px solid rgba(24, 23, 26, 0.22); --radius-rectilinear: 0px; --ease-shoji: cubic-bezier(0.22, 1, 0.36, 1); }",
+      "best_for": [
+        "新中式禅意精品茶饮与陶瓷官网",
+        "独立高定女装设计师品牌站",
+        "极简文艺出版社与艺术杂志",
+        "独立香氛与疗愈品牌官网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "1:3 细长竖构图首选：以几根顶天立地的极细黑线竖向割开纯净白纸底，顶端唯一嵌一颗抽象紫粉几何玫瑰",
+      "craft_finish": "300g+ 素白粗纹棉纸或亚麻纸，黑线做哑光黑烫或微凸UV，紫粉玫瑰做微珠光专色配精细击凸",
+      "brand_fit": [
+        "细长瓶高冷香水",
+        "高山清茶细长礼盒",
+        "独立先锋舞台剧与书展海报",
+        "极简女装吊牌与画册"
+      ],
+      "brief_template": "以麦金托什格拉斯哥诗意极简风格构建设计：严守1:3高挑修长垂直比例，90%篇幅以茶室哑光白与黑檀木垂直栅格线条定调，融入日式障子屏风静谧光影感，全局只在一处核心节点点缀一朵抽象几何化丁香紫粉玫瑰，字形拔高瘦削。"
+    },
+    "ai_image": {
+      "prompt_zh": "查尔斯·雷尼·麦金托什格拉斯哥学派装饰与建筑美学，极端拉长高挑的1:3垂直直线比例，结合日本禅宗障子屏风精神的黑色檀木格栅与高背椅子雕塑，大面积静谧纯洁的哑光白墙留白，90%黑白对比秩序中仅在顶端或中心点缀一颗抽象几何化的格拉斯哥丁香紫粉玫瑰与苔灰绿细茎，柔和清冷的自然漫射天光投下修长垂直线影，冷峻、诗意而克制的现代设计前夜美学。",
+      "prompt_en": "In the style of Charles Rennie Mackintosh, Glasgow Style architectural and graphic aesthetic, extreme elongated 1:3 vertical rectilinear proportions, ebonized black oak lattice grids and iconic Hill House high-backed silhouette against tranquil pure white plaster walls, Japanese shoji screen spatial calm and diffused cool northern light, 90% austere black-and-white minimalism punctuated by one stylized geometric lavender-and-dusty-pink Glasgow rose with sage green stems, poetic restraint.",
+      "negative_prompt": "lush messy jungle vines, overly saturated warm orange gold, chubby short wide proportions, baroque ornate clutter, glossy plastic 3d render, cheap bright hot pink"
+    },
+    "spatial_product": {
+      "form_language": "瘦长直立木格栅屏风式家具、超高背线条隔断椅与柔和微弧背板相结合",
+      "materials": "哑光熏黑橡木（显露木纹）、白色石灰抹灰墙、细窄铅条淡紫/银灰彩绘玻璃、手工敲打白铁金属灯饰",
+      "lighting_atmosphere": "静谧微冷的东方禅意书房与艺术茶室氛围，靠高窗柔和天光穿透过木格网投射修长秩序线影"
+    }
+  },
+  "anti_patterns": [
+    "满屏涂抹粉红与紫罗兰色导致失去高冷禅意变成俗气婚庆风",
+    "设计出矮胖敦实或大圆角软萌比例，背离1:3瘦长垂直张力",
+    "把熏黑橡木画成反光亮黑塑料，失去天然木纹温度"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "郑曼陀",
+      "role_split": "麦金托什控1:3垂直格栅与黑白极简骨架 70% / 郑曼陀控清润东方粉桃柔焦人物肌理 30%",
+      "use_case": "高级东方禅意茶饮大片、高冷新中式美妆视觉"
+    },
+    {
+      "partner": "奥布里·比亚兹莱",
+      "role_split": "麦金托什控垂直空间与格栅架构 70% / 比亚兹莱控极端纯黑钢笔单线细节 30%",
+      "use_case": "先锋文艺电影海报、独立文学出版物与暗黑诗歌空间"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "格拉斯哥大学亨特利安博物馆（麦金托什故居）",
+      "institution": "The Hunterian, University of Glasgow",
+      "url": "https://www.gla.ac.uk/hunterian"
+    },
+    {
+      "title": "查尔斯·雷尼·麦金托什学会",
+      "institution": "CRM Society",
+      "url": "https://www.crmsociety.com"
+    },
+    {
+      "title": "柳树茶室历史信托馆藏",
+      "institution": "Willow Tea Rooms Trust",
+      "url": "https://www.willowtearoomstrust.org"
+    }
+  ],
+  "char_count": 5616,
+  "markdown_rel_path": "艺术家/03-新艺术运动/查尔斯·雷尼·麦金托什.md"
+}

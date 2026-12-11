@@ -1,0 +1,167 @@
+{
+  "id": "massimo-vignelli",
+  "name": "玛西莫·维涅里",
+  "english_name": "Massimo Vignelli",
+  "aliases": [
+    "纽约地铁图与导视总设计师",
+    "Unigrid 之父",
+    "《维涅里设计法则》作者",
+    "Unimark 联合创始人"
+  ],
+  "tier": "S",
+  "chapter": "第11章 当代与可持续数字设计",
+  "movement": "现代主义企业识别系统 / 模块化信息架构 (Unigrid) / 城市公共导视系统",
+  "era": "1931–2014（活跃期 1957–2014）",
+  "copyright_level": "red",
+  "copyright_guardrail": "玛西莫·维涅里于2014年逝世（保护至2084年），RIT Vignelli Center及MTA/NPS/AA/Knoll权益严格受保护。严禁1:1复刻1972纽约地铁原图、美国国家公园既有折页成品、American Airlines鹰标或Knoll商标；仅抽象调用黑粗顶栏Unigrid网格、45°/90°电路拓扑信息线图、黑底白字彩色正圆导视与寥寥经典字体规范。",
+  "one_liner": "秉持‘设计是一体的’，以寥寥经典字体、Unigrid 黑色粗顶栏栅格与 45°/90° 电路线图构筑永恒清晰的现代公共信息秩序。",
+  "mood_tags": [
+    "理性隽永",
+    "公共秩序",
+    "精准隽雅",
+    "语义清晰",
+    "意式智性"
+  ],
+  "form_tags": [
+    "45°/90° 电路拓扑线网",
+    "Unigrid 黑色粗顶栏模块",
+    "黑底白字彩色正圆导视",
+    "寥寥经典字体严格规范",
+    "极高反差红白黑秩序"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "寥寥经典字体铁律（The Vignelli Canon）：严禁胡乱堆砌新奇字体，仅凭 Helvetica/Bodoni 配以 10:1 尺差对比与黑色横线分隔创造永恒优雅",
+    "Unigrid 黑顶冠栏模块化架构：顶层设厚重实心纯黑标题横带，下以 1px 细黑线划出严整栏目，确保系列百件衍生品一眼归属同一系统",
+    "45°/90° 抽象电路拓扑信息美学：路径图只允许 0°、90° 及 45° 清晰折线与等距间隙，配以黑底白字高对比度三原色正圆数字节点"
+  ],
+  "color_palette": [
+    {
+      "name": "地铁导视与黑顶条绝对黑",
+      "hex": "#121212",
+      "role": "统领权重底色",
+      "usage": "Unigrid 黑色冠栏、黑底白字导视灯箱及 Stendig 巨型数字暗底"
+    },
+    {
+      "name": "现代主义纯白网格底",
+      "hex": "#FFFFFF",
+      "role": "最高对比正底",
+      "usage": "洁白印刷纸面与反白字形，提供无懈可击的极高清晰度"
+    },
+    {
+      "name": "经典红线/美航现代红",
+      "hex": "#E32619",
+      "role": "清晰功能色标",
+      "usage": "主干线电路线网色、高对比重点正圆节点徽章与视觉重音"
+    },
+    {
+      "name": "地铁蓝线与理性蓝",
+      "hex": "#0057A8",
+      "role": "系统秩序色标",
+      "usage": "冷静清晰的轨道干线蓝与严谨企业系统识别主色"
+    },
+    {
+      "name": "高可见交通导视黄",
+      "hex": "#F5B800",
+      "role": "亮眼辅助节点",
+      "usage": "黑底导视上极度醒目的三原色正圆字母标与辅助节点高亮"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Bold/Regular（严密系统信息）搭配思源宋体 Bold（意式典雅现代衬线对照）"
+    ],
+    "latin": [
+      "Helvetica (Neue Haas Grotesk)",
+      "Bodoni",
+      "Century Expanded（全库严格限用经典款）"
+    ],
+    "notes": "靠 1pt/4pt/16pt 粗细实线分隔信息层级与极大比例数字反差打造权威视觉张力"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "精密正交水平推镜追踪 45°/90° 电路线图动态延展，穿插黑底白字搪瓷导视牌横移与黑白巨型日历卡点翻页",
+      "lighting_mood": "通透理性的洁净美术馆白昼散射光与地下灯箱黑底发光牌高对比恒定照明，零油腻眩光与虚影",
+      "motion_texture": "红蓝黄三色等宽轨道沿 0/45/90 度严整生长锁定彩色正圆编号标、巨型无衬线黑白数字如裁纸机般精准卡入网格",
+      "pacing": "如瑞士机械表及巴赫赋格般严格精确的 1-2-4 网格卡点硬切节奏",
+      "prompt_zh": "现代主义信息架构与城市导视美学动态图形大片，精密正交推镜。纯白（#FFFFFF）现代信息图画布上，红（#E32619）、蓝（#0057A8）、黄（#F5B800）等宽平行轨道如印刷电路般以严格0度、90度与45度圆润转角顺滑生长并锁定彩色正圆数字节点，顶栏统领纯黑冠带（#121212）配靠左白色 Helvetica 粗体。随后切换黑底搪瓷公共导视牌与黑白巨型日历翻页，8K 锐利矢量电影质感。",
+      "prompt_en": "Modernist information architecture motion design film, precision orthogonal tracking shot. Across an infinite pure white (#FFFFFF) Unigrid surface, crisp equal-width lines in red (#E32619), blue (#0057A8), and yellow (#F5B800) grow like an elegant circuit diagram strictly along 0, 90, and 45-degree angles, locking onto solid circular numbered badges beneath a bold black top header band (#121212) with tight white Helvetica typography. Cuts cleanly to black enamel signage and bold black-white oversized calendar flips, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "Unigrid 模块化设计规范与文档官网（Unigrid System UI）：顶栏黑带统御、1px 细黑线严整分隔栅格与极大尺度数字导览",
+      "layout_rules": "零像素锐利方角、严守 4px/8px 绝对基线对齐网格、禁用半透明磨砂与软浮层阴影，以正圆色标做状态索引",
+      "micro_interaction": "悬停目录区块瞬间利落黑白反相切换（Invert），路径图节点沿 45°/90° 轨道精准平滑定位移动",
+      "css_tokens": "--mv-band-black: #121212; --mv-grid-white: #FFFFFF; --mv-line-red: #E32619; --mv-line-blue: #0057A8; --mv-line-yellow: #F5B800; --mv-font-canon: 'Helvetica Neue', 'Source Han Sans CN', sans-serif;",
+      "best_for": [
+        "企业级 Design System 设计规范门户",
+        "城市轨道交通与实时数据路网看板",
+        "高权威新闻出版与百科档案库",
+        "博物馆数字化馆藏导览站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "严格套用 Unigrid 通用规范：盒面或海报顶 15% 横贯纯黑粗冠条印白色靠左标题，下方 1px 细线分隔超大净重数字与红蓝黄正圆徽章",
+      "craft_finish": "高洁白挺括无荧光特种白卡，配以极高黑度饱含油墨的平版胶印黑及高精度三原色专色正圆，刀锋般精密折痕风琴折叠",
+      "brand_fit": [
+        "现代设计博物馆书系与年鉴",
+        "模块化家庭收纳系统硬件",
+        "精密黑白日历与文房手账",
+        "城市标准百货品牌"
+      ],
+      "brief_template": "为[品牌/产品]打造 Unigrid 模块化标准包装（严禁复制 1972 纽约地铁图原构图、NPS 既有折页或 AA/Knoll 商标）：全系盒面顶端统一设纯黑粗冠条（#121212）配靠左紧凑白色 Helvetica 字体，下方纯白区以 1px 细黑线划出超大号单色分类数字与红蓝黄正圆徽章，令百款商品同列如精密建筑秩序。"
+    },
+    "ai_image": {
+      "prompt_zh": "现代主义信息架构与国际主义 Unigrid 平面海报艺术摄影，纯白（#FFFFFF）高平整印刷纸面顶部横跨一条威严厚重的纯黑粗冠条（#121212）内嵌靠左对齐白色 Helvetica 粗体文字；下方以锐利 1px 细黑线划分出严谨模块化栅格，左侧排布超大尺度黑白对立工业日历粗体数字，右侧呈现高饱和红（#E32619）、蓝（#0057A8）、黄（#F5B800）等宽平行线按严格 0/90/45 度角干净连通彩色正圆节点，永恒理性与智力优雅，8K 超清矢量印刷质感。",
+      "prompt_en": "Modernist information architecture and Unigrid graphic poster art on a crisp pure-white print sheet (#FFFFFF). A commanding solid-black top header band (#121212) holds tight flush-left white Helvetica typography; below, sharp 1px black rules organize modular columns featuring oversized bold high-contrast calendar numbers alongside an abstract geometric circuit-style diagram of red (#E32619), blue (#0057A8), and yellow (#F5B800) parallel lines bending strictly at 0, 90, and 45-degree angles with crisp circular nodes, 8k.",
+      "negative_prompt": "NYC Subway map exact stations, National Park Service NPS arrowhead, American Airlines logo, Knoll logo, ornate Victorian curves, grunge ink splatters, sloppy handwriting, pastel blurs, neon gradients"
+    },
+    "spatial_product": {
+      "form_language": "空间采用统一规格方管铝材模块化网格拼装展架，拒斥一次性异形木工；公共导视全面启用黑底白字搪瓷横条灯箱配三原色正圆指向徽章实现三秒零迷路",
+      "materials": "高耐候黑底白字搪瓷烤漆钢板、标准阳极氧化黑/银方铝型材网格、高平整白烤漆木板与可叠放三原色精密塑料构件",
+      "lighting_atmosphere": "均匀明亮毫无眩光阴影的 4000K 美术馆中性白昼漫射光，确保导视黑牌纯白字体与三原色正圆极高可读度"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻《1972 纽约地铁图》原路线地名构图、国家公园既有实景折页、American Airlines 旧鹰标或 Knoll 官方商标",
+    "严禁同一页面内混用多种花哨装饰或手写字体，违背维涅里‘寥寥经典字体’句法铁律",
+    "严禁将抽象拓扑线路图画成歪曲随意的曲线或间距不等的乱线",
+    "严禁缺失超大尺差对比（如 10:1 比例反差），导致版面落入平淡乏味的纯表单式死板"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "迪特·拉姆斯",
+      "role_split": "维涅里定平面出版、Unigrid 黑冠栅格与空间信息导视；拉姆斯定产品物理造型与极简旋钮秩序，完美重现 ‘Design is One’",
+      "use_case": "跨国科技制造巨头全套视觉、产品与手册一体化设计系统"
+    },
+    {
+      "partner": "索尔·巴斯",
+      "role_split": "维涅里提供严谨威严的黑顶栏企业系统基架与清晰可读导视；巴斯在焦点部位投入剪纸锐利象征符号与动态剧情张力",
+      "use_case": "国际城市电影节主视觉全案、文化出版重磅书系"
+    },
+    {
+      "partner": "约翰·前田",
+      "role_split": "维涅里贡献少数经典字体法典与 45°/90° 信息架构；前田注入实时流动数据微粒演算与敏捷人机交互回响",
+      "use_case": "智慧大都市数字孪生调度中心大屏、新一代轨道交通数据可视化看板"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Vignelli Center for Design Studies (RIT) 官方档案馆",
+      "institution": "Rochester Institute of Technology",
+      "url": "https://www.rit.edu/vignellicenter/"
+    },
+    {
+      "title": "MoMA Collection — Massimo & Lella Vignelli",
+      "institution": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 5199,
+  "markdown_rel_path": "艺术家/11-当代与可持续数字设计/玛西莫·维涅里.md"
+}

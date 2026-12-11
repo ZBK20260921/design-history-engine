@@ -1,0 +1,168 @@
+{
+  "id": "eileen-gray",
+  "name": "艾琳·格雷",
+  "english_name": "Eileen Gray",
+  "aliases": [
+    "爱琳·格雷",
+    "艾莲·格雷",
+    "Eileen Gray"
+  ],
+  "tier": "S",
+  "chapter": "第04章 装饰艺术运动",
+  "movement": "装饰艺术运动（Art Deco 生漆） × 温暖人文现代主义",
+  "era": "1878-1976（巅峰期 1913-1934）",
+  "copyright_level": "red",
+  "copyright_guardrail": "强知识产权保护（1976年逝世距今50年，ClassiCon对E-1027边桌、Bibendum椅、漆屏风等经典单品持有全球严格商业外观授权）。仅可调用其人文空间灵活性、东方大漆×镀铬钢管材质对话与蔚蓝白屋美学做100%原创设计，严禁1:1复刻任何经典家具单品外观及商品名。",
+  "one_liner": "横跨Art Deco东方大漆与现代主义建筑的传奇女性宗师，反对把家变成冰冷机器，主张以人体亲密尺度、可旋转透光隔断与黑漆冷钢营造温暖灵活的居住美学。",
+  "mood_tags": [
+    "人文亲密",
+    "生漆幽邃",
+    "蔚蓝海风",
+    "灵活智巧",
+    "柔韧现代"
+  ],
+  "form_tags": [
+    "东方大漆模块屏风",
+    "镀铬弯曲钢管框架",
+    "可变形滑动空间",
+    "地中海纯白海景框"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "人体亲密尺度第一性：反对冷冰冰居住机器，设计围绕人类躺卧、饮茶与独处的微末动作展开",
+    "东方黑漆深泽×冷亮镀铬对比：层层研磨如水银镜面的深玄漆与冷银细金属杆形成高级混血质感",
+    "可旋转透光百叶隔断思维：借由可调角度模块方块控制日光漏缝与空间私密呼吸感",
+    "航海游艇级紧凑智巧+地中海白屋：纯白墙面配帆布遮阳篷与敞开全海景玻璃窗",
+    "柔韧几何替代僵硬教条：用温软圆润的界面与触感软化现代主义直角"
+  ],
+  "color_palette": [
+    {
+      "name": "东方玄墨生漆",
+      "hex": "#1B1716",
+      "role": "高定深邃黑镜",
+      "usage": "模拟反复打磨的东方生漆深泽黑面，自带幽微镜面反光"
+    },
+    {
+      "name": "蔚蓝海岸纯白",
+      "hex": "#F4F2EC",
+      "role": "南法海滨基底",
+      "usage": "用于日照暖白抹灰墙、白色亚麻帆布与UI洁净画布，占约35%"
+    },
+    {
+      "name": "漆艺朱砂赭",
+      "hex": "#7A2E22",
+      "role": "东方温度重音",
+      "usage": "格雷标志性红褐生漆色，深沉优雅而不俗艳"
+    },
+    {
+      "name": "镀铬冷银钢管",
+      "hex": "#C9CED3",
+      "role": "现代金属细线",
+      "usage": "用于极细现代金属结构轮廓、边框线条与玻璃反光高光"
+    },
+    {
+      "name": "地中海帆布蓝",
+      "hex": "#2E6F8E",
+      "role": "海风爽朗点睛",
+      "usage": "呼应蔚蓝海岸大海与航海条纹帆布，注入自由松弛感"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪文黑（柔和人文比例）",
+      "思源宋体 Light",
+      "纤细现代黑宋"
+    ],
+    "latin": [
+      "Avenir",
+      "Gill Sans",
+      "Cormorant Garamond"
+    ],
+    "notes": "保持适度透气字距与温雅知性气质，避免过于机械粗暴的工业黑体。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "从深邃玄黑大漆屏风块面轻柔横推揭示地中海蓝海景（Pivoting Louver Reveal），配合舒缓私密生活跟随镜",
+      "lighting_mood": "4800K 清爽南法海滨午后日光擦亮黑漆镜面光泽与细银金属高光，帆布遮阳投出柔和百叶条影",
+      "motion_texture": "东方黑漆表面微弱流动的环境水光反射、海风轻拂白亚麻帆布与海面细碎波光",
+      "pacing": "舒展松弛海风呼吸节奏（3-5秒/镜），擅用模块化黑漆百叶翻转遮罩切镜",
+      "prompt_zh": "艾琳·格雷（Eileen Gray）蔚蓝海岸现代人文主义美学分镜，阳光明媚的地中海悬崖纯白海滨别墅空间，前景布置着可自由旋转透光的东方玄黑与漆艺朱红大漆块面活动屏风，极简细巧的银色镀铬金属框与透明玻璃面倒映着蔚蓝海景与白色帆布，4800K清爽惬意的南法午后海风自然光穿过屏风缝隙投下柔和光影，镜头从深邃黑漆镜面纹理轻柔横推揭示辽阔海洋，私密、智巧而无比温柔的人文现代派氛围。",
+      "prompt_en": "Eileen Gray Riviera gentle modernism cinematography, sunlit white cliffside villa overlooking deep Mediterranean sea, foreground featuring pivoting modular Japanese-inspired high-gloss black and terracotta lacquer screen panels filtering bright 4800K coastal sunlight, slender gleaming chrome framing and clear glass reflections, white canvas awning gently swaying in sea breeze, smooth horizontal pan revealing open sea horizon, intimate human-centric tactile elegance."
+    },
+    "ui_web": {
+      "aesthetic_direction": "软极简漆艺百叶 UI：蔚蓝白屋暖白画布搭配深玄漆镜面对比卡片、1px 冷银金属框与可滑动百叶抽屉交互",
+      "layout_rules": "利用滑动旋转式抽屉隐喻灵活空间开合，卡片选用温和12px倒角与深邃内敛的柔和光泽阴影",
+      "micro_interaction": "如推开润泽漆木滑动门般体贴丝滑 cubic-bezier(0.22, 1, 0.36, 1)",
+      "css_tokens": ":root { --bg-riviera: #F4F2EC; --bg-canvas: #EAE7DF; --surface-urushi: #1B1716; --ink-lacquer: #1B1716; --accent-lacquer-red: #7A2E22; --accent-sea: #2E6F8E; --accent-chrome: #C9CED3; --border-chrome: 1px solid #C9CED3; --radius-human: 12px; --ease-screen: cubic-bezier(0.22, 1, 0.36, 1); }",
+      "best_for": [
+        "高端海滨度假酒店与民宿平台",
+        "女性独立生活方式与买手官网",
+        "软极简人文家居设计品牌",
+        "情绪疗愈与高端精品护肤站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "内外双层抽拉礼盒隐喻：外层素净南法白棉纸套筒滑动抽出内部深玄黑大漆质感配细亮银框内盒",
+      "craft_finish": "局部超厚高光UV打造如东方大漆般的深水镜面反光块面，配极细亮银箔边线与外盒粗糙亚麻纹对比",
+      "brand_fit": [
+        "高端女性护肤与香氛",
+        "精品海滨度假酒店视觉",
+        "高端手工艺茶具包装",
+        "独立生活美学出版"
+      ],
+      "brief_template": "以艾琳·格雷人文现代主义材质哲学做100%原创视觉（严禁描摹其受保护经典家具轮廓与商品名）：主导“东方玄黑/朱砂高光大漆深泽 × 冷亮银细线 × 地中海纯白棉麻”三元材质对撞，包装结构体现推拉、旋转开合般的体贴机关趣味。"
+    },
+    "ai_image": {
+      "prompt_zh": "艾琳·格雷现代主义建筑与室内设计理念原创视觉，法国蔚蓝海岸悬崖海滨纯白极简别墅露台，大面积敞开的透明玻璃面向辽阔地中海深蓝大海，室内布置着一组具有东方大漆质感（玄墨黑与漆艺朱砂赭反复打磨出镜面深泽）的可旋转百叶几何方块屏风，旁配纤细冷亮银色镀铬结构细杆与温润纯白帆布遮阳篷，4800K清爽南法海风午后日光透射缝隙洒下明快阴影，人性化、智巧私密、东西方顶级工艺交融氛围。",
+      "prompt_en": "Original interior architecture scene inspired by Eileen Gray's gentle modernism philosophy, sunlit white cliffside French Riviera terrace opening wide to serene Mediterranean blue sea, modular pivoting geometric louver panels finished in deep glossy Japanese black and terracotta-red lacquer reflecting natural daylight, paired with slender polished chrome linear structures and crisp white canvas sunshade, intimate human-centric coastal elegance, soft afternoon shadows.",
+      "negative_prompt": "cold brutalist raw concrete bunker, messy Victorian clutter, bright cheap plastic neon colors, dark gloomy dungeon, direct copy of existing E-1027 table or Bibendum chair"
+    },
+    "spatial_product": {
+      "form_language": "100%基于人体微动作舒适度推导的原创新型可变隔断、滑动收纳与柔韧圆润扶手（严禁抄袭现存授权单品外形）",
+      "materials": "天然大漆/高光piano-black烤漆木作、细口径冷镀铬亮银金属、透明玻璃、南法白灰泥与海军蓝亚麻帆布",
+      "lighting_atmosphere": "海风穿堂而过的悬崖白屋度假沙龙与高端私人阅读空间，可随时调整隔断控制日光私密度"
+    }
+  },
+  "anti_patterns": [
+    "把极简主义做成冰冷僵硬无人情味的机械白盒（违背格雷对“居住机器”的批驳）",
+    "使用廉价哑光或毛糙黑塑料冒充拥有深水微光镜泽的东方生漆",
+    "在任何商业项目中直接1:1复刻E-1027可升降边桌、Bibendum椅、Transat躺椅或砖块漆屏风受保护造型"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "威廉·莫里斯",
+      "role_split": "格雷控现代海滨白屋灵活性与漆艺冷钢 70% / 莫里斯控天然亚麻织物温度 30%",
+      "use_case": "极其温柔体贴的高端度假酒店与生活美学品牌"
+    },
+    {
+      "partner": "郑曼陀",
+      "role_split": "格雷控玄黑漆面镜泽×冷银细线架构 70% / 郑曼陀控东方粉桃温润柔焦肤色 30%",
+      "use_case": "新中式高定女性美妆视觉、东西方融合沙龙品牌官网"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "巴黎蓬皮杜艺术中心艾琳·格雷典藏",
+      "institution": "Centre Pompidou",
+      "url": "https://www.centrepompidou.fr"
+    },
+    {
+      "title": "伦敦 V&A 博物馆艾琳·格雷生漆作品库",
+      "institution": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk"
+    },
+    {
+      "title": "法国 Cap Moderne E-1027 别墅保护官方站",
+      "institution": "Cap Moderne",
+      "url": "https://capmoderne.com"
+    }
+  ],
+  "char_count": 5684,
+  "markdown_rel_path": "艺术家/04-装饰艺术运动/艾琳·格雷.md"
+}

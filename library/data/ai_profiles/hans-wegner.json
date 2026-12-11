@@ -1,0 +1,161 @@
+{
+  "id": "hans-wegner",
+  "name": "汉斯·瓦格纳",
+  "english_name": "Hans Wegner",
+  "aliases": [
+    "汉斯·瓦格纳",
+    "汉斯·维格纳"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "丹麦现代主义“椅子大师（Master of the Chair）” / 有机细木工结构美学宗师",
+  "era": "1914-2007（巅峰期 1943-1990）",
+  "copyright_level": "red",
+  "copyright_guardrail": "2007年逝世，版权延续至2077年底！Carl Hansen & Søn与PP Møbler对其全系近500款椅子（包括CH24 Wishbone Y字椅、JH501 The Chair总统椅、CH07贝壳椅、Peacock孔雀椅、PP19熊椅）执行全球极严商标、外观与生产维权；商用打样、软装及AI生图绝对严禁复刻上述具名椅型原貌及商品名，仅可安全抽象提取“明式空灵透风骨骼语言+蒸汽弯木渐细收分肌理+诚实外露锯齿指接榫+手工自然纸绳肌理”进行100%原创",
+  "one_liner": "一生打磨近500把椅子的丹麦“椅子大师”；将中国明式圈椅的空灵骨韵融入北欧蒸汽弯木与百米手工纸绳，让诚实外露榫卯360度闪耀雕塑之美",
+  "mood_tags": [
+    "明式圈椅东韵",
+    "蒸汽弯木肌骨",
+    "榫卯诚实外露",
+    "手织纸绳呼吸",
+    "丹麦温润木魂"
+  ],
+  "form_tags": [
+    "连续圆拱搭脑靠背",
+    "生物骨骼中间粗两端细",
+    "隐约透光镂空木肋条",
+    "温润天然纸绳编织面"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "扒光软包的诚实骨感：绝不拿海绵布套遮丑，直接把实木骨架与精密锯齿指接榫当作核心雕刻呈现",
+    "明式圈椅空灵透景韵律：构图保持60%以上空气穿行与光影透射空间，拒绝实心笨重封箱",
+    "生物骨骼渐细旋削曲线：支柱随力学与手感方向中间丰满饱满、两端优雅收细如鸟骨",
+    "360度全方位平等雕琢观：背面与底部接缝倒角如正面般经得起零距离贴脸检验",
+    "严守2077红色版权防线：绝对不复刻CH24 Y字椅、JH501圆椅、贝壳椅、孔雀椅及熊椅任何具名造型"
+  ],
+  "color_palette": [
+    {
+      "name": "哥本哈根雾灰白",
+      "hex": "#F3F1EB",
+      "role": "透景透气素底",
+      "usage": "占35%，微暖雾感北欧粉刷墙画布，突出实木线条优雅轮廓"
+    },
+    {
+      "name": "皂洗丹麦橡木",
+      "hex": "#D6BC96",
+      "role": "天然主木魂色",
+      "usage": "占30%，肥皂水洗养护的哑光浅奶油橡木，保留裸木呼吸毛孔"
+    },
+    {
+      "name": "手织自然纸绳",
+      "hex": "#E7DEC8",
+      "role": "编织透气辅色",
+      "usage": "占15%，三股牛皮纸捻线经纬编织面营造的温暖浅米肌理"
+    },
+    {
+      "name": "暖油柚木琥珀",
+      "hex": "#9C6238",
+      "role": "温润贵重亮木",
+      "usage": "占12%，植物油涂抹后散发的蜂蜜琥珀高雅木质重量点缀"
+    },
+    {
+      "name": "榫卯深胡桃",
+      "hex": "#3A2B22",
+      "role": "契榫收束深色",
+      "usage": "占8%，深色木楔点睛互锁接口与温和替代纯黑的人文主字墨"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正清刻本悦宋",
+      "思源宋体 Medium"
+    ],
+    "latin": [
+      "Gill Sans",
+      "Optima",
+      "Futura Light"
+    ],
+    "notes": "带有东方人文雕刻骨气且温润流畅的轻量宋体与Gill Sans极简人性无衬线体最相称"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴面微距顺弧滑行推镜：抚过蒸汽弯曲皂洗橡木骨条、停驻于外露之字锯齿指接榫与手织纸绳透光阴影（禁复刻CH24/JH501等名椅）",
+      "lighting_mood": "4600K哥本哈根清晨柔和侧窗散射光，低角度温柔勾勒木纹天然毛孔、刨花卷曲与纸绳经纬凹凸阴影",
+      "motion_texture": "细薄原木刨花轻柔落地、光柱中静谧微尘悬浮、温和如工坊呼吸的极致手工安静节奏",
+      "pacing": "如细木工推刨般沉稳从容（每镜3-5秒），采用木材轮廓弧线匹配剪辑",
+      "prompt_zh": "汉斯·瓦格纳丹麦现代细木工匠心与明式骨骼呼吸美学原创概念分镜（绝对严禁出现 Y 字椅 CH24、圆椅 JH501、贝壳椅 CH07、孔雀椅及熊椅等任何具名经典椅子原型），静谧优雅的哥本哈根现代细木工工坊空间内，4600K 柔和温暖的斜射晨光照在哥本哈根雾灰白(#F3F1EB)石膏抹灰壁面之上，超近景微距平推镜头贴近一段纯原创经过蒸汽热弯与天然皂洗处理的丹麦浅橡木(#D6BC96)渐细仿生弧形木骨缓缓滑过，聚焦于它与暖油柚木(#9C6238)严丝合缝咬合的榫卯深胡桃(#3A2B22)指接锯齿契榫细节，紧接着切向一片透光透气的手织自然纸绳(#E7DEC8)斜纹编织面在地面投下的清雅竖琴般透光阴影，洋溢极度克制温润的木魂诗意。",
+      "prompt_en": "Original Danish Modern fine woodworking craftsmanship cinematography inspired by Hans Wegner philosophy (strictly NO CH24 Wishbone chair, NO JH501 Round chair, NO CH07 Shell chair, NO Peacock chair, NO Teddy Bear chair replicas), inside a quiet sun-lit Copenhagen cabinetmaker studio with soft misty off-white walls #F3F1EB, ultra-close tactile macro camera glides smoothly along an original steam-bent soap-finished pale Danish oak #D6BC96 tapered sculptural structural rail meeting a warm oiled teak #9C6238 curved arc via honest exposed dark walnut #3A2B22 zigzag finger-joint craftsmanship, shifting gently to natural hand-woven paper cord #E7DEC8 twill texture casting airy harp-like shadows in 4600K golden morning sidelight, timeless organic woodworking honesty."
+    },
+    "ui_web": {
+      "aesthetic_direction": "透光透气留白画布 × 皂洗橡木温润弧框与纸绳微斜纹触觉 UI",
+      "layout_rules": "以哥本哈根雾灰白 #F3F1EB 保留60%呼吸留白，卡片采用皂洗橡木 #D6BC96 与纸绳 #E7DEC8 底色配 16px 纺锤圆润弧角，分割线巧设之字锯齿微榫装饰线",
+      "micro_interaction": "手心贴合温润打磨木弧般的柔顺贴靠 cubic-bezier(0.28, 0.84, 0.42, 1) (360ms)，悬停泛起暖油柚木色微光",
+      "css_tokens": ":root { --hw-bg: #F3F1EB; --hw-oak: #D6BC96; --hw-teak: #9C6238; --hw-cord: #E7DEC8; --hw-walnut: #3A2B22; --hw-radius: 16px; --hw-font: 'Source Han Serif SC', 'Gill Sans', serif; }",
+      "best_for": [
+        "东方-北欧跨界茶饮与生活方式品牌站",
+        "高端实木定制家居匠作官网",
+        "精品慢生活书店与文创电商",
+        "正念手作体验数字平台"
+      ]
+    },
+    "poster_brand": {
+      "composition": "60%通透雾灰白特种纸留白，废弃胶水封死改以精妙纯纸“燕尾互锁卡榫机关”作为包装焦点，配以轻盈人文宋体排版（禁名椅轮廓）",
+      "craft_finish": "含天然麦秆棉纤纹路的环保米白卡纸，施以模拟手织纸绳经纬斜纹的精细无墨压纹，甚至直接绕一圈真天然丹麦单股纸绳系带取代胶带",
+      "brand_fit": [
+        "高端东方高山茶与精品手冲咖啡礼盒",
+        "木质调沙龙香氛与天然护理礼盒",
+        "匠心文创与家居生活方式联名包"
+      ],
+      "brief_template": "抽象提炼汉斯·瓦格纳“明式透风骨骼、外露锯齿榫卯诚实工艺与天然纸绳呼吸质感”设计本款礼盒（严禁出现Y字椅CH24、圆椅JH501、贝壳椅及孔雀椅外观或商标）：采用哥本哈根雾灰白（#F3F1EB）特种环保纸配皂洗橡木色（#D6BC96）卡托，盒口设纯纸互锁指接结构配榫卯深胡桃（#3A2B22）轻人文文字，封面施以模拟手织纸绳（#E7DEC8）斜纹无墨击凸并缀暖油柚木（#9C6238）封签，散发手艺温情高级感。"
+    },
+    "ai_image": {
+      "prompt_zh": "汉斯·瓦格纳丹麦现代细木工美学与明式圈椅空灵透光骨架哲学启发（绝对严禁生成 Y 字椅 CH24、Wishbone Chair、圆椅 JH501、贝壳椅 CH07、孔雀椅及熊椅等任何已知经典椅子造型），纯原创北欧现代主义细木工工艺结构特写与建筑室内细节静物摄影：在阳光微透的哥本哈根雾灰白#F3F1EB石膏墙壁与纯净空间前，一段纯原创、仿佛受中国明式圆弧启发并经丹麦蒸汽弯木细致打磨得中间丰盈、两端优雅收细的皂洗丹麦橡木#D6BC96建筑弧形扶手结构，通过一道精密诚实、外露清晰之字锯齿咬合的榫卯深胡桃#3A2B22指接燕尾榫与暖油柚木#9C6238木梁天衣无缝对接；一旁垂立着一片带有透气编织斜纹纹理的手织自然纸绳#E7DEC8织面屏风，在 4600K 柔和晨光下于地面投出如竖琴琴弦般疏朗清透的光影网格",
+      "prompt_en": "Original Danish Modern fine woodworking craftsmanship and Ming-inspired airy wooden joinery detail inspired by Hans Wegner philosophy (strictly NO CH24 Wishbone chair, NO JH501 Round chair, NO Peacock chair, NO CH07 Shell chair replicas), a serene sunlit Copenhagen cabinetmaker studio against soft misty off-white plaster walls #F3F1EB, close-up view of an original steam-bent soap-treated pale Danish oak #D6BC96 sculptural architectural beam joining a warm oiled teak #9C6238 curved rail with honest exposed dark walnut #3A2B22 finger-joint and butterfly key joinery, beside a stretched panel of natural woven paper cord #E7DEC8 casting airy linear shadows, soft Nordic daylight, tactile organic wood grain",
+      "negative_prompt": "CH24 Wishbone Chair, Y-chair replica, JH501 Round Chair, CH07 Shell Chair, Peacock Chair, Wegner Teddy Bear chair, Carl Hansen logo, thick bloated baroque velvet sofa, cheap glossy polyurethane lacquer wood, rusty welded iron, neon plastic, dark dusty dungeon"
+    },
+    "spatial_product": {
+      "form_language": "360度无丑背的通透实木骨架构造 + 纺锤渐细仿生木柱断面 + 诚实外露精致锯齿榫卯细节（全原创形态）",
+      "materials": "天然皂洗白橡木、天然冷压植物木蜡油滋养柚木/胡桃木、三股拧原色丹麦牛皮纸绳与亚麻本色哑光织物",
+      "lighting_atmosphere": "微风穿堂、空气流动且充满淡淡木蜡与皂香的东方文人骨力与丹麦手艺温情空间"
+    }
+  },
+  "anti_patterns": [
+    "在软装清单、家具设计或AI生图中违规复刻CH24 Y字椅、总统圆椅JH501、贝壳椅、孔雀椅或熊椅原形",
+    "用厚重亮面聚氨酯油漆把实木封死弄成油腻塑料假古董效果",
+    "只做呆板等粗正方形死直角木棒而不做中间饱满两端收细的骨骼曲线",
+    "把结构做成全密封闷死大箱子失去东方-北欧透风透光呼吸美学"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "野口勇",
+      "role_split": "瓦格纳明式透风木骨与纸绳温度 60% / 野口勇2700K和纸秋月光与玄武岩静气 40%",
+      "use_case": "双红去原型梦幻组合：顶级东方禅意茶室、冥想生活电商与高端东韵家居美学空间"
+    },
+    {
+      "partner": "阿恩·雅各布森",
+      "role_split": "瓦格纳温润手工木构细木工诗意 55% / 雅各布森冷静海雾灰青整体空间现代感 45%",
+      "use_case": "双红去原型：高质感北欧现代极简精品公寓、高阶生活器皿官网与现代主义餐饮空间"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Designmuseum Danmark 汉斯·瓦格纳及丹麦现代家具收藏",
+      "institution": "Designmuseum Danmark",
+      "url": "https://designmuseum.dk/en/"
+    },
+    {
+      "title": "MoMA 汉斯·瓦格纳馆藏检索",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 7426,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/汉斯·瓦格纳.md"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "peter-max",
+  "name": "彼得·马克斯",
+  "english_name": "Peter Max",
+  "aliases": [
+    "彼得·马克斯",
+    "彼得·麦克斯"
+  ],
+  "tier": "S",
+  "chapter": "第09章 丰裕社会、国际主义与波普设计",
+  "movement": "美国 1960 年代“宇宙波普（Cosmic '60s）”与迷幻流行插画传奇巨擘",
+  "era": "1937-2026（巅峰期 1966-1979）",
+  "copyright_level": "red",
+  "copyright_guardrail": "2026年9月逝世（国际版权保护直达2096年底！），其工作室、遗产方及Park West等代理机构对Peter Max签名商标及Cosmic Runner奔跑人、Umbrella Man、波普自由女神等具名人物画作严厉维权；商用、潮服及AI生图绝对严禁复刻上述具名人物轮廓与签名商标，仅安全抽象提取“宇宙太阳放射光束+新艺术流云5连彩虹带+星空深靛蓝托举高饱和喷枪渐变”进行100%原创",
+  "one_liner": "曾童年生长于上海、1969年以“宇宙60年代”太阳彩虹浪潮登上《LIFE》封面的迷幻波普教主；用霓虹喷枪渐变与深靛蓝星空点亮乐观和平梦想",
+  "mood_tags": [
+    "宇宙波普狂想",
+    "爱之夏迷幻光",
+    "彩虹云卷流动",
+    "霓虹糖果渐变",
+    "东方灵性乐观"
+  ],
+  "form_tags": [
+    "太阳放射同心光束线",
+    "新艺术波浪飘逸彩带",
+    "高饱和粗轮廓混色涂绘",
+    "星辰云朵对称宇宙构图"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "宇宙放射线同心光环：确立中心发光太阳核心，向外拉出16-36道饱满光束线撑满浩瀚感",
+    "新艺术流云线×平滑高饱和喷枪渐变：用流畅波浪彩带承载无缝明艳过渡而不显脏浊",
+    "5连平行彩虹丝带阵：金橙、品红、电光蓝、翠绿紧密并肩游走构成流动宇宙韵律",
+    "深星空靛蓝压住高饱和糖果亮色：绝不拿白底任其乱飞刺眼，以深沉宝石夜蓝稳住全场高级度",
+    "严守2096超长红色保护底线：绝对不复刻奔跑人、打伞人、自由女神等原人物及Peter Max签名商标"
+  ],
+  "color_palette": [
+    {
+      "name": "星空深靛蓝",
+      "hex": "#1A1240",
+      "role": "宇宙夜幕稳重底",
+      "usage": "占30%，深邃宝石靛夜蓝压舱底，反衬所有霓虹彩虹光彩夺目不刺眼"
+    },
+    {
+      "name": "宇宙迷幻电光蓝",
+      "hex": "#1E64D8",
+      "role": "星际光谱清蓝",
+      "usage": "占20%，通透明亮、带有地球大气层与星云气息的高饱和宇宙亮蓝"
+    },
+    {
+      "name": "爱之夏霓虹品红",
+      "hex": "#E52E71",
+      "role": "欢愉浪漫主角红",
+      "usage": "占20%，象征和平爱意与青年浪漫花朵力量的亮丽热恋洋红"
+    },
+    {
+      "name": "太阳光谱金橙",
+      "hex": "#FF8A00",
+      "role": "爆发光束暖金",
+      "usage": "占18%，核心太阳辐射射线与充满乐观欢喜热量的纯亮橘金"
+    },
+    {
+      "name": "灵性翠绿荧光",
+      "hex": "#22B573",
+      "role": "自然疗愈冷绿",
+      "usage": "占12%，注入生命春意与印度瑜伽灵性生机的清翠亮绿平衡色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪尚巍手书圆体",
+      "站酷快乐体"
+    ],
+    "latin": [
+      "Cooper Black",
+      "Arnold Boecklin",
+      "Futura"
+    ],
+    "notes": "采用饱满圆润、自带1960年代黑胶唱盘与爱之夏乐观弹性的厚实波普圆字魂"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "中心广角迎面推进穿行（Center-Radial Cosmic Dive）：穿入深靛蓝星空下旋转绽放的纯原创太阳放射射线与五连流动流云彩虹（禁原画人物及署名）",
+      "lighting_mood": "1960s复古液态幻灯投影光效，深靛蓝宇宙夜空托起自带荧光漫晕的高饱和喷枪光谱渐变",
+      "motion_texture": "彩虹五连丝带如水下丝绸般无缝波浪飘动、细碎繁星轻旋转动、柔美液体光晕微颤呼吸",
+      "pacing": "温柔迷幻如宇宙行板（每镜2.5-4.5秒），采用太阳中心同心圆环向外爆扩擦除转场",
+      "prompt_zh": "彼得·马克斯美国 1960 年代“宇宙波普（Cosmic '60s）”迷幻彩虹与星辰流云美学原创概念分镜（绝对严禁出现 Cosmic Runner 奔跑人、Umbrella Man 打伞人、波普自由女神像等原画人物以及 Peter Max 品牌文字），在极其深邃浩瀚的星空深靛蓝(#1A1240)宇宙夜幕空间之中，正中央一轮纯原创、毫无具体人脸线条的极简几何发光太阳圆盘缓缓旋转绽放，瞬间向四周优雅舒展开 24 道放射状能量光线与连绵不断的新艺术流云波浪彩虹五连带，丝滑流淌出宇宙迷幻电光蓝(#1E64D8)、爱之夏霓虹品红(#E52E71)、太阳光谱金橙(#FF8A00)与灵性翠绿荧光(#22B573)高饱和无缝喷枪渐变晕彩，伴随繁星微粒向外迎面推镜穿梭，充满爱与和平的复古波普奇观。",
+      "prompt_en": "Original 1960s American Cosmic Pop psychedelic motion graphics inspired by Peter Max celestial aesthetic (strictly NO Cosmic Runner, NO Umbrella Man, NO Statue of Liberty pop art replicas and NO Peter Max signature text), inside a deep luminous midnight cosmic indigo night sky #1A1240 speckled with twinkling white stars, a pure original minimalist geometric glowing sun emblem spins gently at center and unfolds twenty-four crisp radiating beams alongside undulating seamless Art-Nouveau style multi-band rainbow clouds and flowing liquid ribbons smoothly airbrush-blending vibrant electric blue #1E64D8, summer neon magenta #E52E71, sunburst orange #FF8A00 and luminous emerald green #22B573, dreamy radial forward camera dive, radiant utopian joy."
+    },
+    "ui_web": {
+      "aesthetic_direction": "深靛蓝宇宙画布 × 5连彩虹波浪SVG隔层与圆润微发光渐变胶囊 UI",
+      "layout_rules": "以星空深靛蓝 #1A1240 压底防刺眼，使用流畅交织的多彩波浪SVG隔层过渡，关键按钮启用 #FF8A00→#E52E71→#1E64D8→#22B573 光谱渐变胶囊配喷枪柔光晕，字形搭配 Cooper Black 厚圆感",
+      "micro_interaction": "太空零重力柔和飘荡 cubic-bezier(0.37, 0, 0.63, 1) (480ms)，悬停泛起霓虹光谱沿着边缘缓缓流转",
+      "css_tokens": ":root { --pm-cosmos: #1A1240; --pm-blue: #1E64D8; --pm-magenta: #E52E71; --pm-orange: #FF8A00; --pm-green: #22B573; --pm-grad: linear-gradient(90deg, #FF8A00, #E52E71, #1E64D8, #22B573); --pm-font: 'Cooper Black', 'Futura', sans-serif; }",
+      "best_for": [
+        "现代正念冥想与宇宙灵性探索App",
+        "复古黑胶与电音节独立电台官网",
+        "欢愉潮流甜品气泡饮年轻电商",
+        "青年幻想创意交互活动页"
+      ]
+    },
+    "poster_brand": {
+      "composition": "正面以深邃星空靛蓝为宇宙底幕，中央升起一轮向全盒爆散发光的极简几何太阳与五连流动流云彩虹，配饱满圆润粗标题（禁原画人物与Peter Max文字）",
+      "craft_finish": "高白度微丝光涂布卡纸或微闪星粉艺术卡，以深哑光深靛蓝压底对比六色荧光专色渐变彩虹加局部高亮亮油UV触感",
+      "brand_fit": [
+        "潮流果啤与风味气泡饮料",
+        "正念冥想香薰蜡烛与放松茶礼",
+        "独立音乐节联名周边与复古盲盒"
+      ],
+      "brief_template": "抽象提炼彼得·马克斯“宇宙太阳放射光环、新艺术流云彩虹五连带与深靛蓝稳住霓虹渐变”设计本款礼盒（严禁出现Cosmic Runner、打伞人、自由女神仿画及Peter Max署名）：以星空深靛蓝（#1A1240）为底，正中托起纯原创极简几何太阳放射线及流淌着电光蓝（#1E64D8）、霓虹品红（#E52E71）、金橙（#FF8A00）与灵性翠绿（#22B573）平滑渐变流云彩带，字体饱满圆润，传递欢乐浪漫的宇宙波普正能量。"
+    },
+    "ai_image": {
+      "prompt_zh": "彼得·马克斯美国 1960 年代“宇宙波普（Cosmic '60s）”迷幻艺术美学启发（绝对严禁出现 Cosmic Runner 奔跑人、Umbrella Man 打伞人、自由女神像波普画、1969《LIFE》原构图人物以及任何 Peter Max 署名文字），纯原创 1969 年代“爱之夏”复古宇宙幻想平面艺术海报插画：以深邃纯粹、缀满简洁小白星点的星空深靛蓝#1A1240宇宙夜幕为稳定背景，画面正中构筑一轮纯原创、毫无具体人脸的极简对称几何发光太阳图腾，向四周放射出整齐饱满的能量光束直线与大股如新艺术运动般盘旋流动的流云五连彩虹丝带——以流畅平滑的复古喷枪渐变技艺融汇宇宙迷幻电光蓝#1E64D8、爱之夏霓虹品红#E52E71、太阳光谱金橙#FF8A00与灵性翠绿荧光#22B573，构图圆融欢欣饱满",
+      "prompt_en": "Original 1960s American Cosmic Pop psychedelic poster illustration inspired by Peter Max celestial philosophy (strictly NO Cosmic Runner, NO Umbrella Man, NO Statue of Liberty pop art replicas and NO Peter Max signature text), set against a rich deep midnight cosmic indigo night sky #1A1240 dotted with playful white stars, exploding smoothly around a pure original radiating geometric sun emblem wrapped in seamless undulating Art-Nouveau style cloud ribbons and swirling multi-band rainbow stripes blending vibrant electric cyan-blue #1E64D8, neon summer magenta #E52E71, luminous sunburst orange #FF8A00 and luminous emerald green #22B573 with smooth airbrushed gradient richness, joyful peaceful optimistic 1969 retro cosmic energy",
+      "negative_prompt": "Cosmic Runner replica, Umbrella Man replica, Peter Max Statue of Liberty, Peter Max signature logo, dreary muddy gray monotone, grim dark skull horror, rigid cold Swiss Bauhaus grayscale grid, ultra-photorealistic muddy dirt, cheap chaotic messy pixel noise"
+    },
+    "spatial_product": {
+      "form_language": "深靛蓝星穹天顶 + 层叠雕刻流云彩虹五连带墙面灯壁 + 中心放射状发光几何图腾装置（全原创构图）",
+      "materials": "高饱和平滑烤漆多层雕刻MDF波浪彩带浮雕板、哑光超深星空靛蓝吸音矿棉壁布、渐变亚克力透光条与暖橙霓虹软灯带",
+      "lighting_atmosphere": "温暖包容、充满星辰诗意与1960年代和平乐观多巴胺能量的大型乌托邦欢愉空间"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目或AI生图中违规复刻Cosmic Runner、Umbrella Man、波普自由女神像或仿冒Peter Max签名商标",
+    "抽掉深靛蓝夜幕压舱色直接在惨白亮底上狂涂高饱和荧光色造成视觉眩晕廉价塑料感",
+    "把彩虹流云喷混成脏暗浑浊的棕色泥巴而失去并排流动带状清晰界限",
+    "引入冷峻残酷暗黑恐怖元素违背其温暖乐观的宇宙爱意本质"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "阿尔丰斯·穆夏",
+      "role_split": "彼得·马克斯深靛蓝星空与喷枪霓虹流云渐变 60% / 穆夏新艺术精致曲线构架平衡 40%",
+      "use_case": "马克斯红区去原型：梦幻独立音乐节主海报、高端果味精酿酒标与流行彩妆联名包装"
+    },
+    {
+      "partner": "保罗·兰德",
+      "role_split": "彼得·马克斯太阳放射光环与高饱和欢愉光谱 55% / 保罗·兰德几何减法控制与机智符号感 45%",
+      "use_case": "正念探索应用官网、青春潮牌视觉形象与趣味生活创意空间设计"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 1960s 美国波普流行设计藏品档案",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "史密森尼博物院 Smithsonian Peter Max 历史文献检索",
+      "institution": "Smithsonian Institution",
+      "url": "https://www.si.edu/"
+    }
+  ],
+  "char_count": 7095,
+  "markdown_rel_path": "艺术家/09-丰裕社会与波普设计/彼得·马克斯.md"
+}

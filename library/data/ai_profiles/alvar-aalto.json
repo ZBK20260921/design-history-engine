@@ -1,0 +1,161 @@
+{
+  "id": "alvar-aalto",
+  "name": "阿尔瓦·阿尔托",
+  "english_name": "Alvar Aalto",
+  "aliases": [
+    "阿尔瓦·阿尔托",
+    "奥尔托"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "北欧芬兰有机人文现代主义建筑与弯曲木家具设计之父（Nordic Organic Modernism）",
+  "era": "1898-1976（巅峰期 1929-1971）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1976年逝世，版权延续至2046年底，Artek(Vitra旗下)、Iittala与阿尔托基金会对Stool 60三腿圆凳、L-leg专利弯曲腿、Paimio 41扶手椅、Savoy萨伏依湖形花瓶及蜂窝灯实行全球极严维权；商用软装、工业打样及AI生图绝对严禁复刻上述具名造型与商品名，只安全抽象调用“芬兰暖白桦弯曲木温柔弧感+湖岸线非对称波浪木墙+高纬度圆顶漫射光+帕米奥阳光黄疗愈配色”",
+  "one_liner": "给冷血钢筋现代主义注入北欧森林体温的有机人文宗师；用温润白桦弯木、帕米奥医疗阳光与湖岸波形曲线教会现代设计抚慰人类心灵",
+  "mood_tags": [
+    "芬兰白桦体温",
+    "人文有机曲线",
+    "森林湖泊呼吸",
+    "医疗般疗愈光",
+    "北欧极简温情"
+  ],
+  "form_tags": [
+    "柔和层压弯木丝滑弧",
+    "非对称湖岸线自由曲",
+    "垂直浅木条吸音节律",
+    "无眩光漫反射曲面天顶"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "暖白桦取代冷铁管：拒绝冰冷钢材直接贴触人体，用层压热弯芬兰白桦赋予结构接近体温的温柔弹性弧角",
+    "千湖海岸线流动自由曲率：墙面吸音木片与平面轮廓如芬兰森林湖岸般呈现非对称优雅波浪起伏",
+    "高纬度温柔天光漫射：采用圆锥天井与弯曲白灰泥漫反射面将阳光柔顺揉进空间，彻底消除刺眼眩光",
+    "人本医疗级治愈细节：从楼梯黄地面到防溅斜坡盆壁，一切尺度服务于人体心理安宁与舒适触感",
+    "严守红色版权去原型红线：绝不出现Stool 60、Paimio椅、Savoy花瓶及蜂窝灯具名原型与Artek/Iittala商标"
+  ],
+  "color_palette": [
+    {
+      "name": "疗养院洁净白",
+      "hex": "#F6F4EE",
+      "role": "漫反射护眼底",
+      "usage": "占40%，极温柔微暖的白灰泥天顶与护眼长廊大底色"
+    },
+    {
+      "name": "芬兰暖白桦木",
+      "hex": "#DFC295",
+      "role": "森林体温主色",
+      "usage": "占30%，浅蜜糖般清亮透气的芬兰弯曲白桦实木与格栅墙主调"
+    },
+    {
+      "name": "帕米奥阳光黄",
+      "hex": "#E8BE42",
+      "role": "疗愈希望点睛",
+      "usage": "占12%，高纬度漫长冬季里点亮生命乐观期待的温柔阳光黄"
+    },
+    {
+      "name": "芬兰冰湖青玻",
+      "hex": "#6E9EA8",
+      "role": "自然水感清凉",
+      "usage": "占10%，湖水吹制手工玻璃透光形成的清澈宁静冷调缓冲"
+    },
+    {
+      "name": "极北松木炭",
+      "hex": "#2E3336",
+      "role": "温和深灰收束",
+      "usage": "占8%，替代刺眼纯黑的北方冷杉炭灰文字与细窗框线条"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Regular",
+      "方正兰亭细黑"
+    ],
+    "latin": [
+      "Futura Light",
+      "Akzidenz-Grotesk",
+      "Helvetica Light"
+    ],
+    "notes": "采用温和开阔字距的轻量人文无衬线体，如呼吸般轻盈自然"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "如森林微风般温柔顺畅的水平追踪长镜头，沿着白桦波浪起伏木条墙缓缓扫过圆顶漫射光天井（禁Stool 60/Paimio/Savoy原品）",
+      "lighting_mood": "5000K高纬度北欧柔和间接散射天光穿行白弧顶，地面流淌帕米奥阳光黄暖辉与湖青玻璃折射水影",
+      "motion_texture": "阳光沿着白桦细木栅缝缓慢推移、树叶光影斑驳轻晃在白抹灰墙面、极致平静呼吸感",
+      "pacing": "舒缓从容（每镜3.5-5.5秒），采用白桦木条竖向栅栏平滑擦除转场或白光柔溶",
+      "prompt_zh": "阿尔瓦·阿尔托北欧有机人文现代主义建筑与白桦波浪美学原创概念分镜（绝对严禁出现 Stool 60 三腿圆凳、Paimio 41 扶手椅、Savoy 萨伏依湖形花瓶及蜂窝灯具任何原造型），置身芬兰极简高纬度森林旁的纯原创人文建筑长廊之中，柔和温暖的 5000K 北国天光经由洁净白(#F6F4EE)圆锥漫反射天顶天井柔顺流淌满室，轻抚过一整面由纯原创芬兰暖白桦木(#DFC295)薄片顺着湖岸非对称曲线起伏铺展而成的吸音波浪长墙，转角地面抹有一道温和鼓舞人心的帕米奥阳光黄(#E8BE42)水磨石过渡，窗边光线穿过纯原创极简波纹芬兰冰湖青(#6E9EA8)吹制玻璃装置投下治愈水影，如森林微风般温和顺畅的水平追踪推镜，散发极度宁静的人文体温。",
+      "prompt_en": "Original Nordic organic modernist architectural cinematography inspired by Alvar Aalto humanist warmth philosophy (strictly NO Stool 60, NO Paimio chair, NO Savoy Aalto Vase and NO Artek beehive lamp replicas), inside an original sunlit Finnish forest pavilion bathed in gentle 5000K indirect Nordic daylight pouring down through soft matte lime-white #F6F4EE conical roof skylights, gliding smoothly past an expansive original curved acoustic wall built from undulating laminated pale Finnish birch slats #DFC295 echoing an organic lake shoreline, transitioning across cheerful Paimio sunshine yellow #E8BE42 curved floor trim and refracting soothing ripples through an original lake-teal #6E9EA8 blown glass installation, tranquil breathing lateral dolly move."
+    },
+    "ui_web": {
+      "aesthetic_direction": "高纬度柔和护眼白画布 × 暖白桦弯木圆角与湖岸单线波动疗愈 UI",
+      "layout_rules": "以疗养院洁净白 #F6F4EE 为漫射护眼底，卡片运用芬兰暖白桦木 #DFC295 与 20px 弯木柔弧，用SVG非对称湖岸波浪分隔区，重要正念激励状态用阳光黄 #E8BE42 与冰湖青 #6E9EA8",
+      "micro_interaction": "层压弯木温柔回弹阻尼 cubic-bezier(0.25, 0.8, 0.25, 1) (380ms)，悬停泛出极淡暖光晕",
+      "css_tokens": ":root { --aa-bg: #F6F4EE; --aa-birch: #DFC295; --aa-yellow: #E8BE42; --aa-teal: #6E9EA8; --aa-ink: #2E3336; --aa-radius: 20px; --aa-font: 'Futura', 'Helvetica Neue', sans-serif; }",
+      "best_for": [
+        "数字健康与正念心理疗愈应用",
+        "北欧环保家居生活电商",
+        "可持续建筑与空间设计官网",
+        "高端母婴与天然个护品牌站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "大面积温暖疗养白艺术纸呼吸底，主视觉设计一条非对称芬兰海岸波浪凹凸流体压纹或细桦木栅栏纹，在偏心黄金位点亮一抹阳光黄或冰湖青标签（禁原造型）",
+      "craft_finish": "无漂白哑光石灰触感再生白卡配环保原色纸浆塑模内托，采用无墨海岸波浪凹凸击凸与细窄百叶压痕工艺，夹入冰湖青半透硫酸纸隔层",
+      "brand_fit": [
+        "天然有机个护与香薰蜡烛礼盒",
+        "数字健康硬件与精品北欧生活单品",
+        "高端环保母婴或茶饮伴手礼"
+      ],
+      "brief_template": "抽象提取阿尔瓦·阿尔托“芬兰白桦层压弯木体温、湖岸非对称流体曲率与帕米奥阳光疗愈美学”设计本款礼盒（严禁出现Stool 60、Paimio椅、Savoy花瓶原型及Artek商标）：选用疗养院洁净白（#F6F4EE）再生环保艺术纸配暖白桦木色（#DFC295）百叶纹理内衬，封套施以无墨芬兰湖岸波浪流体压凸，搭配温和的帕米奥阳光黄（#E8BE42）局部腰标与冰湖青（#6E9EA8）半透硫酸纸插页，传递治愈温润的北欧人文高级感。"
+    },
+    "ai_image": {
+      "prompt_zh": "阿尔瓦·阿尔托芬兰北欧有机人文现代主义建筑与家具设计哲学启发（绝对严禁生成 Stool 60 三腿圆凳、Paimio 41 弯木扶手椅、Savoy 萨伏依湖形花瓶以及 Artek 蜂窝灯具任何具名原型造型），纯原创宁静温和的北欧现代主义木构医疗艺术空间建筑室内摄影：温和清透的 5000K 高纬度北欧漫射天光通过疗养院洁净白#F6F4EE圆顶漫反射天花天井均匀流淌而出，整面长墙采用浅蜜糖色芬兰暖白桦木#DFC295细窄木条顺应非对称自由湖岸线起伏打造出柔和流动的波浪曲面，配合如树木般柔和弧角弯折的纯原创白桦实木栏杆与楼梯细节，一抹柔和明亮的帕米奥阳光黄#E8BE42地坪过渡和窗台上透出芬兰冰湖青#6E9EA8微光的纯原创自由吹制玻璃弧片装置，点缀极北松木炭#2E3336窗框投影",
+      "prompt_en": "Original Nordic organic modernist interior architecture inspired by Alvar Aalto humanist warmth philosophy (strictly NO Stool 60, NO Paimio chair, NO Savoy Aalto Vase and NO Artek beehive lamp replicas), a serene sunlit Finnish timber pavilion featuring gentle curved laminated pale Finnish birch wood walls #DFC295 undulating smoothly like an asymmetric forest lake shoreline across matte lime-plaster white ceilings #F6F4EE with soft overhead conical skylight diffusion, accented by cheerful soft Paimio sunshine yellow #E8BE42 curved architectural stair trim, cool lake-glass teal #6E9EA8 organic tinted window reflection and deep pine charcoal #2E3336 shadow detail, tranquil healing natural Nordic daylight photography",
+      "negative_prompt": "Stool 60 replica, Paimio Chair 41 replica, Savoy Aalto Vase, Artek beehive lamp, cold harsh chrome steel hospital pipes, dark cramped gothic dungeon, shiny tacky plastic neon, heavy baroque gold gilded molding, dead straight robotic concrete box"
+    },
+    "spatial_product": {
+      "form_language": "层压圆润弧角一体化弯木过渡 + 非对称湖岸连续木条吸音墙顶 + 漫反射圆锥天窗柔和日光环境（全原创形态）",
+      "materials": "天然清漆芬兰白桦层压胶合曲木与窄松木条、温和哑光暖白水泥抹灰墙面、天然环保亚麻油地毡及手工吹制湖青玻璃",
+      "lighting_atmosphere": "如同清晨深吸芬兰森林露水微风般温柔、安全、极度体贴人类身心的疗愈人文殿堂"
+    }
+  },
+  "anti_patterns": [
+    "在商用家居、空间软装或AI生图中违规复刻Stool 60、L-leg原件、Paimio椅或Savoy花瓶等维权名品",
+    "把清亮蜜色的芬兰白桦错做成脏暗深猪肝色或廉价黄斑松木",
+    "安装刺眼6500K冷白直射射灯彻底杀死木纹温暖与无眩光医疗哲学",
+    "只用死方直木板拼接完全忘记海岸波浪连续曲线过渡韵律"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "迪特·拉姆斯",
+      "role_split": "阿尔瓦·阿尔托白桦弯木体温与柔和日光疗愈 55% / 迪特·拉姆斯功能诚实信号灰高精控制秩序 45%",
+      "use_case": "双红去原型：高奢家用健康医疗智能硬件、正念电子设备与温柔克制办公空间"
+    },
+    {
+      "partner": "查尔斯·雷尼·麦金托什",
+      "role_split": "阿尔瓦·阿尔托森林湖岸曲线与自然白桦光 60% / 麦金托什清瘦垂直木格栅静谧秩序 40%",
+      "use_case": "顶级北欧-东方静谧水疗馆、自然茶室建筑与高阶生活方式精品酒店"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Alvar Aalto Foundation 官方建筑与设计档案馆",
+      "institution": "Alvar Aalto Foundation",
+      "url": "https://www.alvaraalto.fi/en/"
+    },
+    {
+      "title": "MoMA 阿尔瓦·阿尔托馆藏索引",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 7219,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/阿尔瓦·阿尔托.md"
+}

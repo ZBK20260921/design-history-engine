@@ -1,0 +1,169 @@
+{
+  "id": "kenya-hara",
+  "name": "原研哉",
+  "english_name": "Kenya Hara",
+  "aliases": [
+    "日本设计中心 (NDC) 代表",
+    "MUJI 艺术总监",
+    "《设计中的设计》作者",
+    "白（SHIRO）哲学提出者"
+  ],
+  "tier": "S",
+  "chapter": "第10章 后现代主义与多元化设计",
+  "movement": "当代日式极简视觉美学 / 空（Emptiness）与白（White）哲学 / 触觉设计",
+  "era": "1958–（活跃期 1983–至今）",
+  "copyright_level": "red",
+  "copyright_guardrail": "原研哉仍在世，NDC原设计研究所与MUJI商业版权受严格保护。严禁1:1复刻MUJI地平线广告原版构图、长野冬奥会冰质节目册、梅田医院棉布导视或使用MUJI商标；仅抽象调用空容器极高留白、白（SHIRO）的纸纤微光触觉、未知化视觉悬念与极细低噪排版。",
+  "one_liner": "以东方“空”作为包容万物想象的空容器，凭借微暖和纸白（SHIRO）、未知化悬念与微触觉肌理唤醒静谧感官共鸣。",
+  "mood_tags": [
+    "空灵浩瀚",
+    "微光触觉",
+    "静谧沉思",
+    "东方式白",
+    "诗意克制"
+  ],
+  "form_tags": [
+    "极高比例留白容器",
+    "微压凹纸纤维肌理",
+    "素麻布软包裹导视",
+    "极细低噪排版",
+    "地平线式无边界构图"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "‘空’非虚无，而是包容性容器：保留 75% 以上无阻隔洁净留白，消去设计者自我傲慢，留出观者想象投入的‘间（Ma）’",
+    "白（SHIRO）作为光与触觉接收器：靠纸张天然纤维、棉麻织物与微米级盲压凹陷在微光下形成的 3%–5% 轻浅灰影传达震颤",
+    "未知化（Exformation）悬念：把最熟悉的日常物品通过奇异材料转译或极微焦点构图变得令人屏息好奇，低噪细体轻声陈述"
+  ],
+  "color_palette": [
+    {
+      "name": "和纸微暖白（SHIRO）",
+      "hex": "#FAFAF7",
+      "role": "哲学灵魂主色",
+      "usage": "蕴含日光暖度与天然纸纤维呼吸感的高雅白容器底色"
+    },
+    {
+      "name": "无漂白原浆纸灰",
+      "hex": "#EAE6DE",
+      "role": "物质本真底色",
+      "usage": "去漂白装饰的原浆纸与温和纸袋材质基底，自然安稳"
+    },
+    {
+      "name": "素麻布触觉浅褐",
+      "hex": "#C8BEB0",
+      "role": "物理肌理中灰",
+      "usage": "织物纹理、木纹以及纸面盲压凹槽内部拉出的极柔和灰影"
+    },
+    {
+      "name": "细墨印刷沉灰黑",
+      "hex": "#2B2B29",
+      "role": "极细文字墨色",
+      "usage": "温和而清晰的极细印刷墨色，微字号安静落于广袤留白之中"
+    },
+    {
+      "name": "克制朱印点睛红",
+      "hex": "#8A2424",
+      "role": "东方精神焦距",
+      "usage": "严格控制在全画幅 2% 以内的传统东方式印泥或细线点睛"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源宋体 ExtraLight/Light",
+      "方正兰亭纤黑",
+      "适度拉宽字距（+80至+200）留出‘间’的呼吸空隙"
+    ],
+    "latin": [
+      "Helvetica Neue Thin/Light",
+      "Univers 45 Light",
+      "Optima Light"
+    ],
+    "notes": "绝对避免粗黑大字嘶吼，以微字号配 2.0 倍行高轻声铺陈于极宽裕纸面边缘或中心坐标"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "超高清微距质感贴面滑翔逐渐拉远为无限延展的空灵地平线长镜头，节奏极其舒缓禅定",
+      "lighting_mood": "清晨斜射穿过纯白纸面凹陷纹理的柔和透亮侧光，呈现如水波般轻浅的半透明微光灰影",
+      "motion_texture": "手工棉纸表面露珠极缓滑落、精细纸纤维随呼吸气流轻动、盲压纹路随光角变化显现半透明冰晶感",
+      "pacing": "5–8 秒单镜冥想呼吸感，伴随清脆极微弱纸张摩擦与水滴真实声景",
+      "prompt_zh": "东方极简美学大片，超高清微距慢推接缓拉全景，展现无边界暖调手工和纸白（SHIRO）容器空间。清晨极柔斜光照过棉纸纤维，纸面一道极细微的无色盲压水波纹显露出半透明微晶灰影，单颗晶莹水珠静滑而过。镜头缓缓拉远成 80% 纯洁留白的开阔静谧意境，远端落有微小极细炭灰字体，Arri Alexa 65 写实微触觉质感 8K。",
+      "prompt_en": "Japanese minimalist aesthetic film, slow macro glide pulling back into an infinite warm-white handmade paper (SHIRO) horizon of pure emptiness. Soft morning angled light grazes cotton paper fibers, revealing delicate blind-debossed ripple impressions with frosty translucency and whisper-fine pale shadows as a single crystal droplet glides across. Expansive Zen negative space, Arri Alexa 65 photorealistic micro-texture, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "东方虚空容器阅读界：浏览器宛若一张无限延展的温和白宣纸，用极宽广的留白、微暖原浆纸分区与轻飘硫酸纸动效构建静谧空间",
+      "layout_rules": "视口四周保留超过 20% 纯净呼吸边，卡片摒弃锐利阴影与边框，仅用微淡纸色分层与拉宽字距细体排布",
+      "micro_interaction": "悬停与翻页呈现如翻阅半透明硫酸纸或棉布拂动般的极柔和淡入淡出与字距微展",
+      "css_tokens": "--kh-white-shiro: #FAFAF7; --kh-paper-raw: #EAE6DE; --kh-linen-beige: #C8BEB0; --kh-ink-quiet: #2B2B29; --kh-stamp-red: #8A2424; --kh-font-serif: 'Source Han Serif CN', 'Optima', serif;",
+      "best_for": [
+        "高端东方植物护肤与香水官网",
+        "美学建筑与个人艺术家数字展馆",
+        "精选文化出版书坊网站",
+        "深度思考阅读平台"
+      ]
+    },
+    "poster_brand": {
+      "composition": "80% 画面保持未印油墨的原生纸面留白，仅在远端黄金焦点安放微小精巧实体物或水平极细引线，令‘白’自身发生声音",
+      "craft_finish": "无漂白高松厚纯棉和纸、甘蔗竹浆纸或细麻布面硬壳，采用高精热压盲压（Blind Deboss）呈现微半透明冰纹及一枚极小暗朱红纸封条",
+      "brand_fit": [
+        "东方高山名茶与纯米清酒",
+        "顶奢极简护肤精华",
+        "高端设计艺术年鉴出版物",
+        "精致健康食材礼盒"
+      ],
+      "brief_template": "为[品牌/产品]创作东方‘空容器与触觉觉醒’主题包装（严禁复制 MUJI 地平线系列、长野冬奥会原设计及 MUJI 商标）：采用未漂白纯棉特种和纸（#FAFAF7），拒绝覆亮膜与大面积彩印，通体靠极精细无色热压盲压凹凸波纹在光下浮现肌理，配极细宽松字距字体与一枚克制朱红纸封腰。"
+    },
+    "ai_image": {
+      "prompt_zh": "当代东方极简美学摄影，原研哉‘白与空’哲学视觉，80% 纯净无框留白的暖白手工棉纸平面上呈现精微纤维纹理与一道精细无色盲压涟漪凹凸压痕，清晨侧逆自然微光拉出如蝉翼般轻浅的冷灰微影，纸面安静停驻一颗晶莹圆润的微距水珠，远端一隅落着微小极细灰墨字排，充满东方式诗意呼吸与触觉通感，超写实微距影棚摄影 8K。",
+      "prompt_en": "Contemporary Japanese minimalist editorial still life embodying 'SHIRO' and 'Emptiness', composed of 80% pure serene warm-white handmade cotton paper negative space with visible fine paper fibers and an intricate blind-debossed ripple impression. Soft morning grazing light reveals whisper-thin pale grey contour shadows around a single crystal water droplet resting quietly, ultra-thin distant ink micro-typography, poetic haptic silence, 8k.",
+      "negative_prompt": "MUJI logo, MUJI horizon photo, Umeda Hospital, Nagano Olympics brochure, heavy bold display fonts, bright neon colors, busy floral ornaments, cheap glossy plastic surface, collage clutter, heavy drop shadows"
+    },
+    "spatial_product": {
+      "form_language": "摒弃冰冷坚硬的商业展台与反光字牌，大量启用可拆卸清洗的纯白棉麻布套包覆柱体、薄和纸木格栅隔断与纤细悬丝展签，保留宽阔虚空冥想区",
+      "materials": "本色未漂白纯棉麻帆布、手工楮皮和纸、素白细砾微水泥墙、天然未重度涂漆浅木与柔雾超白玻璃",
+      "lighting_atmosphere": "无炫目直射光点的均匀柔和天光漫射，配合壁面凹槽内如初雪微明般的低对比水平暖白洗墙光"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻无印良品《地平线》原版海报照片、长野冬奥会节目册、梅田医院布套或使用 MUJI 商标",
+    "严禁退化成毫无纸纤触感、微弱光影与构图比例张力的偷懒式“纯 `#FFFFFF` 白画布配默认图标”",
+    "严禁混用大字号粗黑体标语和高饱和度荧光装饰色破坏东方静谧呼吸感",
+    "严禁在 UI 或实用包装中因字体过淡过细导致彻底丧失阅读辨识度"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "深泽直人",
+      "role_split": "原研哉定‘白与空’的宏观留白基调、和纸压凹平面与东方精神美学；深泽定实体的温润微圆角造型与直观无意识交互",
+      "use_case": "全案型高端生活美学品牌（线上传播+包装设计+日用实体产品）"
+    },
+    {
+      "partner": "田中一光",
+      "role_split": "原研哉定 80% 空灵素白棉纸感与微触觉基础；田中一光注入极简 1/4 圆几何纯平涂朱红金箔点睛焦点",
+      "use_case": "顶级东方式文化艺术盛会主视觉、奢华新年定制典藏礼盒"
+    },
+    {
+      "partner": "扎哈·哈迪德",
+      "role_split": "扎哈定零直角连续液态纯白流线大空间骨骼；原研哉负责室内素白织物软装、棉麻导视与空灵展陈留白韵律",
+      "use_case": "未来主义东方先锋艺术馆、顶奢美学护肤科学体验殿堂"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "日本设计中心 原设计研究所（Hara Design Institute）官方档案",
+      "institution": "Nippon Design Center",
+      "url": "https://www.ndc.co.jp/hara/en/"
+    },
+    {
+      "title": "MoMA Collection — Kenya Hara Works",
+      "institution": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 5239,
+  "markdown_rel_path": "艺术家/10-后现代与多元化设计/原研哉.md"
+}

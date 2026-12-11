@@ -1,0 +1,169 @@
+{
+  "id": "john-ruskin",
+  "name": "约翰·拉斯金",
+  "english_name": "John Ruskin",
+  "aliases": [
+    "工艺美术运动思想教父",
+    "《建筑的七盏明灯》作者",
+    "《威尼斯之石》作者",
+    "圣乔治行会创立者"
+  ],
+  "tier": "S",
+  "chapter": "第02章 工艺美术运动",
+  "movement": "工艺美术运动 (Arts and Crafts Movement) / 哥特复兴美学哲学 / 劳动尊严与生态思想先驱",
+  "era": "1819–1900（活跃期 1843–1890）",
+  "copyright_level": "green",
+  "copyright_guardrail": "约翰·拉斯金逝于1900年已逾120年，全部生前著作文本与博物水彩写生原作均已全面进入国际公有领域（Public Domain）。可自由调用其材质诚实、手工微瑕与博物手绘美学；仅提醒勿直接商用现代博物馆带有独立摄影版权的高清原拍文件。",
+  "one_liner": "以《建筑的七盏明灯》与《哥特的本质》奠定‘真实之灯’与‘手工微瑕生命尊严’，成为点燃整个工艺美术运动与现代设计觉醒的思想教父。",
+  "mood_tags": [
+    "古朴诚挚",
+    "岁月包浆",
+    "自然敬畏",
+    "诗意手绘",
+    "道德崇高"
+  ],
+  "form_tags": [
+    "坦诚石木自然本色",
+    "手工微瑕生命律动",
+    "哥特尖拱与石雕花叶",
+    "细密博物水彩地质剖面",
+    "岁月沧桑铜绿与氧化斑"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "真实之灯（Truth to Materials）：彻底禁止用廉价铁皮仿木纹或塑料仿石膏，每一种材质必坦诚展示真实本性、断面与结构接缝",
+    "生命之灯与不完美尊严：珍视工匠双手留下来的微小手颤顿挫、石雕不对称凿痕与手工纤维起伏，以此反抗机器批量冷漠完美",
+    "记忆之灯与时间金斑（Patina）：尊重自然风雨侵蚀下的风化纹理、苔迹与金属岁月氧化包浆，将‘历史记忆’升华为最高雅之美"
+  ],
+  "color_palette": [
+    {
+      "name": "威尼斯岁月石雕赭褐",
+      "hex": "#8C6A4A",
+      "role": "历史质感主色",
+      "usage": "古砂岩、风化木构与时间金斑（Golden Stain of Time）般的温和棕褐"
+    },
+    {
+      "name": "阿尔卑斯水彩雾蓝",
+      "hex": "#3A5F6F",
+      "role": "清冷博物点染",
+      "usage": "阿尔卑斯风景与地质结晶水彩中使用的幽微清冷雾蓝灰"
+    },
+    {
+      "name": "拜占庭威尼斯古金",
+      "hex": "#C9A65B",
+      "role": "精神光辉点睛",
+      "usage": "古老教堂嵌金壁画与夕阳轻吻哥特雕花的温润暗金箔"
+    },
+    {
+      "name": "古羊皮纸手稿米白",
+      "hex": "#EFE9DC",
+      "role": "博物论文底纸",
+      "usage": "非漂白棉纸与古羊皮笔记本般舒缓耐读的高雅温暖基底"
+    },
+    {
+      "name": "哥特雕刻阴翳炭灰",
+      "hex": "#2C302E",
+      "role": "深沉骨骼暗影",
+      "usage": "尖拱深邃阴翳缝隙、精细铜版线稿及鹅毛笔手记沉炭墨"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正聚珍新仿",
+      "思源宋体 Regular/Light",
+      "配合宽阔天头地脚留白与外侧栏批注（Marginalia）排版"
+    ],
+    "latin": [
+      "Caslon",
+      "Bembo",
+      "Garamond Premier（人文旧体衬线）"
+    ],
+    "notes": "模仿 19 世纪经典典籍将批注或材料说明用雾蓝/赭红小字体优雅安置于宽阔外侧页边距之中"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "威尼斯古石柱雕花微距慢移接复古棉纸博物水彩画稿墨线自发晕染绘出之时空融合推镜",
+      "lighting_mood": "亚得里亚海与英伦湖区晴阴交替时的清澈柔顺斜射日光，抚摸石头手工微瑕与岁月金色包浆",
+      "motion_texture": "鹅毛笔炭灰线在粗糙棉纸颗粒上的自然摩擦游走、矿物质雾蓝赭褐水彩沿湿水痕轻轻扩散、微尘在古砖石隙光柱飘浮",
+      "pacing": "庄重沉思、仿佛听得见大提琴长音与纸页摩挲的 5–7 秒人文纪录片叙事节奏",
+      "prompt_zh": "英国工艺美术运动思想溯源与博物手造美学文艺短片，极深情细腻微距推镜接古典博物水彩手稿动画。在泛着温暖岁月感的古羊皮纸手稿米白（#EFE9DC）纯棉纸上，精细哥特炭灰（#2C302E）鹅毛笔线条绘出带有真实手工生命力的植物叶片与古哥特石雕转角，阿尔卑斯水彩雾蓝（#3A5F6F）与威尼斯石雕赭褐（#8C6A4A）半透明水彩沿纸痕温和晕染；随后溶叠至真实斜阳轻抚过历尽百年风化的手凿石雕拱窗与明榫实木表面温润岁月包浆微光，8K 电影写实质感，零塑料光泽。",
+      "prompt_en": "Poetic documentary film celebrating Arts and Crafts roots and honest handcraft aesthetics, macro glide from archival botanical watercolor manuscript animation into real weathered stonework. On antique cotton parchment paper (#EFE9DC), delicate charcoal quill lines (#2C302E) sketch an organic Gothic stone leaf with human warmth, softly tinted in Alpine slate-blue (#3A5F6F) and Venetian ochre-brown (#8C6A4A) watercolors, dissolving seamlessly into golden sunlight sweeping across genuinely weathered hand-carved limestone and solid oak patina, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "博物典藏书坊与人文手记长卷界面：温润羊皮棉纸铺底，以极宽外侧页边距安置手记批注（Marginalia）配微手绘不规则边框呈现书斋静谧感",
+      "layout_rules": "外侧 18% 宽阔批注留白栏、Caslon/思源宋体典籍比例排版、细微手工抖动感 SVG 边框替代机械冰冷直黑框",
+      "micro_interaction": "悬停与翻页时文章标题下悄然晕散出一抹轻柔的阿尔卑斯雾蓝或岁月赭褐水彩笔刷底色（Watercolor Wash Hover）",
+      "css_tokens": "--jr-parchment-bg: #EFE9DC; --jr-stone-ochre: #8C6A4A; --jr-alpine-blue: #3A5F6F; --jr-byzantine-gold: #C9A65B; --jr-charcoal-ink: #2C302E; --jr-font-serif: 'Caslon', 'Bembo', 'Source Han Serif CN', serif;",
+      "best_for": [
+        "博物与建筑历史人文数字档案馆",
+        "非遗手工匠人联盟与缓慢生活品牌站",
+        "古建生态修缮与乡土民宿官网",
+        "深度人文书评与文化期刊长读平台"
+      ]
+    },
+    "poster_brand": {
+      "composition": "如一页跨世纪手工工艺日记：极简博物手绘线条植物或矿石图谱居中，外侧以典籍批注体诚实列明原料产地、制作日期与工匠手札",
+      "craft_finish": "彻底遵循‘真实之灯’原则——禁用塑料覆膜、假仿金属烫纸！强制选用 350g 未涂布纯棉冷压水彩特种纸，采用单色凹版重压（Letterpress）配本色棉带麻绳手系及火漆印",
+      "brand_fit": [
+        "天然冷制手工植物精油皂",
+        "纯天然蜂蜡香薰蜡烛",
+        "手造陶艺木作工作室礼品",
+        "博物艺术美学精装书籍"
+      ],
+      "brief_template": "为[品牌/产品]打造遵循‘真实之灯与岁月包浆’原则的环保诚实包装：坚决拒绝塑封与伪装烫金纸，选用 350g 未漂白冷压纹理纯棉水彩特种纸（#EFE9DC），正面用蚀刻博物线条描绘核心天然草本或矿物原型，晕以阿尔卑斯雾蓝（#3A5F6F）及石雕赭褐（#8C6A4A），侧边批注栏用人文宋体诚实标明匠人与原料本源，以原生麻绳绑扎。"
+    },
+    "ai_image": {
+      "prompt_zh": "19世纪英国工艺美术运动精神溯源风格博物手绘水彩艺术画稿，约翰·拉斯金建筑与自然观察手稿质感展现。在略带泛黄纤维与粗糙纹理的古羊皮纸手稿米白（#EFE9DC）纯棉水彩画纸上，极其虔诚精细地手绘了一截经历百年风化的古哥特花叶石雕建筑转角局部与交叠的阿尔卑斯自然矿物结晶断面：采用如铅笔和精细哥特炭灰（#2C302E）鹅毛笔般的细腻线条真实刻画出天然裂隙、手工凿刻微瑕与苍苔痕迹，清透晕染威尼斯岁月石雕赭褐（#8C6A4A）、阿尔卑斯水彩雾蓝（#3A5F6F）与一抹拜占庭古金（#C9A65B），边距留白写有细小铅笔观察手记，博物馆典藏真迹质感，8K 超精细纸张笔触。",
+      "prompt_en": "19th-century Arts and Crafts archival architectural and botanical study artwork on textured antique cotton watercolor paper (#EFE9DC), embodying John Ruskin's reverence for nature and honest craft. A hyper-detailed observational study pairing a weathered Gothic carved limestone floral capital fragment with an Alpine mineral crystal section. Crisp charcoal quill and graphite pencil lines (#2C302E) trace every natural fissure, hand-chiseled imperfection, and lichen grain, tinted in translucent Venetian ochre-brown (#8C6A4A), misty Alpine slate-blue (#3A5F6F), and antique Byzantine gold (#C9A65B), with faint margin notes, 8k.",
+      "negative_prompt": "modern sleek glossy plastic, bright cyberpunk neon, smooth symmetrical CAD 3d render, flat vector gradient, cartoon anime, cheap glossy metallic sticker, blurry airbrush"
+    },
+    "spatial_product": {
+      "form_language": "彻底拆掉遮掩砖石的假石膏吊顶与仿木纹贴纸！露明手工抹灰微起伏灰白壁面、带天然木结疤与明榫的本地实心橡木大梁，五金选用未加防老漆的本色紫铜/黄铜让它在人手触摸与岁月中自然氧化生出深褐时间金斑",
+      "materials": "本色当地天然石材、未刷厚清漆本地实心白橡木、手工石灰抹灰墙面（Lime Plaster）、未涂层本色可氧化紫铜/黄铜五金与天然未漂白羊毛亚麻",
+      "lighting_atmosphere": "充分引纳开窗天然日光与斜射夕阳，令时间指针在粗糙手造墙壁与天然材质凹凸上流动刻画光影"
+    }
+  },
+  "anti_patterns": [
+    "严禁出现任何违反‘真实之灯’的虚假材质伪装（如塑料贴仿木纹纸、石膏仿大理石、亮光假镀铬伪装手工金属）",
+    "严禁画成机械机床切出般零误差冷漠对称的塑料感工业件，丢掉‘手工微瑕生命力’",
+    "严禁涂抹廉价俗艳的高饱和荧光水彩、电脑飞白滤镜或日系二次元平涂",
+    "严禁把古老建筑与自然质感清洗打磨得像新出厂瓷砖一般毫无‘记忆之灯’岁月包浆"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "威廉·莫里斯",
+      "role_split": "拉斯金确立‘真实之灯、手工微瑕哲学’与博物水彩写生质感；莫里斯提供严谨繁茂的四方连续植物卷草纹样与凯尔姆斯科特古典编排框架",
+      "use_case": "顶级英伦复古工艺生活品牌全案、博物手工典藏书坊与天然植物香氛礼盒"
+    },
+    {
+      "partner": "维克多·帕帕奈克",
+      "role_split": "拉斯金定材料诚实、尊重岁月老化尊严与反工业异化初心；帕帕奈克注入当代闭合循环再生材料设计与普惠社会正义落地",
+      "use_case": "当代零塑料长寿耐用慢生活家居品、生态可持续与人文关怀跨代产品"
+    },
+    {
+      "partner": "菲利普·韦布",
+      "role_split": "拉斯金定道德美学宪法、石木敬畏与时间包浆诗意；韦布将其建筑化为‘由内而外自由布局’的红砖乡土建筑与温暖壁炉客厅",
+      "use_case": "百年古村落生态美学度假村、独立手工坊建筑改造与乡土室内全案"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Victoria and Albert Museum (V&A) — John Ruskin & Arts and Crafts",
+      "institution": "V&A Museum",
+      "url": "https://www.vam.ac.uk/collections"
+    },
+    {
+      "title": "Tate Britain — John Ruskin Drawings & Watercolors",
+      "institution": "Tate",
+      "url": "https://www.tate.org.uk/"
+    }
+  ],
+  "char_count": 5428,
+  "markdown_rel_path": "艺术家/02-工艺美术运动/约翰·拉斯金.md"
+}

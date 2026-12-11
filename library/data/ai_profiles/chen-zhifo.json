@@ -1,0 +1,171 @@
+{
+  "id": "chen-zhifo",
+  "name": "陈之佛",
+  "english_name": "Chen Zhifo",
+  "aliases": [
+    "雪翁 (Xueweng)",
+    "尚美图案馆创始人",
+    "《图案法 ABC》作者",
+    "现代黄筌"
+  ],
+  "tier": "S",
+  "chapter": "第99章 中国近现代商业设计扩展",
+  "movement": "中国现代图案学与染织设计奠基 / 尚美图案馆商业设计 / 现代工笔花鸟革新",
+  "era": "1896–1962（活跃期 1918–1962）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "陈之佛逝于1962年，海外部分70年期延至2032年，且南京博物院、中国美术馆及出版社画册高精扫描件存在摄影版式版权。严禁直接商用原画高清扫描翻拍件或1:1复刻《红叶小鸟图》《松鸠图》《桐阴鸣凤》原构图；须抽象调用《图案法ABC》连续构成秩序、游丝勾勒积染技法及“艳而不俗、淡而有味”古绢雅调。",
+  "one_liner": "以《图案法 ABC》构建中国现代染织与图案设计法则，将现代构成主义注入宋元院体工笔，成就“艳而不俗、淡而有味”的雪翁清韵。",
+  "mood_tags": [
+    "清雅高洁",
+    "淡而有味",
+    "细密温润",
+    "书卷静美",
+    "东方织韵"
+  ],
+  "form_tags": [
+    "二方/四方连续织锦格律",
+    "适合纹样几何秩序约束",
+    "游丝铁线勾勒积染",
+    "艳而不俗低饱和设色",
+    "宋元院体花鸟现代构成"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "艳而不俗、淡而有味：在 75% 古绢清雅米灰透光底上层层薄染低饱和朱磦沉红与石绿松青，清凉高洁绝无俗艳",
+    "《图案法 ABC》隐性构成骨力：看似随意的斜枝花鸟暗合黄金分割与平衡力学，并与严谨的二方/四方连续几何模数体系互通",
+    "游丝勾勒积染兼施：细若蚕丝的松烟墨精确界定叶脉鸟羽微细节，其余大块留白虚空透气，外紧内松节奏分明"
+  ],
+  "color_palette": [
+    {
+      "name": "雪翁古绢清雅米灰",
+      "hex": "#DFD9C9",
+      "role": "绝对高洁主底",
+      "usage": "天然熟绢微霜底色，承担全画 75% 清朗透气留白空间"
+    },
+    {
+      "name": "红叶小鸟朱磦沉红",
+      "hex": "#B84A39",
+      "role": "点睛诗意红点",
+      "usage": "经过水色十余次薄染后沉静高贵的秋叶朱磦，严控占比于 10% 以内"
+    },
+    {
+      "name": "石绿染织松青绿",
+      "hex": "#5A7D6C",
+      "role": "自然生命冷翠",
+      "usage": "宋元与染织通用的清冷石青松绿，描绘竹叶、青瓷底或连续纹样"
+    },
+    {
+      "name": "桐阴淡金赭黄",
+      "hex": "#C99A49",
+      "role": "温润华贵过渡",
+      "usage": "不刺眼的秋桐淡赭金，增添江南文人富足温雅的中介色调"
+    },
+    {
+      "name": "工笔细勾游丝松烟墨",
+      "hex": "#2E3538",
+      "role": "骨法游丝精线",
+      "usage": "微带青灰调的淡润松烟墨色，精勾植物花叶枝脉及清秀落款"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正宋刻本秀楷",
+      "思源宋体 ExtraLight/Regular",
+      "汉仪文黑",
+      "配以秀雅细线框竖排排版"
+    ],
+    "latin": [
+      "Optima Light",
+      "Baskerville",
+      "Sabon",
+      "Garamond"
+    ],
+    "notes": "文字安置在斜枝对面宽广的熟绢留白区，以极小方正朱磦印记压角"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "真丝熟绢经纬质感微距缓推，接游丝墨线轻柔勾出折枝与宝石级矿彩逐层晕染，融化铺展为东方连续织锦暗纹",
+      "lighting_mood": "江南初秋清晨极其清凉高洁的窗格漫射自然天光，呈现如水波朝露透入丝绢的澄澈透明感",
+      "motion_texture": "半透明矿物颜料在熟绢上轻柔积染晕散、精致蚕丝线脉微风轻颤、四方连续几何连枝纹样无缝织就铺展",
+      "pacing": "婉约清丽、似江南丝竹古筝配清脆滴水声的 4–6 秒优雅呼吸节拍",
+      "prompt_zh": "东方现代图案美学与江南宋元工笔意境短片，极柔顺微距推镜接二维真丝水彩动态交融。带有真实细密蚕丝经纬纹路的古绢清雅米灰（#DFD9C9）底面之上，细若游丝的松烟墨（#2E3538）轻柔勾出一枝呈现代几何构图韵律的折枝草木，微风轻颤；半透明矿彩逐层晕染出沉静雅致的朱磦沉红（#B84A39）秋叶、石绿松青（#5A7D6C）嫩芽与淡金赭黄（#C99A49）花蕊，随后流畅化作严密对称的东方连续几何织锦暗纹铺展，8K 丝绢细腻质感，无馆藏原作复制。",
+      "prompt_en": "Chinese modern decorative pattern aesthetics and Song-Yuan fine-line brushwork poetic animation, delicate macro glide into silk-watercolor motion. Across woven raw antique silk-ivory (#DFD9C9), pine-soot ink hairlines (#2E3538) trace an original minimalist diagonal botanical branch shaped by modernist geometry. Translucent mineral pigments softly layer into muted terracotta-cinnabar leaves (#B84A39), celadon-pine green (#5A7D6C), and subtle tung-gold stamens (#C99A49), dissolving seamlessly into an unfolding repeat brocade textile weave under crisp autumn window light, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "江南雪翁织锦雅集数字馆：用微暖古绢米灰打底，边框点缀极低透明度四方连续几何植物暗纹，打造清雅静美东方文艺站点",
+      "layout_rules": "非对称‘折枝斜入留白’Hero 结构、1px 松烟淡墨细框线、清秀宋体文字与克制 10% 朱磦点睛交互按钮",
+      "micro_interaction": "悬停按钮时精细墨线如游丝般沿边柔和晕染闭合，页面滚动呈现连续丝绸暗纹层层缓缓展开视差",
+      "css_tokens": "--czf-silk-ivory: #DFD9C9; --czf-silk-paper: #F4F0E6; --czf-autumn-red: #B84A39; --czf-mineral-green: #5A7D6C; --czf-tung-gold: #C99A49; --czf-soot-ink: #2E3538; --czf-font-serif: 'Source Han Serif CN', 'Optima', serif;",
+      "best_for": [
+        "东方高奢草本植物护肤品牌官网",
+        "高端真丝高定丝巾与家居服饰站",
+        "江南宋韵名茶与雅致生活美学馆",
+        "文化植物志与文博数字出版物"
+      ]
+    },
+    "poster_brand": {
+      "composition": "保留 70% 古绢米灰洁净底面，侧面腰封铺入连续植物几何暗纹，主画偏一侧斜探出一小枝原创工笔花叶配秀润宋体品名",
+      "craft_finish": "真丝纹微涂布特种古绢米灰卡纸，盒子四周大面积施精细无墨盲压四方连续云叶暗纹，主花枝采用低饱和专色胶印加极细哑金勾脉",
+      "brand_fit": [
+        "江南名茶（龙井/白茶）典藏礼盒",
+        "东方草本高端护肤精粹",
+        "高级真丝丝巾与香氛礼盒",
+        "宋韵高定中秋点心盒"
+      ],
+      "brief_template": "为[品牌/产品]打造雪翁清雅织锦风包装（严禁使用《红叶小鸟图》《松鸠图》等馆藏原作翻拍或原构图）：采用蚕丝纹理古绢米灰特种纸（#DFD9C9），腰身无色盲压四方连续植物暗纹；正面大留白一隅用游丝松烟墨、朱磦沉红与石青松绿积染原创现代几何草木剪影配哑金细脉，展现‘淡而有味’江南雅韵。"
+    },
+    "ai_image": {
+      "prompt_zh": "中国现代工笔花鸟美学与‘尚美图案馆’现代装饰图案大师之作，展现‘艳而不俗、淡而有味’的雪翁清雅意境。细腻真实的古绢清雅米灰（#DFD9C9）熟绢织物底面上，融汇现代黄金分割构图规律——从右侧斜探出一枝极其简练优美、经过几何提炼的全新原创东方折枝秋花绿叶（绝不抄袭红叶小鸟图构图），细若游丝的松烟墨（#2E3538）勾勒花叶经脉，内部以半透明水色积染出低饱和朱磦沉红（#B84A39）、石绿松青绿（#5A7D6C）与淡金赭黄（#C99A49），背景四分之三极净留白呼吸，边缘隐现连续织锦几何暗纹细框，8K 超清精细质感。",
+      "prompt_en": "Chinese modern decorative pattern aesthetics and Song-Yuan fine-line botanical design, embodying refined understated elegance. On an authentic antique woven raw silk-ivory ground (#DFD9C9), a modernist composition places an original minimalist diagonal botanical autumn branch gracefully entering from the side—abstracted with subtle pattern geometry. Delicate pine-soot ink hairlines (#2E3538) define leaves layered in luminous translucent washes of muted terracotta-cinnabar (#B84A39), celadon-pine green (#5A7D6C), and subtle tung-gold (#C99A49), over 70% serene negative space with whisper-faint repeat textile border lines, 8k.",
+      "negative_prompt": "Chen Zhifo Red Leaves and Little Bird exact copy, Pine and Doves exact replica, tacky bright neon pink, cheap glossy 3d CGI, thick heavy oil impasto, messy ink splatters, cartoon anime, dark horror mood, blurry"
+    },
+    "spatial_product": {
+      "form_language": "摒弃繁冗雕花红木，采用纤细原木直框镶嵌夹有几乎隐形连续草木暗纹的超薄夹绢玻璃做茶室屏风隔断；器物保持江南青瓷松青绿或素绢白极简釉形，仅于边缘点缀一圈极克制朱磦线",
+      "materials": "夹有连续几何植物暗纹的超白玻璃、原色白蜡/香樟细木框、江南青瓷亚光釉与素烧灰白陶土、细亚麻素绢墙布",
+      "lighting_atmosphere": "江南初秋雨后晴天般的 3500K 清亮柔和均质天棚漫射光，凸显素绢微光与低饱和青红矿彩的净爽松弛度"
+    }
+  },
+  "anti_patterns": [
+    "严禁直接商用美术馆馆藏原画高清扫描翻拍件或 1:1 复刻《红叶小鸟图》《松鸠图》《桐阴鸣凤》原作构图",
+    "严禁高饱和度粉彩大花塞满画布，沦为缺乏 70% 素绢留白呼吸感的俗艳墙纸风",
+    "严禁使用狂草粗野黑墨飞白毁掉陈之佛特有的‘游丝工笔精微度与图案学严谨秩序’",
+    "严禁使用惨白冷硬工业白底替代温润柔和的古绢清雅米灰（#DFD9C9）"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "原研哉",
+      "role_split": "原研哉定现代极简‘空与白’留白结构、极细排版呼吸与触觉特种纸选材；陈之佛注入宋元工笔游丝几何草木与松青朱磦清雅积染",
+      "use_case": "顶奢东方草本植物护肤品牌全案、高端宋韵名茶与香道数字展陈"
+    },
+    {
+      "partner": "威廉·莫里斯",
+      "role_split": "莫里斯定繁茂秩序井然的四方连续自然植物壁纸/织锦结构格网；陈之佛将其轻盈化为江南素绢留白与‘艳而不俗’东方矿彩透染",
+      "use_case": "东西方高端真丝织锦跨界壁纸家居、奢华东方精品度假酒店软装"
+    },
+    {
+      "partner": "庞薰琹",
+      "role_split": "庞薰琹定现代构成主义几何锐度与青铜漆陶厚重器韵；陈之佛发挥染织图案严谨连续模数与极其清透精微的工笔设色修养",
+      "use_case": "国家级非遗染织复兴品牌视觉全案、清华美院级东方现代设计大展"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "中国美术馆 (NAMOC) — 陈之佛作品与档案",
+      "institution": "中国美术馆",
+      "url": "https://www.namoc.org/"
+    },
+    {
+      "title": "南京博物院 — 陈之佛专题馆藏主页",
+      "institution": "南京博物院",
+      "url": "https://www.njmuseum.com/"
+    }
+  ],
+  "char_count": 5261,
+  "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/陈之佛.md"
+}

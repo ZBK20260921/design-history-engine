@@ -1,0 +1,163 @@
+{
+  "id": "el-lissitzky",
+  "name": "埃尔·利西茨基",
+  "english_name": "El Lissitzky",
+  "aliases": [
+    "利西茨基",
+    "拉扎尔·马尔科维奇·利西茨基",
+    "艾尔·利西茨基"
+  ],
+  "tier": "S",
+  "chapter": "第05章 现代主义设计的萌起",
+  "movement": "俄国构成主义与至上主义跨界（Constructivism / Suprematism）",
+  "era": "1890-1941（巅峰期 1919-1930）",
+  "copyright_level": "green",
+  "copyright_guardrail": "1941年逝世已全面进入公有领域，可安全商用其轴测Proun构图、红黑几何排版与拇指索引语法；商业设计须剥离历史政治宣传文字内容",
+  "one_liner": "把至上主义抽象几何引向三维建筑与现代印刷排版的跨界桥梁宗师，以无重力“普朗”轴测宇宙与铅字建筑法则开启现代动态图形与2.5D设计时代",
+  "mood_tags": [
+    "无重力轴测",
+    "铅字架构",
+    "尖锐穿刺力",
+    "跨界中转站",
+    "动态空间"
+  ],
+  "form_tags": [
+    "2.5D等距轴测悬空体块",
+    "尖锐楔形穿刺圆形",
+    "红黑双色排版几何块",
+    "拇指切口阶梯索引"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "无重力多向阅读空间（Proun）：放弃单点透视地平线，采用30/60度建筑轴测投影让体块失重悬浮",
+    "几何动作动词化：用尖锐红楔穿刺静圆或黑色方杆撬动体块，让纯抽象图形产生剧烈力场冲突",
+    "铅字排印建筑：不依赖手工插画，纯以印刷粗线、圆点、括号与不同尺度字体直接砌出图像结构",
+    "一红破黑白的克制配重：以大面积胶合板暖灰米白托住纯黑骨骼，只让核心信号红出击刀尖一击",
+    "步移景换的立体光学墙面：利用垂直三棱百叶与折叠层次让观者移动决定视觉明暗"
+  ],
+  "color_palette": [
+    {
+      "name": "胶合板暖灰米",
+      "hex": "#DDD6C7",
+      "role": "底色",
+      "usage": "占45%，无限虚空画底、未经漂白纸面与浅色UI主底"
+    },
+    {
+      "name": "几何纯黑",
+      "hex": "#141414",
+      "role": "主色",
+      "usage": "占25%，悬浮细钢杆、铅字排印大字、粗线分割框与暗面"
+    },
+    {
+      "name": "锐利信号红",
+      "hex": "#D12620",
+      "role": "点缀",
+      "usage": "占15%，极具锋芒的穿刺楔块、圆形焦点与核心索引标记"
+    },
+    {
+      "name": "冷静建筑灰",
+      "hex": "#7D807E",
+      "role": "辅色",
+      "usage": "占10%，半透明叠压磨砂平面与轴测景深层次区分"
+    },
+    {
+      "name": "暖赭木色",
+      "hex": "#B87D4B",
+      "role": "材质点缀",
+      "usage": "占5%，源自《普朗》木块拼贴的微暖材料气息"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Heavy",
+      "方正正黑",
+      "思源黑体 Bold"
+    ],
+    "latin": [
+      "Futura Bold",
+      "Akzidenz-Grotesk",
+      "JetBrains Mono"
+    ],
+    "notes": "文字需与几何粗线条、实心圆点及不同方向旋转基线共同构成完整版面结构，忌孤立干瘪排布"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "正交等距轴测镜头（Orthographic Look）或无重力360度平稳悬浮滑轨，沿30度轴测斜线穿插推进",
+      "lighting_mood": "5400K极净均质建筑制图柔光，靠黑白灰红纯色对比及半透磨砂叠层拉出清晰空间前后层次",
+      "motion_texture": "悬浮几何体零重力精准咬合旋转、铅字排印横条弹跳对齐、红楔穿刺击碎白圆的干脆物理脆响感",
+      "pacing": "冷静精确的机械节拍剪辑，采用拇指阶梯标签滑屏或垂直百叶光学换色转场",
+      "prompt_zh": "埃尔·利西茨基《普朗 PROUN》俄国构成主义动态图形科幻美学分镜，无重力2.5D等距轴测投影无限暖灰(#DDD6C7)空间中，纯黑(#141414)细长钢杆、半透明建筑灰磨砂平面与暖赭木几何体块呈30度倾斜漂浮重组，一颗锋利信号红(#D12620)直角三角形楔块沿斜轴高速穿刺击碎纯白圆环，穿插粗黑铅字横条排版动画与垂直百叶光学切换转场，5400K极净均质建筑光效，哑光石版印刷质感。",
+      "prompt_en": "El Lissitzky Proun Constructivist motion graphics cinema, weightless 2.5D isometric axonometric projection in an infinite clean warm gray cream #DDD6C7 void, jet black #141414 steel rods, translucent matte architectural gray planes, and warm ochre geometric blocks drifting without gravity, pierced along a 45-degree diagonal by a razor-sharp signal red #D12620 wedge slicing a pure white circle, typographic rule bar kinetic cuts and vertical louver optical wipe transitions, crisp 5400K matte lithographic paper texture."
+    },
+    "ui_web": {
+      "aesthetic_direction": "模块化 2.5D 等距设计系统与“阶梯拇指索引”数字出版交互美学",
+      "layout_rules": "0px 锋利直角，侧边或顶部设置致敬《朗读》的阶梯错落色块索引标签，内页穿插轴测线稿与 4px 粗黑几何分隔线",
+      "micro_interaction": "干脆机械对齐曲线 cubic-bezier(0.2, 0.9, 0.2, 1)，悬停触发《抽象陈列室》式红黑反白置换与 2.5D 图层轻微位移",
+      "css_tokens": ":root { --el-bg: #DDD6C7; --el-paper: #EFECE6; --el-black: #141414; --el-red: #D12620; --el-gray: #7D807E; --el-ochre: #B87D4B; --el-radius: 0px; }",
+      "best_for": [
+        "创意设计白板与SaaS产品",
+        "现代艺术与设计数字杂志",
+        "建筑与工业工程作品集",
+        "模块化知识管理系统"
+      ]
+    },
+    "poster_brand": {
+      "composition": "零传统手绘插图，纯靠大中小梯级无衬线文字、粗黑铅字杠、红圆与斜楔组成不对称精准天平矩阵",
+      "craft_finish": "350g未漂白胶合板暖灰特种纸配模切阶梯式“拇指索引异形书口/包装错层”，高精度专色信号红与哑黑平印配极微哑银箔",
+      "brand_fit": [
+        "设计工具软件周边与年报",
+        "建筑艺术精品出版物",
+        "高端极简声学或黑胶厂牌"
+      ],
+      "brief_template": "运用利西茨基《普朗》与《朗读》视觉法则打造包装：只使用暖灰米（#DDD6C7）、纯黑（#141414）与关键信号红（#D12620）专色平印，融入阶梯模切索引侧边与30度轴测几何构成，不添加繁冗绘画。"
+    },
+    "ai_image": {
+      "prompt_zh": "埃尔·利西茨基《普朗（PROUN）》俄国构成主义与至上主义平面空间美学，无重力30度等距轴测投影建筑几何结构，细长纯黑钢杆、半透明冷灰面板与暖赭木色方块在洁净无限的胶合板暖灰米白(#DDD6C7)空间中失重悬浮平衡，一颗极度锋利的信号红(#D12620)几何三角楔块斜刺切入纯白圆盘边缘，粗黑铅字横条构成视觉平衡，无透视灭点，哑光石版印刷微粒质感，极简锐利硬边",
+      "prompt_en": "El Lissitzky Proun series Russian Constructivism and Suprematism visual style, weightless 30-degree isometric axonometric architectural abstraction, floating jet black rods, translucent matte architectural gray planes, warm ochre wood geometric blocks in clean warm cream gray #DDD6C7 void, pierced by a razor-sharp flat signal red #D12620 wedge triangle against a crisp white circle, bold black typographic rule bars, zero vanishing point, matte lithographic paper texture, sharp modernist balance",
+      "negative_prompt": "Soviet political propaganda slogans, traditional one-point perspective horizon, messy photo collage, realistic human portraits, soft blurry gradients, glossy 3D plastic glow, ornate Victorian floral borders, cluttered busy composition, pastel rainbow colors, hand-painted brush strokes"
+    },
+    "spatial_product": {
+      "form_language": "失重悬挑体块配极细支撑点的建筑式造型，以及随观者走动角度产生明暗反转的垂直折光百叶展陈逻辑",
+      "materials": "暴露边缘层纹的原色桦木多层胶合板、哑光黑喷涂薄钢架、阳极氧化哑银铝箔饰面、磨砂半透聚碳酸酯板与局部信号红烤漆",
+      "lighting_atmosphere": "清澈通透的实验室级光环境配交互光学折面墙，每移动一步都在刷新空间的黑白灰层次关系"
+    }
+  },
+  "anti_patterns": [
+    "缺乏40%以上呼吸虚空底色，把几何体块塞满整个画面变成儿童积木堆",
+    "失控铺满大面积信号红，彻底失去“一红穿刺黑白”的戏剧刀锋力量",
+    "为了“图形化字体”而过度扭曲文字结构导致完全无法识别信息",
+    "加上高光塑料3D渲染球和彩色梦幻光晕，破坏石版印刷与建筑制图高级冷感"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "皮特·蒙德里安",
+      "role_split": "利西茨基2.5D轴测悬浮结构与斜楔动能 70% / 蒙德里安正交比例与红黄蓝克制 30%",
+      "use_case": "科技软件UI、建筑数字展览与前卫产品架构视觉"
+    },
+    {
+      "partner": "彼得·贝伦斯",
+      "role_split": "利西茨基无重力排版索引与动态图形 65% / 贝伦斯德意志企业VI铭牌规范 35%",
+      "use_case": "精密声学硬件发布会、工业设计品牌全案"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "阿姆斯特丹市立博物馆利西茨基馆藏",
+      "institution": "Stedelijk Museum",
+      "url": "https://www.stedelijk.nl/en/collection"
+    },
+    {
+      "title": "MoMA 普朗系列与构成主义出版收藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6314,
+  "markdown_rel_path": "艺术家/05-现代主义萌起/埃尔·利西茨基.md"
+}

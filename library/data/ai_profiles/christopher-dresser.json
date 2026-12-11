@@ -1,0 +1,167 @@
+{
+  "id": "christopher-dresser",
+  "name": "克里斯托弗·德雷瑟",
+  "english_name": "Christopher Dresser",
+  "aliases": [
+    "人类首位独立工业设计师",
+    "几何电镀银茶壶先驱",
+    "维多利亚现代主义预言家",
+    "艺术植物学博士"
+  ],
+  "tier": "S",
+  "chapter": "第02章 工艺美术运动",
+  "movement": "工艺美术运动与设计改革 / 早期现代工业设计先驱 / 日本主义与几何抽象",
+  "era": "1834–1904（活跃期 1859–1904）",
+  "copyright_level": "green",
+  "copyright_guardrail": "克里斯托弗·德雷瑟逝世于1904年逾120年，其工业金属美学、几何银器构思原则与艺术植物学图谱均已进入国际公有领域（Public Domain）。可自由调用衍生，仅勿直接商用现代博物馆带独立摄影版权的馆藏实物高精摄影原照。",
+  "one_liner": "提前包豪斯四十年预言现代工业设计：拥抱机器批量制造，以镜面纯银几何体、黑乌木直线柄与外露红铜铆钉开创减法先声。",
+  "mood_tags": [
+    "超前冷峻",
+    "几何精准",
+    "工业诚实",
+    "东瀛简素",
+    "理科浪漫"
+  ],
+  "form_tags": [
+    "极简几何圆球与棱柱器皿",
+    "直线黑乌木几何折角柄",
+    "外露红铜黄铜工艺铆钉",
+    "无多余雕花镜面电镀银",
+    "植物解剖几何抽象纹样"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "剥离一切浮雕的几何纯体拼合：茶壶与器皿由纯粹圆柱、圆盘、棱锥等基本几何体组成，比包豪斯早四十年践行少即是多",
+    "外露力学铆钉与黑乌木直线柄：坦然暴露精致排列的红铜连接铆钉，以绝对笔直呈 90° 折角的黑乌木把手撞击圆润光洁的镜面纯银",
+    "植物学解剖与日本主义洗礼：摒弃逼真立体花瓣幻想，用植物截面数理对称归纳装饰图案，以平价机器批量生产传播美好日用品"
+  ],
+  "color_palette": [
+    {
+      "name": "电镀镜面工业纯银",
+      "hex": "#D8DDE2",
+      "role": "绝对主导基调",
+      "usage": "无多余雕花的光洁电镀镍银金属主体，精准反射直线高光"
+    },
+    {
+      "name": "乌木直线手柄漆黑",
+      "hex": "#191A1C",
+      "role": "核心结构对比色",
+      "usage": "隔热直线乌木把手、盖钮与锐利工程黑色线框边界"
+    },
+    {
+      "name": "红铜黄铜铆接暖金属",
+      "hex": "#B87333",
+      "role": "力学节点点缀色",
+      "usage": "外露精密结构铆钉与暖金属紧固装饰细条"
+    },
+    {
+      "name": "艺术植物学标本深绿",
+      "hex": "#3C5E53",
+      "role": "平面与釉陶雅色",
+      "usage": "源自艺术植物学截面与日本风格窑变流动釉瓷的沉郁墨绿"
+    },
+    {
+      "name": "维多利亚工程图谱暖白",
+      "hex": "#EFEBE2",
+      "role": "图纸展陈基底",
+      "usage": "工业设计三视图稿纸与实验室无缝摄影台面的温和米白基底"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Medium/Bold 与方正兰亭黑搭配精密植物学标尺编号"
+    ],
+    "latin": [
+      "Futura",
+      "DIN",
+      "Gill Sans 配 Bodoni / Clarendon"
+    ],
+    "notes": "按工业工程三视图（正视/俯视/局部节点）排布版面，边缘标注精细比例线及材料牌号"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "正交三轴影棚微距平扫（Orthographic Silver Orbit）绕镜面纯银几何壶身扫过外露红铜铆钉与黑乌木直线手柄",
+      "lighting_mood": "高反差实验室柔光箱条形白光在镜面银上拉出清晰线性黑白对比带，彰显超越时代的现代机械感",
+      "motion_texture": "线光沿银面丝滑滑过、黑檀木直线细腻纹理在侧光下静静显影、墨绿对称植物学剖析图谱如晶体般生长",
+      "pacing": "极具理性精准度的‘正交三视图硬切（Elevation Cut）’——正面切侧面切铆钉节点",
+      "prompt_zh": "人类工业设计先驱（1880年代）超前现代主义概念短片，精密影棚微距三轴水平推拉。温润工程图谱暖白（#EFEBE2）背景台面上矗立着全新原创几何金属茶壶与醒酒器原型（严禁复刻德雷瑟圆饼茶壶馆藏原款）：纯圆柱与棱锥拼接的镜面电镀纯银（#D8DDE2）毫无多余花纹雕饰，支架节点清晰外露颗颗工整排列的红铜铆钉（#B87333），壶侧干脆铆接一根呈严谨90度折角的黑檀乌木直线手柄（#191A1C）。洁净线性顶光扫过金属银面与哑光木柄，宛若提前半世纪诞生的包豪斯先声，8K 写实无商标。",
+      "prompt_en": "1880s proto-modernist early industrial design film, precision orthographic studio macro tracking shot. On a clean warm drafting-paper white backdrop (#EFEBE2) stands an original geometric electroplated silver teapot concept (no exact historical museum copies). Sculpted from pure cylinders and tapered facets in mirror-bright unadorned silver (#D8DDE2) without ornament, structural joints proudly expose aligned copper rivets (#B87333) locking onto a stark straight matte black ebonized wood handle (#191A1C) at crisp right angles under linear softbox light, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "早代工程图谱与植物学索引精密网页：暖白底配乌木黑 1.5px 边框，模块四角刻意嵌装四颗精密圆形红铜铆钉细节凸显结构诚实",
+      "layout_rules": "正交三视图工程双/三栏结构、零像素锐利直角（0px）、红铜短连接条串联模块因果逻辑",
+      "micro_interaction": "悬停与点击卡片时四角红铜铆钉点微闪锁紧边框，表面浅银灰梯度扫过一道干脆直线高光",
+      "css_tokens": "--cd-draft-white: #EFEBE2; --cd-plated-silver: #D8DDE2; --cd-ebony-black: #191A1C; --cd-copper-rivet: #B87333; --cd-botanical-green: #3C5E53; --cd-font-display: 'Futura', 'Gill Sans', 'Source Han Sans CN Bold', sans-serif;",
+      "best_for": [
+        "极简精密手冲咖啡与现代茶器品牌官网",
+        "工业设计与建筑硬件品牌博物馆站",
+        "极客科技硬件与工具产品主页",
+        "植物科学与自然标本馆藏平台"
+      ]
+    },
+    "poster_brand": {
+      "composition": "化作一张‘1880 工业设计专利三视图工程档案’：暖白卡底印产品正视剖面线与标尺，搭配局部镜面银块、黑乌木斜条与铜铆钉标点",
+      "craft_finish": "平滑工程绘图卡纸（Vellum Card）拼接哑黑乌木纹黑卡，局部重施超高亮镜面冷银箔烫印，盒盖四角直接嵌入或烫印醒目红铜铆钉卡扣",
+      "brand_fit": [
+        "精品金属手冲咖啡壶与东方现代茶具",
+        "高端极简不锈钢理容与桌面工具",
+        "植物科学精粹礼盒",
+        "精密工业灯具"
+      ],
+      "brief_template": "为[品牌/产品]打造工业设计原点风包装（严禁复刻德雷瑟既成圆饼茶壶原造型）：采用工程图谱暖白纸（#EFEBE2）配黑乌木纹纸套，盒面摒弃多余纹饰，以高亮冷银箔烫印极简几何正视图与尺寸工程标线，盒盖四角巧设醒目红铜金属铆钉（#B87333）扣点，尽显超越时代的理性工艺美学。"
+    },
+    "ai_image": {
+      "prompt_zh": "1880年代维多利亚时代超前现代主义工业设计先锋静物摄影，体现克里斯托弗·德雷瑟几何极简金属器皿美学。在干净温暖的工程图谱暖白（#EFEBE2）无缝台面上摆着一只全新原创设计的极简几何金属茶壶或桌面水壶（严禁复刻德雷瑟既成圆饼壶）：由纯粹光滑几何圆柱与锥体拼合而成的镜面电镀纯银（#D8DDE2）壶身毫无繁复雕花，支架接缝清晰外露工整排列的红铜（#B87333）圆形铆钉，壶侧方正装配着笔直干脆呈几何直角的哑光黑檀乌木手柄（#191A1C），背景隐现墨绿（#3C5E53）植物解剖学几何图谱暗纹，提前40年预言包豪斯的凌厉美感，8K 超清商业影棚摄影。",
+      "prompt_en": "1880s proto-modernist industrial design studio photograph embodying Christopher Dresser's geometric purity and structural honesty. On a clean warm drafting-paper white backdrop (#EFEBE2) rests an original minimalist geometric silver teapot or pitcher concept (no exact museum replicas) built from pure unadorned mirror-bright electroplated silver (#D8DDE2) cylinders and cones. Structural brackets display aligned exposed copper rivets (#B87333) locking onto a stark straight matte black ebonized wood handle (#191A1C) at crisp right angles, subtle botanical diagram in background, 8k.",
+      "negative_prompt": "exact Christopher Dresser museum teapot copy, ornate Victorian baroque floral embossing, cheap plastic coating, messy steampunk rusty pipes, sloppy curves, cyberpunk neon, blurry"
+    },
+    "spatial_product": {
+      "form_language": "拒绝涂胶掩饰接缝，展台及器具坦然露出精致六角螺钉、红铜金属铆钉作节奏饰点；壶、灯及器具纯用最凝练圆锥/圆柱与直线黑木柄几何拼合",
+      "materials": "镜面或精细拉丝电镀银/不锈钢、高密度哑光黑檀木直线杆、裸露红铜及黄铜铆钉、墨绿自然窑变流釉粗陶配工程暖白壁面",
+      "lighting_atmosphere": "4000K 实验室条形柔光箱顶部洗光，精准切出镜面金属表面纯粹干净的几何高光带"
+    }
+  },
+  "anti_patterns": [
+    "严禁在银器与器具表面混入维多利亚式繁琐玫瑰葡萄藤浮雕，丧失提前四十年的极简先声",
+    "严禁沦为脏乱油污、铜管气压表乱飞的蒸汽朋克废铁风",
+    "严禁将笔直刚硬的几何黑乌木手柄画成软塌塌的巴洛克曲线弯柄",
+    "严禁直接商用现代博物馆带有独立摄影版权的馆藏实物高精摄影原图"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "玛丽安娜·布兰特",
+      "role_split": "德雷瑟提供 1880 年几何纯体原型、红铜铆钉细节与日式简素哲学；布兰特注入正宗包豪斯金属工坊标准化与半球体几何精密力学",
+      "use_case": "殿堂级极简金属手冲咖啡壶与现代茶饮桌面硬件系列"
+    },
+    {
+      "partner": "柳宗理",
+      "role_split": "德雷瑟定犀利几何纯体分块与外露金属节点诚实感；柳宗理赋予经由手捏石膏温润调校的防烫贴手人体工学弧度与拉丝不锈钢温度",
+      "use_case": "新一代亚洲精品日用金属餐厨具、跨文化极简家居器具"
+    },
+    {
+      "partner": "查尔斯·沃赛",
+      "role_split": "德雷瑟掌舵理性量产金属几何与植物截面数理骨骼；沃赛柔和表面呈现扁平自然色彩诗意与家园温和气韵",
+      "use_case": "兼具理智现代智感与家庭温暖安全感的当代英伦生活方式品牌"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Victoria and Albert Museum (V&A) — Christopher Dresser Collection",
+      "institution": "V&A Museum",
+      "url": "https://www.vam.ac.uk/collections"
+    },
+    {
+      "title": "The Metropolitan Museum of Art — Christopher Dresser Metalwork",
+      "institution": "The Met",
+      "url": "https://www.metmuseum.org/art/collection"
+    }
+  ],
+  "char_count": 5600,
+  "markdown_rel_path": "艺术家/02-工艺美术运动/克里斯托弗·德雷瑟.md"
+}

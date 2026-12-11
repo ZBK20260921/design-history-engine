@@ -1,0 +1,161 @@
+{
+  "id": "michael-graves",
+  "name": "迈克尔·格雷夫斯",
+  "english_name": "Michael Graves",
+  "aliases": [
+    "迈克尔·格雷夫斯",
+    "格雷夫斯"
+  ],
+  "tier": "S",
+  "chapter": "第10章 后现代主义与多元化设计",
+  "movement": "美国后现代建筑与大众微笑家居设计宗师 / 纽约“白派（New York Five）”转型传奇",
+  "era": "1934-2015（巅峰期 1978-2008）",
+  "copyright_level": "red",
+  "copyright_guardrail": "2015年逝世（国际版权延续至2085年底），Michael Graves Design与Alessi对1985《9093鸣叫小鸟不锈钢水壶》及《波特兰大厦》、Target联名原品拥有严格版权与三维外观保护；商用开模、软装建模及AI生图绝对严禁复刻9093小鸟水壶原形、波特兰大厦正立面原貌或出现Alessi/Target商标，仅安全抽象提取“稳重古典几何底座配15%童趣微笑开关机关+抛光钢银撞陶土红与波特兰灰蓝、象牙奶油三色秩序”进行100%原创",
+  "one_liner": "从高冷纯白现代派转身拥抱大众烟火的后现代微笑大师；以波特兰大厦定调古典大地彩，更以小鸟水壶与平价百货设计让日常物品令人心头一暖",
+  "mood_tags": [
+    "古典大地三色",
+    "鸣鸟日常微笑",
+    "后现代幽默感",
+    "平价大众美学",
+    "古典方块对称"
+  ],
+  "form_tags": [
+    "稳重圆锥或方台几何底座",
+    "童趣动物微点睛机关",
+    "古典壁柱彩带扁平化",
+    "抛光钢银配大地陶土彩"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "严肃几何基座×童趣微笑隐喻：85%稳重建筑感对称圆锥/方台主体托起15%令使用瞬间绽放笑意的小开关",
+    "古典大地三色秩序：以陶土赤褐红、波特兰天空灰蓝配象牙奶油摆脱冷血黑灰或低俗糖果荧光",
+    "简化古典壁柱与台阶基座：底部宽稳落地配合简洁扁平台阶凹槽线营造平易近人的纪念碑分寸",
+    "抛光不锈钢×哑光防烫彩塑：用高光金属展现工业精致感，并在人手握持点切换温和防烫彩塑",
+    "严守2085近期逝世及Alessi红色防线：绝对不复刻9093小鸟水壶、波特兰大厦外貌与出现Target/Alessi标"
+  ],
+  "color_palette": [
+    {
+      "name": "古典象牙奶油",
+      "hex": "#F2EAD8",
+      "role": "温馨居家画布",
+      "usage": "占35%，带着意大利古老石膏墙面与奶酪温馨感的基础暖白底"
+    },
+    {
+      "name": "抛光壶身银",
+      "hex": "#CFD4D9",
+      "role": "精密金属质感",
+      "usage": "占25%，高光镜面抛光18/10不锈钢主体展现的现代高价值银光"
+    },
+    {
+      "name": "波特兰天空灰蓝",
+      "hex": "#6E95A8",
+      "role": "经典防烫灰蓝",
+      "usage": "占18%，优雅温和不幼稚的中明度天空灰蓝护手环与壁柱色"
+    },
+    {
+      "name": "陶土赤褐红",
+      "hex": "#B55239",
+      "role": "古罗马大地基座",
+      "usage": "占15%，沉淀厚重如同古罗马砖瓦和托斯卡纳泥土的经典基座红"
+    },
+    {
+      "name": "鸣鸟活泼亮红",
+      "hex": "#E3392D",
+      "role": "微笑彩蛋焦点",
+      "usage": "占7%，仅留在顶端微巧开关或提示圆球上的那一点欢快纯正亮红"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源宋体 Bold",
+      "方正风雅宋"
+    ],
+    "latin": [
+      "Garamond",
+      "Trajan",
+      "Futura Rounded"
+    ],
+    "notes": "可让端庄古罗马Garamond/Trajan衬线体搭配圆润友好几何字，呈现既学识渊博又平易近人的笑意"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "4600K晨光厨房台面平稳滑轨推镜：扫过纯原创三段式对称抛光不锈钢圆锥体配陶土红与灰蓝底盘，定格顶端活泼亮红几何小球轻快弹起微颤（禁小鸟水壶及波特兰大厦原貌）",
+      "lighting_mood": "4600K温和明媚清晨窗户自然斜射光，在镜面钢身上扫出柔美奶油高光并温暖照亮大地红蓝塑料握柄",
+      "motion_texture": "微弱温暖水蒸气缓缓升起散入晨光、红色几何小球开关轻弹微光、窗外树影柔和掠过钢面",
+      "pacing": "晨间圆舞曲般亲和愉悦（每镜2.5-4秒），采用圆锥建筑底座同心缩放匹配剪辑",
+      "prompt_zh": "迈克尔·格雷夫斯美国后现代微笑设计与古典大地色彩美学原创概念分镜（绝对严禁出现 Alessi 9093 小鸟水壶原型、波特兰大厦原建筑外貌及 Alessi/Target 商标），4600K 温暖明媚的晨光透过纱窗洒满古典象牙奶油(#F2EAD8)色纯原创现代家庭厨房台面，柔和平稳的中近景滑轨推过一座纯原创具有建筑三段式稳重基座感的抛光不锈钢银(#CFD4D9)桌面生活器皿（如极简几何定时钟或茶咖储罐），底座巧妙包裹着温和哑光的陶土赤褐红(#B55239)与波特兰天空灰蓝(#6E95A8)护手圆环细节，顶端安放一枚小巧俏皮的鸣鸟活泼亮红(#E3392D)几何小球触发机关，伴随轻快愉悦的清晨音符轻轻弹起微颤，传递日常微笑哲学。",
+      "prompt_en": "Original American Postmodern joyful everyday product design cinematography inspired by Michael Graves humane philosophy (strictly NO Alessi 9093 bird kettle replica, NO Portland Building facade and NO Target/Alessi logos), inside a sunlit morning kitchen lined in warm classical ivory cream #F2EAD8, a calm smooth tabletop dolly glides toward an original sculptural desktop appliance and storage vessel crafted with an architectural plinth base in mirror-polished stainless steel #CFD4D9 contrasted against matte ergonomic bands in terracotta clay red #B55239 and Portland sky slate-blue #6E95A8, crowned playfully by a cheerful minimal bright crimson #E3392D geometric sphere trigger bouncing gently as warm steam rises softly in 4600K morning sunlight."
+    },
+    "ui_web": {
+      "aesthetic_direction": "象牙奶油温暖生活画布 × 陶土灰蓝建筑三段色带与微笑彩蛋微交互 UI",
+      "layout_rules": "以古典象牙奶油 #F2EAD8 铺满温暖舒展画布，使用陶土赤褐红 #B55239 与波特兰灰蓝 #6E95A8 划分清晰壁柱式卡片区，配抛光钢银 #CFD4D9 微光泽细边框及活泼亮红 #E3392D 微笑动作小圆钮",
+      "micro_interaction": "水壶提示小球跳起般微笑微回弹 cubic-bezier(0.34, 1.5, 0.64, 1) (280ms)，悬停泛起温和银色扫光",
+      "css_tokens": ":root { --mgr-bg: #F2EAD8; --mgr-clay: #B55239; --mgr-blue: #6E95A8; --mgr-steel: #CFD4D9; --mgr-bird: #E3392D; --mgr-font: 'Garamond', 'Futura', serif; }",
+      "best_for": [
+        "高颜值平价居家百货与厨电电商",
+        "家庭健康食谱与亲子烘焙应用",
+        "温暖治愈系日常工具App",
+        "博物馆平价文创好物官网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "古典对称三段式比例：底配陶土红稳重基座带、中留象牙奶油大留白配雅致字标、顶扣天空灰蓝封盖，加一条高亮银细腰线与开盒小红球小机关（禁小鸟水壶原品）",
+      "craft_finish": "无涂布微暖象牙奶油特种纸（呈现大地哑光陶土触感），文字与细分割线施以高亮镜面银箔烫印呼应抛光不锈钢质感，盒扣配鲜亮小红模切小圆标",
+      "brand_fit": [
+        "高颜值日常厨电与精致小家电礼盒",
+        "精品生活杂货与烘焙茶食礼",
+        "亲民且有建筑品味的大众家居单品"
+      ],
+      "brief_template": "抽象提炼迈克尔·格雷夫斯“古典大地三色秩序、三段式稳重基座与日常微笑微机关”设计本款生活礼盒（严禁复刻9093小鸟水壶、波特兰大厦外貌及Alessi/Target商标）：选用古典象牙奶油（#F2EAD8）特种纸建立对称三段式结构，底部配陶土赤褐红（#B55239）基座带、顶部配波特兰天空灰蓝（#6E95A8）顶盖，腰部缠绕抛光银（#CFD4D9）亮箔细线，开盒搭扣点缀活泼亮红（#E3392D）趣味几何圆标，平易近人又极具体面建筑品位。"
+    },
+    "ai_image": {
+      "prompt_zh": "迈克尔·格雷夫斯美国后现代主义建筑与微笑日常工业设计美学哲学启发（绝对严禁生成 Alessi 9093 鸣叫小鸟不锈钢水壶原造型、波特兰大厦 Portland Building 原建筑正立面以及任何 Alessi 或 Target 商业商标文字），纯原创温暖幽默的现代厨房桌面生活器皿与静物设计摄影：在 4600K 明媚清晨日光洒满的古典象牙奶油#F2EAD8墙面与石材厨房台面前，静静陈列着一套纯原创具有古典建筑对称三段式稳重基座感的桌面小家电及调味罐系列——主体由光可鉴人的镜面抛光壶身银#CFD4D9圆锥形不锈钢筒体构筑，稳稳坐落在温润哑光的陶土赤褐红#B55239阶梯基座之上，侧面配有柔和圆润的波特兰天空灰蓝#6E95A8人性化防滑防烫握柄；而顶端最显眼处巧心设计了一枚极简可爱的鸣鸟活泼亮红#E3392D几何小球或花瓣形状童趣触发机关，既有严肃古典比例的高贵尊严又令人会心微笑",
+      "prompt_en": "Original American Postmodern joyful everyday product and architectural still-life inspired by Michael Graves humane philosophy (strictly NO Alessi 9093 bird kettle replica, NO Portland Building facade copy and NO Target/Alessi logos), a serene sunlit morning kitchen counter lined in classical ivory cream #F2EAD8 showcasing a 100% original sculptural desktop appliance and modular condiment jar set crafted from mirror-polished stainless steel silver #CFD4D9 conical geometry resting on sturdy symmetrical terracotta clay red #B55239 and soft Portland sky slate-blue #6E95A8 matte ergonomic bases, topped playfully with a charming minimal red geometric sphere switch #E3392D bringing effortless everyday warmth and smile, warm crisp natural studio daylight",
+      "negative_prompt": "Alessi 9093 bird kettle replica, Portland Building facade, Target logo, Alessi logo, grim dark sterile brutalist bunker, gloomy gothic dungeon, cheap loud neon green plastic, messy chaotic cluttered dirty kitchen, ragged unpolished rusty scrap iron"
+    },
+    "spatial_product": {
+      "form_language": "建筑三段式稳重圆锥/立方基座 + 85%严谨对称工程体配15%童趣微笑点睛开关 + 镜面钢配防烫哑光护手环（全原创形态）",
+      "materials": "镜面高光抛光18/10不锈钢主体、哑光防烫大地色系耐热工程树脂（天空灰蓝/陶土红）、象牙奶油墙泥及简化古典凹线压板",
+      "lighting_atmosphere": "如同周日上午十点阳光正好照进家门般亲切、体面、且洋溢温暖人情笑意的大众美好生活室"
+    }
+  },
+  "anti_patterns": [
+    "在商业产品开模、软装或AI生图中违规复刻Alessi 9093小鸟水壶、波特兰大厦外立面及出现Alessi/Target商标",
+    "全身堆砌廉价幼稚塑料卡通动物轮廓彻底丢失建筑师古典三段式稳重尊严与不锈钢精工美感",
+    "把温润的古典陶土红和波特兰天空灰蓝调成俗气刺眼的荧光化工艳色",
+    "把日常生活器具做得冷血高傲毫无任何令人会心微笑的情感触点机关"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "迪特·拉姆斯",
+      "role_split": "格雷夫斯大地三色与微笑触发点睛机关 55% / 拉姆斯功能诚实洁净操控秩序 45%",
+      "use_case": "双红去原型王炸：全球平价高颜值生活小家电（咖啡机/桌面定时器/面包机）与温和实用App"
+    },
+    {
+      "partner": "罗伯特·文丘里",
+      "role_split": "格雷夫斯古典大地基座比例与亲切日用品味 55% / 文丘里装饰棚屋大看板幽默符号 45%",
+      "use_case": "双红去原型北美后现代双剑合璧：平价美学百货快闪空间、博物馆大众文创礼盒与休闲美食品牌"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 迈克尔·格雷夫斯建筑及工业设计馆藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "V&A 博物馆 迈克尔·格雷夫斯专题收藏检索",
+      "institution": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/"
+    }
+  ],
+  "char_count": 7716,
+  "markdown_rel_path": "艺术家/10-后现代与多元化设计/迈克尔·格雷夫斯.md"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "frank-lloyd-wright",
+  "name": "弗兰克·劳埃德·赖特",
+  "english_name": "Frank Lloyd Wright",
+  "aliases": [
+    "赖特",
+    "弗兰克·赖特",
+    "FLW",
+    "Frank Lloyd Wright"
+  ],
+  "tier": "S",
+  "chapter": "第05章 现代主义设计的萌起",
+  "movement": "美国有机建筑（Organic Architecture） / 草原学派",
+  "era": "1867-1959（巅峰期 1900-1959）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "谨慎衍生（1959年逝世距今67年，FLW基金会对其商标、授权彩玻衍生图案及复刻家具维护严格）；仅调用其有机建筑理念、水平悬挑体量、毛石×浅米托盘材质对话与螺旋空间动线做原创创作，避开复刻特定彩玻纹样、家具单品与注册商标。",
+  "one_liner": "沙利文首席弟子、美国有机建筑宗师，从草原住宅、凌空瀑布之上的《流水别墅》到螺旋《古根海姆》，教导建筑打破盒子并与土地自然共生。",
+  "mood_tags": [
+    "自然共生",
+    "水平雄浑",
+    "庇护温暖",
+    "悬挑震撼",
+    "几何禅意"
+  ],
+  "form_tags": [
+    "极长水平悬挑屋檐",
+    "本地粗叠石×光滑混凝土",
+    "打破盒子流动平面",
+    "几何抽象草原彩玻"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "土地生长水平悬挑：用大跨度水平混凝土托盘与超长出挑屋檐强烈呼应地平线与岩层",
+    "打破封闭方盒子（Destroying the Box）：取消墙角立柱改为无框转角玻璃，令室内外风景无缝流动",
+    "粗犷野石×光滑米白混凝土×温暖红木：原始自然肌理与利落现代板面形成绝妙质感对冲",
+    "压缩与释放空间节奏：先以低矮暗廊收紧视野，转角突现挑高全落地景窗制造心灵爆破",
+    "大地秋季生态色板：摒弃冷漠医院死白，采用石灰米、砂岩褐、松绿与招牌切诺基赤陶红"
+  ],
+  "color_palette": [
+    {
+      "name": "流水石灰米",
+      "hex": "#D8CEBC",
+      "role": "悬挑板面主色",
+      "usage": "用于混凝土露台、温和抹灰墙面与UI温暖基础盘，占约35%"
+    },
+    {
+      "name": "砂岩本地叠石",
+      "hex": "#8A7F6E",
+      "role": "野性石核质感",
+      "usage": "用于未打磨天然毛石砌筑的核心壁炉塔与基座，占约25%"
+    },
+    {
+      "name": "切诺基赤陶红",
+      "hex": "#C45B3B",
+      "role": "招牌灵魂重音",
+      "usage": "赖特一生挚爱色彩，用于钢窗框、地面色彩与UI视觉焦点"
+    },
+    {
+      "name": "森林松绿",
+      "hex": "#4A583E",
+      "role": "场地生态背景",
+      "usage": "用于常青林木山谷水雾与中和暖调的天然冷绿平衡"
+    },
+    {
+      "name": "焦木深棕",
+      "hex": "#241E1A",
+      "role": "室内木构重音",
+      "usage": "用于红杉木天花格栅、壁炉深影与权威正文墨色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪玄宋",
+      "方正雅宋",
+      "几何微切角现代方正体"
+    ],
+    "latin": [
+      "Futura",
+      "Montserrat",
+      "Eaglefeather-inspired Geometric Display"
+    ],
+    "notes": "可适当拉宽字体横向字距与水平延伸感，呼应草原学派地平线构图。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "瀑布树梢顺流仰拍揭示悬挑托盘（Waterfall Cantilever Reveal），或室内“低矮窄廊压缩→壁炉转角豁然开朗瀑布窗”一镜到底穿越",
+      "lighting_mood": "4500K 森林穿林斑驳金光水雾反射交汇室内 2700K 温暖壁炉光，水面焦散光斑在浅米天花上轻晃",
+      "motion_texture": "倾泻瀑布白花、湿润叠石微反光、风吹红杉木叶影与秋季金黄飘落林叶粒子",
+      "pacing": "舒朗天地呼吸节奏（3.5-5秒/镜），擅用粗石材质近景平滑摇移至水平地平线转场",
+      "prompt_zh": "弗兰克·劳埃德·赖特“有机建筑”流水别墅美学分镜，宾夕法尼亚秋季深林溪谷正上方，几块大跨度水平悬挑出的奶油石灰米白色平滑混凝土托盘（Cantilever）凌空悬浮在奔腾瀑布之上，与粗糙堆砌的本地灰褐砂岩核心墙体及切诺基红钢窗框形成原始与现代的震撼对话，无柱转角透明窗将室外林木水汽直接引入温馨的红杉木石墙室内，2700K壁炉暖光映照天花水波折射光斑，平滑穿行运镜演绎“压缩与释放”空间张力，大地共生史诗质感。",
+      "prompt_en": "Frank Lloyd Wright Organic Architecture Fallingwater cinematography, dramatic horizontal cantilevered warm cream concrete terraces hovering directly above a cascading forest waterfall, rough stacked local sandstone piers contrasting sharply with sleek Cherokee-red steel frames and mitered column-free corner glass windows dissolving indoor-outdoor boundaries, warm 2700K hearth interior lighting meeting dappled 4500K forest sunlight and water caustics dancing on ceilings, compression-and-release dolly walkthrough, monumental harmony with wilderness."
+    },
+    "ui_web": {
+      "aesthetic_direction": "水平悬挑大地 UI：温暖石灰米白底色、长短错落水平出挑条块卡片、天然砂石微纹理与切诺基赤陶红细分割线",
+      "layout_rules": "强化横向地平线延展张力，用多层次水平叠层面板制造错落悬挑纵深感，坚持零圆角利落边沿",
+      "micro_interaction": "大跨度水平板块丝滑滑出 cubic-bezier(0.22, 1, 0.36, 1)，伴随视差错层舒展",
+      "css_tokens": ":root { --bg-limestone: #EAE3D5; --bg-tray: #D8CEBC; --surface-stone: #8A7F6E; --ink-wood: #241E1A; --ink-pine: #4A583E; --accent-cherokee: #C45B3B; --border-cantilever: 1px solid rgba(36, 30, 26, 0.16); --border-red: 2px solid #C45B3B; --radius-prairie: 0px; --ease-horizon: cubic-bezier(0.22, 1, 0.36, 1); }",
+      "best_for": [
+        "野奢生态度假酒店官网",
+        "硬派新能源越野与户外探索品牌",
+        "可持续生态建筑与设计事务所",
+        "具有横轴史诗叙事感的数字杂志"
+      ]
+    },
+    "poster_brand": {
+      "composition": "超长水平层叠条块跨越版心呼应地平线，中心设温暖叠石/壁炉窗口锁定产品，外围以切诺基赤陶红直线框收尾",
+      "craft_finish": "350g+ 天然砂砾矿物触感纸或原浆木纹米灰卡，采用错落阶梯式模切套筒（模拟悬挑层板）配切诺基红专色压印",
+      "brand_fit": [
+        "高端户外装备与越野周边",
+        "山林精品茶咖与威士忌",
+        "原生态护肤礼盒",
+        "当代建筑出版年鉴"
+      ],
+      "brief_template": "以弗兰克·劳埃德·赖特有机建筑哲学做100%原创包装视觉（避开其注册商标与受权彩玻纹样）：采用水平超长悬挑错层构图，制造粗糙灰褐毛石肌理与光滑石灰米白块面、温暖切诺基红的质感冲突，呈现大地自然共生的庇护感。"
+    },
+    "ai_image": {
+      "prompt_zh": "弗兰克·劳埃德·赖特有机建筑与草原学派设计美学，坐落于苍翠森林溪谷瀑布之上的现代别墅奇观，大跨度水平悬挑出的奶油石灰米白色平滑混凝土露台凌空飞出，与粗糙堆砌的本地砂岩毛石壁炉高塔形成强烈粗细材质对比，无柱透明玻璃转角窗与切诺基赤陶红细钢框打破传统方盒子边界，室内温暖红杉木格栅映照出瀑布水波光斑，深秋自然大地色板，宏大平远地平线张力，电影级自然光影质感。",
+      "prompt_en": "In the style of Frank Lloyd Wright Organic Architecture, breathtaking horizontal cantilevered warm cream concrete terraces hovering over a misty woodland waterfall, rough stacked local sandstone piers contrasting with sleek horizontal planes, mitered column-free corner glass windows and Cherokee-red steel frames destroying the closed box, warm redwood ceiling and hearth glow, natural autumn earth palette of terracotta red, sandstone, limestone cream and forest pine green, serene monumental harmony with nature.",
+      "negative_prompt": "neon cyberpunk city, ornate European baroque palace, sterile shiny chrome glass tower, cramped dark enclosed box, vertical Gothic spires, cheap plastic synthetic textures"
+    },
+    "spatial_product": {
+      "form_language": "单边悬空水平延展台面锚定于粗粝天然石核，配合无柱转角透明采光与压缩-释放动线",
+      "materials": "天然毛面叠石、温润奶油米色清水混凝土、切诺基赤陶红喷涂金属框、红杉木/白橡木格栅与转角玻璃",
+      "lighting_atmosphere": "山林悬崖野奢酒店与生态博物馆，将真山瀑布林光无界纳入温暖壁炉庇护空间"
+    }
+  },
+  "anti_patterns": [
+    "涂成冷冰冰死白的医院极简方盒，丢掉赖特的奶油米混凝土、红杉木与切诺基红温度",
+    "做成生硬对称垂直摩天楼，背离贴地滑翔的水平地平线灵魂",
+    "直接1:1复刻受基金会保护的特定彩玻花纹、家具单品外形或注册商标"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "查尔斯·雷尼·麦金托什",
+      "role_split": "赖特控水平悬挑结构与野石水景 70% / 麦金托什控日式障子格栅静谧细节 30%",
+      "use_case": "东西方自然禅意野奢酒店、高端生态茶空间"
+    },
+    {
+      "partner": "艾琳·格雷",
+      "role_split": "赖特控大地水平层叠建筑骨架 70% / 格雷控东方黑漆光泽与私密变形微交互 30%",
+      "use_case": "顶级海崖/山林概念住宅、高定家居官网与视觉大片"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "弗兰克·劳埃德·赖特基金会总库",
+      "institution": "Frank Lloyd Wright Foundation",
+      "url": "https://franklloydwright.org"
+    },
+    {
+      "title": "流水别墅官方网站",
+      "institution": "Fallingwater",
+      "url": "https://fallingwater.org"
+    },
+    {
+      "title": "纽约古根海姆博物馆建筑历史页",
+      "institution": "Guggenheim Museum",
+      "url": "https://www.guggenheim.org"
+    }
+  ],
+  "char_count": 5877,
+  "markdown_rel_path": "艺术家/05-现代主义萌起/弗兰克·劳埃德·赖特.md"
+}

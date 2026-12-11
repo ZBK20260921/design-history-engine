@@ -1,0 +1,170 @@
+{
+  "id": "richard-rogers",
+  "name": "理查德·罗杰斯",
+  "english_name": "Richard Rogers",
+  "aliases": [
+    "Richard George Rogers",
+    "Baron Rogers of Riverside",
+    "RSHP 创始人",
+    "蓬皮杜中心总建筑师"
+  ],
+  "tier": "S",
+  "chapter": "第10章 后现代主义与多元化设计",
+  "movement": "高技派 / 机器美学 / 外骨骼建筑",
+  "era": "1933–2021（活跃期 1967–2020）",
+  "copyright_level": "red",
+  "copyright_guardrail": "理查德·罗杰斯于2021年逝世（保护至2091年），RSHP权益受严格保护。严禁1:1复刻蓬皮杜中心、劳埃德大厦、千年穹顶等既成建筑造型或使用RSHP官方标志；仅抽象调用外骨骼结构、无柱自由平面、四色功能管线与拉丝不锈钢机械美学。",
+  "one_liner": "把结构骨肉、管线血管与垂直电梯全部翻出表皮之外，用红黄蓝绿功能色标与不锈钢桁架解放出无柱自由的民主机器空间。",
+  "mood_tags": [
+    "硬核工业",
+    "精密机械",
+    "明快未来",
+    "都市机器",
+    "透明开放"
+  ],
+  "form_tags": [
+    "外骨骼钢架",
+    "四色功能管线",
+    "外部透明电梯井",
+    "无柱自由空间",
+    "拉索桁架张力"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "外骨骼彻底由内而外翻转：承重桁架、垂直电梯与风道外挂表皮，换取内部完全无柱开阔的自由平台",
+    "红（交通人流）、蓝（空气风道）、黄（电力能源）、绿（冷却水路）四色功能色标必须有严谨的系统流向逻辑",
+    "节点诚实性与工业精密度：暴露螺栓、法兰接头、张拉斜索与冷峻拉丝不锈钢光泽，绝不堆砌生锈杂乱的废土管线"
+  ],
+  "color_palette": [
+    {
+      "name": "蓬皮杜风道钴蓝",
+      "hex": "#0066B3",
+      "role": "主导功能色",
+      "usage": "空气通风管、数据总线主轨道与关键技术标识块"
+    },
+    {
+      "name": "垂直交通扶梯红",
+      "hex": "#E1251B",
+      "role": "动力焦距色",
+      "usage": "外部斜向扶梯、人流动线指示与核心交互触发点"
+    },
+    {
+      "name": "电力管线高能黄",
+      "hex": "#F7C600",
+      "role": "结构张力色",
+      "usage": "强电母线、桅杆吊臂结构重点提亮与警告边界"
+    },
+    {
+      "name": "给排水管环保绿",
+      "hex": "#009A44",
+      "role": "辅助秩序色",
+      "usage": "冷却水循环管线、系统状态图例与生态节点标识"
+    },
+    {
+      "name": "外骨骼不锈钢银",
+      "hex": "#C9CFD4",
+      "role": "基底骨架色",
+      "usage": "拉丝不锈钢舱体、外挂桁架钢骨与天光反光基底"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Bold/Heavy",
+      "阿里巴巴普惠体",
+      "辅以机械铭牌式小号正文"
+    ],
+    "latin": [
+      "FF DIN / DIN 1451",
+      "Futura",
+      "Eurostile",
+      "JetBrains Mono（工程编码专用）"
+    ],
+    "notes": "用 1px 工程导引线、圆角管线路径与红黄蓝绿胶囊标签将文字模块化接入画面边缘"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "沿透明外部电梯井的垂直匀速急升推镜，或顺45度斜拉桁架滑翔并穿透无柱透明中庭",
+      "lighting_mood": "阴天漫射天光与明艳工业色标碰撞，或夜幕不锈钢冷蓝反光中电梯轨道流动的暖白光晕",
+      "motion_texture": "机械滑轮咬合转动、玻璃轿厢平滑升降、金属百叶微调及高精螺栓冷光闪烁",
+      "pacing": "机械接头特写咔哒锁死与宏观外骨骼群组全景节奏交替",
+      "prompt_zh": "电影级高技派机械建筑摄影，广角仰拍全新设计的由内而外翻转未来透明钢构中心，拉丝不锈钢桁架、外挂圆角机房舱体与斜拉钢索构成精密外骨骼，钴蓝通风管、亮黄电力管、翠绿水管沿外立面秩序排布，亮红钢底架透明斜向自动扶梯横贯对角线，摄影机贴透明电梯井平稳上升，内部无柱天光大厅通透开阔，Arri Alexa 65 写实精密金属质感。",
+      "prompt_en": "Cinematic high-tech architecture shot, wide low-angle vertical tracking movement along an original inside-out exoskeleton steel building. Brushed stainless steel space trusses, cantilevered cylindrical service pods, diagonal tension rods, and crisp color-coded industrial pipes in cobalt blue, vivid yellow, and emerald green. A bright crimson-underside glazed diagonal escalator cuts across the facade. Transparent glass elevators rise smoothly along precision steel rails revealing an ultra-wide column-free sunlit interior, photorealistic, 35mm architectural cinematography."
+    },
+    "ui_web": {
+      "aesthetic_direction": "高技工业外骨骼仪表盘：将导航、系统数据流线与服务节点环绕布局在边缘，中心保持绝对开阔无柱画布",
+      "layout_rules": "外围功能管线导引栏 + 中心无隔断自由工作区；用正交圆角 SVG 连线串联模块数据因果",
+      "micro_interaction": "悬停时关联四色管线产生脉冲流光导通，节点锁扣微旋90度，进度滑块呈电梯导轨阻尼运动",
+      "css_tokens": "--rr-metal-bg: #ECEFF2; --rr-duct-blue: #0066B3; --rr-transit-red: #E1251B; --rr-power-yellow: #F7C600; --rr-fluid-green: #009A44; --rr-font-mono: 'JetBrains Mono', monospace;",
+      "best_for": [
+        "云原生基础设施控制台",
+        "AI 工作流编排与节点监测器",
+        "硬核科技硬件交互官网",
+        "工业物联网大屏"
+      ]
+    },
+    "poster_brand": {
+      "composition": "版面四边化作外骨骼机架排布红蓝黄绿功能导引管线与铭牌参数，中央留出大面积拉丝银或纸白自由空间",
+      "craft_finish": "银卡铝箔复合纸基底叠加高光泽厚膜凸 UV 管道纹路；透明 PVC 外盒套工业瓦楞内胆封装",
+      "brand_fit": [
+        "模块化音频合成器",
+        "开源极客硬件",
+        "专业户外机能装备",
+        "前沿科技展览视觉"
+      ],
+      "brief_template": "为[品牌/产品]打造抽象高技派由内而外机械包装（严禁复刻既有地标轮廓）：采用透明外盒套拉丝银内盒，盒身四边印制红蓝黄绿功能导向管线与 DIN 等宽铭牌参数表，呈现精密都市机器般的透明可拆解秩序。"
+    },
+    "ai_image": {
+      "prompt_zh": "高技派机械美学设计，全新设计的未来主义模块化创新中心立面细节，完全外露的拉丝不锈钢桁架、精密铸钢铰接摇臂与外挂圆角服务舱体，钴蓝风道管、明红透明斜向扶梯走廊、高能黄电力桥架与翠绿冷却管整齐附着在通透玻璃幕墙外侧，螺栓与法兰接口毫发毕现，内部可见纯净无柱的 sunlit 展厅，工业建筑摄影超高清 8K。",
+      "prompt_en": "High-tech mechanical design aesthetic, hyper-detailed photograph of an original futuristic modular innovation center designed with inside-out exoskeleton logic. Brushed stainless steel trusses, articulated cast-steel joints, suspended service pods, and razor-sharp color-coded cobalt blue, crimson red, vivid yellow, and emerald green conduits with visible bolts outside clear structural glazing, vast column-free sunlit atrium inside, 8k.",
+      "negative_prompt": "Pompidou Centre, Lloyd's Building, Millennium Dome, O2 Arena, RSHP logo, classical stone ornament, rusty cyberpunk scrap metal, messy wires, dark muddy shadows, deformed pipes, blurry joints"
+    },
+    "spatial_product": {
+      "form_language": "承重金属管状桁架放于产品最外圈形成保护性外骨骼，电源、储物盒与散热器作为独立圆角荚舱挂扣外侧，腾出内部极简净空",
+      "materials": "304 拉丝不锈钢管、高饱和红蓝黄绿工业静电喷粉金属件、透明 PC 耐力板与穿孔镀锌钢网",
+      "lighting_atmosphere": "桁架内侧隐藏线性冷白洗墙光洗亮管线圆润梯度，中心功能区配置高均匀度漫反射天棚光"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻蓬皮杜艺术中心西立面扶梯/格伯雷特钢梁或劳埃德大厦 12 部外部玻璃电梯塔造型",
+    "严禁将外露管线画成杂乱无章、生锈渗油的废土或暗黑赛博朋克垃圾电线堆",
+    "严禁外部外骨骼复杂、内部却依然被实体墙隔断分割，彻底破坏‘换取无柱自由空间’的初心",
+    "严禁脱离功能编码逻辑胡乱堆涂红黄蓝绿"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "迪特·拉姆斯",
+      "role_split": "罗杰斯定外骨骼骨架与红黄蓝绿功能色标；拉姆斯定精细灰白金属面板与克制旋钮网格",
+      "use_case": "模块化桌搭工作站、透明极客发烧功放与精密硬核软件控制台"
+    },
+    {
+      "partner": "亚历山大·罗德琴科",
+      "role_split": "罗杰斯定三维高技不锈钢管廊与透明空间；罗德琴科定 45° 构成主义强对角排版张力",
+      "use_case": "先锋工业设计展主视觉海报、电子音乐节机械舞台与动效片头"
+    },
+    {
+      "partner": "阿尔瓦·阿尔托",
+      "role_split": "罗杰斯定跨度彩色金属桁架外框；阿尔托定内部温润白桦木曲面声学衬里与柔和漫反射自然光",
+      "use_case": "大型绿色智慧航站楼、人文生态科技馆大厅"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Centre Pompidou 建筑档案与高技派历史",
+      "institution": "Centre Pompidou",
+      "url": "https://www.centrepompidou.fr/en/"
+    },
+    {
+      "title": "Pritzker Architecture Prize — Richard Rogers (2007)",
+      "institution": "The Hyatt Foundation",
+      "url": "https://www.pritzkerprize.com/"
+    }
+  ],
+  "char_count": 5459,
+  "markdown_rel_path": "艺术家/10-后现代与多元化设计/理查德·罗杰斯.md"
+}

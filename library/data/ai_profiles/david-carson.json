@@ -1,0 +1,167 @@
+{
+  "id": "david-carson",
+  "name": "大卫·卡森",
+  "english_name": "David Carson",
+  "aliases": [
+    "垃圾摇滚排版教父",
+    "《Ray Gun》传奇艺术总监",
+    "解构排版反叛者"
+  ],
+  "tier": "S",
+  "chapter": "第10章 后现代主义与多元化设计",
+  "movement": "解构主义平面设计 / 垃圾摇滚排版 (Grunge Typography)",
+  "era": "1955–（活跃期 1983–至今）",
+  "copyright_level": "red",
+  "copyright_guardrail": "大卫·卡森仍在世，David Carson Design及相关出版、商业作品版权受严格保护。严禁1:1复刻《Ray Gun》《Beach Culture》《The End of Print》原版封面/内页、Bryan Ferry符号排版原页或Nike/Pepsi既有商用海报；仅抽象调用反瑞士网格直觉构图、撕裂复印肌理与情绪先导字排语法。",
+  "one_liner": "以“易读性不等于沟通”彻底炸毁冷峻瑞士网格，用撕裂、重叠、粗砺碳粉质感与直觉节奏释放排版的摇滚情绪。",
+  "mood_tags": [
+    "叛逆撕裂",
+    "情绪直觉",
+    "粗砺颗粒",
+    "地下摇滚",
+    "狂躁律动"
+  ],
+  "form_tags": [
+    "反瑞士网格",
+    "破碎重叠字排",
+    "撕纸拼贴边缘",
+    "极密负字距",
+    "复印劣化肌理"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "情绪沟通绝对优先于规整阅读：字距行距可缩至负值互相叠压或部分裁出出血边界，让排版直接变成视觉尖叫",
+    "反网格动态失衡法则：以 5°–22° 倾斜、90° 竖插和极度悬殊的大小字号对比取代三栏对齐网格，靠重量感知维持平衡",
+    "物理脏感模拟：强调用劣化复印机噪点、手撕毛边纸屑、粗胶带与暗房高颗粒胶片破除电脑矢量的塑料冷感"
+  ],
+  "color_palette": [
+    {
+      "name": "油印脏黑炭",
+      "hex": "#141414",
+      "role": "主导压迫底色",
+      "usage": "非纯黑碳粉油墨暗调，用于高颗粒胶片摄影与重压粗字块"
+    },
+    {
+      "name": "旧杂志报纸灰白",
+      "hex": "#E8E2D5",
+      "role": "做旧基底色",
+      "usage": "氧化泛黄的新闻再生纸基底，承载所有拼贴与反相留白"
+    },
+    {
+      "name": "朋克涂鸦朱红",
+      "hex": "#D9381E",
+      "role": "情绪刺破色",
+      "usage": "马克笔批改般锐利的红标划痕与撕裂情绪焦点"
+    },
+    {
+      "name": "冲浪做旧芥末黄",
+      "hex": "#E2B426",
+      "role": "叛逆提亮色",
+      "usage": "南加州阳光暴晒感的复古黄字条或背景斜切区块"
+    },
+    {
+      "name": "南加州褪色海蓝",
+      "hex": "#4A6B7C",
+      "role": "亚文化冷调色",
+      "usage": "海岸雾蓝与褪色丹宁质感，调和黑红撕裂的燥热情绪"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源宋体 Heavy 与方正粗黑体做残缺混搭",
+      "叠加手写狂野油性马克笔批注"
+    ],
+    "latin": [
+      "Distressed Grunge Display",
+      "Helvetica Compressed",
+      "Courier Typewriter"
+    ],
+    "notes": "故意混用极不协调字体与负行距重叠，允许重要标题被页面边缘裁断半边"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "16mm 粗犷手持晃动抢拍配合 12fps 定格杂志撕纸拼贴闪切与复印扫描推拉",
+      "lighting_mood": "强闪光灯过曝高颗粒黑白瞬切暗房安全红光与褪色加州海岸灰雾光",
+      "motion_texture": "高频颤动的碳粉杂点、半透明美纹纸胶带撕扯与失真字块跨越画面跳动",
+      "pacing": "紧贴失真吉他与碎拍鼓点的 Smash Cut 硬切与半秒文字轰炸",
+      "prompt_zh": "1990年代地下摇滚与滑板文化实验MV视频，16mm高颗粒粗犷手持胶片结合12fps定格拼贴动效。泛黄旧报纸底上黑白高反差海浪摄影与撕裂纸边不断闪切，大量歪斜交叠的破损无衬线大字、负行距碎字、打字机字体与朱红涂鸦笔触肆意撞击并裁出血边，纯粹模拟印刷暗房脏感纹理，无光滑数字特效。",
+      "prompt_en": "1990s grunge typography experimental music video, gritty 16mm handheld film mixed with 12fps stop-motion collage animation. Oxidized off-white newsprint texture, high-grain monochrome waves, torn paper edges, masking tape strips, and overlapped distorted bold letters tilted off-frame with crimson ink slashes, raw analog darkroom flicker."
+    },
+    "ui_web": {
+      "aesthetic_direction": "实验杂志拼贴网页（Editorial Brutalism）：用自由散落、微倾与跨层重叠的纸片区块替代工整方正 SaaS 网格",
+      "layout_rules": "反传统置顶导航，允许大字破框压住图片高光、局部文字90度竖向排布及撕裂毛边分割线",
+      "micro_interaction": "悬停触发碳粉噪声微颤抖、角度微歪斜 3 度并划出红笔批注删除线，转场采用快闪叠影硬切",
+      "css_tokens": "--dc-ink-black: #141414; --dc-newsprint-bg: #E8E2D5; --dc-punk-red: #D9381E; --dc-mustard-yellow: #E2B426; --dc-surf-slate: #4A6B7C; --dc-font-display: 'Helvetica Neue', 'Source Han Sans CN', sans-serif;",
+      "best_for": [
+        "独立音乐厂牌与音乐节官网",
+        "滑板/冲浪潮流极限品牌站",
+        "实验摄影师与当代艺术集",
+        "地下文化电子刊物"
+      ]
+    },
+    "poster_brand": {
+      "composition": "图片斜切出界且裁剪极端，72pt破损粗字与6pt密集注脚正片叠底压过画面主体，甚至将副标题旋转90度贴脊排放",
+      "craft_finish": "粗面低克重泛黄再生新闻纸或无涂布牛皮卡纸，哑光胶印配刻意微偏移专色套印及骑马钉粗装",
+      "brand_fit": [
+        "摇滚黑胶与磁带限量唱片",
+        "滑板街头潮牌礼盒",
+        "独立精酿啤酒",
+        "实验艺术双年展周边"
+      ],
+      "brief_template": "为[品牌/产品]打造抽象解构摇滚风包装（严禁复制《Ray Gun》等既有原刊版式）：选用无涂布泛黄再生卡纸，盒面斜切撕裂黑白粗颗粒影调与负行距破损碎字叠压，搭配褪色红墨笔触与 90° 竖排侧边说明书标签。"
+    },
+    "ai_image": {
+      "prompt_zh": "1990年代解构主义垃圾摇滚（Grunge）风格实验平面海报，氧化泛黄旧报纸质感底面，高颗粒黑白暗房撕裂胶片残片与模糊海浪影调斜向交叠，拼贴着被复印机劣化出毛边噪点的畸变无衬线巨型字母、极端负行距倾斜碎字段、美纹胶带条、朋克朱红涂鸦墨痕及复古芥末黄斑块，部分字母裁切出画框之外，彻底打破瑞士网格，模拟油墨渗透质感 8K。",
+      "prompt_en": "1990s deconstructivist grunge graphic poster design on oxidized off-white newsprint background. High-grain monochrome darkroom film tears and blurred ocean wave fragments overlapped asymmetrically with Xerox-degraded bold letters, tight negative-leading tilted typography blocks, masking tape strips, crimson ink slashes, and faded mustard yellow blocks extending off-frame, raw toner bleed texture, 8k.",
+      "negative_prompt": "Ray Gun magazine, Beach Culture, The End of Print, Nike, Pepsi, clean Swiss grid, neat centered typography, glossy minimalist 3d render, bright neon cyberpunk, symmetrical layout"
+    },
+    "spatial_product": {
+      "form_language": "摒弃精装修平墙与对称展柜，直接以水泥粗坯、生锈波纹板做底，将撕裂喷绘海报多层交叉裱贴包裹转角与货架",
+      "materials": "再生毛边新闻纸/粗面牛皮纸、撕裂边缘夹胶亚克力板、黑色工业热缩布胶带、做旧钢架与回收冲浪/滑板木板",
+      "lighting_atmosphere": "裸露工业黑色轨道射灯制造锐利硬朗的死角强阴影，穿插斜吊的裸露白炽/荧光灯管营造地下仓库爆发力"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻《Ray Gun》《Beach Culture》《The End of Print》原封面内页或 Nike/Pepsi 商业合作原图",
+    "严禁退化成毫无黑白体积平衡与情绪节奏的杂乱街头小广告拼凑",
+    "严禁在排版中混入光滑圆角毛玻璃 UI 或廉价光滑塑料 3D 金属渐变，彻底丧失粗糙纸墨物理感",
+    "严禁不顾用途硬套在严肃医疗说明书、金融合规表等要求零歧义读取的场景上"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约瑟夫·米勒-布罗克曼",
+      "role_split": "布罗克曼立起严密 15% 瑞士黑线底架；卡森以 85% 撕裂粗字和碳粉影调撞碎并跳出网格，先立后破张力翻倍",
+      "use_case": "当代先锋音乐节全案海报、设计双年展实验视觉系统"
+    },
+    {
+      "partner": "安迪·沃霍尔",
+      "role_split": "沃霍尔定丝网撞色错位矩阵底版；卡森负责手撕噪点边缘、反规矩字体碰撞与失真油墨肌理",
+      "use_case": "地下朋克潮流服饰联名系列、限量黑胶专辑包装"
+    },
+    {
+      "partner": "弗兰克·盖里",
+      "role_split": "盖里定三维揉皱牛皮纸与非正交空间几何实体；卡森接管平面墙体字体喷涂与不规则空间拼贴导视",
+      "use_case": "极限街头文化复合概念店、前卫数字艺术空间装置"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "David Carson Design 个人官方档案与新作库",
+      "institution": "David Carson Design",
+      "url": "https://www.davidcarsondesign.com/"
+    },
+    {
+      "title": "MoMA Collection — Graphic Design & Typography",
+      "institution": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 5066,
+  "markdown_rel_path": "艺术家/10-后现代与多元化设计/大卫·卡森.md"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "laszlo-moholy-nagy",
+  "name": "拉兹洛·莫霍利-纳吉",
+  "english_name": "László Moholy-Nagy",
+  "aliases": [
+    "莫霍利-纳吉",
+    "莫霍伊-纳吉",
+    "拉兹洛·莫霍伊-纳吉"
+  ],
+  "tier": "S",
+  "chapter": "第06章 包豪斯",
+  "movement": "包豪斯金属工坊与“新视觉”多媒体先驱（Bauhaus / New Bauhaus）",
+  "era": "1895-1946（巅峰期 1923-1946）",
+  "copyright_level": "green",
+  "copyright_guardrail": "1946年逝世已达80年全面进入主流公有领域，可安全商用其光画法（Photogram）、照片排印（Typophoto）、穿孔金属投影与透明有机玻璃空间力学语法；须避开直接盗用博物馆现藏实物摄影版权原图文件",
+  "one_liner": "把包豪斯引向工业光电与多媒体未来的改革核心；以“光画法”、“照片排印（Typophoto）”及《光-空间调节器》开启现代动态光学影像与交互设计先河",
+  "mood_tags": [
+    "光的雕刻师",
+    "新视觉颠覆",
+    "多媒体先锋",
+    "透明亚克力未来",
+    "动态机械光影"
+  ],
+  "form_tags": [
+    "穿孔金属旋转光影",
+    "照片排印Typophoto",
+    "无相机X光透视剪影",
+    "透明有机玻璃悬吊"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "光即材料（Light as Material）：将透明折射、穿孔投影与明暗光束当成实体雕塑构件去雕刻空间",
+    "新视觉极限视角（Neues Sehen）：拒绝平庸平视，善用垂直俯瞰、微距、X光穿透、双重曝光及黑白正负片反相",
+    "照片排印一体（Typophoto）：让高反差锐利摄影直接咬合粗黑几何分割杠与简洁无衬线大字，打造极速信息穿刺",
+    "有机玻璃双层实体投影（Plexiglas Double-Layer）：在透明悬空面刻画图形，依靠斜光在背墙投出第二重影子构图",
+    "90%银盐黑白灰主宰+10%暗房安全红：保留极纯粹冷冽的高对比光电银盐层次，严禁低俗紫粉夜店霓虹光"
+  ],
+  "color_palette": [
+    {
+      "name": "暗房显影纯黑",
+      "hex": "#0E1012",
+      "role": "主黑",
+      "usage": "占35%，暗室无边纯黑背景、黑白摄影反差暗部与Typophoto粗黑杠"
+    },
+    {
+      "name": "曝光高光银白",
+      "hex": "#F2F3F5",
+      "role": "高光白",
+      "usage": "占30%，直接曝光透亮白光斑、金属反光极点与洁净留白"
+    },
+    {
+      "name": "光学半透铂灰",
+      "hex": "#8A9096",
+      "role": "投影灰",
+      "usage": "占20%，决定画面立体呼吸感的金属网/玻璃多层次半透阴影"
+    },
+    {
+      "name": "暗房信号红",
+      "hex": "#D62822",
+      "role": "点缀",
+      "usage": "占10%，暗房红指示灯、导引粗箭头与致命信息焦点标"
+    },
+    {
+      "name": "折射冷青光",
+      "hex": "#5E8DA3",
+      "role": "折射微光",
+      "usage": "占5%，透明有机玻璃棱柱边缘切面渗出的极克制冷青光电边缘"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Heavy",
+      "方正正黑",
+      "思源黑体 Bold"
+    ],
+    "latin": [
+      "Futura",
+      "Akzidenz-Grotesk",
+      "DIN"
+    ],
+    "notes": "主张极简几何无衬线体（甚至全小写排版）配合粗重几何黑杠与红箭头强力穿刺"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴近缓缓旋转的穿孔金属圆盘与透明棱柱贴面穿梭，接极端垂直鸟瞰光影长影镜头",
+      "lighting_mood": "5600K锐利电光白单点硬聚光投射多层动态投影，局部穿插10%暗房信号红激光切割冷白银光",
+      "motion_texture": "机械齿轮带动穿孔金属盘公转导致的墙面几何光斑流动、胶片底片正负反相瞬闪",
+      "pacing": "高速实验剪辑节奏，采用光斑扫墙遮罩切（Light-Sweep Wipe）与1-2帧正负片反相瞬闪（Negative Flash Cut）",
+      "prompt_zh": "拉兹洛·莫霍利-纳吉包豪斯“新视觉”与《光-空间调节器》实验光影电影分镜，极度精密神秘的暗室白光实验室中，一座由穿孔不锈钢盘、弯曲镀铬细杆、透明磨砂玻璃与聚光灯组成的机械动力学雕塑正在缓缓匀速旋转，高反差冷白聚光(#F2F3F5)穿过旋转金属孔洞与透明有机玻璃棱柱，将深邃纯黑(#0E1012)的墙面撕裂并投射出如交响乐般不断流动交错的银灰(#8A9096)网格光斑与半透明双重重叠幻影，穿插暗房安全信号红(#D62822)字标快切，5600K锐利聚光。",
+      "prompt_en": "László Moholy-Nagy Bauhaus New Vision and Light-Space Modulator experimental cinema, inside a stark minimalist dark laboratory a kinetic sculpture of perforated stainless steel discs, chrome rods, spiral springs, and transparent Plexiglas planes rotates smoothly under hard 5600K directional spotlights, casting ever-shifting crisp silver-gray #8A9096 and luminous white #F2F3F5 geometric light grids and overlapping shadow projections across deep darkroom black #0E1012 walls, punctuated by negative flash cuts and bold signal red #D62822 Typophoto rule bars."
+    },
+    "ui_web": {
+      "aesthetic_direction": "半透明有机玻璃双影悬浮界面 × Typophoto 高对比图文混排",
+      "layout_rules": "0px 锐利直角，借鉴空间调节器在透明悬浮卡片后方做14px硬边缘投影错位层次，粗黑4px横杠紧贴高对比黑白摄影与红色指示圆点",
+      "micro_interaction": "快门曝光级迅疾响应 cubic-bezier(0.16, 1, 0.3, 1)，悬停触发透明面板银白斜向扫光（Specular Sweep）及照片局部正负片反相动效",
+      "css_tokens": ":root { --lmn-dark: #0E1012; --lmn-light: #F2F3F5; --lmn-gray: #8A9096; --lmn-red: #D62822; --lmn-cyan: #5E8DA3; --lmn-shadow: 14px 14px 0px rgba(14,16,18,0.18); --lmn-radius: 0px; }",
+      "best_for": [
+        "AI视觉与影视生成平台",
+        "精密相机与光学硬件官网",
+        "前沿AR/VR空间计算品牌",
+        "数字艺术双年展线上馆"
+      ]
+    },
+    "poster_brand": {
+      "composition": "正宗Typophoto混编法：极高反差微距光学产品黑白照斜切置入，粗黑大杠与信号红箭头死死咬住无衬线大字跨图边界穿行",
+      "craft_finish": "双层透明物理套印结构（外盒采用高透磨砂硫酸纸/PET袖套印第一层文字与穿孔光点，内盒白黑卡印第二层银箔影子与红标），抽拉瞬间产生真莫尔光影动态",
+      "brand_fit": [
+        "高端相机光学镜头与投影设备",
+        "先锋音频与科技潮玩包装",
+        "实验影像艺术节与摄影画册"
+      ],
+      "brief_template": "运用莫霍利-纳吉“光画法与Typophoto”设计本系列包装：以高反差银盐黑白灰光影为基调，通过透明硫酸纸/亚克力外袖套叠加深卡内盒创造实体投影叠层交互，搭配粗黑几何分割杠与唯一暗房信号红（#D62822）视觉亮点。"
+    },
+    "ai_image": {
+      "prompt_zh": "拉兹洛·莫霍利-纳吉包豪斯新视觉与光画法（Photogram）摄影艺术美学，无相机暗房直接曝光抽象光影构成：透明几何玻璃棱柱、穿孔拉丝金属网、细密螺旋弹簧与悬浮透明有机玻璃板在深邃纯黑暗房#0E1012底色上接受5600K强烈斜向聚光照射，投射出极其锐利迷幻的半透明银灰#8A9096与高光银白#F2F3F5交错叠影和X光穿透感光斑，局部嵌入高对比Typophoto粗黑几何横杠与唯一一处暗房安全信号红#D62822焦点线条，冷冽光学质感，极简现代主义实验杰作",
+      "prompt_en": "László Moholy-Nagy Bauhaus New Vision and Photogram light-art aesthetic, abstract cameraless exposure composition combining translucent geometric glass prisms, perforated brushed metal grilles, spiral wire springs, and suspended transparent Plexiglas planes casting crisp interlocking silver-gray #8A9096 and luminous white #F2F3F5 shadow projections across a deep darkroom void #0E1012, razor-sharp Typophoto bold black geometric bars with a single darkroom signal red #D62822 accent, dramatic diagonal light beams, pure kinetic optical modernism",
+      "negative_prompt": "warm rustic cozy wood, Victorian floral wallpaper, traditional watercolor landscapes, neon purple cyberpunk street, messy colorful cartoons, dull soft flat lighting, heavy classical marble sculptures"
+    },
+    "spatial_product": {
+      "form_language": "透明消隐式多层悬吊结构（穿孔冲压板 + 清晰有机玻璃切面）借助精确聚光灯将影子放大雕琢为整片空间墙壁",
+      "materials": "光学透明聚甲基丙烯酸甲酯（Plexiglas/亚克力）、拉丝穿孔不锈钢板、抛光镀铬细杆、吸光哑黑墙与高反光投影白墙",
+      "lighting_atmosphere": "冷冽未来实验室光电空间感，人影与机械金属投影随着脚步实时交织呼吸"
+    }
+  },
+  "anti_patterns": [
+    "把实验光学投影做成廉价赛博紫粉红霓虹夜店灯效，彻底丢失银盐实验室高冷纯度",
+    "光影边缘全糊成一团模糊灰烟，丧失穿孔孔洞与透明棱柱投射的清晰几何边界",
+    "排版上文字框与照片块各自孤立分居，未能达成Typophoto图文互咬高速穿刺",
+    "直接把博物馆藏品现存高清单反照片原件直接套入商业广告"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "瓦尔特·格罗皮乌斯",
+      "role_split": "莫霍利-纳吉光学投影透明层与Typophoto排版 65% / 格罗皮乌斯白灰功能分区骨架 35%",
+      "use_case": "科技总部官网、AI生成平台主视觉与现代数字展览系统"
+    },
+    {
+      "partner": "埃尔·利西茨基",
+      "role_split": "莫霍利-纳吉暗房光画X光穿透与银盐对比 60% / 利西茨基2.5D等距轴测穿刺与索引架构 40%",
+      "use_case": "硬核影像软件包装、高端声学与极客硬件发布大片"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "哈佛大学艺术博物馆《光-空间调节器》典藏",
+      "institution": "Harvard Art Museums",
+      "url": "https://harvardartmuseums.org/collections"
+    },
+    {
+      "title": "MoMA 莫霍利-纳吉馆藏检索",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6519,
+  "markdown_rel_path": "艺术家/06-包豪斯/拉兹洛·莫霍利-纳吉.md"
+}

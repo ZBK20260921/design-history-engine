@@ -1,0 +1,159 @@
+{
+  "id": "shigeo-fukuda",
+  "name": "福田繁雄",
+  "english_name": "Shigeo Fukuda",
+  "aliases": [
+    "福田繁雄"
+  ],
+  "tier": "S",
+  "chapter": "第09章 丰裕社会、国际主义与波普设计",
+  "movement": "日本错视视觉魔术师 / 正负形图底反转（Figure-Ground）与矛盾空间平面宗师",
+  "era": "1932-2009（巅峰期 1970-2005）",
+  "copyright_level": "red",
+  "copyright_guardrail": "2009年逝世（国际版权延续至2079年底），其遗产机构及AGI相关档案对其《Victory 1945》反战炮弹反转海报、《1975男女腿图底反转海报》及经典不可能雕塑严厉禁止未经授权商业复刻；商用、包装及AI生图绝对严禁复刻上述具名原构图，仅可安全抽象提取“纯原创双物体正负形无缝互咬反转机制+因果逻辑冷幽默逆转+明黄撞纯黑/纯白2-3色极简语法”进行100%原创",
+  "one_liner": "出身玩具世家的日本“视觉魔术师”；不用五百字废话，仅靠一秒惊呼的黑白正负形互咬反转与因果悖论冷幽默便击穿全人类幽默与良心",
+  "mood_tags": [
+    "图底反转神技",
+    "视觉悖论幽默",
+    "玩具匠心魔术",
+    "极简两色暴击",
+    "零文字国际语"
+  ],
+  "form_tags": [
+    "黑白正负无缝互咬图形",
+    "因果物理逆转错位构图",
+    "明黄警示底配纯黑剪影",
+    "90度投影变身三维雕塑"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "正负形100%零浪费互咬：空白负空间边缘必须同时严丝合缝构成第二个隐藏主角图形，纸无废土",
+    "物理因果悖论冷幽默：巧妙倒转箭头、运动或因果物理方向，制造大脑瞬间惊奇笑点",
+    "跨文化零文字极简符号：尽可能剔除冗长说明词，让图形魔术本身一秒跨国界击中灵魂",
+    "玩具高纯2-3色极简暴击：常采用高警醒明黄狠托纯黑剪影与纯白负形，仅缀一丝点睛朱红",
+    "严守2079日本红色版权防线：绝对不复刻Victory 1945炮弹图、男女腿图底反转及经典雕塑原形"
+  ],
+  "color_palette": [
+    {
+      "name": "悖论警示明黄",
+      "hex": "#F5CA18",
+      "role": "警醒魔术舞台底",
+      "usage": "占35%，极具视觉刺激性与玩具明快气息的高纯度警示亮黄"
+    },
+    {
+      "name": "剪影反转纯黑",
+      "hex": "#111214",
+      "role": "正形实相主墨",
+      "usage": "占30%，极度坚实、边界如刀锋般毫无犹豫的纯黑剪影实体"
+    },
+    {
+      "name": "负空间纯白",
+      "hex": "#F6F5F0",
+      "role": "隐藏负形主角",
+      "usage": "占25%，绝不是配角空白而是承载第二个隐藏反转图腾的亮白主体"
+    },
+    {
+      "name": "机智双关朱红",
+      "hex": "#D92B2B",
+      "role": "线索方向点睛",
+      "usage": "占5%，仅在需要点破逆转方向或小机关谜底时闪烁的一点锐红"
+    },
+    {
+      "name": "投影灰阶",
+      "hex": "#73777D",
+      "role": "光影魔术过渡",
+      "usage": "占5%，三维多视角投影装置墙影与积木之间的冷静灰色过渡阶"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Bold",
+      "汉仪旗黑"
+    ],
+    "latin": [
+      "Helvetica Bold",
+      "Futura"
+    ],
+    "notes": "文字需极简克制退居画面角落当极小落款或印记，绝不可喧宾夺主抢正负形谜题戏"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "先平推捕捉明黄白底双黑剪影合拢间隙显露隐藏白图，随即切入暗棚硬聚光灯绕积木旋转90°投出墙面清晰完整图腾（禁炮弹/男女腿/原雕塑）",
+      "lighting_mood": "二维反转段采用5500K均质无影平光；三维投影魔术段骤切单一锐利硬聚光点光源斜影",
+      "motion_texture": "共享轮廓边黑白磁吸互咬、光源转动使墙上混沌影子一秒坍缩对齐成完整图标、红箭提示轻闪",
+      "pacing": "说冷笑话般揭晓前急停留韵（每镜2-3.5秒，在揭晓反转瞬间定格0.8秒），采用黑白正负翻面切",
+      "prompt_zh": "福田繁雄日本视觉魔术与正负形图底反转美学原创概念分镜（绝对严禁出现《Victory 1945》反战炮弹反转海报、《1975 男女腿图底反转》及福田具名不可能雕塑原貌），纯原创高智商极简平面与光影错视短片：先在极其醒目的悖论警示明黄(#F5CA18)与负空间纯白(#F6F5F0)极净画布上，两只剪影反转纯黑(#111214)的纯原创极简日常物件轮廓缓缓向中线平推靠近（如两支平涂黑茶壶或两支对称黑钢笔），就在合拢一秒中间被夹出的纯白空隙猛然觉醒化作一个截然不同的全新隐藏符号；随即画面切向极简影棚，一盏单一硬聚光灯缓缓旋转扫过一堆纯原创抽象黑色积木碎片，投影灰阶(#73777D)影子在纯白墙上骤然精准合并显现出震撼的隐藏品牌图腾并点缀一枚机智双关朱红(#D92B2B)提示箭，令人拍案叫绝。",
+      "prompt_en": "Original Japanese optical illusion figure-ground paradox motion graphics inspired by Shigeo Fukuda visual wit (strictly NO Victory 1945 cannon bullet replica, NO 1975 male-female legs poster copy and NO existing Fukuda sculpture replicas), opening on a crisp flat stage in striking warning yellow #F5CA18 and pure paper white #F6F5F0 as two matte ink-black #111214 original minimal everyday objects slide smoothly toward center until the pure white negative gap locked cleanly between them suddenly morphs into a clever hidden second silhouette symbol; cutting seamlessly to a stark studio spotlight orbiting an original chaotic cluster of abstract dark blocks, collapsing their crisp slate shadow #73777D on a clean white wall into a brilliant recognizable geometric icon accented by one tiny vermilion arrow #D92B2B, pure wordless genius."
+    },
+    "ui_web": {
+      "aesthetic_direction": "50:50正负黑白互咬双态画布 × 悬停黑白通道反转魔术交互 UI",
+      "layout_rules": "以负空间纯白 #F6F5F0 与剪影纯黑 #111214 等比无缝分割舞台，借 mix-blend-mode: difference 让隐藏第二重图形在切换主题或悬停时瞬间反相显形，亮点配悖论明黄 #F5CA18 与朱红 #D92B2B",
+      "micro_interaction": "响指二元黑白翻面 cubic-bezier(0.85, 0, 0.15, 1) (180ms)，干脆零拖泥带水",
+      "css_tokens": ":root { --sf-yellow: #F5CA18; --sf-black: #111214; --sf-white: #F6F5F0; --sf-red: #D92B2B; --sf-gray: #73777D; --sf-font: 'Helvetica Bold', 'Futura', sans-serif; }",
+      "best_for": [
+        "创意广告策略热店官网",
+        "独立解谜策略游戏界面",
+        "公益倡导与设计教育知识站",
+        "高智商惊喜感交互数字名片"
+      ]
+    },
+    "poster_brand": {
+      "composition": "彻底删掉多余宣传废话！只用纯黑、纯白与警示明黄三极净专色，让封套开合、抽屉拉出瞬间与内衬拼出第二层全新正负反转图形（禁炮弹与男女腿原图）",
+      "craft_finish": "高平整致密超白哑光卡纸与明黄专色卡，采用精密刀模镂空黑卡窗（Precision Die-Cut Negative Window）叠合推拉机关，不用烫金即产生震撼智识奇趣",
+      "brand_fit": [
+        "高智商创意桌游与解谜盲盒",
+        "极简独立创意茶包文具礼盒",
+        "环保公益倡导主题出版物"
+      ],
+      "brief_template": "抽象提炼福田繁雄“正负形无缝互咬反转、因果冷幽默与2-3色极简暴击”设计本款创意礼盒与海报（严禁复刻Victory 1945炮弹图、1975男女腿图及福田原有雕塑）：仅用悖论警示明黄（#F5CA18）、剪影纯黑（#111214）与负空间纯白（#F6F5F0）极净平涂专色并辅以极微双关朱红（#D92B2B）线索点，利用外盒镂空或抽拉滑卡构成 100% 原创的双关第二隐藏图像机关，少字高效一秒惊艳。"
+    },
+    "ai_image": {
+      "prompt_zh": "福田繁雄日本现代主义视觉魔术与正负形图底反转(Figure-Ground Paradox)美学哲学启发（绝对严禁生成《Victory 1945》反战炮弹回射大炮海报、《1975 男女腿图底反转海报》以及福田繁雄现有已知雕塑原构图），纯原创极简高智商双关视错觉平面艺术海报：采用极其醒目洁净的悖论警示明黄#F5CA18与负空间纯白#F6F5F0双色极净平涂背景，画面中央呈现一个 100% 原创巧妙绝伦的平面正负形互咬视觉谜题——两枚完全对称、轮廓极度简洁锋利的剪影反转纯黑#111214日常物件剪影（如两支对立的黑钢笔尖、两只咖啡杯或两扇黑门柱）紧靠在一起，它们中间被夹出来的纯白负空间缝隙竟然毫无一丝多余线条地精确拼合形成了一个截然不同、令人惊喜的第二重隐藏白色剪影符号（例如一只展翅飞鸟、一只高脚酒杯或一枚沙漏），仅在极简拐角点缀一丁点机智双关朱红#D92B2B提示箭头与微细投影灰阶#73777D几何结构",
+      "prompt_en": "Original Japanese optical illusion figure-ground graphic poster inspired by Shigeo Fukuda visual paradox wit (strictly NO Victory 1945 cannon bullet replica, NO 1975 male-female legs poster copy and NO Fukuda existing sculpture replicas), crisp flat bold 2-color minimalist poster on striking bright warning yellow #F5CA18 and pure off-white #F6F5F0 background featuring an original clever seamless interlocking positive-negative silhouette paradox where the deep matte black #111214 shapes of two everyday objects (such as symmetric coffee cups or fountain pens) lock together to simultaneously form a completely different hidden second white negative-space symbol right in the gap between them, accented by a crisp graphic red #D92B2B arrow clue and clean shadow slate gray #73777D geometry, wordless genius graphic wit",
+      "negative_prompt": "Victory 1945 cannon bullet, Fukuda male female legs poster, chaotic dense photographic collage, muddy soft watercolor brush blobs, cheesy 3D metallic glossy reflections, baroque curly Victorian floral borders, cluttered giant paragraphs of text, neon cyberpunk wires"
+    },
+    "spatial_product": {
+      "form_language": "三维侧光单束投影变形雕塑装置 + 正负黑白互咬激光镂空导视隔断 + 机关巧思体验台（全原创结构）",
+      "materials": "哑光碳黑喷涂激光切边钢板与镂空黑压克力板、高平整度哑光超白墙面（作影子屏幕）与高定向窄角冷聚光射灯",
+      "lighting_atmosphere": "宛如步入藏满冷幽默智慧机关的东京成人奇幻设计玩具屋，令来客惊喜驻足拍照"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目、平面海报或AI生图中违规复刻《Victory 1945》反战炮弹海报、《1975 男女腿图底反转》及福田已有雕塑",
+    "为了强塞第二层意象把主体轮廓拉扯得扭曲怪异失真导致两边都看不清",
+    "铺满复杂材质花纹、立体阴影斜角和高光渐变毁掉黑白正负频道瞬间切换的魔术灵敏度",
+    "用五百字说明大字去挤满画面剥夺读者自己“哇一声顿悟”的成就快感"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "理查德·汉密尔顿",
+      "role_split": "福田繁雄正负形无缝反转冷幽默 60% / 汉密尔顿一点透视硬剪纸拼贴时代反讽 40%",
+      "use_case": "双红去原型：高智商文化刊物封面、深度社会洞察短片与脑洞创意广告机构官网"
+    },
+    {
+      "partner": "阿明·霍夫曼",
+      "role_split": "福田繁雄双关图底咬合创意核 55% / 霍夫曼巴塞尔极端黑白剧场撞90°竖排字碑 45%",
+      "use_case": "双红去原型：独立先锋剧院主海报、建筑论坛海报与高端黑白出版物封面"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 福田繁雄馆藏海报考证检索",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "东京国立近代美术馆 MOMAT 福田繁雄档案",
+      "institution": "MOMAT",
+      "url": "https://www.momat.go.jp/en/"
+    }
+  ],
+  "char_count": 7465,
+  "markdown_rel_path": "艺术家/09-丰裕社会与波普设计/福田繁雄.md"
+}

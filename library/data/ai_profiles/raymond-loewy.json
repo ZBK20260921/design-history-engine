@@ -1,0 +1,162 @@
+{
+  "id": "raymond-loewy",
+  "name": "雷蒙德·罗维",
+  "english_name": "Raymond Loewy",
+  "aliases": [
+    "罗维",
+    "雷蒙·罗维",
+    "雷蒙德·洛威"
+  ],
+  "tier": "S",
+  "chapter": "第07章 工业设计的兴起与美国流线型",
+  "movement": "美国职业工业设计奠基 / 流线型运动（Streamline Moderne）",
+  "era": "1893-1986（巅峰期 1929-1975）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1986年逝世，且其设计的Shell、Exxon、Lucky Strike、Coca-Cola、Studebaker等现存注册商标及特定车辆商品外观均受原跨国企业严密商标和专利外观维权保护；商业项目严禁出现任何上述注册商标或原型外观，仅可安全提取MAYA原则、三道镀铬速度线、大圆角烤漆外壳与双面靶心包装策略",
+  "one_liner": "登上《时代》封面的美国工业设计之父；以“MAYA（最先进但可接受）”准则与流线镀铬速度美学，把冰冷工业品点石成金为商业爆款神话",
+  "mood_tags": [
+    "MAYA商业哲学",
+    "流线子弹速度",
+    "圆角烤漆家电",
+    "镀铬速度条",
+    "包装降维爆破"
+  ],
+  "form_tags": [
+    "水滴流线子弹头罩",
+    "三道平行镀铬速度条",
+    "大倒圆角洁白烤漆壳",
+    "双面居中极简红色靶心"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "MAYA黄金分寸（Most Advanced Yet Acceptable）：在熟悉母体上超前演进15-25%现代感，既满足猎奇又不惊吓消费者",
+    "三道平行镀铬速度线（Speed Stripes）：用精致金属细平行条赋予静止电器和盒子极速破风的动力学筋骨",
+    "整容式圆角烤漆外壳（Shrouding）：将零散机械齿轮螺丝全面包入干净光洁、大倒圆角的一体瓷釉外罩",
+    "双面极简靶心一眼杀：砍除废话铺垫，用大面积冰川烤漆白正反双面托住高识别靶心符号，十米外必中眼球",
+    "严守现存商业商标隔离：绝不仿冒Shell/Exxon/Lucky Strike/Coca-Cola等企业注册商标与原车型外观"
+  ],
+  "color_palette": [
+    {
+      "name": "冰川烤漆白",
+      "hex": "#F4F5F2",
+      "role": "主外壳底色",
+      "usage": "占45%，干净卫生光洁白瓷釉烤漆感外壳与货架大留白底色"
+    },
+    {
+      "name": "商业靶心正红",
+      "hex": "#D42B22",
+      "role": "焦点超级符号",
+      "usage": "占20%，极具点击和购买冲动的高识别圆形靶心正红"
+    },
+    {
+      "name": "流线镀铬银",
+      "hex": "#CFD5DA",
+      "role": "速度亮条",
+      "usage": "占15%，三道平行抛光镀铬饰条与金属收边亮银"
+    },
+    {
+      "name": "机车深钢灰",
+      "hex": "#252A30",
+      "role": "重器压阵",
+      "usage": "占15%，高速流线重工业结构基体与深沉稳重文字墨色"
+    },
+    {
+      "name": "好运金黄",
+      "hex": "#E8B828",
+      "role": "辅助点睛",
+      "usage": "占5%，配合信号与商业活力的高饱和暖黄小徽章点缀"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Bold",
+      "汉仪旗黑 75S"
+    ],
+    "latin": [
+      "Gotham Bold",
+      "Futura Extra Bold",
+      "Eurostile"
+    ],
+    "notes": "字形饱满浑厚、大开大合，保证在包装靶心和车体高速掠过中十米外依然瞬间清晰可辨"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴地极低广角仰拍原创子弹头流线概念机车破雾迎面急冲，接沿着三道镀铬速度线侧面极速丝滑追踪跟拍（禁原商标）",
+      "lighting_mood": "5400K晴朗明快的美式黄金时代晨光与商业棚光，极力擦亮烤漆白圆润弧面与镀铬金属丝滑高光条",
+      "motion_texture": "洁白蒸汽贴附流线鼻锥丝滑向后拉丝飞散（零乱流涡旋）、抛光金属装饰条高速高光流动",
+      "pacing": "明快自信充满希望的商业节奏（1.8-3秒/镜），采用三道镀铬速度线划屏擦除（Speed Stripe Wipe）与红圆心放大转场",
+      "prompt_zh": "雷蒙德·罗维 1939 年美国流线型工业设计黄金时代商业美学原创演绎分镜（严禁出现壳牌、可口可乐、好运香烟等现存商标及受保护原型），清晨5400K明亮清澈阳光照穿巨大拱顶交通枢纽玻璃天窗，一列完全原创的深钢灰(#252A30)与抛光流线镀铬银(#CFD5DA)子弹头高速概念机车正破开洁白蒸汽风洞流线般缓缓滑过站台，车侧镶嵌标志性的三道平行闪亮镀铬速度线（Speed Stripes），紧接切换至极简冰川烤漆白(#F4F5F2)大倒圆角复古现代家电外壳与商业靶心正红(#D42B22)极简圆形按钮特写，美式商业设计巅峰质感。",
+      "prompt_en": "Original American Streamline Moderne industrial cinema inspired by Raymond Loewy MAYA design philosophy (strictly NO Shell, Exxon, Lucky Strike, or Coca-Cola logos/replicas), crisp 5400K optimistic morning sunlight streaming through a grand arched glass terminal, an original deep steel gray #252A30 and mirror chrome #CFD5DA aerodynamic bullet locomotive gracefully slicing through smooth white wind-tunnel steam trails with triple horizontal chrome speed stripes sweeping along its sculpted nose, transitioning smoothly to a glacier-white porcelain enamel #F4F5F2 rounded consumer appliance featuring a bold crimson bullseye #D42B22 dial accent."
+    },
+    "ui_web": {
+      "aesthetic_direction": "MAYA 高转化亲和圆角电商 × 镀铬速度线车机交互（HMI）UI",
+      "layout_rules": "充分尊重人类熟悉的心智直觉布局，使用 16px 饱满流线大圆角卡片、精致镀铬亮银细边框及三道平行进度装饰条，中央留白聚焦靶心正红CTA按钮",
+      "micro_interaction": "空气动力学丝滑无阻缓动 cubic-bezier(0.25, 1, 0.5, 1)，悬停触发三道金属镀铬微光沿卡片圆弧边缘顺滑流过",
+      "css_tokens": ":root { --rl-bg: #F4F5F2; --rl-surface: #FFFFFF; --rl-chrome: #CFD5DA; --rl-steel: #252A30; --rl-red: #D42B22; --rl-gold: #E8B828; --rl-radius: 16px; }",
+      "best_for": [
+        "新消费爆款电商独立站",
+        "新能源汽车车机HMI与出行平台",
+        "国民级大众效率与金融消费App",
+        "现代家用电器官方商城"
+      ]
+    },
+    "poster_brand": {
+      "composition": "《双面极简靶心法则》：砍去正面冗长介绍，70%洁净烤漆白留白居中锚定一颗高饱和靶心正红几何圆标，上下以三道平行镀铬细条收边，且正反双面全同版排印",
+      "craft_finish": "350g-400g 高白平滑光洁卡纸施以大圆角安全模切，局部加厚高光瓷釉UV模拟白冰箱烤漆光泽，搭配三道精细亮银金属箔速度线热烫",
+      "brand_fit": [
+        "大众国民消费品与精酿快消饮品",
+        "高转化桌面科技小家电与出行硬件",
+        "复古美式时尚潮牌包装"
+      ],
+      "brief_template": "运用罗维“MAYA 原则与双面靶心包装策略”升级产品包装（禁用Shell/Lucky Strike等现存商标）：全面清退正面冗字，正反双面统一铺开冰川烤漆白（#F4F5F2）配唯一高饱和正红（#D42B22）超级圆心徽章及三道镀铬烫银速度线条，以饱满大圆角模切横扫零售货架。"
+    },
+    "ai_image": {
+      "prompt_zh": "雷蒙德·罗维美国流线型运动（Streamline Moderne）与工业设计黄金时代美学启发（绝对禁止出现壳牌、埃克森、可口可乐、好运香烟等任何现存企业商标文字或具体汽车原型），纯原创复古未来派子弹头高速概念交通工具或大倒圆角洁白烤漆现代桌面家电：光滑无缝冰川烤漆白#F4F5F2与深钢灰#252A30流线外壳，侧翼飞掠过标志性的三道平行抛光镀铬银速度线条#CFD5DA，唯一一点高饱和商业靶心正红#D42B22几何圆形按键/徽章点睛，5400K晴朗乐观商业棚拍日光，干净卫生充满未来繁荣感",
+      "prompt_en": "Original American Streamline Moderne industrial design concept inspired by Raymond Loewy MAYA design philosophy (strictly NO Shell logo, NO Coca-Cola bottle, NO Lucky Strike text, NO copyrighted Studebaker car), sleek bullet-nosed aerodynamic locomotive or rounded glacier-white enamel #F4F5F2 retro-modern consumer appliance sculpted with smooth generous fillet radii, signature triple horizontal parallel mirror chrome speed stripes #CFD5DA sweeping gracefully along deep steel-gray #252A30 contours, crisp high-contrast commercial bullseye crimson red #D42B22 circular medallion accent, bright 5400K optimistic studio sunlight",
+      "negative_prompt": "Shell Oil logo, Coca-Cola bottle, Lucky Strike cigarettes, Exxon trademark, Studebaker car replica, rusty steampunk exposed gears, sharp boxy brutalist edges, messy dark grunge textures, ornate Victorian carvings, cluttered text labels, dull muddy colors"
+    },
+    "spatial_product": {
+      "form_language": "大半径饱满流线平滑圆角一体外罩（彻底包裹凌乱机械内脏）配三道平行金属流线饰条，兼顾安全手感与速度美感",
+      "materials": "高亮洁白瓷釉烤漆金属板、冷冲压大弧面铝合金板、抛光镜面镀铬不锈钢条带、洁净净白水磨石地坪与亚克力高亮靶心导视标",
+      "lighting_atmosphere": "卫生、明朗、富裕、令人心情舒畅且充满消费信任感的高级美式现代零售与出行空间"
+    }
+  },
+  "anti_patterns": [
+    "无视三道镀铬速度线与钢灰骨感，把流线圆角做成一个软塌塌臃肿的廉价充气塑料面包",
+    "依然把难看的螺丝孔、散热网和凌乱电线裸露在外，违背“整容式一体包覆罩壳”原则",
+    "包装正面继续塞满密密麻麻废话，浪费了双面极简靶心十米外一眼抢眼杀招",
+    "违规在商业广告或生图中直接使用或擦边球仿冒壳牌、可口可乐、好运香烟或原车系注册商标"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "亨利·德雷夫斯",
+      "role_split": "罗维MAYA圆角商业吸引力与靶心识别 65% / 德雷夫斯人机手握尺度与按钮防呆 35%",
+      "use_case": "新能源智能汽车车机与内饰、国民级消费电子及高转化电商平台"
+    },
+    {
+      "partner": "卡桑德尔",
+      "role_split": "罗维流线镀铬高速金属感与白瓷洁净 60% / 卡桑德尔Art Deco仰视构图张力 40%",
+      "use_case": "高铁航空出行大品牌、高端饮品包装与复古未来主义速度大片"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Cooper Hewitt 美国国家设计博物馆罗维馆藏",
+      "institution": "Cooper Hewitt, Smithsonian Design Museum",
+      "url": "https://collection.cooperhewitt.org/"
+    },
+    {
+      "title": "MoMA 雷蒙德·罗维工业设计档案",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6872,
+  "markdown_rel_path": "艺术家/07-美国工业设计与流线型/雷蒙德·罗维.md"
+}

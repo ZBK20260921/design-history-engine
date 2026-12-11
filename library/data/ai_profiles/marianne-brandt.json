@@ -1,0 +1,161 @@
+{
+  "id": "marianne-brandt",
+  "name": "玛丽安娜·布兰特",
+  "english_name": "Marianne Brandt",
+  "aliases": [
+    "布兰特",
+    "玛丽安·布兰特"
+  ],
+  "tier": "S",
+  "chapter": "第06章 包豪斯",
+  "movement": "包豪斯金属工坊首位女性天才与代理主任",
+  "era": "1893-1983（包豪斯金属与照明巅峰期 1924-1932）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1983年逝世，70年版权延至2053年底，其经典MT49茶壶、烟灰缸、Kandem台灯等代表作分别由Alessi与Tecnolumen持有严密商业生产授权与维权控制；商用开发与AI生图绝对严禁复刻MT49系列或Kandem照明具名外观外形及使用品牌商标，只可抽象提取“柏拉图球体/半球/圆柱布尔切割重组+镍银黄铜撞黑檀木隔热手柄+偏心功能平衡”造型语法创作全新原创产品",
+  "one_liner": "破壁执掌包豪斯金属工坊的女性工业设计巨擘；以纯柏拉图球柱切割重组碰撞黑檀木温润触感，兼具镜面金属球自拍先锋视野",
+  "mood_tags": [
+    "几何金属诗意",
+    "半球圆柱精工",
+    "偏心功能平衡",
+    "黑檀木撞镍银",
+    "女性破壁先驱"
+  ],
+  "form_tags": [
+    "纯球体半球体精确切分",
+    "偏心不对称壶盖盖钮",
+    "工业级万向关节照明",
+    "金属球曲面广角自拍"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "柏拉图纯几何体布尔切割：用完美球体、半球体、圆柱与交叉扁平底座直接精确相交组合，拒绝一切冗余花纹弧线",
+    "冰冷金属×黑檀木功能热隔离：凡需人手握持与操控的位置，必嵌入哑光黑檀木圆柱或弧柄兼顾人体工学防烫与视觉重心",
+    "偏心不对称功能灵动感：开口、开关与把柄故意偏置打破死板对称，形成顺手且极富雕塑感的不对称平衡",
+    "金属球曲面鱼眼反射美感：高度抛光银面与拉丝同心黄铜产生细腻的光学环境映射与各向异性高光",
+    "严守版权隔离红线：绝不复刻MT49茶壶及Kandem台灯等具名外观原型，所有应用仅作底层造型算法原创推演"
+  ],
+  "color_palette": [
+    {
+      "name": "德绍素灰底",
+      "hex": "#E5E3DE",
+      "role": "底色",
+      "usage": "占40%，温和洁净的工业实验展台底色，衬托金属反光不刺眼"
+    },
+    {
+      "name": "抛光镍银镜面",
+      "hex": "#D7DCE0",
+      "role": "主金属色",
+      "usage": "占25%，旋压抛光白亮冷金属主体质感与镜面反射高光"
+    },
+    {
+      "name": "包豪斯温润黄铜",
+      "hex": "#C49B54",
+      "role": "金属辅色",
+      "usage": "占15%，细腻车床同心拉丝本色黄铜带来典雅微暖光芒"
+    },
+    {
+      "name": "隔热黑檀木",
+      "hex": "#1E1B18",
+      "role": "功能重心",
+      "usage": "占15%，黑檀硬木手柄旋钮深色 anchors 与UI核心实心文字/按钮"
+    },
+    {
+      "name": "工业珐琅红",
+      "hex": "#B8352B",
+      "role": "开关点缀",
+      "usage": "占5%，源自工业照明与器皿烤漆红点缀及状态激活提示"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Regular",
+      "方正正黑"
+    ],
+    "latin": [
+      "Futura",
+      "Akzidenz-Grotesk",
+      "DIN Light"
+    ],
+    "notes": "几何正圆弧度大的无衬线字体能与金属球面及半圆几何体产生最自然和谐的同构美感"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴近全新原创抛光金属半球曲面极微距滑行拍摄奇幻广角环境反射倒影（致敬金属球自拍），接黄铜黑檀木构件咬合特写（禁原版茶壶台灯）",
+      "lighting_mood": "5400K清澈包豪斯北窗柔漫射大柔光箱在镜面镍银曲面划出高级渐变亮区，凸显拉丝黄铜各向异性暖辉",
+      "motion_texture": "金属球曲面流畅变形的环境建筑倒影流淌、同心车床拉丝纹理细碎高光微闪、黑檀木旋钮精准机械阻尼旋入",
+      "pacing": "精良优雅现代精工商业片节奏（每镜2-3.5秒），利用金属球面倒影推大自然切换下一画面（Sphere Reflection Transition）",
+      "prompt_zh": "玛丽安娜·布兰特包豪斯金属工坊精工哲学与“镜面球面自拍光影”现代原创概念分镜（绝对避开 MT49 茶壶、烟灰缸与 Kandem 台灯等具体原型外形），极净德绍素灰(#E5E3DE)实验摄影棚内，5400K精准清朗顶柔光擦亮一组完全原创的未来感几何金属器皿组合——由高度抛光镜面镍银(#D7DCE0)与温润拉丝黄铜(#C49B54)构成的纯粹半球体与精密圆柱模块精准穿插连接，连接处嵌着哑光漆黑的黑檀木(#1E1B18)圆柱形隔热操作旋钮与一抹工业珐琅红(#B8352B)开关标记，微距镜头紧贴高度抛光金属半球表面流转拍出奇幻鱼眼建筑倒影流光，顶级精工商业片。",
+      "prompt_en": "Original contemporary precision metalwork cinema inspired by Marianne Brandt Bauhaus metal workshop geometry and metallic sphere self-portrait photography (strictly NO MT49 teapot, NO MT49 ashtray, NO Kandem lamp replicas), inside a clean Dessau soft gray #E5E3DE studio, 5400K soft directional lighting sweeping across an original abstract assembly of pure Platonic hemispheres and crisp cylinders in mirror-polished nickel silver #D7DCE0 and brushed warm brass #C49B54 interlocked with matte ebony wood #1E1B18 grip dials and a single enamel red #B8352B dot, macro camera capturing wide-angle metallic reflections."
+    },
+    "ui_web": {
+      "aesthetic_direction": "纯粹正圆半圆旋钮控件 × 0px 金属工业基座卡片的精密硬件官网美学",
+      "layout_rules": "以德绍素灰 #E5E3DE 打底，将主要操作按钮、音频控制器与图片容器打造成 50% 纯球/半圆拱门切块（border-radius: 9999px），配精细镍银拉丝描边与黑檀木色深按钮",
+      "micro_interaction": "精密旋钮无滴漏干爽阻尼曲线 cubic-bezier(0.2, 0.85, 0.3, 1)，悬停触发圆形金属盘外缘环形各向异性高光旋转流过",
+      "css_tokens": ":root { --mbw-bg: #E5E3DE; --mbw-surface: #F5F4F0; --mbw-silver: #D7DCE0; --mbw-brass: #C49B54; --mbw-ebony: #1E1B18; --mbw-red: #B8352B; --mbw-radius-sphere: 9999px; }",
+      "best_for": [
+        "高端手冲咖啡与精工厨电官网",
+        "精密音频硬件旋钮界面",
+        "极简生活方式工业品旗舰店",
+        "女性设计先锋艺术专题站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "绝对避开原版茶壶台灯图形！采用单个超大纯洁半圆或正圆几何投影搭配偏心放置的黑圆点与横穿直径线排版构图",
+      "craft_finish": "350g德绍素灰触感卡纸，主图形施以半球立体击凸（Domed Embossing）配合镜面镀镍银箔或拉丝黄铜箔热烫，在偏心点缀一颗哑光黑植绒触感钮",
+      "brand_fit": [
+        "高端精密咖啡机与茶具礼盒",
+        "极简金属桌面潮玩与文具",
+        "独立沙龙香氛金属瓶盖礼盒"
+      ],
+      "brief_template": "抽象提取布兰特“柏拉图球柱切割+金属撞黑檀木质感”设计本款原创包装（严禁出现MT49或Kandem原版外形及商标词）：素灰特种卡（#E5E3DE）盒面立体击凸并烫印纯正半圆形镍银箔（#D7DCE0），在偏心功能口嵌入哑光黑檀触感纽（#1E1B18），展现冷暖撞击的高级女性工业美学。"
+    },
+    "ai_image": {
+      "prompt_zh": "玛丽安娜·布兰特包豪斯金属工坊工业设计几何哲学启发（绝对禁止生成 MT49 半球茶壶、MT49 烟灰缸、Kandem 床头台灯或任何现有授权产品原型外貌），纯原创未来主义极简精工桌面器物概念：由纯正完整球体、精确半球与光滑圆柱体布尔切割组合而成的原创抽象容器或精密桌灯装置，采用镜面抛光镍银#D7DCE0与同心拉丝温润黄铜#C49B54制造，节点与抓握处嵌入哑光漆黑的黑檀木#1E1B18圆柱手柄并点缀一颗工业珐琅红#B8352B开关点，球面清晰映出奇幻广角房间倒影，放在德绍素灰#E5E3DE洁净影棚台上，5400K精密产品级柔光",
+      "prompt_en": "Original contemporary minimalist metal tableware and precision lighting concept inspired by Marianne Brandt Bauhaus metal workshop geometry (strictly NO MT49 teapot, NO MT49 ashtray, NO Kandem lamp, NO Alessi or Tecnolumen product replicas), pure Platonic sphere, hemisphere, and crisp cylindrical volumes crafted in mirror-polished nickel silver #D7DCE0 and brushed warm brass #C49B54 with dark matte ebony wood #1E1B18 insulating cylindrical handles and a single industrial enamel red #B8352B toggle accent, dramatic wide-angle spherical metallic reflection on curved silver surface, clean Bauhaus Dessau soft studio gray #E5E3DE background, 5400K commercial product photography",
+      "negative_prompt": "MT49 teapot, Bauhaus tea infuser replica, Kandem lamp replica, Alessi, Tecnolumen, ornate baroque silverware, embossed floral teapot, shabby rustic tin, bright neon cyberpunk glow, messy chaotic kitchen clutter, colorful plastic toys"
+    },
+    "spatial_product": {
+      "form_language": "纯正球、半球与圆柱布尔相交形成的极致轻量化桌面器皿与防眩定向实用照明语汇，配合偏心操作节点与绝缘实木手柄（全原创形态）",
+      "materials": "高度抛光镜面镍银不锈钢、同心车床旋压拉丝本色黄铜、天然深黑高密度黑檀硬木及局部工业烤漆珐琅正红标点",
+      "lighting_atmosphere": "冷静高雅、毫无炫耀堆砌却触手体贴的“现代精密实验室与生活美学交汇场”"
+    }
+  },
+  "anti_patterns": [
+    "在任何商业场景、AI生图或工业打样中直接模仿、生成或使用MT49茶壶/烟灰缸及Kandem台灯授权原型外形与品牌商标",
+    "用粗糙塑料喷漆冒充金属，彻底丧失抛光镍银镜面反射与车床拉丝黄铜精工质感",
+    "全部做成死气沉沉居中对称设计，丢弃“偏心开盖与斜向力线”的高妙功能趣味",
+    "全用冰冷金属而忘记加入黑檀木等温润防烫隔热触觉元素平衡人性温度"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "彼得·贝伦斯",
+      "role_split": "布兰特纯球柱切割与金属黑檀木质感 65% / 贝伦斯德意志企业VI铭牌与工程比例 35%",
+      "use_case": "100%去原型合规的精密咖啡器具、智能厨电与桌面精工硬件官网"
+    },
+    {
+      "partner": "赫伯特·拜耶",
+      "role_split": "布兰特偏心半圆几何视觉与金属球面摄影 60% / 拜耶全小写排印与红黑粗杠导引 40%",
+      "use_case": "高端生活方式快闪展、独立女性设计师年鉴与精工品牌画册"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 玛丽安娜·布兰特作品与球面摄影",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "柏林包豪斯档案馆金属工坊典藏",
+      "institution": "Bauhaus-Archiv Berlin",
+      "url": "https://www.bauhaus.de/en/"
+    }
+  ],
+  "char_count": 6852,
+  "markdown_rel_path": "艺术家/06-包豪斯/玛丽安娜·布兰特.md"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "norman-foster",
+  "name": "诺曼·福斯特",
+  "english_name": "Norman Foster",
+  "aliases": [
+    "诺曼·福斯特",
+    "福斯特勋爵"
+  ],
+  "tier": "S",
+  "chapter": "第10章 后现代主义与多元化设计",
+  "movement": "英国高技派（High-Tech / 结构表现主义）与绿色可持续生态建筑宗师",
+  "era": "1935-在世（巅峰期 1975-至今）",
+  "copyright_level": "red",
+  "copyright_guardrail": "在世普利兹克奖宗师（版权延续至逝世后70年），Foster + Partners对其工程图样、BIM数字模型、专有节点及伦敦小黄瓜30 St Mary Axe、香港汇丰总行大厦、柏林国会大厦玻璃穹顶、Apple Park飞船总部等地标特征拥有严格知识产权保护；商用设计、建模及AI生图绝对严禁复刻上述建筑原外貌与企业标识，仅安全抽象提取“外置钢桁架无内柱通透大厅+斜交菱形网格Diagrid流线表皮+中央镜面太阳日光漏斗+航天银青生态色板”进行100%原创",
+  "one_liner": "1999年普利兹克奖得主与英国高技派生态宗师；用外露斜交菱形钢桁架释放无柱大厅，借镜面太阳漏斗把清澈自然光与绿色未来引入都市天际线",
+  "mood_tags": [
+    "高技结构诚实",
+    "生态阳光漏斗",
+    "斜交网筒流线",
+    "航空轻盈精密",
+    "透明城市民主"
+  ],
+  "form_tags": [
+    "菱形斜交网Diagrid钢框",
+    "外置巨型桁架悬挂无柱厅",
+    "镜面反光日光漏斗天井",
+    "无缝大弧通透绿色幕墙"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "内部零柱大解放×外部悬挂桁架：将受力钢构移向边缘腾出彻底通透、无缝延伸城市广场的公共空间",
+    "斜交网格（Diagrid）流线表皮：用交叉斜向三角形钢骨编织省料抗风的太空飞船般有序幕墙曲面",
+    "太阳追光镜面漏斗天井：用计算光学镜面漏斗把免费自然日光反射引入深层室内取代人工强能耗",
+    "航空工程级精密螺栓节点：裸露钢铝接头保持如喷气飞机引擎般干净亮泽的公差秩序，绝不脏锈",
+    "严守在世宗师及Foster+Partners红线：绝对不复刻小黄瓜、汇丰大厦、德国国会穹顶及Apple Park原貌"
+  ],
+  "color_palette": [
+    {
+      "name": "阳光反射亮白",
+      "hex": "#F6F8FA",
+      "role": "无柱日光主底",
+      "usage": "占35%，通过镜面漏斗与超白玻璃引入满室清澈无杂质的生态亮白"
+    },
+    {
+      "name": "航天精密阳极银",
+      "hex": "#DCE1E5",
+      "role": "航空铝合金框",
+      "usage": "占25%，喷气机蒙皮般细腻丝滑的阳极氧化铝银灰表面结构色"
+    },
+    {
+      "name": "苍穹生态玻璃青",
+      "hex": "#C7DCE6",
+      "role": "呼吸玻璃幕墙",
+      "usage": "占20%，双层生态呼吸幕墙映出晴空微风时清冽柔和的冰蓝青色"
+    },
+    {
+      "name": "高技结构钢灰",
+      "hex": "#6D7780",
+      "role": "外露钢网构架",
+      "usage": "占12%，斜交菱形钢网、铸钢爪件与自动追阳百叶翅片的可靠高技灰"
+    },
+    {
+      "name": "精密螺栓深石墨",
+      "hex": "#1E242B",
+      "role": "公差节点字墨",
+      "usage": "占8%，高精度窗框接缝、工程标尺刻度与DIN极简字墨"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪旗黑 Light",
+      "思源黑体 Regular"
+    ],
+    "latin": [
+      "Futura",
+      "Helvetica Neue Light",
+      "DIN Next"
+    ],
+    "notes": "极具国际机场航站楼导视与航空工程精密手册气质的干净现代无衬线排印"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "航拍滑翔翼般顺滑穿行升腾镜头：飞越无内柱阳光大广场，掠过斜交菱形钢灰网架与苍穹玻璃青穹顶直仰望镜面太阳日光漏斗洒光瞬间（禁小黄瓜/汇丰/国会穹顶/Apple Park）",
+      "lighting_mood": "5200K清澈自然天光穿透双层生态青玻璃并经镜面反光漏斗多次柔射满室生辉",
+      "motion_texture": "智能遮阳百叶翅片随日影微角度整齐转动、日光微尘在光柱缓缓浮沉、空中花园绿意微摆",
+      "pacing": "喷气客机爬升般稳健恢宏（每镜3.5-5.5秒），采用菱形斜交网三角格栅渐进开启转场",
+      "prompt_zh": "诺曼·福斯特英国高技派生态建筑与航空精密结构美学原创概念分镜（绝对严禁出现伦敦小黄瓜 30 St Mary Axe、香港汇丰总行大厦、柏林国会大厦玻璃穹顶以及 Apple Park 飞船原建筑外貌），宏伟通透的纯原创未来生态航空港与现代科技公共中庭之内，5200K 清澈纯净的自然天光透过高耸巨大的纯原创斜交菱形结构钢灰(#6D7780)网格与苍穹生态玻璃青(#C7DCE6)流线穹顶，经由中央一座纯原创倒置镜面日光反射漏斗优雅折射洒遍下方毫无一丝多余立柱遮挡的阳光反射亮白(#F6F8FA)无垠公共大厅，镜头顺着外置航天精密阳极银(#DCE1E5)悬挂钢桁架与精密螺栓深石墨(#1E242B)细部节点滑翔攀升，点缀生态绿意，散发可持续科技神圣诗意。",
+      "prompt_en": "Original British High-Tech ecological atrium architecture cinematography inspired by Norman Foster structural expressionism philosophy (strictly NO 30 St Mary Axe Gherkin, NO HSBC Hong Kong building, NO Reichstag glass dome and NO Apple Park spaceship replicas), inside a soaring column-free futuristic sustainable transit hall flooded with crisp 5200K natural sunlight pouring down through an original sweeping diagonal diamond diagrid steel lattice #6D7780 and sky-blue insulated glass canopy #C7DCE6, gracefully bounced via an original central inverted mirrored solar light-scoop funnel onto gleaming off-white stone plazas #F6F8FA, soaring aerospace drone dolly past brushed anodized silver trusses #DCE1E5 and dark graphite #1E242B bolted tension rods, pure airy ecological optimism."
+    },
+    "ui_web": {
+      "aesthetic_direction": "无柱全通透亮白画布 × Diagrid 1px斜交菱形网格底纹与航空银青 UI",
+      "layout_rules": "以阳光反射亮白 #F6F8FA 去掉多余笨重侧栏柱子，内容区用航天阳极银 #DCE1E5 与半透苍穹玻璃青 #C7DCE6 构建，背景嵌入极微45°斜交钢灰 #6D7780 菱形工程细线，字体选用 DIN Next 配深石墨 #1E242B",
+      "micro_interaction": "遮阳铝翅片电驱同步转动般精准稳定 cubic-bezier(0.22, 1, 0.36, 1) (260ms)，悬停泛起银青日光扫掠边",
+      "css_tokens": ":root { --nf-bg: #F6F8FA; --nf-silver: #DCE1E5; --nf-glass: #C7DCE6; --nf-steel: #6D7780; --nf-ink: #1E242B; --nf-font: 'DIN Next', 'Futura', sans-serif; }",
+      "best_for": [
+        "商业航空航天与绿色出行平台",
+        "清洁能源与碳中和科技官网",
+        "高端精密硬件与工程CAD软件站",
+        "可持续科技企业集团门户"
+      ]
+    },
+    "poster_brand": {
+      "composition": "极其亮白通透的再生特种纸主盒上贯通极细密的45°斜交菱形三角形工程格网压凸，局部夹入苍穹冰青半透硫酸纸窗与精密银节点点缀（禁地标原形及商标）",
+      "craft_finish": "轻量高挺度100%再生纯白纸配再生纸浆模塑环保内托，采用45°斜交三角格网无墨深击凸配节点处极微哑光拉丝银冷烫圆点",
+      "brand_fit": [
+        "先锋绿色科技电子硬件礼盒",
+        "精密航空出行配件与环保水具",
+        "高端工程建筑论坛及年报刊物"
+      ],
+      "brief_template": "抽象提炼诺曼·福斯特“高技派斜交菱形钢网（Diagrid）、轻量化外部构架解放极净留白与生态日光”设计本款环保科技礼盒（严禁出现小黄瓜、汇丰总行、国会穹顶与Apple Park原建筑及商标）：选用阳光反射亮白（#F6F8FA）100%再生特种纸全版压印精细45°斜交三角网无墨盲压凸，节点轻点航天阳极银（#DCE1E5）与结构钢灰（#6D7780）工程线，夹配苍穹玻璃青（#C7DCE6）半透硫酸纸层与深石墨（#1E242B）DIN工程字标，轻盈减碳且极其高端精密。"
+    },
+    "ai_image": {
+      "prompt_zh": "诺曼·福斯特英国高技派结构表现主义与绿色可持续生态建筑美学哲学启发（绝对严禁生成伦敦小黄瓜 30 St Mary Axe、香港汇丰银行大厦、柏林德国国会大厦玻璃穹顶以及苹果 Apple Park 环形总部飞船任何原建筑外貌或品牌商标），纯原创未来主义生态航空港与现代科技公共中庭建筑空间摄影：高耸宏阔、完全没有一根笨重内部阻挡方柱的公共大厅之内，屋顶采用纯原创流线型苍穹生态玻璃青#C7DCE6双层呼吸弯玻璃与精密暴露在外的高技结构钢灰#6D7780斜交菱形三角形网格(Diagrid)支撑构架搭建，中央垂落一座纯原创倒置镜面日光反射漏斗将 5200K 清澈自然太阳天光折射铺满阳光反射亮白#F6F8FA干净广场地坪；周边轻盈悬浮着航天精密阳极银#DCE1E5钢拉索连廊与零误差精密螺栓深石墨#1E242B玻璃幕墙细部，室内穿插一抹生机勃勃的绿色空中树木群落",
+      "prompt_en": "Original British High-Tech ecological sustainable atrium architecture inspired by Norman Foster structural expressionism philosophy (strictly NO 30 St Mary Axe Gherkin, NO HSBC Hong Kong building, NO Reichstag glass dome and NO Apple Park spaceship replicas), a breathtaking sunlit column-free futuristic civic atrium capped by an original sweeping aerodynamic curved sky-blue glass canopy #C7DCE6 supported by exposed ultra-precise diamond diagrid structural steel lattice #6D7780 and aerospace brushed anodized silver trusses #DCE1E5, featuring an original central inverted mirrored solar light-scoop funnel bouncing crisp natural daylight onto gleaming off-white stone plazas #F6F8FA accented with crisp precision graphite #1E242B bolted joints, inspiring bright airy ecological optimism",
+      "negative_prompt": "30 St Mary Axe Gherkin replica, HSBC Hong Kong building, Reichstag Berlin glass dome, Apple Park spaceship campus, heavy dark medieval stone castle, bloated postmodern pink decorative gables, rusty dirty steampunk Victorian pipes, neon purple night cyberpunk, thick clumsy concrete columns blocking hall"
+    },
+    "spatial_product": {
+      "form_language": "无柱大跨度悬挂结构腾空底层公共客厅 + 斜交菱形钢铝网架流线通风幕墙 + 中庭镜面日光反射天井与绿意微生态（全原创形态）",
+      "materials": "氟碳喷涂喷砂铸钢结构网架、0.1mm超白低铁中空弯钢化玻璃、阳极氧化拉丝铝智能遮阳翅片及镜面铝反光漏斗板",
+      "lighting_atmosphere": "微风穿过、阳光倾泻且每一颗螺栓都闪耀喷气客机般精密秩序的21世纪绿色生态科技理想国"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目中违规复刻伦敦小黄瓜30 St Mary Axe、香港汇丰大厦、德国国会大厦玻璃穹顶或Apple Park外貌",
+    "将高技派误解为满屋肮脏油腻生锈重铁皮和潮湿水管赛博垃圾场",
+    "使用厚重不透光死暗黑玻璃建起耗电窒息的密闭温室盒违背生态自然通风理念",
+    "在内部大厅摆满粗壮笨重水泥立柱毁掉外部悬挂桁架解放出的通透视野"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "迪特·拉姆斯",
+      "role_split": "福斯特斜交菱形钢银秩序与太阳生态科技感 60% / 拉姆斯功能诚实信号灰极简操控 40%",
+      "use_case": "双红去原型王炸：绿色清洁能源官网、商业航天品牌视觉及高精尖智能硬件发布系统"
+    },
+    {
+      "partner": "阿尔瓦·阿尔托",
+      "role_split": "福斯特轻盈航空钢网与通透日光生态中庭 55% / 阿尔托北欧白桦波浪曲木人文体温 45%",
+      "use_case": "双红去原型：顶奢现代航空贵宾厅、生态科技研发总部客厅与可持续公共图书馆建筑"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Pritzker Prize 诺曼·福斯特获奖档案",
+      "institution": "Pritzker Architecture Prize",
+      "url": "https://www.pritzkerprize.com/"
+    },
+    {
+      "title": "MoMA 诺曼·福斯特建筑藏品检索",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 7837,
+  "markdown_rel_path": "艺术家/10-后现代与多元化设计/诺曼·福斯特.md"
+}

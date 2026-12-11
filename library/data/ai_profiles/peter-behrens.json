@@ -1,0 +1,169 @@
+{
+  "id": "peter-behrens",
+  "name": "彼得·贝伦斯",
+  "english_name": "Peter Behrens",
+  "aliases": [
+    "贝伦斯",
+    "彼得·贝伦思",
+    "Peter Behrens"
+  ],
+  "tier": "S",
+  "chapter": "第05章 现代主义设计的萌起",
+  "movement": "德国工业设计奠基 / 德意志制造联盟 / 企业VI鼻祖",
+  "era": "1868-1940（AEG巅峰期 1907-1914）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1940年逝世已逾85年），其企业VI统合方法、模块化工业产品结构与涡轮机厂神殿美学可安全商用再创作；商业应用需避开使用现存企业 AEG 的注册商标文字与蜂巢标识。",
+  "one_liner": "德国现代工业设计第一人与首位企业VI系统发明者，统合AEG从涡轮机厂到电水壶的全域美学，亲手培养出格罗皮乌斯、密斯与柯布西耶三大宗师。",
+  "mood_tags": [
+    "工业庄严",
+    "精密秩序",
+    "理性神殿",
+    "德国制造",
+    "永恒稳健"
+  ],
+  "form_tags": [
+    "倾斜钢骨玻璃幕墙",
+    "六角八角标准化模块",
+    "建筑级纪念碑角柱",
+    "企业VI全域统一律"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "全域VI统合律：标志、字体、海报、工业产品与厂房建筑必须共享同一套几何母体与标准网格",
+    "劳动大教堂纪念碑感：用通透钢骨玻璃幕墙配微倾厚重混凝土角柱赋予工业神圣尊严",
+    "标准化模块组件重组：有限的几何标准零件（底座/壶身/提手）排列组合出完整产品家族",
+    "诚实材质几何光泽：善用黄铜、镀镍、黑烤漆铸铁与素瓷的精确切面反光取代虚假雕花",
+    "古典比例机械化降维：以稳固多边形（六边/八边）与对称重心压住现代工业秩序"
+  ],
+  "color_palette": [
+    {
+      "name": "涡轮深钢灰",
+      "hex": "#26292E",
+      "role": "工业骨架主色",
+      "usage": "用于暴露钢骨、黑烤漆铸铁外壳、严格工程网格线与标题墨色"
+    },
+    {
+      "name": "工业黄铜金",
+      "hex": "#B58D4E",
+      "role": "精工高光色",
+      "usage": "源自AEG黄铜水壶与仪器指针，为冷钢工业注入沉稳精密暖度"
+    },
+    {
+      "name": "德意志砂岩米",
+      "hex": "#D6CFC2",
+      "role": "厂房与平面基底",
+      "usage": "用于素混凝土角柱质感、标准宣传册底纸与UI稳重画布"
+    },
+    {
+      "name": "柏林钢蓝灰",
+      "hex": "#4B5D67",
+      "role": "玻璃幕墙天光色",
+      "usage": "还原巨大透明玻璃幕墙映出的柏林冷冽天光反光"
+    },
+    {
+      "name": "砖石赤褐",
+      "hex": "#8B432F",
+      "role": "红铜暖调重音",
+      "usage": "用于局部红铜电水壶与工业厂房砖石点缀"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪旗黑",
+      "方正正黑",
+      "思源黑体 Bold"
+    ],
+    "latin": [
+      "Behrens-Schrift",
+      "DIN 1451",
+      "Futura"
+    ],
+    "notes": "讲究全企业统一字体标准，笔画稳重均整、清晰易读且自带德意志铭牌标尺精度。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极稳重三脚架工业轨道横推（Monumental Factory Rail Dolly）与内倾角柱对称仰拍慢推",
+      "lighting_mood": "5200K 清朗柏林自然日光穿透巨大玻璃天顶，精确擦亮深钢灰骨架与抛光黄铜切面高光",
+      "motion_texture": "拉丝黄铜冷暖光泽滑动、重工业金属部件精密咬合运动，零浮躁混乱烟火或废土铁锈",
+      "pacing": "沉稳德意志交响节拍（2.5-4秒/镜），擅用六边/八边形几何徽标与产品轮廓对称匹配切镜",
+      "prompt_zh": "彼得·贝伦斯 1909 年柏林 AEG 涡轮机厂“劳动大教堂”工业美学分镜，巨大倾斜且通透的钢骨网格玻璃幕墙与沉稳向内微倾的素混凝土角柱构筑起庄严的现代工业神殿，室内大跨度暴露钢架大厅下整齐陈列着八角形抛光黄铜与镀镍工业器具，5200K清朗柏林自然日光穿透巨大玻璃幕墙照亮精密金属切面，极稳重的工业轨道对称推进运镜，展现德意志制造联盟的绝对理性秩序与工业崇高感。",
+      "prompt_en": "Peter Behrens 1909 AEG Turbine Factory 'cathedral of work' cinematography, monumental inclined steel-framed glass curtain walls flanked by battered concrete corner pylons creating industrial temple dignity, vast exposed steel interior framing precision octagonal brushed brass and nickel modular appliances, crisp 5200K northern daylight flooding across clean geometric steel surfaces, steady authoritative orbital dolly shot, early German Werkbund corporate clarity and engineering nobility."
+    },
+    "ui_web": {
+      "aesthetic_direction": "德意志工业 VI 秩序 UI：稳重砂岩米与深钢灰基底、严格标准栅格、2px 微机械倒角与八边形徽标系统",
+      "layout_rules": "全站贯彻“全域统一律”，卡片边缘极度规整，依靠清晰标尺线、黄铜数据指标色与多边形图标建立工业可信度",
+      "micro_interaction": "德国精密机床刻度对齐般稳准狠 cubic-bezier(0.2, 0.9, 0.3, 1)",
+      "css_tokens": ":root { --bg-sandstone: #EAE5DC; --bg-concrete: #D6CFC2; --surface-steel: #26292E; --ink-steel: #1A1C20; --ink-slate: #4B5D67; --accent-brass: #B58D4E; --accent-brick: #8B432F; --border-werk: 1px solid rgba(38, 41, 46, 0.22); --radius-machined: 2px; --ease-precision: cubic-bezier(0.2, 0.9, 0.3, 1); }",
+      "best_for": [
+        "大型智能制造与工业互联网官网",
+        "芯片/能源基础设施与大模型门户",
+        "B端企业级设计系统（Design System）",
+        "精密消费硬件品牌站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "企业VI手册级严谨栅格：固定比例顶角几何徽章 + 居中精炼切面产品展示 + 等宽铭牌级底栏说明",
+      "craft_finish": "350g 德意志灰白特种工业卡纸或深钢灰黑卡，配六/八边形折角模切、哑光黄铜细线与钢印无色压凹徽章",
+      "brand_fit": [
+        "高端家用咖啡机与精密厨电",
+        "智能穿戴硬件与工具",
+        "能源科技企业年报与品牌手册",
+        "德系男士机械产品"
+      ],
+      "brief_template": "以彼得·贝伦斯企业VI统合哲学做原创设计（严禁使用现存 AEG 商标及字标）：以单一六边/八边形几何母体贯通全系物料，采用标准网格与无多余修饰的诚实材质展示，色域锁定深涡轮钢灰、工业黄铜、德意志砂岩米与柏林钢青，打造百年大厂级精密信赖感。"
+    },
+    "ai_image": {
+      "prompt_zh": "彼得·贝伦斯德国现代工业设计与AEG涡轮机厂“劳动大教堂”美学，极其庄严宏伟的早期现代工业建筑与金属制品设计，巨大通透的钢骨网格玻璃幕墙两侧矗立着微倾的厚重素混凝土角柱与多边形山墙，前景陈列着由标准化几何组件拼装而成的八角形抛光黄铜、镀镍与哑光黑铁工业器具（无任何弯曲花哨装饰），德意志砂岩米、深钢灰与沉稳黄铜配色，5200K明朗柏林自然日光透射，德意志制造联盟的理性秩序与工业尊严感。",
+      "prompt_en": "In the style of Peter Behrens, pioneering early German industrial modernism and 1909 AEG Turbine Factory 'cathedral of work' aesthetic, monumental inclined steel-framed glass curtain wall flanked by solid battered concrete corner pylons, foreground showcasing precision octagonal brushed brass, nickel and matte charcoal cast-iron modular industrial appliances strictly devoid of floral ornament, Deutscher Werkbund geometric standardization, palette of dark turbine steel, muted brass gold and sandstone cream, crisp 5200K daylight.",
+      "negative_prompt": "messy Art Nouveau curved vines, rusty steampunk chaos, baroque gold scrollwork, bright neon cyberpunk glow, cheap glossy plastic, shaky hand-drawn doodle"
+    },
+    "spatial_product": {
+      "form_language": "多边形切角与圆柱体组合的模块化产品家族语言，零冗余修饰、一切切面服从模具冲压与车削精度",
+      "materials": "拉丝与抛光黄铜、镀镍银钢、哑光深钢灰铸铁烤漆、素白工业瓷与大跨度钢框玻璃",
+      "lighting_atmosphere": "大型硬科技展示中心与德系精密仪器实验室，高大通透自然天光赋予制造空间神殿般的崇高感"
+    }
+  },
+  "anti_patterns": [
+    "画成破败生锈的废土蒸汽朋克（贝伦斯崇尚洁净、明亮、庄严的劳动大教堂）",
+    "重新贴上蜿蜒新艺术植物花纹，抹掉德国制造联盟的理性净化成果",
+    "品牌全系各品各自为政缺乏统一 VI 几何母体与字体网格规范",
+    "在商业项目中直接盗用现存德国品牌 AEG 的注册文字商标与六边形现行标徽"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "亨利·凡·德·威尔德",
+      "role_split": "贝伦斯控全域VI模块化秩序与钢骨骨架 70% / 凡·德·威尔德控流线动态脊线与黄铜温度 30%",
+      "use_case": "高端新能源旗舰发布大片、现代精密工业产品线"
+    },
+    {
+      "partner": "约瑟夫·霍夫曼",
+      "role_split": "贝伦斯控工业多边形精确神殿架构 70% / 霍夫曼控黑白方格与穿孔细部奢华 30%",
+      "use_case": "高定电子消费品包装、科技品牌企业官网"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "纽约 MoMA 贝伦斯 AEG 工业设计与海报馆藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org"
+    },
+    {
+      "title": "柏林包豪斯档案馆贝伦斯前驱档案",
+      "institution": "Bauhaus-Archiv Berlin",
+      "url": "https://www.bauhaus.de"
+    },
+    {
+      "title": "慕尼黑现代艺术陈列馆工业设计特藏",
+      "institution": "Pinakothek der Moderne",
+      "url": "https://www.pinakothek-der-moderne.de"
+    }
+  ],
+  "char_count": 6085,
+  "markdown_rel_path": "艺术家/05-现代主义萌起/彼得·贝伦斯.md"
+}

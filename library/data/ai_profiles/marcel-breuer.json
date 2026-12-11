@@ -1,0 +1,162 @@
+{
+  "id": "marcel-breuer",
+  "name": "马塞尔·布劳耶",
+  "english_name": "Marcel Breuer",
+  "aliases": [
+    "布劳耶",
+    "马塞尔·布鲁尔",
+    "马塞尔·布罗伊尔"
+  ],
+  "tier": "S",
+  "chapter": "第06章 包豪斯",
+  "movement": "包豪斯家具工坊主任 / 现代主义建筑宗师（Bauhaus / Brutalism）",
+  "era": "1902-1981（包豪斯钢管巅峰期 1925-1931，战后混凝土建筑期 1953-1966）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1981年逝世，70年版权保护延至2051年底，且Wassily与Cesca商标及官方授权版由Knoll严厉管控维权；商用设计与AI生图严禁复刻瓦西里椅B3、切斯卡椅B32原貌外形或使用商标名，只允许纯抽象调用“连续无缝镀铬圆管冷弯骨架+张拉皮革/藤编悬空透明力学语言”进行全新原创设计",
+  "one_liner": "将自行车镀铬无缝钢管引入现代家具的包豪斯天才，提出“坐在富有弹性的空气柱上”，彻底把笨重实木箱柜解放为悬空透明的金属线条雕塑",
+  "mood_tags": [
+    "透明线条雕塑",
+    "自行车钢管革命",
+    "悬挑弹性空气柱",
+    "冷铬撞鞍革",
+    "倒梯建筑纪念碑"
+  ],
+  "form_tags": [
+    "连续弯折无缝镀铬圆管",
+    "悬空张拉皮革织带",
+    "单线悬臂弹性支撑",
+    "粗犷倒置阶梯建筑立面"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "连续冷弯一笔画闭环：以一致顺滑弯曲半径连贯走线代替笨重90度切断焊接死角",
+    "结构完全透明去体块化（Dematerialization）：大幅删减实心外壳体积，用极细悬空框架把空间与光线还给背景",
+    "骨架与绷紧张力面分离：放弃笨重弹簧填料，将重磅鞍革或透气藤网直接张拉绷紧在金属管框架两端",
+    "冷镜面镀铬×焦黑干邑鞍革×天然藤编三材公式：高冷工业金属反光与温暖自然皮藤形成绝妙张力平衡",
+    "严守版权隔离红线：绝不复刻经典B3/B32等具名椅具外观及商标名称，一切应用只做底层工程结构语言转译"
+  ],
+  "color_palette": [
+    {
+      "name": "建筑灰白底",
+      "hex": "#EAEBE8",
+      "role": "底色",
+      "usage": "占45%，极净摄影棚背景底色，最大限度衬托金属线条穿流之美"
+    },
+    {
+      "name": "镜面镀铬管银",
+      "hex": "#D4D8DC",
+      "role": "主材色",
+      "usage": "占25%，无缝冷弯金属管主体色及锋利水银条状反光高光"
+    },
+    {
+      "name": "拉紧鞍革焦黑",
+      "hex": "#1A1A1C",
+      "role": "主压阵",
+      "usage": "占15%，重磅植鞣革张力带与UI深邃稳重按钮实体"
+    },
+    {
+      "name": "干邑马鞍棕",
+      "hex": "#8A5635",
+      "role": "暖点缀",
+      "usage": "占8%，赋予冷金属骨架极珍贵的温润人文皮具体温"
+    },
+    {
+      "name": "天然藤编浅麦",
+      "hex": "#D8C39E",
+      "role": "辅肌理",
+      "usage": "占7%，维也纳六角天然藤编呼吸网格调和工业冷峻感"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Medium",
+      "方正正黑"
+    ],
+    "latin": [
+      "Futura",
+      "DIN Rounded",
+      "Helvetica Neue"
+    ],
+    "notes": "兼具工业高精度与适当圆润弧度感的无衬线字（如DIN Rounded）最能呼应镀铬圆管流畅弯曲半径"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极微距沿着全新原创连续弯折镜面镀铬圆管的弯曲半径平滑推进跟拍，展示管壁条状高光流动与材料弹性细节",
+      "lighting_mood": "5500K高精商用影棚长条形柔光箱（Strip Light）沿着金属管轴向勾勒锐利水银高光，背景为纯净灰白渐变幕",
+      "motion_texture": "镜面镀铬管壁高光丝线顺滑移动、焦黑/干邑皮革张力带微幅弹性按压回弹、天然藤编通风孔微光",
+      "pacing": "精密高级广告节奏，采用圆管弯曲弧度轨迹匹配剪辑（Tubular Radius Match Cut）",
+      "prompt_zh": "马塞尔·布劳耶包豪斯无缝钢管力学哲学现代原创概念分镜（严禁出现瓦西里椅、切斯卡椅及任何布劳耶具名经典椅子原貌），极净建筑灰白(#EAEBE8)无影棚内，一束5500K高精长条形影棚侧光擦亮一组完全原创的抽象连续冷弯镜面镀铬无缝圆管(#D4D8DC)悬臂结构装置，光滑圆润的空心金属管壁流动出一条如水银般锐利的银亮高光丝线，框架间紧绷悬挂着焦黑(#1A1A1C)与干邑棕(#8A5635)手工牛皮鞍革张力带及浅麦天然藤编网面(#D8C39E)，微距镜头沿连续金属圆角弯管顺滑跟拍，极致工业设计商业片质感。",
+      "prompt_en": "Original avant-garde industrial design cinema inspired by Marcel Breuer Bauhaus tubular steel engineering philosophy (strictly NO Wassily Chair B3, NO Cesca Chair B32, NO Breuer chair replicas), inside a crisp architectural light gray #EAEBE8 studio cyclorama, 5500K linear strip-light grazing an original abstract cantilevered sculpture built of continuous cold-bent mirror chrome hollow steel tubing #D4D8DC with fluid mercury-like specular rim highlights, tautly tensioned straps of deep black #1A1A1C and cognac #8A5635 saddle leather alongside breathable natural cane mesh #D8C39E, smooth macro dolly gliding along the curved bending radii."
+    },
+    "ui_web": {
+      "aesthetic_direction": "无缝弯管连续圆角边框系统 × 冷铬配鞍革工业硬件质感 UI",
+      "layout_rules": "摒弃生硬0px尖角，统一使用模拟冷弯管半径的 14px 流畅内同心圆角、1.5px 金属银描边通透框及高对比焦黑/干邑棕实心按钮",
+      "micro_interaction": "受控空气柱弹性阻尼曲线 cubic-bezier(0.22, 1, 0.36, 1)，点击呈皮带回弹质感，悬停触发圆管细边掠过金属镜面斜扫光",
+      "css_tokens": ":root { --mb-bg: #EAEBE8; --mb-surface: #F7F7F5; --mb-chrome: #D4D8DC; --mb-edge: #9BA2A9; --mb-black: #1A1A1C; --mb-leather: #8A5635; --mb-cane: #D8C39E; --mb-radius: 14px; }",
+      "best_for": [
+        "旗舰穿戴与音频工业硬件官网",
+        "高端电动自行车与汽车美学站",
+        "现代工业设计事务所品牌官网",
+        "男士高奢皮具生活电商"
+      ]
+    },
+    "poster_brand": {
+      "composition": "以一笔画连续弯折银色管线轮廓作为全场核心视觉骨架框定大面积留白，商品规格与铭牌置入缝制皮革感标签块",
+      "craft_finish": "350g建筑灰白哑光硬卡结合“亮银金属箔烫印+半圆弧度微击凸”模拟圆管真实隆起高光，外捆焦黑或干邑棕马鞍压纹触感腰封",
+      "brand_fit": [
+        "高端咖啡器具与桌面音响包装",
+        "男士精密理容与皮具礼盒",
+        "现代自行车与极限轻量化户外装备"
+      ],
+      "brief_template": "抽象提取布劳耶“连续无缝镀铬圆管配鞍革张力”语言打造全新原创造型包装（严格避开经典椅子图像及商标词）：以建筑灰白（#EAEBE8）硬卡微击凸烫银弯折流线框配焦黑/干邑鞍革触感腰封，传达极轻透明且耐用的现代工业精工精神。"
+    },
+    "ai_image": {
+      "prompt_zh": "马塞尔·布劳耶包豪斯钢管工业设计哲学启发（绝对禁止生成瓦西里椅、切斯卡椅或任何可识别的布劳耶现有经典椅子造型），纯原创极简前沿工业概念雕塑或桌面极客器物：采用一整根光滑连续冷弯的无缝镜面镀铬空心圆管#D4D8DC构建出极具空气穿透感的悬臂悬浮框架，表面沿着管壁闪烁流动着犀利银亮高光，框架间紧绷张拉着焦黑#1A1A1C与干邑马鞍棕#8A5635厚实植鞣皮带以及少量透气天然藤编网格#D8C39E，放置在极简建筑灰白#EAEBE8无缝摄影棚背景内，5500K狭长条形柔光箱专业工业摄影光影",
+      "prompt_en": "Original avant-garde industrial product concept study inspired by Marcel Breuer Bauhaus tubular steel construction philosophy (strictly NO Wassily Chair B3, NO Cesca Chair B32, NO known Breuer chair replicas), continuous smoothly cold-bent mirror chrome seamless hollow steel tubing #D4D8DC forming a lightweight transparent cantilevered floating frame, tautly tensioned thick saddle leather straps in deep charcoal black #1A1A1C and cognac brown #8A5635 paired with woven natural cane mesh #D8C39E, clean architectural studio light gray #EAEBE8 background, crisp specular highlights along the curved metal radius, 5500K industrial design studio photography",
+      "negative_prompt": "Wassily chair, Model B3, Cesca chair, Model B32, Knoll furniture catalog, dining chair, club armchair, bulky upholstered sofa, matte dull gray plastic tube, sharp welded 90 degree box square joints, ornate Victorian wood carving, messy domestic living room"
+    },
+    "spatial_product": {
+      "form_language": "轻量化赛道使用单一管径高强度连续弯折金属悬空透明骨架+张力绷带（绝不复制现有椅具）；重体量建筑则运用倒置阶梯悬挑立面配深切斜梯窗（如The Breuer Building）",
+      "materials": "镜面电镀铬/抛光不锈钢无缝圆管、植物鞣制焦黑与干邑鞍革、天然印尼六角编织藤网或粗粝凿面花岗岩",
+      "lighting_atmosphere": "透明金属结构让光线穿行无阻如空气雕塑，倒置混凝土与石材空间则自带稳如磐石的雕塑纪念碑感"
+    }
+  },
+  "anti_patterns": [
+    "直接仿制、生成或商业化使用瓦西里椅B3、切斯卡椅B32具名造型或Knoll保护商标名，触发高危法律侵权",
+    "用粗劣90度硬焊接直角或哑光灰塑料替代顺滑连续弯曲的高抛光无缝镜面镀铬管",
+    "缺乏皮革与藤编材质温度调剂，使空间冰冷得如同医院金属推车",
+    "在结构里塞回厚重海绵和封闭木箱，背叛“空气透明轻量感”第一性原理"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "瓦尔特·格罗皮乌斯",
+      "role_split": "布劳耶连续弯管半径与冷铬/鞍革三材公式 65% / 格罗皮乌斯极净白灰空间骨架 35%",
+      "use_case": "100%原创无侵权隐患的穿戴科技、顶级音响与汽车工业官网"
+    },
+    {
+      "partner": "彼得·贝伦斯",
+      "role_split": "布劳耶轻量化悬臂圆管张力结构 60% / 贝伦斯德系企业铭牌精密工程尺度 40%",
+      "use_case": "高端精密咖啡机、便携户外器材与男士精工包装"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "柏林包豪斯档案馆金属与家具工坊",
+      "institution": "Bauhaus-Archiv Berlin",
+      "url": "https://www.bauhaus.de/en/"
+    },
+    {
+      "title": "MoMA 马塞尔·布劳耶设计档案",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 6897,
+  "markdown_rel_path": "艺术家/06-包豪斯/马塞尔·布劳耶.md"
+}

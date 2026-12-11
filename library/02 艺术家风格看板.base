@@ -1,0 +1,118 @@
+filters:
+  and:
+    - file.inFolder("艺术家")
+    - file.ext == "md"
+properties:
+  name:
+    displayName: 艺术家
+  english_name:
+    displayName: 英文名
+  tier:
+    displayName: 等级
+  chapter:
+    displayName: 章节
+  movement:
+    displayName: 流派
+  era:
+    displayName: 年代
+  copyright_level:
+    displayName: 版权等级
+  mood_tags:
+    displayName: 情绪标签
+  form_tags:
+    displayName: 造型基因
+  media_tags:
+    displayName: 适用媒介
+  summary:
+    displayName: 一句话风格定位
+views:
+  - type: table
+    name: 全部艺术家 (110位)
+    order:
+      - file.name
+      - tier
+      - chapter
+      - movement
+      - copyright_level
+      - mood_tags
+      - form_tags
+      - summary
+  - type: table
+    name: S级核心大师库
+    filters:
+      and:
+        - tier == "S"
+    order:
+      - file.name
+      - chapter
+      - movement
+      - era
+      - copyright_level
+      - media_tags
+      - summary
+  - type: table
+    name: 按版权安全等级（绿灯商单优先）
+    filters:
+      and:
+        - copyright_level == "green"
+    order:
+      - file.name
+      - chapter
+      - movement
+      - copyright_level
+      - mood_tags
+      - summary
+  - type: table
+    name: 工艺美术、新艺术与装饰艺术 (02–04章)
+    filters:
+      or:
+        - chapter.contains("第02章")
+        - chapter.contains("第03章")
+        - chapter.contains("第04章")
+    order:
+      - file.name
+      - chapter
+      - movement
+      - form_tags
+      - summary
+  - type: table
+    name: 现代主义萌起与包豪斯 (05–06章)
+    filters:
+      or:
+        - chapter.contains("第05章")
+        - chapter.contains("第06章")
+    order:
+      - file.name
+      - chapter
+      - movement
+      - copyright_level
+      - form_tags
+      - summary
+  - type: table
+    name: 战后、波普、后现代与当代数字 (07–11章)
+    filters:
+      or:
+        - chapter.contains("第07章")
+        - chapter.contains("第08章")
+        - chapter.contains("第09章")
+        - chapter.contains("第10章")
+        - chapter.contains("第11章")
+    order:
+      - file.name
+      - chapter
+      - movement
+      - copyright_level
+      - media_tags
+      - summary
+  - type: table
+    name: 纯艺源头与中国近现代扩展 (98–99章)
+    filters:
+      or:
+        - chapter.contains("第98章")
+        - chapter.contains("第99章")
+    order:
+      - file.name
+      - chapter
+      - era
+      - copyright_level
+      - summary

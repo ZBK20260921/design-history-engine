@@ -1,0 +1,167 @@
+{
+  "id": "henri-matisse",
+  "name": "亨利·马蒂斯",
+  "english_name": "Henri Matisse",
+  "aliases": [
+    "野兽派领袖",
+    "水粉剪纸 (Gouaches Découpées) 宗师",
+    "用剪刀绘画现代平面构图源头"
+  ],
+  "tier": "S",
+  "chapter": "第98章 纯艺视觉源头扩展",
+  "movement": "野兽派 (Fauvism) / 晚期水粉剪纸艺术 (Gouaches Découpées) / 现代色彩自主性与纯平面造型革命",
+  "era": "1869–1954（活跃期 1896–1954）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "亨利·马蒂斯逝世于1954年，鉴于法国战时版权顺延机制及马蒂斯遗产委员会（Succession H. Matisse / ARS / ADAGP）对特定名作及晚期剪纸形象商业复制的持续严格管控，本库严格定级为🟡谨慎衍生。严禁1:1复刻或AI直接重绘《蓝色裸体IV》《爵士·伊卡洛斯》《蜗牛》《麦捆》《舞蹈》等标志性构图轮廓！仅允许并推荐抽象提取“手刷哑光水粉纸直剪弧线、抽象植物珊瑚块面平涂及高纯红蓝黄绿配暖白负空间”的创作方法论。",
+  "one_liner": "“用剪刀直接在色彩中雕刻”：终结线描与填色五百年对立，在暖白纸面放出群青蓝、炽朱红与亮黄的纯平生命欢歌。",
+  "mood_tags": [
+    "明朗欢愉",
+    "生命律动",
+    "热烈奔放",
+    "天真澄澈",
+    "轻快自由"
+  ],
+  "form_tags": [
+    "剪刀直剪哑光水粉纸弧线",
+    "群青蓝与高纯原色平涂撞色",
+    "抽象植物叶片与珊瑚有机形",
+    "无投影纯平正负空间互嵌",
+    "极高张力手工切口呼吸边缘"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "用剪刀直接雕刻色彩（Drawing with Scissors）：废弃线描填色和黑边外框，用大剪刀直接切出手涂哑光水粉彩纸，使剪裁边缘自身即是纯净形状轮廓",
+    "粉质哑光纯平面撞色（Chalky Gouache Color Scale）：拒绝沉闷黑灰明暗过渡，纯靠群青钴蓝、炽烈朱红、亮黄与翠绿的高纯色面积比例互相光学共鸣",
+    "负空间等重呼吸（Positive-Negative Equal Rhythm）：保留流畅温润的水粉白纸负空间通道，让彩色剪影与白色底形彼此穿插追逐"
+  ],
+  "color_palette": [
+    {
+      "name": "马蒂斯群青钴蓝",
+      "hex": "#1448A8",
+      "role": "灵魂高纯主色",
+      "usage": "地中海晴空与水粉纸般澄澈饱和的高纯度正群青钴蓝"
+    },
+    {
+      "name": "剪纸水粉炽烈朱红",
+      "hex": "#E13C2A",
+      "role": "热烈冲撞原红",
+      "usage": "带暖橘底色的不透明哑光水粉猩朱红点亮视觉能量"
+    },
+    {
+      "name": "爵士向日葵亮黄",
+      "hex": "#F5C71A",
+      "role": "阳光能量明黄",
+      "usage": "充满南法晴日与爵士律动感的高明度饱满向日葵黄"
+    },
+    {
+      "name": "海藻枝叶翠绿",
+      "hex": "#1D7A4C",
+      "role": "生机自然中调",
+      "usage": "鲜活地中海植物与海藻枝叶深翠绿，平衡红黄蓝原色张力"
+    },
+    {
+      "name": "纯水粉白纸负空间",
+      "hex": "#F7F4EC",
+      "role": "至高空气呼吸衬底",
+      "usage": "带微细棉纸肌理的温润哑光暖白纸底，托出全部色彩光辉"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正兰亭黑（中粗/粗）或思源黑体 Heavy",
+      "搭配极具自由手写生命力的华康手札体/方正行楷作节奏标题点缀"
+    ],
+    "latin": [
+      "Futura Bold",
+      "Gill Sans Ultra Bold",
+      "Avant Garde",
+      "Lydian"
+    ],
+    "notes": "文字顺水粉剪纸叶片波浪绕排，或直接白字大标题压贴纯色剪纸中心，严禁一切沉重黑框或 3D 阴影污染平面感"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "阳光南法白纸桌面俯拍定格剪纸动画：大块抽象水粉纸片伴随轻快爵士鼓点切分音逐帧入画拼合",
+      "lighting_mood": "极其明朗通透的南法午后高显指漫射晴昼日光，无浑浊黑死投影，只凭哑光粉彩浓度传递生命热力",
+      "motion_texture": "厚水粉纸片落地时边缘极轻微翘起抖动、手涂水粉颗粒细微质感、12fps充满手工温度与童趣的律动节拍",
+      "pacing": "明朗欢快、强踩爵士切分音鼓点节奏的 0.8–2 秒高频短促拼贴转场",
+      "prompt_zh": "现代野兽派色彩解放与手工水粉剪纸定格艺术动画短片（严格原创全新抽象形态，严禁出现蓝色裸体或蜗牛、伊卡洛斯等原画）。俯拍温暖棉质白纸工作台（#F7F4EC），一片片手刷浓郁哑光水粉颜料的彩纸——群青钴蓝（#1448A8）、炽烈朱红（#E13C2A）、向日葵亮黄（#F5C71A）与海藻翠绿（#1D7A4C）——化作原创抽象棕榈枝叶、海洋浪弧与几何律动块，伴随轻快爵士切分音节拍翩翩拼合起舞，保留粉质哑光刷痕与锐利手工剪裁边微厚感，4K 定格艺术电影。",
+      "prompt_en": "Joyful stop-motion paper cut-out art animation inspired by Fauvist gouache methodology (strictly original abstract botanical and wave motifs, zero verbatim replicas of famous cut-outs). Overhead shot over warm cotton paper (#F7F4EC): matte hand-painted gouache sheets in vivid cobalt blue (#1448A8), fiery vermilion (#E13C2A), bright sunflower yellow (#F5C71A), and sea-kelp green (#1D7A4C) are freshly scissored into original abstract leaves, coral arcs, and geometric silhouettes assembling playfully to a jazz beat, authentic chalky gouache texture, 4k tactile cinema."
+    },
+    "ui_web": {
+      "aesthetic_direction": "阳光水粉剪纸色域与欢愉有机几何 UI（Gouache Cut-Out UI）：暖棉白纸底配不规则手剪高纯钴蓝、朱红、亮黄大色块与零描边纯平图标",
+      "layout_rules": "宽松活泼的非对称白空间大色块平衡构图、有机不规则水粉叶片 SVG 图像遮罩、零 3D 黑灰阴影纯净二维平涂",
+      "micro_interaction": "悬停按钮时有机剪切背景形状呈现轻快弹性弯曲舒展形变，页面切入如彩纸卡片叠落般充满弹性物理律动",
+      "css_tokens": "--hm-paper-bg: #F7F4EC; --hm-cobalt-blue: #1448A8; --hm-fauve-red: #E13C2A; --hm-jazz-yellow: #F5C71A; --hm-kelp-green: #1D7A4C; --hm-font-display: 'Futura', 'Gill Sans', 'Source Han Sans CN', sans-serif;",
+      "best_for": [
+        "音乐节、爵士乐电台与独立播客数字平台",
+        "创意儿童美育与艺术设计在线互动产品",
+        "南法风情精品果酱饮品、时尚度假酒店官网",
+        "独立插画与跨界创意工作室作品集展示站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "棉白纸面仅用 2 至 3 个大胆错落的抽象手剪叶片果形高饱和纯色块与留白呼吸彼此呼应，大字直接压入纯色块中心",
+      "craft_finish": "无高光塑膜的柔软棉绒白水彩/水粉艺术特种纸（#F7F4EC），施用极厚实无反光高浓度哑光专色丝网印墨层呈现群青钴蓝（#1448A8）、朱红（#E13C2A）与亮黄（#F5C71A）",
+      "brand_fit": [
+        "手工地中海水果果酱与气泡果汁",
+        "联名潮流甜品糖果盒",
+        "美术馆文创笔记本与天然洗护节日礼盒"
+      ],
+      "brief_template": "为[品牌/产品]开发‘剪刀与哑光水粉’欢乐包装视觉（⚠️版权护栏：严禁复制或变相模仿《蓝色裸体》《蜗牛》《伊卡洛斯》等任何现存名作造型！图形需全面原创抽象果叶波纹）：选用带柔软棉绒感纯白水粉特种纸（#F7F4EC），搭配无反光哑光专色丝网印，将钴蓝（#1448A8）、炽朱红（#E13C2A）、明黄（#F5C71A）与翠绿（#1D7A4C）剪成轻快原创曲线交错白纸负空间，无描边黑线，明快纯正。"
+    },
+    "ai_image": {
+      "prompt_zh": "20世纪法国野兽派与晚期水粉剪纸艺术美学灵感原创平面插画（⚠️版权防线：绝对原创全新的抽象自然叶片、果枝与海洋波纹造型，严禁出现或模仿《蓝色裸体》《爵士·伊卡洛斯》《蜗牛》《舞蹈》等原画构图）。在带细微棉纸纤维的温暖纯水粉白纸（#F7F4EC）上，仿佛用大剪刀直接从预先刷满高遮盖哑光水粉的彩纸上干脆剪下并拼贴而成的生动有机图形世界：原创舒展热带棕榈枝叶、海洋珊瑚与星辰浪弧色块，采用高纯度哑光粉质群青钴蓝（#1448A8）、炽烈朱红（#E13C2A）、向日葵亮黄（#F5C71A）与海藻翠绿（#1D7A4C）纯平涂碰撞排布，保留轻微刷粉颗粒与剪裁纸边微厚感，流畅负空间呼吸，8K 博物印刷平面摄影。",
+      "prompt_en": "Original modern flat graphic artwork inspired by Fauvist hand-painted gouache paper cut-out methodology (strictly original abstract organic leaves, coral, and wave compositions; zero imitation of Blue Nude, Icarus, The Snail, or The Dance). Composed on warm textured off-white cotton artist paper (#F7F4EC), bold abstract botanical foliage, stylized coral branches, and joyful wave rhythms appear freshly cut with sharp scissors from opaque chalky-matte gouache sheets in vivid cobalt blue (#1448A8), fiery vermilion (#E13C2A), bright sunflower yellow (#F5C71A), and rich sea-kelp green (#1D7A4C). Subtle chalky gouache paint texture, crisp cut-paper edges, flowing negative space, 8k.",
+      "negative_prompt": "Blue Nude silhouette, Icarus falling figure, The Snail spiral copy, The Dance circle of figures, black cartoon outlines, 3d realistic render, dark moody shadows, blurred digital airbrush, glossy vinyl sticker"
+    },
+    "spatial_product": {
+      "form_language": "洁白墙面悬挂由原色羊毛毡精密切出流畅抽象叶片弧线的声学吸音装饰板、朝阳窗口置纯色三原色透明玻璃光条引彩色太阳光影漫游空间",
+      "materials": "高纯度染色原色羊毛毡吸音板 + 哑光粉涂纯色桦木模切件 + 三原色通体彩色艺术玻璃 + 极高显色度无阴影纯白哑光墙面",
+      "lighting_atmosphere": "4500K–5000K 超高显色漫射清亮日光（Ra≥95 保真高饱和钴蓝与朱红不泛灰）结合自然彩色透光光斑"
+    }
+  },
+  "anti_patterns": [
+    "红线铁律：严禁1:1抄袭或AI擦边复现《蓝色裸体》《爵士·伊卡洛斯》《蜗牛》《麦捆》《舞蹈》等任何原画核心剪影，仅取手剪水粉方法论进行全原创抽象造型",
+    "严禁退化成冰冷默认RGB死平无质感的廉价网页小图标——核心灵魂是哑光水粉颗粒感与手工剪裁呼吸边缘",
+    "严禁把画面塞得密不透风不留白纸负空间通道",
+    "严禁在色块外围画黑粗卡通描边或添加脏灰立体阴影"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "保罗·兰德",
+      "role_split": "马蒂斯注入手剪哑光水粉有机叶片温度与鲜亮高纯三原色；兰德以美式现代主义几何网格、智慧视觉双关与犀利粗体将图形淬炼为超级品牌图标",
+      "use_case": "当代国际文化机构视觉升级、高活力生活方式品牌全套识别与海报系列"
+    },
+    {
+      "partner": "索尔·巴斯",
+      "role_split": "马蒂斯赋予极具生命欢愉感的柔和剪纸水粉肌理；索尔·巴斯推入极具剧场冲击力的剪纸大片幅切块动效节奏与视觉悬念张力",
+      "use_case": "都市喜剧与轻快风格电影片头动态序列、现代爵士音乐盛典主视觉全案"
+    },
+    {
+      "partner": "田中一光",
+      "role_split": "马蒂斯燃起浓烈鲜活的南法手工剪纸原色热力；田中一光运用日本绝对克制的正方形正圆秩序与东方高冷留白比例进行极致现代纯化",
+      "use_case": "顶级亚洲艺术双年展主视觉、极简而充满阳光生命张力的跨界高定联名设计"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "The Museum of Modern Art (MoMA) — Henri Matisse Collection",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "Centre Pompidou — Henri Matisse Archives & Works",
+      "institution": "Centre Pompidou",
+      "url": "https://www.centrepompidou.fr/en/"
+    }
+  ],
+  "char_count": 6471,
+  "markdown_rel_path": "艺术家/98-纯艺视觉源头扩展/亨利·马蒂斯.md"
+}

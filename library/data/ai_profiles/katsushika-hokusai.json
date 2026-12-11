@@ -1,0 +1,170 @@
+{
+  "id": "katsushika-hokusai",
+  "name": "葛饰北斋",
+  "english_name": "Katsushika Hokusai",
+  "aliases": [
+    "葛饰为斋",
+    "画狂老人卍",
+    "江户浮世绘风景版画革新宗师",
+    "《富岳三十六景》缔造者"
+  ],
+  "tier": "S",
+  "chapter": "第98章 纯艺视觉源头扩展",
+  "movement": "日本江户浮世绘风景版画革命 (Ukiyo-e Fūkei-ga) / 几何构图与贝罗蓝色彩革新 / 日本主义全球设计源头",
+  "era": "1760–1849（活跃期 1779–1849）",
+  "copyright_level": "green",
+  "copyright_guardrail": "葛饰北斋逝世于1849年（距今已逾177年），其《富岳三十六景》、《北斋漫画》构图法则、贝罗蓝晕染版画美学与木刻线框文法全面进入国际公有领域（Public Domain），可安心进行全媒介商业设计、几何抽象创作与AI衍生；仅避免直接商用各大博物馆官网带独立摄影版权声明的高精版画实物扫描底片。",
+  "one_liner": "将圆弧与等腰三角藏进惊涛骇浪的几何大宗师：用贝罗蓝手擦晕染和极近巨物穿框，把浮世绘升华为欧洲现代平面设计的东方源头。",
+  "mood_tags": [
+    "惊涛狂澜",
+    "静穆永恒",
+    "奇崛构图",
+    "东方诗骨",
+    "刚柔并蓄"
+  ],
+  "form_tags": [
+    "鹰爪飞沫巨浪螺旋弧线",
+    "贝罗蓝木版晕染渐层",
+    "极强近大远小穿框透视",
+    "等腰三角与圆规几何定骨",
+    "锐利粗细抑扬墨线轮廓"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "隐秘几何锚点法（Hidden Geometry）：再狂暴的动态波澜与风雪都必须死死咬合在圆弧、螺旋线与等腰三角形构成的绝对平衡几何骨法之中",
+    "极近巨物套远景（Frame-Within-a-Frame）：故意将极近巨大的船头、木桶或浪弧压紧前景切分画框，从空隙远望极微缩而纹丝不动的远山静境",
+    "贝罗蓝手擦晕染配平涂主版线（Bokashi & Woodcut Line）：用炭黑刚劲轮廓线定型，内部拒绝写实明暗投影，大面积平涂配以从深靛到天青的丝滑木版渐层"
+  ],
+  "color_palette": [
+    {
+      "name": "贝罗蓝（普鲁士深海蓝）",
+      "hex": "#143B66",
+      "role": "灵魂时代主色",
+      "usage": "海浪底部暗涌与高空极顶处沉雄厚重的化学合成深靛蓝"
+    },
+    {
+      "name": "浪花渐层浅靛蓝",
+      "hex": "#4E7FA8",
+      "role": "晕染过渡中色",
+      "usage": "通过 Bokashi 擦印法从深海向晴空优雅淡出的澄澈中间蓝"
+    },
+    {
+      "name": "浮世绘奉书纸米白",
+      "hex": "#F2EAD8",
+      "role": "温暖和纸底衬",
+      "usage": "楮皮纤维和纸自然温润米底，兼作白雪云海与浪沫负空间"
+    },
+    {
+      "name": "赤富士朱砂红赭",
+      "hex": "#C45036",
+      "role": "烈阳点亮高潮红",
+      "usage": "晴晨山脊烈阳红、木刻题签边框及落款印章亮朱砂红"
+    },
+    {
+      "name": "木刻主版墨线炭黑",
+      "hex": "#1D2228",
+      "role": "精神脊梁定线",
+      "usage": "樱木雕版刀锋劈出的抑扬刚劲墨线、礁岩轮廓与排版主文字墨色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正显仁简体",
+      "康熙字典体或思源宋体 ExtraBold 搭配清爽思源黑体",
+      "再现木版刻刀方正骨力与题签竖排韵律"
+    ],
+    "latin": [
+      "Didot",
+      "Bodoni",
+      "Futura Bold",
+      "Neue Haas Grotesk"
+    ],
+    "notes": "模仿江户版画固定竖长矩形题签色块（Cartouche），与背景大幅对角动态大浪形成极端冷静垂直制衡，保持 35% 以上和纸呼吸留白"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "2.5D 纸雕视差横移推进：极近巨型弧线船头或浪尖快速擦过前景框边，露出远方纹丝不动的朱砂赤山静境",
+      "lighting_mood": "极其干净清爽的江户木刻日光，无西洋肮脏暗灰阴影，全凭高纯度贝罗蓝到浅靛渐变与和纸底白光交响",
+      "motion_texture": "鹰爪白色泡沫呈 12fps 抽帧木刻质感般锐利撕裂翻涌、天空积云极慢漂流、和纸微纤肌理安静呼吸",
+      "pacing": "动静极大反差的‘2 秒极速狂涌切接 3 秒绝对静态定格’戏剧节奏",
+      "prompt_zh": "日本江户木刻浮世绘版画美学动画短片，2.5D 纸雕视差摄影机横移穿框运镜。极致二维平面色彩与几何尺度张力：极近景处一道螺旋圆弧巨浪带着深海贝罗蓝（#143B66）扑天掀起，浪尖撕裂为炭黑木刻轮廓（#1D2228）与白色分叉泡沫爪；透过巨浪翻卷下方的空隙远望，手漉和纸米白（#F2EAD8）衬托着柔和晕染的浅靛晴空（#4E7FA8），中央静静耸立一座日出朱砂红赭（#C45036）微缩孤山，保留木版印刷 Bokashi 渐层肌理，4K 艺术动画。",
+      "prompt_en": "Japanese Edo ukiyo-e woodblock print animation in Katsushika Hokusai's dynamic spirit, 2.5D parallax camera glide with foreground frame-through reveal. Extreme geometric contrast and flat carved ink tones: in the hyper-close foreground, a massive spiraling wave of deep Prussian blue (#143B66) crests upward, fracturing into crisp charcoal-inked (#1D2228) dynamic foam claws. Through the surging gap, graded indigo skies (#4E7FA8) over handmade cream washi paper (#F2EAD8) frame a distant miniature volcano glowing in vermilion ochre (#C45036). Authentic bokashi wash gradients, 4k animated artwork."
+    },
+    "ui_web": {
+      "aesthetic_direction": "贝罗蓝和纸题签数字美学 UI（Bero-ai Woodblock & Cartouche UI）：暖米和纸底配竖排朱红矩形题签卡与 Bokashi 渐层背景",
+      "layout_rules": "非对称穿框对角张力布局、固定竖排矩形目录题签（writing-mode: vertical-rl）、2px 炭黑轮廓边配大圆与弧线图像裁切",
+      "micro_interaction": "滚动视差触发多层木版画层如波涛般错位展开，按钮悬停呈版画印章落款般微震回弹并亮起朱红框边",
+      "css_tokens": "--kh-washi-bg: #F2EAD8; --kh-bero-blue: #143B66; --kh-bokashi-sky: #4E7FA8; --kh-red-fuji: #C45036; --kh-sumi-line: #1D2228; --kh-font-serif: 'Didot', 'Source Han Serif CN', serif;",
+      "best_for": [
+        "东方高定文旅官网与海洋自然科普交互站",
+        "高端清酒、精品手冲咖啡与潮流户外/滑板品牌站",
+        "数字艺术美术馆特展交互导览页",
+        "先锋独立插画与东方动画工作室官网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "用极近压迫的几何大圆箍或螺旋浪弧占满八成版面，对角隅置极小稳重核心物象，侧边用竖长矩形题签垂直定场",
+      "craft_finish": "高韧度纤维日本越前和纸或竹浆暖米卡（#F2EAD8），采用多层丝网专色叠印模拟深贝罗蓝至浅靛（#143B66→#4E7FA8）平滑擦印渐层，再重压哑光炭黑细线与朱砂印章红（#C45036）",
+      "brand_fit": [
+        "精品日本清酒/梅酒礼盒",
+        "海洋矿物质盐类洗护",
+        "精品单品咖啡罐",
+        "艺术馆年历及东方潮流滑板滑具品牌"
+      ],
+      "brief_template": "为[品牌/产品]打造‘贝罗蓝几何穿框’东方包装（严禁直接挪用《神奈川冲浪里》原画或大浪贴图当作现成背景）：基于北斋圆弧与等腰三角几何骨法，选用温润植物纤维和纸（#F2EAD8），以抽象贝罗蓝（#143B66）大螺旋弧线丝网渐层切分空间，微露出远方朱砂红赭（#C45036）静止几何意象，侧边印竖直炭黑（#1D2228）框题签，兼具江户骨气与现代极简冲击。"
+    },
+    "ai_image": {
+      "prompt_zh": "19世纪早期日本江户木刻浮世绘版画大师风格原创构图艺术作品，葛饰北斋‘几何框景与贝罗蓝晕染’美学典范（绝不照抄《神奈川冲浪里》或原版富士山画面）。纯正二维版画平涂肌理与极限穿框尺度张力：极近景一侧是一道沿优美圆弧斜冲而起的巨大传统木船船首与 Stylized 卷浪弧线，边缘刻满刚劲抑扬的木版炭黑线条（#1D2228）与白色分叉泡沫爪；透过前景画中框隙远眺，一片从深沉贝罗蓝（#143B66）平滑晕染渐变为清朗浅靛（#4E7FA8）的海天一色中，静静端坐着沐浴在晨曦朱砂红赭（#C45036）下的一座极简对称孤山与飘浮积云，印在植物纤维越前和纸（#F2EAD8）上，无西方油画明暗阴影。",
+      "prompt_en": "Original 19th-century Japanese Edo ukiyo-e woodblock print masterpiece in Katsushika Hokusai's geometric composition and Prussian-blue spirit (never copying Great Wave or Red Fuji verbatim). Flat woodblock print aesthetics on fibrous cream washi paper (#F2EAD8): the hyper-close foreground features a sweeping wooden boat prow and stylized surging ocean crests outlined in crisp carved charcoal ink (#1D2228) breaking into white fractal foam claws. Through this dramatic framing arch, a hand-rubbed bokashi wash gradient shifting from deep Berlin blue (#143B66) to clear indigo (#4E7FA8) cradles a distant solitary symmetrical peak glowing in morning vermilion ochre (#C45036). Vertical red cartouche stamp, zero Western 3D shading.",
+      "negative_prompt": "exact Great Wave off Kanagawa replica, verbatim Mount Fuji copy, Western oil painting thick brushwork, 3d realistic water splash photography, neon cyberpunk purple glow, messy digital airbrush blur, chibi anime, plastic glossy coating"
+    },
+    "spatial_product": {
+      "form_language": "穿框视野屏风隔断（以大圆弧或斜角缺口切割空间透视远景）、数控阴刻樱木版平行纹理墙饰板、平涂渐层蓝釉烧制陶瓷器皿",
+      "materials": "本色日本扁柏或白栓木阴刻雕纹板 + 普鲁士蓝矿物质晕染渐变陶瓷面砖 + 亚光炭黑烤漆钢框 + 韧皮手漉和纸透光拉门",
+      "lighting_atmosphere": "隐藏式 3500K–4000K 柔和长条洗墙光由顶向下均匀散射过木刻纹与蓝渐层釉面，模拟 Bokashi 自然光渐变"
+    }
+  },
+  "anti_patterns": [
+    "严禁简单粗暴把《神奈川冲浪里》原图直接印满包装或做廉价网红贴纸，而丧失其圆弧三角构图法与框景智慧",
+    "严禁画成带有三维反光透明水滴和浑浊暗影体积的现代 CG 油画海浪",
+    "严禁全图充斥喧嚣动态波浪而缺失稳如磐石的静止三角形或大面积和纸留白平衡点",
+    "严禁直接商用博物馆官网带有独立摄影版权的高精度扫描实物原照"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "亨利·德·图卢兹-劳特累克",
+      "role_split": "北斋定下极端非对称穿框对角线几何与平面块面律动；劳特累克以飞动炭笔将其转译为巴黎咖啡馆夜生活海报绝技（历史日本主义正脉）",
+      "use_case": "现代都市精酿酒吧与剧场Live海报全案、极具戏剧构图冲击力的潮牌插画服饰系列"
+    },
+    {
+      "partner": "埃米尔·加莱",
+      "role_split": "北斋注入雄奇大浪气象动势与贝罗蓝—浅靛渐层色脉；加莱通过多层深雕与套色玻璃技法将其凝固为绝美透光花器与香氛瓶体",
+      "use_case": "海洋主题高端香水玻璃定制瓶身、艺术收藏级多层雕刻工艺玻璃器皿"
+    },
+    {
+      "partner": "田中一光",
+      "role_split": "北斋确立江户版画和纸气韵与穿框色彩哲学；田中一光运用国际现代主义圆弧、纯色方阵与冷峻无衬线字体提炼成绝对当代的日本平面视觉",
+      "use_case": "当代东方文化艺术双年展总视觉、国际顶级极简日式品牌设计系统"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "The Metropolitan Museum of Art — Hokusai & Ukiyo-e Collection",
+      "institution": "The Met",
+      "url": "https://www.metmuseum.org/art/collection"
+    },
+    {
+      "title": "The British Museum — Katsushika Hokusai Collection Archive",
+      "institution": "The British Museum",
+      "url": "https://www.britishmuseum.org/collection"
+    }
+  ],
+  "char_count": 6343,
+  "markdown_rel_path": "艺术家/98-纯艺视觉源头扩展/葛饰北斋.md"
+}

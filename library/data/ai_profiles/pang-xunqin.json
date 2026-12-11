@@ -1,0 +1,168 @@
+{
+  "id": "pang-xunqin",
+  "name": "庞薰琹",
+  "english_name": "Pang Xunqin",
+  "aliases": [
+    "庞虞铉",
+    "决澜社创始人",
+    "中央工艺美术学院奠基人",
+    "《中国图案集》作者"
+  ],
+  "tier": "S",
+  "chapter": "第99章 中国近现代商业设计扩展",
+  "movement": "中国现代设计教育奠基 / 现代主义决澜社 / 东方历代纹样现代化重组",
+  "era": "1906–1985（活跃期 1925–1985）",
+  "copyright_level": "red",
+  "copyright_guardrail": "庞薰琹逝于1985年，中国著作权法50年期至2035年、国际70年期至2055年，仍在严格保护期。严禁1:1复刻《中国图案集（1939）》《工艺美术集》百幅纹样原版图稿或《贵州山民图》《大地之子》油画原作商用；须抽象调用“中国学术现代化、外国学术中国化”构成重组法、圆镜适合纹样框架及松石青×赤朱×素绢高雅配色基因。",
+  "one_liner": "融合巴黎现代构成主义理智与中国历代漆陶蜡染纹样，以素绢米灰、松石青与赤朱重编现代东方适合纹样体系。",
+  "mood_tags": [
+    "典雅清峻",
+    "决澜先锋",
+    "汉唐气象",
+    "织锦温润",
+    "学理严密"
+  ],
+  "form_tags": [
+    "历代纹样现代几何重组",
+    "适合纹样与四方连续律",
+    "苗族蜡染青赤色块交错",
+    "决澜派铁线与立体构成",
+    "素绢雅致平涂叠染"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "中国学术现代化、外国学术中国化：提取西方现代构成主义几何切分与正圆/方形适合纹样秩序，去重构东方青铜、汉漆与西南蜡染母题",
+    "艳而不俗的清雅文人矿物色彩：以西南蜡染孔雀松石青与汉漆赤朱红为主调，托在 35%–50% 古帛素绢米灰呼吸底之上，拒绝暴发户大金大红",
+    "决澜铁线统摄秩序：用匀净纤细如错金银丝般的黑墨线条精准兜住平涂哑光色块，做到繁复之中极见清朗骨架"
+  ],
+  "color_palette": [
+    {
+      "name": "西南蜡染孔雀松石青",
+      "hex": "#2D6B68",
+      "role": "典雅东方冷主色",
+      "usage": "苗族蓝靛蜡染与绿松石釉融合的高雅松石青主调"
+    },
+    {
+      "name": "汉漆陶韵赤朱红",
+      "hex": "#B54434",
+      "role": "核心点睛暖赤",
+      "usage": "带有岁月温润感的高雅汉代漆器赤朱，避免俗艳荧光红"
+    },
+    {
+      "name": "历代织锦流沙金",
+      "hex": "#D8B26E",
+      "role": "高雅织金线脚",
+      "usage": "低饱和织金流沙哑金，用于圆镜画框、线脚镶边与点睛提亮"
+    },
+    {
+      "name": "古帛素绢米灰",
+      "hex": "#E8DFD1",
+      "role": "透气呼吸底纸",
+      "usage": "天然蚕丝素帛般温润柔和的米灰负空间基底"
+    },
+    {
+      "name": "决澜现代铁线墨黑",
+      "hex": "#232629",
+      "role": "理性结构黑骨",
+      "usage": "匀净精准的勾线轮廓与清秀典雅题名正文深墨色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正清刻本悦宋",
+      "思源宋体 Regular/SemiBold",
+      "配清秀竖排或双线框雅致题款"
+    ],
+    "latin": [
+      "Optima（完美桥接东方气韵）",
+      "Futura Light",
+      "Garamond"
+    ],
+    "notes": "主纹样严格置于方形或正圆镜框之内，留出 35%+ 素绢呼吸边缘，图文以礼相待绝不互压"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "垂直定焦平滑形态演变（Pattern Morph）演示细墨线条解体古纹样并优雅拼接成现代圆镜适合纹样，接织锦横卷平移",
+      "lighting_mood": "江南美术馆柔和窗影漫射天光温柔照亮丝帛织物肌理与哑光矿物色彩，极度典雅沉静",
+      "motion_texture": "细墨线条如蚕丝游走勾出几何对称轮廓、矿彩哑光色块逐层平涂落定、微弱蜡染冰裂纹理若隐若现",
+      "pacing": "如古琴泛音配合现代弦乐室内乐般从容均匀的 3–5 秒平滑溶解过渡",
+      "prompt_zh": "中国现代装饰艺术与东方美学图案演化短片，垂直定焦优雅形态演变。在古帛素绢米灰（#E8DFD1）温润细腻丝织肌理平面上，一笔决澜铁线墨黑（#232629）细线理性游走展开，将抽象东方云水飞鸟与西南蜡染几何菱格重组为现代构成主义正圆适合纹样，填满哑光孔雀松石青（#2D6B68）、汉漆赤朱红（#B54434）与织锦流沙金（#D8B26E）色块，再如织机展开般化为无限延展的四方连续图谱，8K 博物馆级写实微肌理。",
+      "prompt_en": "Chinese modern decorative art pattern evolution film, locked overhead motion-design shot. On a raw silk-ivory (#E8DFD1) fine woven surface, crisp iron-wire charcoal ink lines (#232629) weave an original modernist circular medallion pattern abstracting Oriental cloud-bird motifs and ethnic geometric diamonds into balanced symmetry, filled with matte mineral peacock-teal (#2D6B68), Han terracotta-cinnabar (#B54434), and subtle sand-gold (#D8B26E) before unfolding into a repeat textile scroll, 8k."
+    },
+    "ui_web": {
+      "aesthetic_direction": "新东方文博雅集与织锦数字美学馆：以古帛素绢米灰作大面积温和底色，运用细金松石青圆镜遮罩（Medallion Mask）与窗棂细线格展现清华大学美院级知性优雅",
+      "layout_rules": "1px 细金与松石青方胜边线网、中心正圆/八角内容视窗配清刻宋体题名、拒绝大面积高饱和俗艳块",
+      "micro_interaction": "悬停图片卡片时外框极细几何回纹沿边缘顺滑闭合描边点亮，切换页面呈丝绸卷轴柔缓展开淡入",
+      "css_tokens": "--pxq-silk-ivory: #E8DFD1; --pxq-batik-teal: #2D6B68; --pxq-lacquer-red: #B54434; --pxq-brocade-gold: #D8B26E; --pxq-iron-charcoal: #232629; --pxq-font-serif: 'Source Han Serif CN', 'Optima', serif;",
+      "best_for": [
+        "高端东方真丝高定服饰电商官网",
+        "非遗工艺复兴与文博数字特展站",
+        "高端国茶名酒文化美学旗舰店",
+        "艺术学院与设计史研究成果库"
+      ]
+    },
+    "poster_brand": {
+      "composition": "保留广袤素绢米灰呼吸空间，正中嵌套一枚严整对称、融汇几何锋芒的全新原创东方草木云水圆形适合纹样，外衬双线方胜边框",
+      "craft_finish": "细腻蚕丝或细麻纹理无涂布特种纸，配以亚光缎面流沙金微烫印、孔雀松石青专色胶印及精细微凹凸压纹，可搭配真丝布标腰封",
+      "brand_fit": [
+        "高定真丝丝巾与新中式成衣盒",
+        "高端宋韵白茶与陈年黄酒礼盒",
+        "东方调奢华香氛及美术馆典藏画册"
+      ],
+      "brief_template": "为[品牌/产品]创作新东方现代构成包装（严禁复刻《中国图案集》《工艺美术集》与《贵州山民图》既有原图）：选用蚕丝纹理素绢米灰特种纸（#E8DFD1），正面以现代构成主义圆镜适合纹样法重新抽象几何化东方草木云纹，采用松石青、汉漆赤朱与哑光流沙金烫印，配竖排清秀宋体题名，绝无俗艳浮夸。"
+    },
+    "ai_image": {
+      "prompt_zh": "中国近现代装饰艺术与现代图案设计大师级平面海报，庞薰琹‘现代构成主义重组东方纹样’美学抽象展示。平展的古帛素绢米灰（#E8DFD1）蚕丝质感纸面正中，严密构筑着一枚全新原创设计的现代几何东方圆形适合纹样（Circular Medallion Pattern），将抽象飞羽流云、汉代漆器几何弧线与西南苗族蜡染菱纹融为清朗平衡的现代对称图案，决澜铁线墨黑（#232629）精致勾边，温润平涂西南松石青（#2D6B68）、古雅汉漆赤朱红（#B54434）与织锦流沙金（#D8B26E），四周保留宽裕素绢留白配细几何框，知性高雅 8K 超清。",
+      "prompt_en": "Chinese modern decorative pattern poster art embodying fusion of modernist geometric composition and ancient Oriental motifs. Centered on an expansive raw silk-ivory (#E8DFD1) woven paper ground is an original modernist circular medallion pattern abstracting winged cloud scrolls, Han lacquer curves, and geometric batik diamonds into crisp balanced symmetry. Fine iron-wire charcoal lines (#232629) structure flat mineral gouache planes of peacock-teal (#2D6B68), Han terracotta-cinnabar (#B54434), and muted sand-gold (#D8B26E), generous serene negative space, 8k.",
+      "negative_prompt": "Pang Xunqin exact pattern copy, Chinese Pattern Collection exact plate, tacky bright red and glossy neon gold Chinese New Year cliché, 3d plastic CGI render, messy graffiti, baroque curls, murky dark horror, blurry"
+    },
+    "spatial_product": {
+      "form_language": "淘汰繁冗清式红木满雕花，改以纤细黑橡木与古铜线打造方中有圆的极简几何花窗，夹绢玻璃屏风中局部点染现代几何东方暗纹；茶器坚持极简实用形体配松石/赤朱几何圈彩",
+      "materials": "本色天然素麻与夹绢超白玻璃、浅米灰微水泥或肌理宣纸墙布、亚光白蜡/胡桃细木格栅、青瓷松石青釉瓷板与拉丝哑金铜嵌条",
+      "lighting_atmosphere": "江南书斋透窗般柔和均质的 3500K 漫射光环境，侧向背透夹绢玻璃丝织纹理，营造清朗沉静的文人空间气度"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻《中国图案集（1939）》《工艺美术集》百幅图稿及《贵州山民图》《大地之子》原作品商用（保护至 2035/2055 年）",
+    "严禁沦为满屏堆砌大红大金、庸俗繁琐龙凤纹样的影楼式伪复古风",
+    "严禁丢掉‘适合纹样/四方连续’严密几何构架与铁线理智，画成毫无章法的散乱手绘",
+    "严禁出现廉价高光塑料质感与刺眼现代荧光色调"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "威廉·莫里斯",
+      "role_split": "莫里斯提供严谨循环的自然植物卷草秩序网络；庞薰琹将其置换成中国汉唐云水与苗族几何抽象母题及松石青赤朱东方配色",
+      "use_case": "东西方百年工艺美学会展丝绸文创、高定草本香氛与茶道典藏包装"
+    },
+    {
+      "partner": "约瑟夫·霍夫曼",
+      "role_split": "霍夫曼定维也纳工坊 1:1 极简方格网与细腻包边金属格窗；庞薰琹于方格焦点植入优雅东方圆镜适合纹样与素绢微触感",
+      "use_case": "当代高奢东方珠宝展厅空间、新中式精密金属花窗建筑设计"
+    },
+    {
+      "partner": "约翰·前田",
+      "role_split": "庞薰琹贡献古帛素绢基底、东方纹样重组文法与矿物五色表；前田注入生成式计算网格算法实现动态衍生东方图谱",
+      "use_case": "国立数字博物馆非遗纹样交互再生平台、生成式东方美学网站"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "中国美术馆 (NAMOC) — 庞薰琹馆藏文献",
+      "institution": "中国美术馆",
+      "url": "https://www.namoc.org/"
+    },
+    {
+      "title": "清华大学美术学院（原中央工艺美院）历史纪念档案",
+      "institution": "清华大学美术学院",
+      "url": "https://www.ad.tsinghua.edu.cn/"
+    }
+  ],
+  "char_count": 5410,
+  "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/庞薰琹.md"
+}

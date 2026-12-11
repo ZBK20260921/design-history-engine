@@ -1,0 +1,161 @@
+{
+  "id": "andy-warhol",
+  "name": "安迪·沃霍尔",
+  "english_name": "Andy Warhol",
+  "aliases": [
+    "安迪·沃霍尔",
+    "沃霍尔"
+  ],
+  "tier": "S",
+  "chapter": "第09章 丰裕社会、国际主义与波普设计",
+  "movement": "美国波普艺术（Pop Art）核心教父 / “工厂（The Factory）”丝网印流水线艺术之王",
+  "era": "1928-1987（巅峰期 1961-1987）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1987年逝世（版权延续至2057年底），The Andy Warhol Foundation在全球执行极具攻击性的版权商标维权，且涉Campbell's/Coca-Cola/Brillo等企业商标与2023年美国高院Warhol v. Goldsmith严厉限制摄影二创判例；商用及AI生图绝对严禁复刻金宝汤罐、梦露肖像、香蕉唱片、Brillo箱或盗用他人摄影底片/名人肖像，仅可针对100%原创自制静物安全提取“2x2/3x3等距矩阵+粗网点二值化丝网版+荧光平涂撞色+1-2mm故意套印错位”",
+  "one_liner": "在纽约“工厂”用丝网印把超市日常和消费图腾抬进美术馆的波普教父；以无限复制矩阵、糖果荧光撞色和故意错位油墨重构20世纪流行文化",
+  "mood_tags": [
+    "工厂流水线重复",
+    "电光糖果荧光撞",
+    "丝网粗网版错位",
+    "消费狂欢反讽",
+    "大众偶像镜面"
+  ],
+  "form_tags": [
+    "2x2与3x3等距矩阵网格",
+    "二值化粗网点阴影版画",
+    "1-2px故意套印错位叠色",
+    "纯高饱和无过渡糖果色域"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "工业丝网二值化高反差：将原创物体压成纯黑暗部与粗半调网点版画质感，摒弃软绵写实渐变",
+    "流水线等距矩阵网格复制：用2x2或3x3满版格子复制完全相同轮廓，每格狂换配色制造机械狂欢魔力",
+    "糖果荧光高饱和平涂撞色：电光品红、柠檬荧黄、青绿松石高能化学艳色直接平涂冲撞",
+    "1-2mm故意套印微错位：鲜艳色块比黑墨轮廓线故意偏开露缝，赋予生猛街头丝印活气",
+    "严守基金会与2023判例红线：绝不复刻汤罐、梦露、香蕉及借用受版权保护的他人照片或大牌商标"
+  ],
+  "color_palette": [
+    {
+      "name": "工厂电光品红",
+      "hex": "#E61C7A",
+      "role": "荧光爆炸主红",
+      "usage": "占30%，极具挑衅感与60s霓虹广告强冲击力的电光玫品红"
+    },
+    {
+      "name": "波普柠檬荧黄",
+      "hex": "#F7D716",
+      "role": "糖果高亮亮黄",
+      "usage": "占25%，如糖果纸般明快响亮抓眼的极纯正柠檬荧黄"
+    },
+    {
+      "name": "丝网青绿松石",
+      "hex": "#1FB5A3",
+      "role": "冷艳对比撞色",
+      "usage": "占20%，自带电视荧光屏酷感的亮丽松石青蓝绿对比平涂块"
+    },
+    {
+      "name": "粗网版套印纯黑",
+      "hex": "#141416",
+      "role": "压阵骨架黑墨",
+      "usage": "占15%，厚重粗糙二值化丝网轮廓黑墨与粗粒半调网点阴影"
+    },
+    {
+      "name": "工业锡箔银白",
+      "hex": "#EBECEF",
+      "role": "工厂冷银底",
+      "usage": "占10%，致敬曼哈顿银色工厂铝箔壁的反光冷银白缓冲衬底"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪尚巍手书粗黑",
+      "思源黑体 Heavy"
+    ],
+    "latin": [
+      "Helvetica Black",
+      "Cooper Black",
+      "Futura Extra Bold"
+    ],
+    "notes": "采用极厚重饱和、带街头消费广告牌冲击力的粗黑体配反白高对比色框"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "从银箔背景原创潮流静物强光曝光二值化硬切裂变为2x2与3x3等距矩阵四格闪烁（严禁汤罐/梦露/香蕉/商标及名人照片）",
+      "lighting_mood": "5600K高反差平面强曝光暗室闪光灯影碰撞纽约银箔冷酷反光光晕",
+      "motion_texture": "粗黑半调网点雪花跃动、平涂色块与黑墨线2mm故意错位震颤闪切、丝网刮板扫屏刷色",
+      "pacing": "地下丝绒摇滚鼓点快剪踩拍（每镜0.4-1.5秒多格并发闪切），采用四格丝网刮板擦除切",
+      "prompt_zh": "安迪·沃霍尔美国波普艺术与丝网印刷流水线重复美学原创概念分镜（绝对严禁出现金宝汤罐头 Campbell's Soup、玛丽莲·梦露、地下丝绒香蕉封面、Brillo 包装箱、可口可乐商标及任何现实名人肖像），在铺满反光褶皱工业锡箔银白(#EBECEF)纸壁的先锋创意工坊中，一只 100% 原创极简潮酷气泡饮料罐或复古耳机静物经 5600K 强曝光瞬间转化为粗网版套印纯黑(#141416)二值化高反差丝网版画，随后镜头极速拉远裂变为整整齐齐的 2×2 四格与 3×3 九格等距波普矩阵，踩着明快鼓点疯狂闪烁切换工厂电光品红(#E61C7A)、波普柠檬荧黄(#F7D716)与丝网青绿松石(#1FB5A3)高饱和糖果荧光平涂色块，彩色底版与粗黑网线故意保留 2mm 错位重影边与粗颗粒网点肌理。",
+      "prompt_en": "Original 1960s American Pop Art silkscreen matrix motion graphics inspired by Andy Warhol The Factory aesthetics (strictly NO Campbell's Soup can, NO Marilyn Monroe, NO Velvet Underground banana, NO Brillo box, NO Coca-Cola logos and NO celebrity portraits), inside an aluminum-foil covered silver-white #EBECEF avant-garde studio, a 100% original minimalist retro soda bottle or sleek headphones object flashes into stark high-contrast halftone black silkscreen ink #141416 before snapping cleanly into a synchronized 2x2 and 3x3 equal-grid repetition matrix; each panel rapidly flashes candy neon color clashes in Factory electric magenta #E61C7A, vibrant lemon yellow #F7D716 and turquoise teal #1FB5A3 with intentional 2mm off-register ink misregistration edges, snappy rhythmic pop-art grid edits."
+    },
+    "ui_web": {
+      "aesthetic_direction": "2x2紧密方阵波普网格 × 4px错位硬投影与二值化荧光滤镜 UI",
+      "layout_rules": "以锡箔银白 #EBECEF 承托零缝隙波普商品正方矩阵，卡片直接平涂品红 #E61C7A、荧黄 #F7D716 与松石绿 #1FB5A3，原创商品图用对比黑白二值化叠乘并配 4px 错位硬黑阴影框",
+      "micro_interaction": "丝网刮板瞬跳色缓动 steps(2, end) (140ms)，悬停引发四格背景荧光撞色瞬间轮换闪变",
+      "css_tokens": ":root { --aw-foil: #EBECEF; --aw-pink: #E61C7A; --aw-yellow: #F7D716; --aw-teal: #1FB5A3; --aw-ink: #141416; --aw-shadow: 4px 4px 0 #141416; --aw-font: 'Helvetica Black', 'Cooper Black', sans-serif; }",
+      "best_for": [
+        "新锐潮流饮品与休闲零食年轻电商",
+        "街头潮牌限量Drop抽签站",
+        "摇滚电音厂牌与青年活动页",
+        "数字波普潮玩盲盒平台"
+      ]
+    },
+    "poster_brand": {
+      "composition": "彻底扔掉单调商品抠图！让100%原创自制产品剪影化作粗网点黑版反复排进2x2/3x3矩阵，每格平涂截然不同高纯荧光糖果色并保留错位边（禁汤罐梦露香蕉及外部商标）",
+      "craft_finish": "哑光镀铝银箔金属特种卡纸或光洁白卡，采取高浓度专色丝网厚印，刻意设计1.2mm套色偏移露边呈现街头版画真实凹凸手感",
+      "brand_fit": [
+        "潮流精酿啤酒与个性碳酸气泡饮",
+        "青年街头潮牌联名配件与潮袜礼",
+        "黑胶音乐唱片封面与电音节周边"
+      ],
+      "brief_template": "抽象提炼安迪·沃霍尔“丝网流水线矩阵重复、二值化粗网版与错位糖果荧光套印”设计本款原创潮流包装（严禁使用金宝汤罐、梦露肖像、香蕉封面及可乐等商标或借用他人摄影底片）：针对100%原创自制单品做极简粗网点纯黑（#141416）高反差转化并排成2×2方阵，各格碰撞电光品红（#E61C7A）、柠檬荧黄（#F7D716）与丝网松石绿（#1FB5A3）平涂底，故意保持1.5mm错位套印边配锡箔银白（#EBECEF）衬底，炸出纽约“工厂”级潮酷街头气场。"
+    },
+    "ai_image": {
+      "prompt_zh": "安迪·沃霍尔美国波普艺术与纽约“工厂”丝网印刷流水线哲学启发（绝对严禁出现金宝汤罐头 Campbell's Soup、玛丽莲·梦露肖像、地下丝绒香蕉封面、Brillo 包装箱、可口可乐商标以及任何现实名人明星摄影照片），纯原创 1960 年代美式波普艺术丝网印刷海报插画：将画面严格等分为整整齐齐的 2×2 四格正方形矩阵，每一格内都重复印着完全相同的一款 100% 原创极简日常物件造型（例如复古气泡水瓶、经典头戴耳机或太阳墨镜静物），物件图像经过极限强对比曝光处理成粗颗粒半调网点套印纯黑#141416丝网版画质感；四个格子的底面与物体色块疯狂撞色平涂高饱和度的工厂电光品红#E61C7A、波普柠檬荧黄#F7D716、丝网青绿松石#1FB5A3与工业锡箔银白#EBECEF，且鲜艳平涂色块与顶层黑色网线故意保持 2mm 错位套印偏移缝隙",
+      "prompt_en": "Original 1960s American Pop Art silkscreen matrix poster composition inspired by Andy Warhol The Factory aesthetics (strictly NO Campbell's Soup can, NO Marilyn Monroe, NO Velvet Underground banana, NO Brillo box, NO Coca-Cola logos and NO real celebrity portraits), a crisp geometric 2x2 four-panel equal-square grid featuring a 100% original everyday retro soda bottle or vintage headphones object processed into stark high-contrast coarse halftone ink black #141416 over neon candy color-blocking panels of Factory electric magenta #E61C7A, vivid pop lemon yellow #F7D716, and screenprint turquoise teal #1FB5A3 against metallic foil silver-white #EBECEF accents, featuring intentional 2mm off-register silkscreen color misregistration edge, bold raw commercial pop print vibrancy",
+      "negative_prompt": "Campbell's Soup can, Marilyn Monroe face, Elvis Presley, Velvet Underground banana, Brillo box, Coca-Cola logo, real celebrity likeness, soft muddy earthy beige browns, subtle pastel watercolor wash, delicate Victorian baroque filigree, photorealistic soft 3D raytracing"
+    },
+    "spatial_product": {
+      "form_language": "贴满皱褶锡箔纸的金属工厂廊道 + 2x2/3x3大尺幅高饱和荧光矩阵灯光墙 + 标准化货架无限复制陈列装置（全原创内容）",
+      "materials": "哑光/皱褶拉丝铝箔金属复合板、高纯度荧光压克力拼色发光灯箱、工业钢制标准展示架与高饱和丝印标牌",
+      "lighting_atmosphere": "宛如周五夜推开曼哈顿东47街“银色工厂”电梯门时霓虹闪烁、万物皆可成偶像的流行派对磁场"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目中违规挪用金宝汤罐、梦露肖像、香蕉唱片、Brillo箱或未经授权使用第三方摄影底片（触犯2023高院判例红线）",
+    "只做单格且色彩灰脏黯淡，彻底失去了流水线重复催眠力与化学糖果荧光能量",
+    "忘记加上二值化粗黑丝网轮廓线与1.5mm套印错位毛边而做成廉价电脑四格拼贴",
+    "保留过多琐碎写实灰阶渐变导致无法成为一拳击中神经的流行波普图腾"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约瑟夫·米勒-布罗克曼",
+      "role_split": "沃霍尔高饱和荧光丝网矩阵与错位活力 55% / 米勒-布罗克曼瑞士12栏网格秩序定力 45%",
+      "use_case": "沃霍尔红区去原型：先锋潮流电音节主视觉、高格调快消联名与高端潮牌官网"
+    },
+    {
+      "partner": "索尔·巴斯",
+      "role_split": "沃霍尔荧光套印重复网格与粗网点 50% / 索尔·巴斯手撕锯齿剪纸动态悬疑剧场 50%",
+      "use_case": "青年文化MV视觉、街头滑板潮流品牌宣传片与强戏剧冲突文化出版物"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "The Andy Warhol Museum 安迪·沃霍尔博物馆官网",
+      "institution": "The Andy Warhol Museum",
+      "url": "https://www.warhol.org/"
+    },
+    {
+      "title": "MoMA 安迪·沃霍尔馆藏目录",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 7418,
+  "markdown_rel_path": "艺术家/09-丰裕社会与波普设计/安迪·沃霍尔.md"
+}

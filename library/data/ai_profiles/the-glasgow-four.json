@@ -1,0 +1,170 @@
+{
+  "id": "the-glasgow-four",
+  "name": "格拉斯哥四人组",
+  "english_name": "The Glasgow Four",
+  "aliases": [
+    "格拉斯哥学派四人组",
+    "幽灵学派",
+    "The Spook School",
+    "The Four",
+    "Glasgow Four"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "苏格兰格拉斯哥学派 / 英国象征主义与几何新艺术",
+  "era": "1890s-1900s（团体活跃巅峰 1894-1902）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（最后一位成员麦克奈尔1955年逝世已逾70年），幽灵拉长神女比例、石膏浅浮雕肌理、凯尔特玫瑰线条与银紫迷雾色域可安全商用。",
+  "one_liner": "由麦金托什夫妇与麦克奈尔夫妇组成的传奇设计团体，人称“幽灵学派”，以苍白拉长的神秘人影、石膏浮雕与垂直琴弦线条震动维也纳分离派。",
+  "mood_tags": [
+    "空灵幽玄",
+    "凯尔特神秘",
+    "苍白诗意",
+    "纤细阴郁",
+    "象征主义梦境"
+  ],
+  "form_tags": [
+    "极度拉长细瘦人物",
+    "垂直平行线与圆弧纠缠",
+    "石膏浅浮雕肌理 Gesso",
+    "银灰紫冷调雾感"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "1:10极端修长幽灵比例：人物如漂浮柳枝般拉长纤细，脱离世俗写实肉感",
+    "垂直琴弦线束缚凯尔特圆弧：将柔软发丝与衣褶拉成笔直垂落的琴弦竖线，末端吐出玫瑰球",
+    "高冷迷雾银紫藕荷色域：摒弃一切刺眼纯色，沉浸在锡银灰、苍白藕粉与苔墨绿薄雾里",
+    "石膏浅浮雕（Gesso）混媒肌理：保留微微凸起的泥塑轮廓线、镶嵌玻璃珠与氧化银箔光泽",
+    "镜像对称神谕构图：平面排版常呈严格中轴对称（Twin Figures），散发塔罗与祭坛仪式感"
+  ],
+  "color_palette": [
+    {
+      "name": "迷雾锡银灰",
+      "hex": "#B9B4C2",
+      "role": "幽玄迷雾主调",
+      "usage": "用于背景银灰薄雾、石膏浮雕底面与UI辅助表面，占约35%"
+    },
+    {
+      "name": "苍白藕荷粉",
+      "hex": "#D8C9CE",
+      "role": "梦境柔光点缀",
+      "usage": "用于凯尔特玫瑰球、神女苍白颊彩与柔和内透微光"
+    },
+    {
+      "name": "高地苔藓墨绿",
+      "hex": "#4B524E",
+      "role": "海报版画骨架",
+      "usage": "用于早期石版海报垂直色块与枝叶暗部，冷静深沉"
+    },
+    {
+      "name": "幽暗夜影",
+      "hex": "#232226",
+      "role": "深渊轮廓底色",
+      "usage": "带微紫调的暗夜阴影与网站暗黑底层"
+    },
+    {
+      "name": "暗铜细金",
+      "hex": "#9D8B5C",
+      "role": "金属丝嵌点睛",
+      "usage": "模拟打铜金属饰板、细金丝线与微量箔片闪烁"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正风雅宋（瘦长调整）",
+      "汉仪尚巍手书细体",
+      "瘦长竖排楷宋"
+    ],
+    "latin": [
+      "Glasgow Four Lettering",
+      "Cinzel",
+      "Cormorant Garamond"
+    ],
+    "notes": "文字需居中对称或沿垂直细线纵向嵌合，字形纤细瘦高，适合带有轻微横杠错位的艺术字。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极静对称祭坛定机位与极慢垂直升腾摇镜（Sacred Symmetrical Vertical Tilt），适合9:16或对称构图",
+      "lighting_mood": "5400K 清冷高地雾感散射平光（Misty Silver-Lilac Ambient），配微弱斜侧光擦亮石膏浮雕凸起边缘与玻璃珠",
+      "motion_texture": "石膏粉尘微粒、透明水滴珠折射微光、垂直如琴弦般的长发与衣褶如水波轻摆",
+      "pacing": "催眠冥想节奏（4-6秒/镜），擅用垂直细线帘幕开合或银雾叠化转场",
+      "prompt_zh": "格拉斯哥四人组“幽灵学派”象征主义美学分镜，极度对称的圣像双生构图，身形极端修长纤细的苍白空灵神女剪影立于垂直琴弦状平行细线之中，整体采用迷雾锡银灰、苍白藕荷粉与高地苔藓墨绿的低饱和薄雾色调，局部呈现石膏浅浮雕微凸肌理、嵌入玻璃珠微光与凯尔特玫瑰圆球符号，5400K清冷高地雾光，极慢升腾运镜，空灵神秘而带有微弱忧郁诗意。",
+      "prompt_en": "The Glasgow Four Spook School symbolism cinematography, strict symmetrical twin-figure altar composition, extremely elongated ethereal pale figures amidst vertical harp-string parallel lines, misty pastel palette of pearl silver-grey, pale lilac rose and muted moss green, tactile raised gesso relief texture with embedded glass beads and stylized Celtic rose-sphere motifs, 5400K cool highland misty grazing light, hypnotic slow vertical ascent, haunting poetic dreamscape."
+    },
+    "ui_web": {
+      "aesthetic_direction": "幽灵诗意神谕 UI：暗夜紫灰或迷雾银灰底、严格中轴对称细线框、微立体石膏边框与淡藕荷玫瑰激活点",
+      "layout_rules": "偏好瘦高对称双栏结构，用1px垂直平行细线引导视线，卡片模拟石膏浅浮雕微凸微光阴影",
+      "micro_interaction": "如竖琴弦音般悠长收敛 cubic-bezier(0.25, 0.46, 0.45, 0.94)，悬停泛起微弱珍珠银紫光晕",
+      "css_tokens": ":root { --bg-mist-night: #232226; --bg-silver-fog: #323038; --surface-gesso: #E8E4EB; --text-pearl: #ECE9F0; --text-lilac: #B9B4C2; --accent-rose: #D8C9CE; --accent-moss: #4B524E; --accent-gold: #9D8B5C; --border-gesso: 1px solid rgba(216, 201, 206, 0.28); --ease-ethereal: cubic-bezier(0.25, 0.46, 0.45, 0.94); }",
+      "best_for": [
+        "小众沙龙香水与神秘学塔罗网站",
+        "独立暗黑童话解谜游戏官网",
+        "先锋诗歌艺术文学站",
+        "独立手工首饰品牌站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "绝对中心镜像对称构图，一根细线竖贯全幅串联圆玫瑰与泪滴符号，文字居中狭长如神碑铭文",
+      "craft_finish": "320g+ 银灰珠光棉纸或深藕荷雾感卡纸，主力采用“厚版白色/银色立体凸油（模拟石膏浮雕）+ 哑银箔细线烫印”",
+      "brand_fit": [
+        "沙龙香氛与精油蜡烛",
+        "独立塔罗卡牌与文学精装书封",
+        "高冷茶酒礼盒",
+        "小众戏剧与艺术展"
+      ],
+      "brief_template": "以格拉斯哥四人组“幽灵学派”美学构建主视觉：采用严整中轴镜像对称与瘦长神性比例，色域严控迷雾锡银灰、苍白藕荷粉、高地苔绿与夜影暗紫，结合垂直平行细线与几何玫瑰符号，工艺上以厚版凸油和哑银烫印还原石膏浅浮雕质感。"
+    },
+    "ai_image": {
+      "prompt_zh": "格拉斯哥四人组（麦金托什与麦克唐纳姐妹）“幽灵学派”象征主义新艺术插画，极度对称的神圣镜像构图，身材比例拉长到极致的苍白纤细精灵女神剪影，四周被垂直琴弦般的平行细线与抽象凯尔特玫瑰圆球、水滴符号优雅环绕，表面呈现出凹凸有致的白色石膏浅浮雕（Gesso）混搭微弱淡金箔与水彩晕染肌理，迷雾锡银灰、苍白藕荷粉与高地苔藓绿冷调迷雾配色，空灵诡谲而极其优雅。",
+      "prompt_en": "In the style of The Glasgow Four (Margaret Macdonald, Frances Macdonald, Charles Rennie Mackintosh), Spook School Art Nouveau illustration, strict symmetrical altar composition, extremely elongated slender pale ethereal figures framed by vertical harp-string parallel lines, stylized geometric Celtic rose spheres and teardrop motifs, textured painted gesso relief surface with subtle tarnished silver-gold foil and soft watercolor wash, misty palette of pearl silver-grey, pale dusty lilac, muted moss green, haunting poetic symbolism.",
+      "negative_prompt": "bright cheerful sunny yellow, muscular realistic anatomy, heavy thick black comic outlines, modern 3d glossy plastic, saturated neon colors, cluttered messy background"
+    },
+    "spatial_product": {
+      "form_language": "窄高对称浮雕壁饰板、锤揲银锡屏风与嵌水滴彩色玻璃的瘦长木柜构架",
+      "materials": "手工锤揲白铁皮/氧化锡银板、彩绘石膏浅浮雕（嵌玻璃珠）、银灰涂装木材与淡紫铅条玻璃",
+      "lighting_atmosphere": "幽微静谧的私人神秘沙龙与冥想画廊氛围，斜侧微光轻拂石膏与银板浮雕面"
+    }
+  },
+  "anti_patterns": [
+    "把幽灵学派曲解为血腥廉价万圣节鬼屋风（它本质是高贵忧伤的精灵象征主义）",
+    "使用高饱和亮黄或浓艳纯红，彻底摧毁迷雾锡银灰的幽玄仙气",
+    "取消垂直平行细线束缚导致曲线杂乱无序"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "勒内·拉利克",
+      "role_split": "四人组控垂直对称构图与石膏肌理 70% / 拉利克控无胎透明珐琅冷光 30%",
+      "use_case": "顶奢奇幻香氛大片、精灵神秘学概念设计"
+    },
+    {
+      "partner": "奥布里·比亚兹莱",
+      "role_split": "比亚兹莱控高反差黑白负空间 70% / 四人组控微弱藕荷粉紫与拉长神女线 30%",
+      "use_case": "黑暗童话电影海报、独立文学杂志封面"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "格拉斯哥大学亨特利安博物馆四人组总库",
+      "institution": "The Hunterian",
+      "url": "https://www.gla.ac.uk/hunterian"
+    },
+    {
+      "title": "凯尔文格罗夫美术馆《五月女王》与格拉斯哥风格",
+      "institution": "Kelvingrove Art Gallery",
+      "url": "https://www.glasgowlife.org.uk"
+    },
+    {
+      "title": "纽约 MoMA 格拉斯哥海报藏品",
+      "institution": "MoMA",
+      "url": "https://www.moma.org"
+    }
+  ],
+  "char_count": 5510,
+  "markdown_rel_path": "艺术家/03-新艺术运动/格拉斯哥四人组.md"
+}

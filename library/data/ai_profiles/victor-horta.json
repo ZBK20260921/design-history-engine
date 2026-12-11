@@ -1,0 +1,170 @@
+{
+  "id": "victor-horta",
+  "name": "维克多·霍塔",
+  "english_name": "Victor Horta",
+  "aliases": [
+    "霍尔塔",
+    "霍塔",
+    "维克托·霍塔",
+    "Victor Horta"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "比利时新艺术运动建筑（Belgian Art Nouveau）",
+  "era": "1861-1947（巅峰建筑期 1893-1906）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1947年逝世已逾75年），铸铁鞭梢线受力结构、天窗采光井空间语法与暖阳金属色域可安全商用再创作。",
+  "one_liner": "1893年以塔塞尔公馆打响世界新艺术建筑第一枪，率先将工业铸铁与彩玻天窗引入民居，将承重铁骨锻造为贯穿全空间的“鞭梢线”。",
+  "mood_tags": [
+    "暖阳流光",
+    "优雅通透",
+    "有机律动",
+    "绅士奢华",
+    "建筑生命力"
+  ],
+  "form_tags": [
+    "铸铁鞭梢曲线",
+    "暴露金属结构铆钉",
+    "彩玻天窗中庭",
+    "整体艺术空间一体化"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "结构诚实×植物锻铁：暴露铸铁承重柱与铆钉，顺受力分枝锻造成强韧鞭梢线，不做无力假花贴片",
+    "垂直采光井中庭：打破封闭楼层隔断，用彩色玻璃天窗把暖日光倾泻贯穿全屋",
+    "跨媒介曲线回声：铁艺栏杆、墙面壁画与地面拼花共享同一条有机流畅曲线，构筑总体艺术",
+    "铁骨柔情蜂蜜色调：用琥珀彩玻光、浅胡桃木和铁青灰金属漆打破重工业的冰冷粗糙感",
+    "自由错层流动平面：通过半层错位楼梯与透明格栅打通狭窄空间的视线阻隔"
+  ],
+  "color_palette": [
+    {
+      "name": "蜂蜜琥珀光",
+      "hex": "#D69E4E",
+      "role": "天窗主光源色",
+      "usage": "用于彩玻透射天光、镀铜灯饰与UI高光焦点，占约30%"
+    },
+    {
+      "name": "锻造铁青灰",
+      "hex": "#4A5248",
+      "role": "铸铁骨架主色",
+      "usage": "用于暴露铸铁柱、钢梁与旋转楼梯铁艺扶手，替代死黑显工业高级感"
+    },
+    {
+      "name": "浅胡桃木暖黄",
+      "hex": "#E6D2AA",
+      "role": "空间温润基底",
+      "usage": "用于壁面漫反射暖黄底、地板与UI纸本般建筑背景"
+    },
+    {
+      "name": "陶红赤赭",
+      "hex": "#8C4A32",
+      "role": "地面拼花点缀",
+      "usage": "用于马赛克地坪曲线与墙面暖调几何过渡"
+    },
+    {
+      "name": "暗铁碳黑",
+      "hex": "#262320",
+      "role": "铆钉阴影锚点",
+      "usage": "用于节点铆钉、金属转折深部与正文字墨色"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪玄宋",
+      "方正风雅宋",
+      "带优雅弧线收笔的定制衬线"
+    ],
+    "latin": [
+      "Cormorant Garamond",
+      "Cinzel",
+      "Horta Display"
+    ],
+    "notes": "文字适合随建筑线条分支错层安置，优雅纤细且保持结构感，切忌方正粗钝堆满全屏。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "螺旋旋转仰拍升降一镜到底（Spiral Ascending Tilt-Up），贴着铁艺扶手盘旋而上直击天窗光瀑，配合曲线匹配转场",
+      "lighting_mood": "3500K 垂直琥珀蜂蜜天光瀑从顶部彩玻倾泻，穿过曲线栏杆在暖墙上投出动态阴影花纹",
+      "motion_texture": "铁青灰铸铁微光泽、浅木柔顺反光，空气光柱内悬浮微弱尘埃粒子",
+      "pacing": "流畅建筑空间长镜头呼吸感（4-6秒/镜），擅用弧线运动匹配衔接",
+      "prompt_zh": "维克多·霍塔比利时新艺术运动建筑美学分镜，塔塞尔公馆式多层挑空玻璃天窗中庭，暴露的铁青灰铸铁承重柱与铆钉向上分叉成富有张力的有机鞭梢曲线，托起拱形彩绘玻璃天窗，温暖蜂蜜琥珀日光（3500K）如瀑布般倾泻洒在曲线马赛克地面与雕花铁艺扶手上，壁画、木作与金属栏杆共享同一条连绵流动曲线，螺旋仰拍升降一镜到底，建筑级光影通透奢华感。",
+      "prompt_en": "Victor Horta Belgian Art Nouveau architecture cinematography, Hotel Tassel inspired multi-level open atrium, exposed dark slate-green cast-iron columns with visible rivets branching into dynamic organic whiplash lines (coup de fouet), warm honey amber sunlight cascading through stained-glass skylight onto flowing mosaic floors and sculptural wrought-iron balustrades, continuous curvilinear Gesamtkunstwerk connecting iron, wood and fresco, fluid ascending spiral dolly shot."
+    },
+    "ui_web": {
+      "aesthetic_direction": "建筑总体艺术流线 UI：浅胡桃暖米基底、连续 SVG 鞭梢线框穿针引线、天窗琥珀光晕",
+      "layout_rules": "采用非对称错层网格排版，利用极细1.5px铁青灰流线连接不同卡片模块，模仿垂直中庭流动感",
+      "micro_interaction": "随滚动平滑绘制连接曲线（SVG Path Draw），悬停呈现柔性弹性曲线 cubic-bezier(0.25, 1, 0.5, 1)",
+      "css_tokens": ":root { --bg-walnut: #F3EAD8; --bg-stone: #E6D2AA; --surface-iron: #4A5248; --ink-carbon: #262320; --accent-amber: #D69E4E; --accent-terracotta: #8C4A32; --border-whiplash: 1.5px solid rgba(74, 82, 72, 0.45); --radius-arch: 24px 24px 6px 6px; --ease-whiplash: cubic-bezier(0.25, 1, 0.5, 1); }",
+      "best_for": [
+        "建筑与空间设计事务所官网",
+        "历史精品艺术酒店",
+        "高端实木金属定制家具品牌",
+        "数字建筑博物馆展陈"
+      ]
+    },
+    "poster_brand": {
+      "composition": "以一侧分叉铁艺鞭梢线条作为结构框架托起顶部主标题，视觉中心呈现通透空间或器物受力美学",
+      "craft_finish": "300g+ 暖米或浅橡木纹理特种纸，用铁青灰专色压凹搭配极细琥珀哑金压印",
+      "brand_fit": [
+        "高定建筑/室内事务所",
+        "手工精品灯具与家具",
+        "精品艺术酒店",
+        "百年工艺酒庄与咖啡"
+      ],
+      "brief_template": "以维克多·霍塔“结构即装饰”思维主导视觉：剔除繁琐花瓣，仅提取强韧有力的锻铁分叉鞭梢线做版式支撑架，配色采用蜂蜜琥珀、铁青灰、浅胡桃暖黄与陶红，营造温暖天光照耀下的通透建筑呼吸感。"
+    },
+    "ai_image": {
+      "prompt_zh": "维克多·霍塔比利时新艺术建筑空间与工业美学，高挑通透的布鲁塞尔塔塞尔公馆中庭结构，暴露在外的铁青灰锻铁立柱与细腻铆钉像有生命的植物根茎一样向上弯曲分叉出鞭梢线（Whiplash Line），直接托起顶部的彩绘玻璃天窗穹顶，温暖金黄的蜂蜜琥珀日光倾泻而下，墙面壁画、马赛克拼花地坪与铁艺螺旋栏杆由同一条流畅曲线贯穿统一，浅胡桃木暖米调与陶红点缀，建筑级光影通透感。",
+      "prompt_en": "In the style of Victor Horta, Belgian Art Nouveau masterpiece interior, open multi-story atrium inspired by Hotel Tassel, exposed slate-green wrought-iron columns with visible rivets gracefully branching into structural whiplash lines (coup de fouet) supporting an arched stained-glass skylight, warm honey amber sunlight cascading down onto sinuous mosaic floor tiles and curving balustrades, warm walnut cream and terracotta hues, seamless architectural Gesamtkunstwerk.",
+      "negative_prompt": "dark claustrophobic room, brutalist raw concrete box, cheap baroque gold clutter, rigid sterile white minimalism, neon cyberpunk lights, plastic shiny surfaces"
+    },
+    "spatial_product": {
+      "form_language": "把暴露受力金属管材或铸铝骨架直接弯折成优美的分叉张力弧度，实现结构与造型零割裂",
+      "materials": "铁青灰粉末喷涂铸铁/铸铝、浅胡桃/白蜡木整木曲木、暖琥珀压花透光玻璃、铜铆钉与水磨石拼花",
+      "lighting_atmosphere": "顶部暖光玻璃天窗漫射出如蜂蜜般的太阳光芒，空间豁然开朗"
+    }
+  },
+  "anti_patterns": [
+    "给铁艺涂死黑并贴满俗套假玫瑰花朵，退化为廉价防盗窗",
+    "空间封闭阴暗无顶部采光，背离霍塔打通光井的革命初衷",
+    "掩盖机械连接点与结构受力关系，再用无关贴纸硬做装饰",
+    "使用冰冷刺眼的纯白冷光或赛博蓝霓虹"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约瑟夫·霍夫曼",
+      "role_split": "霍塔控开放采光中庭与分叉弧线结构 70% / 霍夫曼控黑白几何细部与精密秩序 30%",
+      "use_case": "高级建筑室内空间、现代奢华酒店与灯具设计"
+    },
+    {
+      "partner": "阿尔丰斯·穆夏",
+      "role_split": "霍塔控钢铁玻璃空间透光骨架 70% / 穆夏控彩玻纹样与柔和粉彩细节 30%",
+      "use_case": "梦幻奇幻建筑场景概念设定、浪漫法式电影分镜"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "布鲁塞尔霍塔博物馆官网",
+      "institution": "Horta Museum Brussels",
+      "url": "https://www.hortamuseum.be"
+    },
+    {
+      "title": "UNESCO 维克多·霍塔建筑群世界遗产档案",
+      "institution": "UNESCO World Heritage",
+      "url": "https://whc.unesco.org"
+    },
+    {
+      "title": "布鲁塞尔新艺术建筑指南",
+      "institution": "Visit Brussels",
+      "url": "https://www.visit.brussels"
+    }
+  ],
+  "char_count": 5373,
+  "markdown_rel_path": "艺术家/03-新艺术运动/维克多·霍塔.md"
+}

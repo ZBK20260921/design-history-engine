@@ -1,0 +1,170 @@
+{
+  "id": "jules-cheret",
+  "name": "朱尔斯·谢雷特",
+  "english_name": "Jules Chéret",
+  "aliases": [
+    "朱尔斯·谢列特",
+    "谢雷特",
+    "谢列特",
+    "Jules Cheret"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "新艺术运动先驱 / 法国美好年代彩色石版招贴",
+  "era": "1836-1932（巴黎彩色石版巅峰期 1869-1900）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1932年逝世已逾90年），其三原色石版渐变语言、对角线动态构图与海报排版语法可安全商用再创作。",
+  "one_liner": "现代海报之父，革新三四色石版叠印技术并创造欢快自由的“谢雷特女郎”，将灰暗街头转化为阳光明媚的巴黎露天美术馆。",
+  "mood_tags": [
+    "欢快明媚",
+    "轻盈热烈",
+    "巴黎摩登",
+    "自由活力",
+    "复古节庆"
+  ],
+  "form_tags": [
+    "对角线腾空动态",
+    "三原色喷点渐变",
+    "自由手绘展示体",
+    "零背景虚空浮游"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "三色石版光谱铁律：锁定明黄、朱红、钴蓝外加暗蓝黑四基色光学混色，保留暖米纸发光底色",
+    "对角线腾空失重感：主体人物必须以斜角起舞、跨步或飘浮，坚决消除僵硬直立感",
+    "蜡笔与喷点（Crachis）肌理：边缘保留油脂蜡笔触感与雾状喷点过渡，拒绝死板矢量硬边",
+    "3秒街头识读法则：极度精简信息文字，仅留1-3个超大号带手绘动势的展示标题",
+    "零脏暗阴影与阳光乐观感：暗部采用透明钴蓝或紫灰冷调，传递纯正欢愉生命力"
+  ],
+  "color_palette": [
+    {
+      "name": "石版明黄",
+      "hex": "#F2C94C",
+      "role": "聚光中心色",
+      "usage": "用于背景发光光晕、飘逸舞裙与阳光高光，占约35%"
+    },
+    {
+      "name": "朱砂暖红",
+      "hex": "#D94436",
+      "role": "情绪主色",
+      "usage": "用于醒目大标题、红发舞裙或欢庆丝带，引爆街头吸引力"
+    },
+    {
+      "name": "巴黎钴蓝",
+      "hex": "#2B6CB0",
+      "role": "冷调平衡色",
+      "usage": "替代黑灰承担冷阴影、夜空或配角礼服剪影，制造爽朗对比"
+    },
+    {
+      "name": "招贴纸米白",
+      "hex": "#F7F0DF",
+      "role": "高光纸底色",
+      "usage": "直接留白作为人物高光与透气背景，占约20%"
+    },
+    {
+      "name": "炭墨深蓝",
+      "hex": "#1F242D",
+      "role": "线描锚定色",
+      "usage": "用于灵动毛刷线条与正文墨色，比死黑更显通透"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪尚巍手书",
+      "站酷快乐体精修版",
+      "华康海报体"
+    ],
+    "latin": [
+      "Fraunces",
+      "Playfair Display Black Italic",
+      "Cooper Black"
+    ],
+    "notes": "标题宜倾斜排布并融入画面动作轨迹，字形带有毛刷手写温度与弹性对比。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "轻盈斜角仰拍跟镜（Diagonal Uplift Tracking），追随舞者或主体腾空旋转与抛掷彩带的流畅轨迹",
+      "lighting_mood": "高明度阳光感三原色透射光，明黄主光配透明钴蓝冷阴影，严禁压暗成黑灰死影",
+      "motion_texture": "蜡笔手绘线条微颤（Boiling Line）叠加精细石版喷点粒子（Crachis Dust）随动作流散",
+      "pacing": "轻快华尔兹或香颂节拍（1.5-2.5秒/镜），适合丝带甩镜或笔刷色块擦除转场",
+      "prompt_zh": "1890年代法国美好年代朱尔斯·谢雷特彩色石版美学分镜，阳光明媚的高明度欢快气氛，明黄、朱砂红与巴黎钴蓝三原色石版光晕碰撞暖米纸底，主角呈轻盈腾空对角线动态舞姿，丝绸裙摆飞扬，跳跃而富有韵律的蜡笔手绘轮廓与精细石版喷点粒子动态流动，暗部呈现透明钴蓝而非死黑，轻快斜角仰拍跟镜，复古法式露天美术馆节庆活力感。",
+      "prompt_en": "Jules Cheret Belle Epoque French chromolithograph cinematography, joyous high-key sunlit atmosphere, vibrant primary triad of sunlit yellow, vermilion red and cerulean blue over warm cream paper background, buoyant floating figure in dynamic diagonal motion, expressive charcoal-crayon outlines and fine crachis spatter particles drifting in air, translucent cobalt shadows instead of pure black, uplifting low-angle tracking shot, lively Parisian cabaret poster spirit."
+    },
+    "ui_web": {
+      "aesthetic_direction": "法式假日画报活力美学：暖象牙纸底、高饱和三原色撞击、手写倾斜标题与轻跃纸感卡片",
+      "layout_rules": "打破死板正交格子，允许核心视觉与标签适度斜角叠放，保留大幅透气米白空间",
+      "micro_interaction": "轻快弹性回弹曲线 cubic-bezier(0.34, 1.56, 0.64, 1)，悬停卡片微上浮并轻旋 1.5deg",
+      "css_tokens": ":root { --bg-cream: #F7F0DF; --bg-ivory: #FDF9EE; --ink-navy: #1F242D; --accent-yellow: #F2C94C; --accent-vermilion: #D94436; --accent-cobalt: #2B6CB0; --border-crayon: 2px solid #1F242D; --shadow-pop: 6px 6px 0px rgba(31, 36, 45, 0.9); --ease-buoyant: cubic-bezier(0.34, 1.56, 0.64, 1); }",
+      "best_for": [
+        "文化艺术节与音乐节票务站",
+        "精酿啤酒与气泡水潮饮官网",
+        "法式烘焙/生活美学品牌",
+        "高活力快闪活动专题页"
+      ]
+    },
+    "poster_brand": {
+      "composition": "3秒街头法则：1个对角线跃动主视觉（65%）+ 1组倾斜大字品牌名（25%）+ 极简底边信息（10%）",
+      "craft_finish": "180-250g 暖米纹理轻型胶版纸或牛皮艺术纸，采用红黄蓝专色半透明叠印制造版画叠色趣味",
+      "brand_fit": [
+        "起泡酒与鸡尾酒品牌",
+        "复古咖啡馆与法式甜品",
+        "歌舞剧与夏日音乐节",
+        "潮流香氛与灯具广告"
+      ],
+      "brief_template": "以现代海报之父谢雷特风格为纲领：使用明黄+朱红+钴蓝+暖米纸底高活力色域，主体呈斜角腾空失重动态，采用手绘石版蜡笔纹理与喷点晕染，删减冗余说明书，只留超大号手写动势主标题斜切画面上方。"
+    },
+    "ai_image": {
+      "prompt_zh": "1890年代巴黎美好年代朱尔斯·谢雷特彩色石版海报插画，充满活力的谢雷特女郎呈对角线轻盈腾空舞姿，明快阳光柠檬黄、朱砂红与巴黎钴蓝三原色在暖米白纸底上柔和晕染渐变，保留粗犷自由的石版蜡笔笔触与精细喷点肌理，背景化作发光色彩光晕留白，一体化法式手绘斜体艺术大字标题，充满自由与节日欢愉氛围。",
+      "prompt_en": "In the style of Jules Cheret, 1890s Parisian Belle Epoque chromolithograph poster, joyful La Cherette figure floating in a buoyant diagonal dance pose, radiant primary color triad of sunlit yellow, vermilion red and cerulean blue blending over warm cream paper, expressive lithographic crayon lines and fine crachis spatter texture, glowing atmospheric negative space, dynamic hand-drawn vintage French display lettering.",
+      "negative_prompt": "dark gothic, static rigid pose, heavy black outlines, muddy gray shadows, photorealistic 3d render, cluttered small text, gloomy depressed mood, flat vector clip art"
+    },
+    "spatial_product": {
+      "form_language": "轻盈上扬弧线与飘带悬垂构架，自带露天集市和旋转木马般的律动感",
+      "materials": "彩绘锻铁、暖黄半透磨砂玻璃、轻质弯木与三原色釉面瓷砖拼贴",
+      "lighting_atmosphere": "阳光通透的玻璃花房廊亭与糖果色快闪空间，暖亮无压抑感"
+    }
+  },
+  "anti_patterns": [
+    "在暗部使用脏灰或死黑，彻底破坏谢雷特的阳光透明光谱",
+    "堆砌密密麻麻的小号说明正文，违背街头海报3秒识读法则",
+    "使用机械死板的矢量无纹理平涂，丢失蜡笔与石版喷点手工呼吸感",
+    "人物姿态垂直僵直，丧失腾空旋舞的对角线动势"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "阿尔丰斯·穆夏",
+      "role_split": "谢雷特控对角线活力动势与三原色光晕 70% / 穆夏控精细发丝与花饰边框 30%",
+      "use_case": "法式浪漫动画短片、高活力高端饮品礼盒"
+    },
+    {
+      "partner": "亨利·德·图卢兹-劳特累克",
+      "role_split": "谢雷特控明快色调 70% / 劳特累克控前景剪影纵深裁切 30%",
+      "use_case": "复古夜场酒吧品牌、歌舞剧演出海报"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "法国国家图书馆 Gallica 谢雷特招贴库",
+      "institution": "Bibliothèque nationale de France",
+      "url": "https://gallica.bnf.fr"
+    },
+    {
+      "title": "密尔沃基艺术博物馆海报馆藏",
+      "institution": "Milwaukee Art Museum",
+      "url": "https://mam.org"
+    },
+    {
+      "title": "伦敦 V&A 博物馆石版招贴档案",
+      "institution": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk"
+    }
+  ],
+  "char_count": 5068,
+  "markdown_rel_path": "艺术家/03-新艺术运动/朱尔斯·谢雷特.md"
+}

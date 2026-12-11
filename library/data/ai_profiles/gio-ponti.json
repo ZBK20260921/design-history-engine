@@ -1,0 +1,163 @@
+{
+  "id": "gio-ponti",
+  "name": "吉奥·庞蒂",
+  "english_name": "Gio Ponti",
+  "aliases": [
+    "吉奥·庞蒂",
+    "焦·庞蒂",
+    "乔·庞蒂"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "意大利现代主义建筑与工业设计之父 / 《Domus》杂志创始人",
+  "era": "1891-1979（巅峰期 1928-1971）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1979年逝世（版权延续至2049年底），Gio Ponti Archives、Cassina(Superleggera 699与Leggera椅)及Molteni&C对庞蒂家具造型、建筑特征及经典釉砖图案如Eclissi实行极严维权；商用打样、软装及AI生图绝对严禁复刻Superleggera 699原椅、倍耐力大厦外观及已有授权图案，仅可安全抽象提取“三角削细轻量化木构原理+菱形切角修长体量+地中海蓝白黄几何釉砖拼贴韵律”进行100%原创",
+  "one_liner": "创办《Domus》杂志的意大利现代设计之父；用18毫米三角梣木铸就1.7公斤轻盈传奇与菱形切角天际线，把地中海阳光釉彩注入理性现代主义",
+  "mood_tags": [
+    "意大利阳光浪漫",
+    "三角超轻极简骨",
+    "地中海瓷砖韵律",
+    "菱形切割轻建筑",
+    "意式生活优雅"
+  ],
+  "form_tags": [
+    "18mm极细三角木腿骨架",
+    "菱形渐收切角修长体量",
+    "蓝白黄手工几何陶瓷砖",
+    "斜切镂空轻盈书格界面"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "三角削细减重哲学（Triangular Subtraction）：将承重构件刨削成三角形精密截面以极大幅度消减沉重废肉",
+    "菱形切角修长轮廓：拒绝臃肿方砖墩，通过两端收尖的菱形与斜角切边拉出水晶轻盈动势",
+    "地中海釉瓷蓝×阳光黄几何瓷面：借手工亮面陶瓷砖的对角拼贴秩序把南欧热烈海风日光锁进室内",
+    "意大利之家（Casa all'Italiana）透光呼吸感：斜切镂空墙、不落地细悬架构件保证空气阳光无阻穿行",
+    "严守2049意大利红色版权底线：绝对不复刻Superleggera 699椅、倍耐力大厦原建筑与Eclissi等版权图案"
+  ],
+  "color_palette": [
+    {
+      "name": "米兰石膏暖白",
+      "hex": "#F5F2EA",
+      "role": "阳光明亮底",
+      "usage": "占40%，高雅温润的意大利粉刷灰泥墙面与画布呼吸底"
+    },
+    {
+      "name": "地中海釉瓷蓝",
+      "hex": "#1D6FA5",
+      "role": "釉彩核心蓝",
+      "usage": "占25%，清透亮丽的南欧第勒尼安海手工陶瓷釉面主蓝"
+    },
+    {
+      "name": "意大利阳光黄",
+      "hex": "#F2C94C",
+      "role": "明媚欢愉亮色",
+      "usage": "占15%，如同西西里柠檬与午后暖阳般的乐观焦点暖黄"
+    },
+    {
+      "name": "梣木轻盈原木",
+      "hex": "#D7BC93",
+      "role": "减重细骨架色",
+      "usage": "占12%，细腻淡雅、毫发不显沉重老气的削细白蜡梣木天然色"
+    },
+    {
+      "name": "菱形切面深炭",
+      "hex": "#24292E",
+      "role": "锐利边线墨",
+      "usage": "占8%，菱形窗框收边细线与现代《Domus》风格清晰字墨"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正风雅宋",
+      "思源宋体 Regular",
+      "汉仪旗黑"
+    ],
+    "latin": [
+      "Bodoni",
+      "Futura",
+      "Eurostile"
+    ],
+    "notes": "兼具古典米兰杂志书卷浪漫衬线（Bodoni）与轻快现代几何无衬线（Futura）双修韵味"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "轻盈如意大利圆舞曲般的低角度贴地滑轨跟拍，滑过蓝黄高光釉砖反射日光，随后掠过菱形切角窗框与极细三角截面梣木薄架（禁699椅及倍耐力楼原型）",
+      "lighting_mood": "4500K明媚地中海斜射日光打在手绘高光陶瓷砖上闪烁水釉亮光，碰撞暖白粉刷墙面柔和反射",
+      "motion_texture": "百叶菱形窗投在地砖上的斜条阳光随微风移位、陶瓷亮釉面上晶莹柔光掠影、极轻盈空间呼吸",
+      "pacing": "明朗欢愉如南欧轻歌剧小快板（每镜2.5-4秒），斜角菱形切面擦除转场或蓝黄釉块匹配剪辑",
+      "prompt_zh": "吉奥·庞蒂意大利现代主义“意大利之家”与轻盈太阳诗人美学原创概念分镜（绝对严禁出现 Superleggera 699 超轻椅原型、倍耐力大厦原建筑外貌及任何《Eclissi》已有花砖原纹），明亮开阔的米兰现代阳光艺术住宅室内，4500K 清澈耀眼的亚平宁阳光穿过菱形切面深炭(#24292E)细窄窗框洒在米兰石膏暖白(#F5F2EA)挑高粉刷墙面之上，低机位轨道顺滑推过地面一片纯原创地中海釉瓷蓝(#1D6FA5)与意大利阳光黄(#F2C94C)构成的斜切三角手工高亮陶瓷拼砖矩阵，微距特写几根纯原创采用极端轻量化三角形截面削细打磨的淡雅梣木原木(#D7BC93)悬空超薄艺术架条，明快轻盈。",
+      "prompt_en": "Original Italian Mid-Century Modernist sunlit interior cinematography inspired by Gio Ponti Casa all'Italiana philosophy (strictly NO Superleggera 699 chair, NO Pirelli Tower building, NO Molteni furniture replicas and NO Eclissi copyrighted pattern), inside a bright airy Milanese villa flooded with 4500K crisp Mediterranean golden daylight streaming across warm plaster white walls #F5F2EA and slender diamond-chamfered dark charcoal #24292E frames, low gliding dolly skimming an original high-gloss hand-glazed geometric ceramic tile floor in luminous sea blue #1D6FA5 and sunshine yellow #F2C94C triangles, rising gently onto an original featherweight cantilevered lattice crafted from ultra-slender triangular-section pale ash wood #D7BC93, radiant joyful Italian grace."
+    },
+    "ui_web": {
+      "aesthetic_direction": "米兰暖白阳光画布 × 菱形微切角容器与地中海瓷釉格栅轻快 UI",
+      "layout_rules": "以米兰石膏暖白 #F5F2EA 为阳光底，利用 clip-path 为卡片打造修长菱形切角边框，辅以梣木 #D7BC93 细分隔线及釉瓷蓝 #1D6FA5/阳光黄 #F2C94C 陶瓷几何网格装饰点缀",
+      "micro_interaction": "1.7公斤超轻弹簧般轻盈跃动 cubic-bezier(0.22, 1.25, 0.36, 1) (300ms)，悬停模拟高光釉面瓷砖反光条轻扫",
+      "css_tokens": ":root { --gp-bg: #F5F2EA; --gp-blue: #1D6FA5; --gp-yellow: #F2C94C; --gp-ash: #D7BC93; --gp-ink: #24292E; --gp-clip: polygon(16px 0%, calc(100% - 16px) 0%, 100% 16px, 100% calc(100% - 16px), calc(100% - 16px) 100%, 16px 100%, 0% calc(100% - 16px), 0% 16px); --gp-font: 'Bodoni MT', 'Futura', serif; }",
+      "best_for": [
+        "地中海精品美食橄榄油与酒水电商",
+        "精品南欧度假酒店官网",
+        "建筑设计杂志出版门户",
+        "轻盈生活家居买手平台"
+      ]
+    },
+    "poster_brand": {
+      "composition": "阳光暖白美术纸大留白配45°菱形切角腰封或窗口，局部铺排纯原创地中海蓝与阳光黄斜切三角釉面砖矩阵，字体瘦长典雅（禁原椅与版权花砖）",
+      "craft_finish": "粉刷灰泥微质感哑光特种纸配轻质梣木色内衬，对蓝黄几何图案专门施以局部高亮厚滴水瓷釉 UV 工艺模拟真实陶瓷光感",
+      "brand_fit": [
+        "高端地中海食品与特级橄榄油礼盒",
+        "意式手工家居瓷器与香氛礼盒",
+        "现代建筑美学与旅行刊物出版物"
+      ],
+      "brief_template": "抽象提炼吉奥·庞蒂“极轻盈减重美学、菱形切角韵律与地中海蓝黄几何釉彩”设计本款礼盒（绝对严禁出现Superleggera 699椅、倍耐力大厦外貌及Eclissi已有花砖）：外盒选用米兰石膏暖白（#F5F2EA）哑光纸配合菱形切角边框结构，主图案采用纯原创地中海釉瓷蓝（#1D6FA5）与阳光黄（#F2C94C）三角阵列并覆局部高亮瓷釉厚UV工艺，搭配梣木浅金（#D7BC93）与深炭（#24292E）雅致混排，散发出明朗南欧奢华诗意。"
+    },
+    "ai_image": {
+      "prompt_zh": "吉奥·庞蒂意大利现代主义设计美学与“意大利之家（Casa all'Italiana）”阳光轻盈哲学启发（绝对严禁生成 Superleggera 699 超轻椅原型、倍耐力大厦 Pirelli Tower 外貌、Molteni 授权复刻橱柜以及《Eclissi》等已知版权瓷砖原图案），纯原创米兰现代主义阳光住宅室内设计与手工艺陶瓷细节摄影：开阔明亮的房间立面刷满温暖清爽的米兰石膏暖白#F5F2EA抹灰墙并开出优雅的修长菱形斜切建筑窗口，地面大面积铺设纯原创高光泽手工上釉的几何拼花陶瓷砖——由清亮地中海釉瓷蓝#1D6FA5与饱满意大利阳光黄#F2C94C斜切三角形明快韵律交错排布，在4500K耀眼南欧斜射日光下闪烁晶莹水釉光泽；墙面一侧悬空安放着一套纯原创极简极细、采用锐利三角形削细木截面与菱形收角切面工艺打造的淡雅梣木轻盈原木#D7BC93薄层悬浮架结构，搭配菱形切面深炭#24292E极细铁艺线条",
+      "prompt_en": "Original Italian Mid-Century Modernist sunlit architectural interior and ceramic craft detail inspired by Gio Ponti Casa all'Italiana philosophy (strictly NO Superleggera 699 chair, NO Pirelli Tower building, NO Molteni furniture replicas and NO Eclissi copyrighted pattern), a bright airy Milanese modernist sunlit space featuring plaster warm white walls #F5F2EA paired with an original glossy hand-glazed geometric ceramic tile floor in crisp Mediterranean ceramic blue #1D6FA5 and joyful Italian sunshine yellow #F2C94C triangles, framing an original featherweight sculpted shelving composition crafted from razor-slender triangular-section pale ash wood #D7BC93 and tapered diamond-chamfered dark charcoal #24292E trim, crisp joyful golden morning sunlight",
+      "negative_prompt": "Superleggera 699 chair replica, Pirelli Tower Milan, Molteni Gio Ponti furniture, Eclissi ceramic pattern, heavy dark gloomy Gothic mahogany, thick bloated Victorian upholstered couch, muddy dull gray concrete prison, cold sterile blue hospital neon, cluttered shabby junk"
+    },
+    "spatial_product": {
+      "form_language": "极细三角剖面削减减重构件 + 门窗及搁板菱形修长斜切开口 + 亮面手绘几何釉砖阳光阵（全原创形态）",
+      "materials": "高光亮面手工釉面彩瓷地砖、细密直纹轻质浅梣木/白蜡木（削成三角截面）、暖白细腻石灰粉刷墙泥与亮黄铜小配件",
+      "lighting_atmosphere": "充满阿马尔菲阳光微风对流、连家具支架都仿佛随时轻盈起飞的亚平宁摩登居住圣殿"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目、软装建模或AI生图中违规复刻Cassina Superleggera 699椅、Molteni复刻家居或Eclissi等版权釉砖图案",
+    "把空间或构图做得粗笨厚实毫无三角形削细的羽毛般轻量感",
+    "选用发黑发脏的廉价旧复古色块破坏地中海日光下高纯度蓝白黄釉彩通透亮泽",
+    "满屋乱糊马赛克花砖而舍弃大面积暖白灰泥留白呼吸造成视觉呕吐"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "阿恩·雅各布森",
+      "role_split": "庞蒂地中海蓝黄亮釉与三角轻量诗意 60% / 雅各布森海雾灰青建筑冷峻秩序 40%",
+      "use_case": "双红去原型梦幻南欧-北欧混搭：顶级精品度假酒店、生活方式买手平台与优雅餐饮官网"
+    },
+    {
+      "partner": "保罗·兰德",
+      "role_split": "庞蒂意式菱形修长体量与陶瓷几何阳光感 55% / 兰德机智双关图形与《Domus》级版式幽默 45%",
+      "use_case": "高端美食橄榄油包装、现代设计出版杂志社与具有高度品味的创意生活品牌"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 吉奥·庞蒂建筑及家居设计馆藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "Triennale Milano 米兰三年展设计博物馆官网",
+      "institution": "Triennale Milano",
+      "url": "https://www.triennale.org/en/"
+    }
+  ],
+  "char_count": 7244,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/吉奥·庞蒂.md"
+}

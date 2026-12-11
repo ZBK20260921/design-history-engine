@@ -1,0 +1,169 @@
+{
+  "id": "xu-yongqing",
+  "name": "徐咏青",
+  "english_name": "Xu Yongqing",
+  "aliases": [
+    "徐永清",
+    "徐坪生",
+    "徐宗范",
+    "中国水彩画第一人",
+    "郑徐合璧"
+  ],
+  "tier": "S",
+  "chapter": "第99章 中国近现代商业设计扩展",
+  "movement": "土山湾画馆 / 中国水彩画先驱 / 商务印书馆美术与月份牌",
+  "era": "1880-1953（巅峰期 1905-1935）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1953年逝世已逾70年），烟雨湿画透明水彩语法、中西透视融合法与民国出版装帧美学可安全商用；注意避开直接截取现代特展高清原图扫描件及旧商标。",
+  "one_liner": "被誉为“中国水彩画第一人”与商业美术教育宗师，将土山湾西洋透视融入江南烟雨透明水彩，并与郑曼陀开创“郑徐合璧”。",
+  "mood_tags": [
+    "烟雨空灵",
+    "清润文雅",
+    "江南诗意",
+    "学院写实",
+    "温润天光"
+  ],
+  "form_tags": [
+    "湿画水彩天光晕染",
+    "西洋透视×国画意境",
+    "中锋偏锋灵活笔触",
+    "空灵留白虚实相间"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "水彩纸白留空呼吸法：严禁厚涂盖死，利用温润棉纸原白直接充当水面高光与云雾留白",
+    "西洋焦点透视×东方烟雨意境：近景建筑透视科学严谨，远景山岚以湿画法自然隐入虚空",
+    "中锋偏锋书法骨力：将中国毛笔提按节奏融入透明水彩点景枝干，爽利不软弱",
+    "文人清雅低饱和色阶：锁定江南烟青、溪蘋嫩绿与古刹赭石，绝不流于俗艳大红大绿",
+    "去美人化的风景月份牌异数：让古刹高塔与烟波江渚做商业视觉主角，书卷气十足"
+  ],
+  "color_palette": [
+    {
+      "name": "江南烟青",
+      "hex": "#5C7A78",
+      "role": "主水墨烟雨色",
+      "usage": "用于远山湿画晕染、水面倒影与UI典雅边框，占约25%"
+    },
+    {
+      "name": "溪蘋嫩绿",
+      "hex": "#8EA69B",
+      "role": "春岸生机色",
+      "usage": "呼应《岸草溪蘋绿未匀》，用于春草垂柳与淡彩清新过渡"
+    },
+    {
+      "name": "古刹赭石",
+      "hex": "#C4A882",
+      "role": "古建暖石平衡",
+      "usage": "用于古塔砖石、寺院泥墙与中和青灰冷调的暖意"
+    },
+    {
+      "name": "透明水彩纸白",
+      "hex": "#F4EFE4",
+      "role": "高光与透气基底",
+      "usage": "直接保留纸面温润质感充当高光、云雾与大面积留白，占约35%"
+    },
+    {
+      "name": "湿墨松烟",
+      "hex": "#333D3B",
+      "role": "笔墨骨力重音",
+      "usage": "用于中锋偏锋勾勒枯枝飞檐与正文字墨"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正清刻本悦宋",
+      "华康仿宋（民国商务书刊风）",
+      "瘦秀楷书题签"
+    ],
+    "latin": [
+      "EB Garamond",
+      "Cormorant Garamond"
+    ],
+    "notes": "适配民国出版物典雅排版，多用竖排书名搭配双细线方框及极小朱红闲章。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "平远横摇展开江南画卷（Panoramic Scroll Pan），或透过垂柳岸草前景框的缓慢推镜",
+      "lighting_mood": "5200K 江南阴雨清润漫射天光，保留高纯度水彩纸白高光与透明青灰湿润阴影",
+      "motion_texture": "棉质水彩纸吸水晕染纹理（Wet-on-Wet）、细微江南雨丝与江面晨雾缓慢流动",
+      "pacing": "书卷翻页般舒缓典雅（4-6秒/镜），擅用清水水彩扩散转场（Watercolor Bleed Wipe）",
+      "prompt_zh": "中国水彩画先驱徐咏青民国江南烟雨美学分镜，科学严谨的西洋远近透视结合东方山水空灵留白，湿画法透明水彩晕染出烟雨迷蒙的苏州虎丘塔与杭州灵隐古刹山林，中锋偏锋兼备的灵动水墨笔触点缀溪岸青草，保留水彩纸原始暖白透亮反光，5200K江南阴天微湿散射天光，薄雾随水面涟漪缓缓流动，缓慢水平横摇推镜，极度清雅典丽的书卷气商业诗片质感。",
+      "prompt_en": "Xu Yongqing pioneering Republic of China watercolor cinematography, exquisite fusion of rigorous Western linear perspective and poetic Eastern atmospheric negative space, wet-on-wet transparent watercolor washes bleeding gently on textured cream cotton paper preserving natural luminous paper-white highlights, calligraphy-like dry-brush ink accents on ancient Jiangnan pagodas, stone bridges and willow riverbanks, muted celadon slate blue, tender willow green and warm ochre, 5200K soft misty daylight, slow horizontal scroll pan."
+    },
+    "ui_web": {
+      "aesthetic_direction": "民国商务印书馆水彩书卷 UI：水彩棉纸底色、双细线典雅书签边框、极淡烟青水晕背景与疏朗版心留白",
+      "layout_rules": "摒弃沉重卡片立体阴影，用极细双线边框与大面积暖白纸留白建立书卷秩序",
+      "micro_interaction": "清墨入水般柔和晕开 cubic-bezier(0.22, 0.61, 0.36, 1)",
+      "css_tokens": ":root { --bg-wc-paper: #F4EFE4; --bg-mist-wash: rgba(92, 122, 120, 0.08); --ink-pine: #333D3B; --accent-cyan: #5C7A78; --accent-willow: #8EA69B; --accent-ochre: #C4A882; --border-book: 1px solid rgba(92, 122, 120, 0.35); --border-double: 3px double rgba(51, 61, 59, 0.35); --ease-bleed: cubic-bezier(0.22, 0.61, 0.36, 1); }",
+      "best_for": [
+        "东方精品茶饮与陶瓷官网",
+        "人文出版物与历史档案馆",
+        "江南高端文旅与精品酒店",
+        "东方草本护肤品牌"
+      ]
+    },
+    "poster_brand": {
+      "composition": "双细线民国封面内框锁定清透水彩江南景境，留出宽裕纸白边距，右上角仿宋竖排标题配小印章",
+      "craft_finish": "300g+ 真实凹凸纹纯棉水彩艺术纸，无光专色印刷让纸纹自然呼吸，绝对严禁亮光覆膜或炫目烫金",
+      "brand_fit": [
+        "顶级高山名茶与乌龙茶",
+        "中式文房与出版礼盒",
+        "江南黄酒与汉方护肤",
+        "非遗文化展主视觉"
+      ],
+      "brief_template": "调用徐咏青民国水彩先驱美学：以江南烟雨名胜水彩替代俗套人物，保留精确科学透视与大片水彩棉纸留白，色域严控烟青、溪蘋嫩绿、古刹赭石与湿墨松烟，版式模拟民国商务印书馆双细框配悦宋/仿宋竖排。"
+    },
+    "ai_image": {
+      "prompt_zh": "中国水彩画先驱徐咏青民国透明水彩风景插画，科学严谨的西方焦点透视结合东方山水空灵留白，粗糙棉质水彩纸上大片保留原始温暖米白纸光，运用水彩湿画法自然晕染出烟雨迷蒙的江南溪岸、古塔与石桥倒影，搭配中国书法般爽利灵活的中锋偏锋点景笔触勾勒枯枝与水草，清雅低饱和度的江南烟青、溪蘋嫩绿、古刹赭石与湿墨松烟配色，通透清润、绝无厚涂油画感。",
+      "prompt_en": "In the style of Xu Yongqing, early Republic of China master watercolor painting, exquisite fusion of rigorous Western linear perspective and poetic Eastern atmospheric empty space, wet-on-wet transparent watercolor washes on textured cream cotton paper preserving natural luminous paper-white highlights, calligraphy-inspired dry-brush brushwork on ancient Jiangnan pagodas, stone arches and misty willow banks, restrained muted palette of slate celadon, willow green, warm ochre and soft pine ink.",
+      "negative_prompt": "thick oil impasto, opaque acrylic paint, glossy 3d cgi render, garish saturated neon colors, heavy dark muddy shadows, flat digital vector clip art, messy crowded composition"
+    },
+    "spatial_product": {
+      "form_language": "民国文房清雅框景与细长园林实木隔断，展现内外景深交融",
+      "materials": "宣纸/亚麻夹层透光玻璃、淡青釉影青瓷器、水洗浅色原木书架与素白粉墙",
+      "lighting_atmosphere": "雨后江南画室般的清亮柔和天光，清爽透气毫无压抑感"
+    }
+  },
+  "anti_patterns": [
+    "把水彩涂得厚重闷浊盖死纸底（丧失透明水光感）",
+    "丢失土山湾学院派的精确建筑透视功底导致画面歪斜散架",
+    "混入大红大绿艳俗民俗色调，毁掉清雅出版书卷气"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "郑曼陀",
+      "role_split": "徐咏青控西洋透视江南烟雨留白景境 70% / 郑曼陀控正面柔光擦笔水彩仕女 30%",
+      "use_case": "正宗“郑徐合璧”式高端东方美妆、古装国风大片"
+    },
+    {
+      "partner": "查尔斯·雷尼·麦金托什",
+      "role_split": "麦金托什控垂直禅意格栅窗框 70% / 徐咏青控窗外迷蒙青绿水彩烟雨 30%",
+      "use_case": "高冷东方精品茶空间、新中式文旅建筑视觉"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "上海徐家汇源土山湾画馆历史档案",
+      "institution": "徐家汇源 / 土山湾博物馆",
+      "url": "https://www.xujiahuiyuan.com"
+    },
+    {
+      "title": "中国近现代新闻出版博物馆（商务印书馆档案）",
+      "institution": "中国近现代新闻出版博物馆",
+      "url": "https://www.publishingmuseum.net"
+    },
+    {
+      "title": "书格数字档案民国老画报索引",
+      "institution": "Shuge Digital Library",
+      "url": "https://www.shuge.org"
+    }
+  ],
+  "char_count": 5889,
+  "markdown_rel_path": "艺术家/99-中国近现代商业设计扩展/徐咏青.md"
+}

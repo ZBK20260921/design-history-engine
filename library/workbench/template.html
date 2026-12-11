@@ -1,0 +1,1631 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>世界现代设计史艺术库 · 本地离线 AI 风格工作台</title>
+  <style>
+    :root {
+      --bg-void: #0e0e11;
+      --bg-surface: #17171c;
+      --bg-elevated: #1f1f27;
+      --bg-glass: rgba(23, 23, 28, 0.92);
+      --border-subtle: rgba(255, 255, 255, 0.09);
+      --border-gold: rgba(212, 175, 55, 0.42);
+      --text-primary: #f2efe9;
+      --text-secondary: #b5b0a6;
+      --text-muted: #7b766d;
+      --accent-gold: #d4af37;
+      --accent-gold-soft: rgba(212, 175, 55, 0.14);
+      --green: #4ade80;
+      --green-bg: rgba(74, 222, 128, 0.12);
+      --yellow: #facc15;
+      --yellow-bg: rgba(250, 204, 21, 0.12);
+      --red: #f87171;
+      --red-bg: rgba(248, 113, 113, 0.12);
+      --font-serif: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+      --font-sans: "PingFang SC", "Microsoft YaHei", "Source Han Sans SC", system-ui, -apple-system, sans-serif;
+      --font-mono: "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+      --radius: 10px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg-void);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 顶部策展导航栏 */
+    header.topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(14, 14, 17, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .topbar-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 13px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--text-primary);
+    }
+    .brand h1 span {
+      color: var(--accent-gold);
+    }
+    .stats-pill {
+      font-size: 12px;
+      color: var(--text-secondary);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .mode-tabs {
+      display: flex;
+      gap: 8px;
+      background: var(--bg-surface);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+    }
+    .mode-tab {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      padding: 7px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.2s var(--ease);
+    }
+    .mode-tab.active {
+      background: var(--accent-gold);
+      color: #14120e;
+      font-weight: 600;
+    }
+
+    main.container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 22px 24px 48px;
+    }
+
+    /* 搜索与多维筛选器 */
+    .filter-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+    .search-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .search-input-wrap {
+      flex: 1;
+      min-width: 260px;
+      position: relative;
+    }
+    .search-input {
+      width: 100%;
+      background: var(--bg-void);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      padding: 10px 14px 10px 38px;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .search-input:focus {
+      border-color: var(--accent-gold);
+    }
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+    .btn-ghost {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-ghost:hover {
+      color: var(--text-primary);
+      border-color: var(--border-gold);
+    }
+
+    .filter-groups {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .filter-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .filter-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      min-width: 72px;
+      padding-top: 5px;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .chip-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      flex: 1;
+    }
+    .chip {
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-void);
+      color: var(--text-secondary);
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+    .chip:hover {
+      border-color: rgba(255, 255, 255, 0.24);
+      color: var(--text-primary);
+    }
+    .chip.active {
+      background: var(--accent-gold-soft);
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+    }
+
+    .filter-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .result-counter {
+      font-size: 12.5px;
+      color: var(--text-secondary);
+    }
+    .result-counter strong {
+      color: var(--accent-gold);
+    }
+
+    .advanced-tags {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-subtle);
+    }
+
+    /* 艺术家卡片网格 */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 18px;
+    }
+    .artist-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      transition: transform 0.22s var(--ease), border-color 0.22s var(--ease);
+    }
+    .artist-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-gold);
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .card-title h2 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 19px;
+      color: var(--text-primary);
+    }
+    .card-title .en {
+      font-size: 12px;
+      color: var(--text-secondary);
+      letter-spacing: 0.03em;
+    }
+    .badges {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      flex-shrink: 0;
+    }
+    .tier-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: var(--accent-gold-soft);
+      color: var(--accent-gold);
+      border: 1px solid var(--border-gold);
+    }
+    .copy-badge {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 500;
+    }
+    .copy-green { background: var(--green-bg); color: var(--green); }
+    .copy-yellow { background: var(--yellow-bg); color: var(--yellow); }
+    .copy-red { background: var(--red-bg); color: var(--red); }
+
+    .meta-line {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .chapter-pill {
+      display: inline-block;
+      font-size: 11px;
+      color: var(--accent-gold);
+      background: rgba(212, 175, 55, 0.08);
+      border: 1px solid rgba(212, 175, 55, 0.22);
+      padding: 1px 7px;
+      border-radius: 4px;
+      margin-right: 6px;
+    }
+    .one-liner {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* 交互色条 */
+    .swatch-strip {
+      display: flex;
+      height: 28px;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+    }
+    .swatch-item {
+      flex: 1;
+      position: relative;
+      cursor: pointer;
+      transition: flex 0.2s var(--ease);
+    }
+    .swatch-item:hover {
+      flex: 1.8;
+    }
+    .swatch-item::after {
+      content: attr(data-hex);
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      background: rgba(0, 0, 0, 0.55);
+      color: #fff;
+      opacity: 0;
+      transition: opacity 0.15s;
+    }
+    .swatch-item:hover::after {
+      opacity: 1;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .mini-tag {
+      font-size: 11px;
+      color: var(--text-secondary);
+      background: var(--bg-elevated);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .card-actions {
+      margin-top: auto;
+      padding-top: 6px;
+      display: flex;
+      gap: 8px;
+    }
+    .btn-primary {
+      flex: 1;
+      background: var(--accent-gold);
+      color: #14120e;
+      border: none;
+      padding: 9px 14px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.18s;
+    }
+    .btn-primary:hover { opacity: 0.9; }
+
+    /* 深度调用侧滑/模态面板 */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(6px);
+      z-index: 60;
+      display: none;
+      justify-content: flex-end;
+    }
+    .modal-backdrop.open { display: flex; }
+    .drawer {
+      width: min(940px, 100vw);
+      height: 100vh;
+      background: var(--bg-surface);
+      border-left: 1px solid var(--border-subtle);
+      overflow-y: auto;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .drawer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 16px;
+    }
+    .drawer-top h2 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 24px;
+    }
+    .close-btn {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn-copy-accent {
+      background: var(--accent-gold-soft);
+      border: 1px solid var(--border-gold);
+      color: var(--accent-gold);
+      padding: 8px 14px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-copy-accent:hover {
+      background: var(--accent-gold);
+      color: #14120e;
+    }
+    .guardrail-box {
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-void);
+    }
+
+    .section-block {
+      background: var(--bg-void);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      padding: 16px 18px;
+    }
+    .section-block h3 {
+      margin: 0 0 12px 0;
+      font-size: 14px;
+      color: var(--accent-gold);
+      letter-spacing: 0.04em;
+    }
+
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 10px;
+    }
+    .palette-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 7px;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .palette-card:hover {
+      border-color: var(--border-gold);
+    }
+    .palette-color {
+      height: 44px;
+      width: 100%;
+    }
+    .palette-info {
+      padding: 8px 10px;
+      font-size: 12px;
+    }
+    .palette-info .hex {
+      font-family: var(--font-mono);
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+    .palette-info .usage {
+      color: var(--text-muted);
+      font-size: 11px;
+      margin-top: 3px;
+    }
+
+    .laws-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+    .laws-list li { margin-bottom: 7px; }
+    .btn-inline-mix {
+      margin-left: 8px;
+      background: var(--accent-gold-soft);
+      border: 1px solid var(--border-gold);
+      color: var(--accent-gold);
+      border-radius: 5px;
+      font-size: 11px;
+      padding: 2px 8px;
+      cursor: pointer;
+    }
+    .btn-inline-mix:hover {
+      background: var(--accent-gold);
+      color: #14120e;
+    }
+
+    /* 5 大媒介 Tab */
+    .media-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .media-tab {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      padding: 7px 12px;
+      border-radius: 7px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .media-tab.active {
+      background: var(--accent-gold);
+      color: #14120e;
+      border-color: var(--accent-gold);
+      font-weight: 600;
+    }
+    .code-box {
+      background: #0a0a0d;
+      border: 1px solid var(--border-subtle);
+      border-radius: 7px;
+      padding: 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: #d8d4cb;
+      white-space: pre-wrap;
+      word-break: break-word;
+      margin-top: 8px;
+    }
+    .kv-item {
+      margin-bottom: 10px;
+      font-size: 13px;
+    }
+    .kv-item strong {
+      color: var(--text-primary);
+    }
+    .kv-item span {
+      color: var(--text-secondary);
+    }
+    .museum-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .museum-link {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-size: 12px;
+      padding: 6px 11px;
+      border: 1px solid var(--border-gold);
+      border-radius: 6px;
+      background: var(--accent-gold-soft);
+    }
+    .museum-link:hover {
+      background: var(--accent-gold);
+      color: #14120e;
+    }
+
+    /* AI 风格混搭器 */
+    .mixer-grid {
+      display: grid;
+      grid-template-columns: 390px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    @media (max-width: 960px) {
+      .mixer-grid { grid-template-columns: 1fr; }
+    }
+    .mixer-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .mixer-btn-row {
+      display: flex;
+      gap: 8px;
+    }
+    .mixer-btn-row .btn-ghost {
+      flex: 1;
+      justify-content: center;
+      font-size: 12.5px;
+      padding: 7px 10px;
+    }
+    .form-field label {
+      display: block;
+      font-size: 12px;
+      color: var(--accent-gold);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .form-field select, .form-field textarea, .form-field input {
+      width: 100%;
+      background: var(--bg-void);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      padding: 10px 12px;
+      border-radius: 7px;
+      font-size: 13px;
+      font-family: var(--font-sans);
+    }
+    .mixer-output {
+      background: #0a0a0d;
+      border: 1px solid var(--border-gold);
+      border-radius: 8px;
+      padding: 16px;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      color: #ede9e0;
+      min-height: 440px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--accent-gold);
+      color: #14120e;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s var(--ease);
+      z-index: 100;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>世界现代设计史艺术库 · <span>离线 AI 风格工作台</span></h1>
+        <div class="stats-pill" id="statsPill">加载中...</div>
+      </div>
+      <div class="mode-tabs">
+        <button class="mode-tab active" data-mode="explore">探索与调用</button>
+        <button class="mode-tab" data-mode="mixer">AI 风格混搭器</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 模式一：探索与调用 -->
+    <section id="exploreSection">
+      <div class="filter-panel">
+        <div class="search-row">
+          <div class="search-input-wrap">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="searchInput" class="search-input" placeholder="支持多词空格搜索：例如“日本 金箔” / “包豪斯 几何” / “克里姆特” / 别名 / 风格标签..." />
+          </div>
+          <button class="btn-ghost" id="resetFiltersBtn">重置筛选</button>
+        </div>
+
+        <div class="filter-groups">
+          <div class="filter-row">
+            <div class="filter-label">章节脉络</div>
+            <div class="chip-list" id="chapterChips"></div>
+          </div>
+          <div class="filter-row">
+            <div class="filter-label">版权等级</div>
+            <div class="chip-list" id="copyrightChips"></div>
+          </div>
+          <div class="filter-row">
+            <div class="filter-label">优先媒介</div>
+            <div class="chip-list" id="mediaChips"></div>
+          </div>
+        </div>
+
+        <div id="advancedTagsPanel" class="advanced-tags hidden">
+          <div class="filter-row">
+            <div class="filter-label">高频情绪</div>
+            <div class="chip-list" id="moodChips"></div>
+          </div>
+          <div class="filter-row">
+            <div class="filter-label">高频造型</div>
+            <div class="chip-list" id="formChips"></div>
+          </div>
+        </div>
+
+        <div class="filter-footer">
+          <div class="result-counter" id="resultCounter">当前显示 <strong>0</strong> 位大师</div>
+          <button class="btn-ghost" id="toggleTagsBtn" style="padding:5px 12px;font-size:12px;">展开高频情绪 / 造型速筛（Top 20） ▾</button>
+        </div>
+      </div>
+
+      <div class="cards-grid" id="cardsGrid"></div>
+    </section>
+
+    <!-- 模式二：AI 风格混搭器 -->
+    <section id="mixerSection" class="hidden">
+      <div class="mixer-grid">
+        <div class="mixer-panel">
+          <h2 style="margin:0;font-family:var(--font-serif);font-size:19px;">双大师风格融合器</h2>
+          <p style="margin:0;font-size:12.5px;color:var(--text-secondary);">遵循“骨架控场 70% + 肌理色域 30%”原则，自动合并双方避坑雷区与版权红线，直接生成纯离线可复制 AI 指令。</p>
+          <div class="form-field">
+            <label>1. 结构 / 运镜主大师（骨架控场 70%）</label>
+            <select id="mixPrimary"></select>
+          </div>
+          <div class="mixer-btn-row">
+            <button type="button" class="btn-ghost" id="swapMixBtn">⇄ 互换主辅大师</button>
+            <button type="button" class="btn-ghost" id="randomMixBtn">🎲 随机灵感混搭</button>
+          </div>
+          <div class="form-field">
+            <label>2. 氛围 / 色彩辅大师（肌理控场 30%）</label>
+            <select id="mixSecondary"></select>
+          </div>
+          <div class="form-field">
+            <label>3. 目标创作媒介（按你的优先级排序）</label>
+            <select id="mixMedia">
+              <option value="ai_video">1. AI 视频 / 影视美术分镜</option>
+              <option value="ui_web">2. UI / 网页设计 (Design Tokens)</option>
+              <option value="poster_brand">3. 平面海报 / 品牌包装</option>
+              <option value="ai_image">4. AI 图像 / 插画</option>
+              <option value="spatial_product">5. 空间 / 工业产品</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label>4. 你的项目主题 / 创作需求</label>
+            <textarea id="mixTopic" rows="3" placeholder="例如：东方金箔奢华国潮茶饮品牌 AI 宣传片，需要神秘高级的礼盒开箱仪式感"></textarea>
+          </div>
+          <button class="btn-primary" id="copyMixerBtn">一键复制融合 AI Prompt</button>
+        </div>
+
+        <div class="mixer-panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+            <strong style="font-size:14px;color:var(--accent-gold);">实时生成的融合 AI 指令</strong>
+            <span style="font-size:12px;color:var(--text-muted);" id="mixPairLabel"></span>
+          </div>
+          <div class="mixer-output" id="mixerOutput"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 侧滑深度调用抽屉 -->
+  <div class="modal-backdrop" id="drawerBackdrop">
+    <div class="drawer" id="drawerContent"></div>
+  </div>
+
+  <div class="toast" id="toast">已复制到剪贴板</div>
+
+  <script>
+    const ART_LIBRARY_DATA = __ART_LIBRARY_DATA_JSON__;
+
+    const state = {
+      search: "",
+      chapter: "all",
+      copyright: "all",
+      media: "all",
+      mood: "all",
+      form: "all",
+      tagsExpanded: false,
+      activeArtistId: null,
+      activeMediaTab: "ai_video"
+    };
+
+    const COPY_MAP = {
+      green: { label: "🟢 公有领域", cls: "copy-green" },
+      yellow: { label: "🟡 谨慎衍生", cls: "copy-yellow" },
+      red: { label: "🔴 强版权保护", cls: "copy-red" }
+    };
+
+    const MEDIA_TABS = [
+      { key: "ai_video", label: "1. AI 视频/分镜" },
+      { key: "ui_web", label: "2. UI/网页 Tokens" },
+      { key: "poster_brand", label: "3. 平面/包装" },
+      { key: "ai_image", label: "4. AI 图像/插画" },
+      { key: "spatial_product", label: "5. 空间/产品" }
+    ];
+
+    function toArray(val) {
+      if (Array.isArray(val)) return val.map(x => String(x || "").trim()).filter(Boolean);
+      if (typeof val === "string") return val.trim() ? [val.trim()] : [];
+      return [];
+    }
+
+    function formatList(val, sep = " / ") {
+      const arr = toArray(val);
+      return arr.length ? arr.join(sep) : "—";
+    }
+
+    function chapterOrderNum(ch) {
+      const m = String(ch || "").match(/(\d+)/);
+      return m ? parseInt(m[1], 10) : 999;
+    }
+
+    function escapeHtml(str) {
+      return String(str == null ? "" : str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 1800);
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      ta.style.top = "-9999px";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try { document.execCommand("copy"); } catch (err) {}
+      document.body.removeChild(ta);
+    }
+
+    async function copyText(text, label = "内容") {
+      try {
+        if (typeof navigator !== "undefined" && navigator.clipboard && typeof window !== "undefined" && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          fallbackCopy(text);
+        }
+        showToast("已复制" + label);
+      } catch (e) {
+        fallbackCopy(text);
+        showToast("已复制" + label);
+      }
+    }
+
+    function topTagsByFrequency(artists, field, limit = 20) {
+      const counts = new Map();
+      artists.forEach(a => {
+        toArray(a[field]).forEach(tag => {
+          counts.set(tag, (counts.get(tag) || 0) + 1);
+        });
+      });
+      return Array.from(counts.entries())
+        .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh-CN"))
+        .slice(0, limit)
+        .map(pair => ({ tag: pair[0], count: pair[1] }));
+    }
+
+    function renderChipGroup(elId, items, activeVal, onPick) {
+      const container = document.getElementById(elId);
+      if (!container) return;
+      container.innerHTML = "";
+      items.forEach(item => {
+        const val = typeof item === "string" ? item : item.val;
+        const label = typeof item === "string" ? (item === "all" ? "全部" : item) : item.label;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "chip" + (val === activeVal ? " active" : "");
+        btn.textContent = label;
+        btn.addEventListener("click", () => {
+          container.querySelectorAll(".chip").forEach(c => c.classList.remove("active"));
+          btn.classList.add("active");
+          onPick(val);
+        });
+        container.appendChild(btn);
+      });
+    }
+
+    function initStatsAndFilters() {
+      const artists = ART_LIBRARY_DATA.artists || [];
+      const sCount = artists.filter(a => a.tier === "S").length;
+      const movements = new Set(artists.map(a => a.movement)).size;
+      const statsPill = document.getElementById("statsPill");
+      if (statsPill) {
+        statsPill.textContent =
+          `已收录 ${artists.length} 位大师 · S级 ${sCount} 位 · ${movements} 个流派 · 更新 ${ART_LIBRARY_DATA.generated_at}`;
+      }
+
+      // 章节筛选（带人数）
+      const chCounts = new Map();
+      artists.forEach(a => {
+        const ch = a.chapter || "未分类";
+        chCounts.set(ch, (chCounts.get(ch) || 0) + 1);
+      });
+      const chItems = [{ val: "all", label: `全部章节 (${artists.length})` }].concat(
+        Array.from(chCounts.entries())
+          .sort((a, b) => chapterOrderNum(a[0]) - chapterOrderNum(b[0]) || a[0].localeCompare(b[0], "zh-CN"))
+          .map(pair => ({ val: pair[0], label: `${pair[0]} (${pair[1]})` }))
+      );
+      renderChipGroup("chapterChips", chItems, state.chapter, val => { state.chapter = val; renderCards(); });
+
+      // 版权筛选（带人数）
+      const cMap = { green: 0, yellow: 0, red: 0 };
+      artists.forEach(a => { if (cMap[a.copyright_level] != null) cMap[a.copyright_level]++; });
+      renderChipGroup("copyrightChips", [
+        { val: "all", label: `全部 (${artists.length})` },
+        { val: "green", label: `🟢 公有领域 (${cMap.green})` },
+        { val: "yellow", label: `🟡 谨慎衍生 (${cMap.yellow})` },
+        { val: "red", label: `🔴 仅学理念 (${cMap.red})` }
+      ], state.copyright, val => { state.copyright = val; renderCards(); });
+
+      // 媒介筛选
+      const mediaVals = ["all", ...new Set(artists.flatMap(a => toArray(a.media_tags)))];
+      renderChipGroup("mediaChips", mediaVals, state.media, val => { state.media = val; renderCards(); });
+
+      // 高频情绪 / 造型速筛 Top 20
+      const topMoods = [{ val: "all", label: "全部" }].concat(
+        topTagsByFrequency(artists, "mood_tags", 20).map(x => ({ val: x.tag, label: `${x.tag} (${x.count})` }))
+      );
+      renderChipGroup("moodChips", topMoods, state.mood, val => { state.mood = val; renderCards(); });
+
+      const topForms = [{ val: "all", label: "全部" }].concat(
+        topTagsByFrequency(artists, "form_tags", 20).map(x => ({ val: x.tag, label: `${x.tag} (${x.count})` }))
+      );
+      renderChipGroup("formChips", topForms, state.form, val => { state.form = val; renderCards(); });
+    }
+
+    function normalizeKey(str) {
+      return String(str || "")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .replace(/[·•・.\-_\s'"`()（）【】]/g, "");
+    }
+
+    function buildCnBigrams(word) {
+      const chars = Array.from(word).filter(ch => /[\u4e00-\u9fff]/.test(ch));
+      if (chars.length < 4) return [];
+      const res = [];
+      for (let i = 0; i + 1 < chars.length; i += 2) res.push(chars[i] + chars[i + 1]);
+      for (let i = 1; i + 1 < chars.length; i += 2) res.push(chars[i] + chars[i + 1]);
+      return [...new Set(res)];
+    }
+
+    function filterArtists() {
+      const rawQ = state.search.trim().toLowerCase();
+      const tokens = rawQ ? rawQ.split(/\s+/).filter(Boolean) : [];
+      const artists = ART_LIBRARY_DATA.artists || [];
+      const baseFiltered = artists.filter(a => {
+        if (state.chapter !== "all" && a.chapter !== state.chapter) return false;
+        if (state.copyright !== "all" && a.copyright_level !== state.copyright) return false;
+        if (state.media !== "all" && !toArray(a.media_tags).includes(state.media)) return false;
+        if (state.mood !== "all" && !toArray(a.mood_tags).includes(state.mood)) return false;
+        if (state.form !== "all" && !toArray(a.form_tags).includes(state.form)) return false;
+        return true;
+      });
+      if (!tokens.length) return baseFiltered;
+
+      const matchTokens = (list, tokArr) => list.filter(a => {
+        const hayRaw = [
+          a.name,
+          a.english_name,
+          ...toArray(a.aliases),
+          a.movement,
+          a.chapter,
+          a.one_liner,
+          ...toArray(a.mood_tags),
+          ...toArray(a.form_tags),
+          ...toArray(a.visual_iron_laws)
+        ].join(" ");
+        const hay = hayRaw.toLowerCase();
+        const hayNorm = normalizeKey(hayRaw);
+        return tokArr.every(tok => {
+          const tn = normalizeKey(tok);
+          return hay.includes(tok) || (tn.length >= 2 && hayNorm.includes(tn));
+        });
+      });
+
+      const exact = matchTokens(baseFiltered, tokens);
+      if (exact.length > 0) return exact;
+      if (tokens.length === 1 && /[\u4e00-\u9fff]/.test(tokens[0])) {
+        const bigrams = buildCnBigrams(tokens[0]);
+        if (bigrams.length >= 2) {
+          const scored = baseFiltered.map(a => {
+            const hayRaw = [a.name, a.english_name, ...toArray(a.aliases), a.movement, a.chapter, a.one_liner, ...toArray(a.mood_tags), ...toArray(a.form_tags), ...toArray(a.visual_iron_laws)].join(" ");
+            const hay = hayRaw.toLowerCase();
+            const hits = bigrams.filter(bg => hay.includes(bg)).length;
+            return { hits, a };
+          }).filter(x => x.hits > 0).sort((x, y) => y.hits - x.hits);
+          const maxHits = scored.length ? scored[0].hits : 0;
+          if (maxHits > 0) {
+            return scored.filter(x => x.hits >= Math.min(2, maxHits)).map(x => x.a);
+          }
+        }
+      }
+      return [];
+    }
+
+    function renderCards() {
+      const grid = document.getElementById("cardsGrid");
+      const counter = document.getElementById("resultCounter");
+      const artists = ART_LIBRARY_DATA.artists || [];
+      const list = filterArtists();
+      if (counter) {
+        counter.innerHTML = `当前显示 <strong>${list.length}</strong> / ${artists.length} 位大师`;
+      }
+      if (!grid) return;
+      if (!list.length) {
+        grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:60px;color:var(--text-muted);">未匹配到符合筛选条件的艺术家，请点击“重置筛选”试试。</div>`;
+        return;
+      }
+      grid.innerHTML = list.map(a => {
+        const copyInfo = COPY_MAP[a.copyright_level] || COPY_MAP.yellow;
+        const swatches = toArray(a.color_palette).length
+          ? (a.color_palette || []).map(c =>
+              `<div class="swatch-item" style="background:${escapeHtml(c.hex)}" data-hex="${escapeHtml(c.hex)}" title="${escapeHtml(c.name)} (${escapeHtml(c.hex)}) — 点击复制"></div>`
+            ).join("")
+          : "";
+        const tags = [...toArray(a.mood_tags).slice(0, 3), ...toArray(a.form_tags).slice(0, 2)]
+          .map(t => `<span class="mini-tag">${escapeHtml(t)}</span>`).join("");
+
+        return `
+          <article class="artist-card" data-artist-id="${escapeHtml(a.id)}">
+            <div class="card-head">
+              <div class="card-title">
+                <h2>${escapeHtml(a.name)}</h2>
+                <div class="en">${escapeHtml(a.english_name)}</div>
+              </div>
+              <div class="badges">
+                <span class="tier-badge">${escapeHtml(a.tier)}级</span>
+                <span class="copy-badge ${copyInfo.cls}">${copyInfo.label}</span>
+              </div>
+            </div>
+            <div class="meta-line"><span class="chapter-pill">${escapeHtml(a.chapter)}</span>${escapeHtml(a.movement)} · ${escapeHtml(a.era)}</div>
+            <p class="one-liner">${escapeHtml(a.one_liner)}</p>
+            <div class="swatch-strip">${swatches}</div>
+            <div class="card-tags">${tags}</div>
+            <div class="card-actions">
+              <button type="button" class="btn-primary js-open-drawer" data-id="${escapeHtml(a.id)}">打开深度调用面板</button>
+              <button type="button" class="btn-ghost js-copy-directive" data-id="${escapeHtml(a.id)}">复制 AI 指令</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function buildSystemDirective(a) {
+      const paletteStr = (a.color_palette || []).map(c => `${c.name}(${c.hex})`).join("、");
+      const tp = a.typography_pairing || {};
+      return `【AI 设计风格系统指令 — ${a.name} (${a.english_name})】
+定位：${a.one_liner || ""}
+所属流派：${a.movement || ""} (${a.era || ""})
+视觉铁律：
+${toArray(a.visual_iron_laws).map((l, i) => `${i + 1}. ${l}`).join("\n")}
+考证色板：${paletteStr}
+字体建议：中文[${formatList(tp.chinese)}] · 西文[${formatList(tp.latin)}]
+必须规避的廉价雷区（Anti-Patterns）：
+${toArray(a.anti_patterns).map(x => `- ${x}`).join("\n")}
+版权安全边界：${a.copyright_guardrail || ""}`;
+    }
+
+    function openDrawer(id) {
+      state.activeArtistId = id;
+      state.activeMediaTab = "ai_video";
+      renderDrawer();
+      const backdrop = document.getElementById("drawerBackdrop");
+      if (backdrop) backdrop.classList.add("open");
+    }
+
+    function closeDrawer() {
+      const backdrop = document.getElementById("drawerBackdrop");
+      if (backdrop) backdrop.classList.remove("open");
+    }
+
+    function buildMediaPayloadText(a, key) {
+      const ms = (a.media_specs || {})[key] || {};
+      if (key === "ai_video") {
+        return `【AI视频分镜 — ${a.name}】\n运镜：${ms.camera_motion || ""}\n布光：${ms.lighting_mood || ""}\n材质动态：${ms.motion_texture || ""}\n节奏：${ms.pacing || ""}\n中文Prompt：${ms.prompt_zh || ""}\nEnglish Prompt：${ms.prompt_en || ""}`;
+      }
+      if (key === "ui_web") {
+        return `/* ${a.name} UI Design Tokens */\n${ms.css_tokens || ""}\n/* 设计规则：${ms.layout_rules || ""} | 动效：${ms.micro_interaction || ""} */`;
+      }
+      if (key === "poster_brand") {
+        return ms.brief_template || "";
+      }
+      if (key === "ai_image") {
+        return `${ms.prompt_zh || ""}\n\n[English]\n${ms.prompt_en || ""}\n\n[Negative Prompt]\n${ms.negative_prompt || ""}`;
+      }
+      return `【空间/工业产品 — ${a.name}】造型语言：${ms.form_language || ""}；材质：${ms.materials || ""}；光影氛围：${ms.lighting_atmosphere || ""}`;
+    }
+
+    function renderMediaSpecBlock(a, key) {
+      const ms = (a.media_specs || {})[key] || {};
+      if (key === "ai_video") {
+        return `
+          <div class="kv-item"><strong>镜头与运镜：</strong><span>${escapeHtml(ms.camera_motion)}</span></div>
+          <div class="kv-item"><strong>布光与色温：</strong><span>${escapeHtml(ms.lighting_mood)}</span></div>
+          <div class="kv-item"><strong>材质与粒子：</strong><span>${escapeHtml(ms.motion_texture)}</span></div>
+          <div class="kv-item"><strong>剪辑节奏：</strong><span>${escapeHtml(ms.pacing)}</span></div>
+          <div class="code-box">${escapeHtml(ms.prompt_zh)}\n\n${escapeHtml(ms.prompt_en)}</div>
+          <div style="margin-top:10px;"><button type="button" class="btn-copy-accent js-copy-media" data-media="${key}">一键复制视频分镜给 AI</button></div>
+        `;
+      }
+      if (key === "ui_web") {
+        return `
+          <div class="kv-item"><strong>美学定位：</strong><span>${escapeHtml(ms.aesthetic_direction)}</span></div>
+          <div class="kv-item"><strong>版式栅格：</strong><span>${escapeHtml(ms.layout_rules)}</span></div>
+          <div class="kv-item"><strong>动效微交互：</strong><span>${escapeHtml(ms.micro_interaction)}</span></div>
+          <div class="kv-item"><strong>适用产品：</strong><span>${escapeHtml(formatList(ms.best_for, "、"))}</span></div>
+          <div class="code-box">${escapeHtml(ms.css_tokens)}</div>
+          <div style="margin-top:10px;"><button type="button" class="btn-copy-accent js-copy-media" data-media="${key}">一键复制 CSS Tokens 给 AI</button></div>
+        `;
+      }
+      if (key === "poster_brand") {
+        return `
+          <div class="kv-item"><strong>版式构图：</strong><span>${escapeHtml(ms.composition)}</span></div>
+          <div class="kv-item"><strong>印后纸张工艺：</strong><span>${escapeHtml(ms.craft_finish)}</span></div>
+          <div class="kv-item"><strong>适配品牌：</strong><span>${escapeHtml(formatList(ms.brand_fit, "、"))}</span></div>
+          <div class="code-box">${escapeHtml(ms.brief_template)}</div>
+          <div style="margin-top:10px;"><button type="button" class="btn-copy-accent js-copy-media" data-media="${key}">一键复制设计 Brief</button></div>
+        `;
+      }
+      if (key === "ai_image") {
+        return `
+          <div class="kv-item"><strong>中文提示词：</strong></div>
+          <div class="code-box">${escapeHtml(ms.prompt_zh)}</div>
+          <div class="kv-item" style="margin-top:10px;"><strong>English Prompt：</strong></div>
+          <div class="code-box">${escapeHtml(ms.prompt_en)}</div>
+          <div class="kv-item" style="margin-top:10px;"><strong>Negative Prompt（必带避坑）：</strong></div>
+          <div class="code-box">${escapeHtml(ms.negative_prompt)}</div>
+          <div style="margin-top:10px;"><button type="button" class="btn-copy-accent js-copy-media" data-media="${key}">一键复制全套生图 Prompt</button></div>
+        `;
+      }
+      return `
+        <div class="kv-item"><strong>造型曲率与体量：</strong><span>${escapeHtml(ms.form_language)}</span></div>
+        <div class="kv-item"><strong>核心材料：</strong><span>${escapeHtml(ms.materials)}</span></div>
+        <div class="kv-item"><strong>光影情绪：</strong><span>${escapeHtml(ms.lighting_atmosphere)}</span></div>
+        <div style="margin-top:10px;"><button type="button" class="btn-copy-accent js-copy-media" data-media="${key}">一键复制空间产品规范</button></div>
+      `;
+    }
+
+    function isWebHosted() {
+      return typeof window !== "undefined" && /^https?:$/i.test(window.location.protocol);
+    }
+
+    function buildGitHubBlobUrl(rel) {
+      const cleanRel = String(rel || "").replace(/^\/+/, "");
+      if (!cleanRel) return "https://github.com/ZBK20260921/design-history-engine";
+      const encodedRel = cleanRel.split("/").map(encodeURIComponent).join("/");
+      let owner = "ZBK20260921";
+      let repo = "design-history-engine";
+      if (typeof window !== "undefined" && window.location) {
+        const hostMatch = String(window.location.hostname || "").match(/^([^.]+)\.github\.io$/i);
+        const pathParts = String(window.location.pathname || "").split("/").filter(Boolean);
+        if (hostMatch && pathParts.length > 0) {
+          owner = hostMatch[1];
+          repo = pathParts[0];
+        }
+      }
+      return `https://github.com/${owner}/${repo}/blob/main/library/${encodedRel}`;
+    }
+
+    function buildObsidianUri(a) {
+      const rel = String(a.markdown_rel_path || "").replace(/\.md$/i, "");
+      if (!rel) return "#";
+      let vault = "";
+      try {
+        vault = (typeof localStorage !== "undefined" && localStorage.getItem("dhe_obsidian_vault")) || "";
+      } catch (_) {}
+      if (vault) {
+        return "obsidian://open?vault=" + encodeURIComponent(vault) +
+          "&file=" + encodeURIComponent(rel);
+      }
+      return "obsidian://open?file=" + encodeURIComponent(rel);
+    }
+
+    function renderDrawer() {
+      const artists = ART_LIBRARY_DATA.artists || [];
+      const a = artists.find(x => x.id === state.activeArtistId);
+      const el = document.getElementById("drawerContent");
+      if (!a || !el) return;
+      const copyInfo = COPY_MAP[a.copyright_level] || COPY_MAP.yellow;
+      const tp = a.typography_pairing || {};
+
+      const paletteHtml = (a.color_palette || []).map(c => `
+        <div class="palette-card" data-hex="${escapeHtml(c.hex)}">
+          <div class="palette-color" style="background:${escapeHtml(c.hex)}"></div>
+          <div class="palette-info">
+            <div class="hex">${escapeHtml(c.hex)} · ${escapeHtml(c.name)}</div>
+            <div class="usage">${escapeHtml(c.role)}：${escapeHtml(c.usage)}</div>
+          </div>
+        </div>
+      `).join("");
+
+      const tabsHtml = MEDIA_TABS.map(t =>
+        `<button type="button" class="media-tab ${state.activeMediaTab === t.key ? "active" : ""}" data-tab="${t.key}">${t.label}</button>`
+      ).join("");
+
+      const mediaHtml = renderMediaSpecBlock(a, state.activeMediaTab);
+
+      const mixesHtml = (a.recommended_mixes || []).map(m => {
+        const partnerObj = artists.find(x => x.name === m.partner);
+        const jumpBtn = partnerObj
+          ? `<button type="button" class="btn-inline-mix js-jump-mix" data-primary="${escapeHtml(a.id)}" data-secondary="${escapeHtml(partnerObj.id)}">一键混搭 →</button>`
+          : "";
+        return `<li><strong>搭档【${escapeHtml(m.partner)}】</strong>（${escapeHtml(m.role_split)}）→ 适用：${escapeHtml(m.use_case)}${jumpBtn}</li>`;
+      }).join("");
+
+      const museumHtml = (a.museum_links || []).map(l =>
+        `<a class="museum-link" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(l.institution)} · ${escapeHtml(l.title)} ↗</a>`
+      ).join("");
+
+      const hosted = isWebHosted();
+      const sourceLinkHref = hosted ? buildGitHubBlobUrl(a.markdown_rel_path) : buildObsidianUri(a);
+      const sourceLinkAttr = hosted ? ' target="_blank" rel="noopener noreferrer"' : "";
+      const sourceLinkText = hosted ? "📄 查看大师深度档案" : "📂 在 Obsidian 中打开原文";
+      const relPathText = `library/${a.markdown_rel_path || ""}`;
+
+      el.innerHTML = `
+        <div class="drawer-top">
+          <div>
+            <h2>${escapeHtml(a.name)} <span style="font-size:15px;color:var(--text-secondary);font-weight:400;">${escapeHtml(a.english_name)}</span></h2>
+            <div class="meta-line" style="margin-top:4px;">${escapeHtml(a.chapter)} · ${escapeHtml(a.movement)} · ${escapeHtml(a.era)} · 正文约 ${a.char_count || "-"} 汉字</div>
+          </div>
+          <button type="button" class="close-btn" id="drawerCloseBtn" title="关闭 (Esc)">✕</button>
+        </div>
+
+        <div class="action-bar">
+          <button type="button" class="btn-copy-accent" id="copySysBtn">一键复制「AI 系统级风格指令」</button>
+          <button type="button" class="btn-copy-accent" id="copyJsonBtn">一键复制「完整 AI Style JSON」</button>
+          <a class="btn-copy-accent" href="${escapeHtml(sourceLinkHref)}"${sourceLinkAttr}>${sourceLinkText}</a>
+          <button type="button" class="btn-ghost" id="copyPathBtn" style="padding:7px 12px;font-size:12.5px;">复制档案相对路径</button>
+        </div>
+
+        <div class="guardrail-box">
+          <span class="copy-badge ${copyInfo.cls}" style="margin-right:8px;">${copyInfo.label}</span>
+          <span style="color:var(--text-secondary);">${escapeHtml(a.copyright_guardrail)}</span>
+        </div>
+
+        <div class="section-block">
+          <h3>考证色板（点击色卡复制 HEX）</h3>
+          <div class="palette-grid">${paletteHtml}</div>
+        </div>
+
+        <div class="section-block">
+          <h3>视觉铁律与字体配对</h3>
+          <ol class="laws-list">${toArray(a.visual_iron_laws).map(l => `<li>${escapeHtml(l)}</li>`).join("")}</ol>
+          <div style="margin-top:10px;font-size:12.5px;color:var(--text-secondary);">
+            <strong>中文字体：</strong>${escapeHtml(formatList(tp.chinese))} &nbsp;|&nbsp;
+            <strong>西文字体：</strong>${escapeHtml(formatList(tp.latin))}
+          </div>
+          ${tp.notes ? `<div style="margin-top:6px;font-size:12px;color:var(--text-muted);">排版补充：${escapeHtml(tp.notes)}</div>` : ""}
+        </div>
+
+        <div class="section-block">
+          <h3>五大媒介实战调用规范</h3>
+          <div class="media-tabs">${tabsHtml}</div>
+          <div id="drawerMediaBody">${mediaHtml}</div>
+        </div>
+
+        <div class="section-block">
+          <h3>廉价感雷区（Anti-Patterns）与推荐混搭</h3>
+          <ul class="laws-list">${toArray(a.anti_patterns).map(x => `<li>⚠️ ${escapeHtml(x)}</li>`).join("")}</ul>
+          <h4 style="margin:12px 0 6px 0;font-size:13px;color:var(--text-primary);">黄金混搭配方</h4>
+          <ul class="laws-list">${mixesHtml}</ul>
+        </div>
+
+        <div class="section-block">
+          <h3>权威博物馆真迹与学术官网入口</h3>
+          <div class="museum-links">${museumHtml}</div>
+        </div>
+      `;
+
+      document.getElementById("drawerCloseBtn").addEventListener("click", closeDrawer);
+      document.getElementById("copySysBtn").addEventListener("click", () => copyText(buildSystemDirective(a), " AI 系统级风格指令"));
+      document.getElementById("copyJsonBtn").addEventListener("click", () => copyText(JSON.stringify(a, null, 2), "完整 AI Style JSON"));
+      document.getElementById("copyPathBtn").addEventListener("click", () => copyText(relPathText, "档案相对路径"));
+
+      el.querySelectorAll(".palette-card").forEach(card => {
+        card.addEventListener("click", () => {
+          const hex = card.getAttribute("data-hex");
+          if (hex) copyText(hex, "色值 " + hex);
+        });
+      });
+
+      el.querySelectorAll(".media-tab").forEach(tabBtn => {
+        tabBtn.addEventListener("click", () => {
+          state.activeMediaTab = tabBtn.getAttribute("data-tab") || "ai_video";
+          renderDrawer();
+        });
+      });
+
+      el.querySelectorAll(".js-copy-media").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const mKey = btn.getAttribute("data-media");
+          const labels = {
+            ai_video: " AI 视频分镜规范",
+            ui_web: " UI Design Tokens",
+            poster_brand: "平面包装 Brief",
+            ai_image: " AI 图像提示词包",
+            spatial_product: "空间产品规范"
+          };
+          copyText(buildMediaPayloadText(a, mKey), labels[mKey] || "媒介规范");
+        });
+      });
+
+      el.querySelectorAll(".js-jump-mix").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const pid = btn.getAttribute("data-primary");
+          const sid = btn.getAttribute("data-secondary");
+          closeDrawer();
+          switchMode("mixer");
+          const pSel = document.getElementById("mixPrimary");
+          const sSel = document.getElementById("mixSecondary");
+          if (pSel && pid) pSel.value = pid;
+          if (sSel && sid) sSel.value = sid;
+          updateMixerOutput();
+        });
+      });
+    }
+
+    function switchMode(mode) {
+      document.querySelectorAll(".mode-tab").forEach(b => {
+        b.classList.toggle("active", b.dataset.mode === mode);
+      });
+      const exp = document.getElementById("exploreSection");
+      const mix = document.getElementById("mixerSection");
+      if (exp) exp.classList.toggle("hidden", mode !== "explore");
+      if (mix) mix.classList.toggle("hidden", mode !== "mixer");
+    }
+
+    function populateGroupedSelect(sel, artists) {
+      if (!sel) return;
+      sel.innerHTML = "";
+      const groups = new Map();
+      artists.forEach(a => {
+        const ch = a.chapter || "未分类";
+        if (!groups.has(ch)) groups.set(ch, []);
+        groups.get(ch).push(a);
+      });
+      Array.from(groups.entries())
+        .sort((a, b) => chapterOrderNum(a[0]) - chapterOrderNum(b[0]))
+        .forEach(pair => {
+          const og = document.createElement("optgroup");
+          og.label = `${pair[0]} (${pair[1].length})`;
+          pair[1].forEach(a => {
+            const opt = new Option(`${a.name} — ${a.movement}`, a.id);
+            og.appendChild(opt);
+          });
+          sel.appendChild(og);
+        });
+    }
+
+    /* 风格混搭器逻辑 */
+    function initMixer() {
+      const artists = ART_LIBRARY_DATA.artists || [];
+      const pSel = document.getElementById("mixPrimary");
+      const sSel = document.getElementById("mixSecondary");
+      populateGroupedSelect(pSel, artists);
+      populateGroupedSelect(sSel, artists);
+      if (artists.length > 1 && sSel) {
+        sSel.value = artists[1].id;
+      }
+
+      ["mixPrimary", "mixSecondary", "mixMedia"].forEach(id => {
+        const node = document.getElementById(id);
+        if (node) node.addEventListener("change", updateMixerOutput);
+      });
+      const topicEl = document.getElementById("mixTopic");
+      if (topicEl) topicEl.addEventListener("input", updateMixerOutput);
+
+      const copyBtn = document.getElementById("copyMixerBtn");
+      if (copyBtn) {
+        copyBtn.addEventListener("click", () => {
+          const out = document.getElementById("mixerOutput");
+          if (out) copyText(out.textContent, "融合 AI Prompt");
+        });
+      }
+
+      const swapBtn = document.getElementById("swapMixBtn");
+      if (swapBtn && pSel && sSel) {
+        swapBtn.addEventListener("click", () => {
+          const tmp = pSel.value;
+          pSel.value = sSel.value;
+          sSel.value = tmp;
+          updateMixerOutput();
+        });
+      }
+
+      const randBtn = document.getElementById("randomMixBtn");
+      if (randBtn && pSel && sSel && artists.length >= 2) {
+        randBtn.addEventListener("click", () => {
+          const i1 = Math.floor(Math.random() * artists.length);
+          let i2 = Math.floor(Math.random() * artists.length);
+          while (i2 === i1) i2 = Math.floor(Math.random() * artists.length);
+          pSel.value = artists[i1].id;
+          sSel.value = artists[i2].id;
+          updateMixerOutput();
+        });
+      }
+
+      updateMixerOutput();
+    }
+
+    function wrapRootCss(rawCss, secondaryName, secondaryColors) {
+      let body = String(rawCss || "").trim();
+      const m = body.match(/^:root\s*\{([\s\S]*)\}\s*$/);
+      if (m) body = m[1].trim();
+      const lines = body ? body.split(/\r?\n/).map(l => "  " + l.trim()).filter(l => l.trim()) : [];
+      if (secondaryName && secondaryColors.length) {
+        lines.push(`  /* 30% 辅大师氛围点睛色 (${secondaryName}) */`);
+        secondaryColors.forEach((c, idx) => {
+          lines.push(`  --mix-accent-${idx + 1}: ${c.hex}; /* ${c.name} */`);
+        });
+      }
+      return `:root {\n${lines.join("\n")}\n}`;
+    }
+
+    function updateMixerOutput() {
+      const artists = ART_LIBRARY_DATA.artists || [];
+      const pSel = document.getElementById("mixPrimary");
+      const sSel = document.getElementById("mixSecondary");
+      const mSel = document.getElementById("mixMedia");
+      const tEl = document.getElementById("mixTopic");
+      if (!artists.length || !pSel || !sSel || !mSel || !tEl) return;
+
+      const p = artists.find(a => a.id === pSel.value) || artists[0];
+      const s = artists.find(a => a.id === sSel.value) || artists[0];
+      if (!p || !s) return;
+
+      const pairLabel = document.getElementById("mixPairLabel");
+      const out = document.getElementById("mixerOutput");
+      if (p.id === s.id) {
+        if (pairLabel) pairLabel.textContent = `${p.name}（相同大师，请换一位搭档）`;
+        if (out) out.textContent = `⚠️ 主大师与辅大师均为「${p.name}」，无需混搭！\n请点击“🎲 随机灵感混搭”或选择另一位不同大师，或者直接返回探索页打开「${p.name}」详情抽屉使用单大师规范。`;
+        return;
+      }
+
+      const mediaKey = mSel.value;
+      const topic = tEl.value.trim() || "原创视觉设计项目";
+      if (pairLabel) pairLabel.textContent = `${p.name} 70% × ${s.name} 30%`;
+
+      const pMedia = (p.media_specs || {})[mediaKey] || {};
+      const sMedia = (s.media_specs || {})[mediaKey] || {};
+      const pColors = (p.color_palette || []).slice(0, 2).map(c => `${c.name}(${c.hex})`).join("、");
+      const sColorObjs = (s.color_palette || []).slice(0, 3);
+      const sColors = sColorObjs.map(c => `${c.name}(${c.hex})`).join("、");
+      const hexCombine = [...(p.color_palette || []).slice(0, 2), ...sColorObjs].map(c => c.hex).join(", ");
+      const tp = p.typography_pairing || {};
+      const topicEn = /[\u4e00-\u9fff]/.test(topic) ? `[Subject concept: "${topic}" — express in English]` : topic;
+
+      let mediaDetail = "";
+      if (mediaKey === "ai_video") {
+        mediaDetail = `1. 镜头与空间骨架（70% ${p.name}）：${pMedia.camera_motion || ""}\n2. 光影与材质氛围（30% ${s.name}）：${sMedia.lighting_mood || ""}；动态粒子参考：${sMedia.motion_texture || ""}\n3. 无原画物象污染融合提示词：\n   - 中文：主题「${topic}」。采用${p.name}的运镜与构图骨架，融入${s.name}的光影与配色（${sColors}），8K电影质感，严格围绕主题展开。\n   - English: ${topicEn}. 70% structural framing and camera choreography in ${p.english_name}'s style, infused with 30% tactile lighting atmosphere and color harmony (${hexCombine}) inspired by ${s.english_name}, 8k cinematic film.`;
+      } else if (mediaKey === "ui_web") {
+        const mergedCss = wrapRootCss(pMedia.css_tokens, s.name, sColorObjs);
+        mediaDetail = `1. 栅格与组件骨架（70% ${p.name}）：${pMedia.layout_rules || ""}\n2. 色彩与情绪氛围（30% ${s.name}）：${sMedia.aesthetic_direction || ""}\n3. 合法可直接复制合并版 CSS Tokens：\n${mergedCss}`;
+      } else if (mediaKey === "poster_brand") {
+        mediaDetail = `1. 版式骨架（70% ${p.name}）：${pMedia.composition || ""}\n2. 印后纸张工艺（30% ${s.name}）：${sMedia.craft_finish || ""}\n3. 字体建议：中文[${formatList(tp.chinese)}] · 西文[${formatList(tp.latin)}]`;
+      } else if (mediaKey === "ai_image") {
+        mediaDetail = `1. 纯净融合生图 Prompt（中文，预留安全留白防乱码）：创作主题「${topic}」。70% 沿用${p.name}的构图几何与视觉铁律，30% 融入${s.name}的配色（${sColors}）与材质肌理，预留干净文字排版负空间，8K超清印刷质感。\n2. 纯英文融合 Prompt（English）：${topicEn}. 70% compositional discipline and geometric structure in the spirit of ${p.english_name}, harmonized with 30% materiality and palette (${hexCombine}) of ${s.english_name}, clean negative space, zero garbled text, 8k.\n3. 合并 Negative Prompt：garbled text, gibberish letters, random chinese characters, watermark, ${pMedia.negative_prompt || ""}, ${sMedia.negative_prompt || ""}`;
+      } else {
+        mediaDetail = `1. 空间体量骨架（70% ${p.name}）：${pMedia.form_language || ""}\n2. 材质与光影情绪（30% ${s.name}）：${sMedia.materials || ""} · ${sMedia.lighting_atmosphere || ""}`;
+      }
+
+      const antiCombined = [...new Set([...toArray(p.anti_patterns), ...toArray(s.anti_patterns)])]
+        .map(x => `- ${x}`).join("\n");
+
+      if (out) {
+        out.textContent =
+`【AI 设计史双大师风格混搭指令】
+■ 创作主题：${topic}
+■ 混搭结构：骨架/运镜/版式主控 70% = ${p.name} (${p.english_name}) | 色彩/材质/光影辅控 30% = ${s.name} (${s.english_name})
+■ 融合色域分配：主骨架支撑色 [${pColors}] + 氛围点睛色 [${sColors}]
+
+【核心视觉铁律融合】
+- 骨架铁律 (${p.name})：${toArray(p.visual_iron_laws).slice(0, 3).join("；")}
+- 肌理铁律 (${s.name})：${toArray(s.visual_iron_laws).slice(0, 2).join("；")}
+
+【目标媒介执行参数】
+${mediaDetail}
+
+【联合避坑雷区（严禁触发）】
+${antiCombined}
+
+【双边版权红线】
+- ${p.name}：${p.copyright_guardrail || ""}
+- ${s.name}：${s.copyright_guardrail || ""}`;
+      }
+    }
+
+    function bindGlobalEvents() {
+      document.querySelectorAll(".mode-tab").forEach(btn => {
+        btn.addEventListener("click", () => switchMode(btn.dataset.mode));
+      });
+
+      const searchInput = document.getElementById("searchInput");
+      if (searchInput) {
+        searchInput.addEventListener("input", e => {
+          state.search = e.target.value;
+          renderCards();
+        });
+      }
+
+      const resetBtn = document.getElementById("resetFiltersBtn");
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => {
+          state.search = "";
+          state.chapter = "all";
+          state.copyright = "all";
+          state.media = "all";
+          state.mood = "all";
+          state.form = "all";
+          if (searchInput) searchInput.value = "";
+          document.querySelectorAll(".filter-panel .chip-list").forEach(list => {
+            list.querySelectorAll(".chip").forEach((c, idx) => c.classList.toggle("active", idx === 0));
+          });
+          renderCards();
+        });
+      }
+
+      const toggleBtn = document.getElementById("toggleTagsBtn");
+      const advPanel = document.getElementById("advancedTagsPanel");
+      if (toggleBtn && advPanel) {
+        toggleBtn.addEventListener("click", () => {
+          state.tagsExpanded = !state.tagsExpanded;
+          advPanel.classList.toggle("hidden", !state.tagsExpanded);
+          toggleBtn.textContent = state.tagsExpanded
+            ? "收起高频情绪 / 造型速筛 ▴"
+            : "展开高频情绪 / 造型速筛（Top 20） ▾";
+        });
+      }
+
+      const grid = document.getElementById("cardsGrid");
+      if (grid) {
+        grid.addEventListener("click", e => {
+          const swatch = e.target.closest(".swatch-item");
+          if (swatch) {
+            e.stopPropagation();
+            const hex = swatch.getAttribute("data-hex");
+            if (hex) copyText(hex, "色值 " + hex);
+            return;
+          }
+          const openBtn = e.target.closest(".js-open-drawer");
+          if (openBtn) {
+            const id = openBtn.getAttribute("data-id");
+            if (id) openDrawer(id);
+            return;
+          }
+          const copyBtn = e.target.closest(".js-copy-directive");
+          if (copyBtn) {
+            const id = copyBtn.getAttribute("data-id");
+            const a = (ART_LIBRARY_DATA.artists || []).find(x => x.id === id);
+            if (a) copyText(buildSystemDirective(a), " AI 系统级风格指令");
+          }
+        });
+      }
+
+      const backdrop = document.getElementById("drawerBackdrop");
+      if (backdrop) {
+        backdrop.addEventListener("click", e => {
+          if (e.target.id === "drawerBackdrop") closeDrawer();
+        });
+      }
+
+      if (typeof document !== "undefined" && document.addEventListener) {
+        document.addEventListener("keydown", e => {
+          if (e.key === "Escape") closeDrawer();
+        });
+      }
+    }
+
+    bindGlobalEvents();
+    initStatsAndFilters();
+    renderCards();
+    initMixer();
+  </script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+{
+  "id": "otto-wagner",
+  "name": "奥托·瓦格纳",
+  "english_name": "Otto Wagner",
+  "aliases": [
+    "瓦格纳",
+    "奥托·华格纳",
+    "Otto Wagner"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "奥地利现代建筑先驱 / 维也纳分离派精神导师",
+  "era": "1841-1918（巅峰转型期 1894-1912）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1918年逝世已逾百年），暴露铝帽铆钉点阵、玻璃钢大厅采光美学及“实用即美”设计体系均可安全商用再创作。",
+  "one_liner": "奥地利现代建筑之父，55岁反叛学院派并著《现代建筑》，提出“不实用的东西绝不可能美”，以铝帽铆钉阵与玻璃钢大厅造就邮政储蓄银行开山丰碑。",
+  "mood_tags": [
+    "现代理性",
+    "银亮通透",
+    "工业优雅",
+    "务实庄严",
+    "先锋秩序"
+  ],
+  "form_tags": [
+    "暴露铝制锚栓点阵",
+    "玻璃钢架透明大厅",
+    "洗练白大理石方格板",
+    "实用即美结构诚实"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "实用即美第一性原理：所有造型与构件先服务工程功能，杜绝假古董柱饰贴皮",
+    "暴露铆钉点阵即装饰：用规律排列的铝帽结构螺栓锚定白石板，直接化作高精度几何矩阵",
+    "白石×拉丝先锋铝银：最早把轻盈银亮的铝材请入大厅与设备雕塑，打破沉闷传统材质",
+    "天顶与地面双重透光：弧形玻璃钢天穹配发光玻璃砖地面，打造清朗洁净的全透光空间",
+    "装饰服务都市实用：即便是早期的釉面砖花卉，也旨在防水抗煤烟并便于整墙冲洗"
+  ],
+  "color_palette": [
+    {
+      "name": "储蓄银行白石",
+      "hex": "#EAE8E3",
+      "role": "主建筑冷白石基",
+      "usage": "用于薄大理石挂板、洁净营业大厅基底与UI清爽底色，占约40%"
+    },
+    {
+      "name": "工业先锋铝银",
+      "hex": "#9EA7B0",
+      "role": "核心金属科技色",
+      "usage": "用于铝帽铆钉阵列、暴露风道雕塑、大门饰条与UI边框"
+    },
+    {
+      "name": "锻铁钢灰",
+      "hex": "#24282C",
+      "role": "工程骨架深色",
+      "usage": "用于钢梁结构、工程标牌字墨与高对比度文本"
+    },
+    {
+      "name": "维也纳铜绿",
+      "hex": "#4F7463",
+      "role": "城铁经典雅绿",
+      "usage": "源自卡尔广场城铁亭涂装，为冷银白空间注入独特文化辨识度"
+    },
+    {
+      "name": "城铁镀金点缀",
+      "hex": "#C5A059",
+      "role": "分离派余韵微金",
+      "usage": "极克制点缀关键徽标与标尺线，中和工业冷感"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪旗黑",
+      "思源黑体",
+      "方正兰亭细黑"
+    ],
+    "latin": [
+      "DIN Next",
+      "Futura",
+      "Akzidenz-Grotesk"
+    ],
+    "notes": "讲究如德奥铁道车站标牌般的清晰秩序、高易读性与等宽工程数字感。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "平稳精准对称广角推镜（Symmetrical Glass-Hall Tracking）衔接微距扫描一排排闪烁铝帽锚栓点阵",
+      "lighting_mood": "5500K 极净玻璃天穹自然日光自顶倾泻，叠加半透明玻璃地砖柔光反射，拉丝铝材呈现洁净高光带",
+      "motion_texture": "拉丝铝银微冷丝缎反光、冷白花岗岩质感、玻璃透光折射，空气绝对洁净无浮躁粒子",
+      "pacing": "高效精准的现代秩序节奏（2.5-4秒/镜），擅用铆钉阵点或建筑对称轴匹配切镜",
+      "prompt_zh": "奥托·瓦格纳维也纳邮政储蓄银行早期现代主义美学分镜，极度通透明亮的中央弧形玻璃钢架天穹大厅，纯粹冷调白色大理石立面规律镶嵌银色铝帽圆形锚栓点阵，暴露在外的优雅拉丝铝制圆柱风道雕塑，脚下半透明磨砂玻璃砖地板折射柔和底光，5500K清澈自然天光倾泻，精确对称轨道平稳推镜，理性、洁净、高技派先驱级的现代金融与工业尊严感。",
+      "prompt_en": "Otto Wagner Postsparkasse early Viennese modernism cinematography, luminous symmetrical central banking hall beneath suspended vaulted steel-and-glass skylight, crisp light marble facade panels anchored by rhythmic grids of brushed aluminum bolt heads, sleek exposed cylindrical aluminum air-blower sculptures, translucent glowing glass-block floor, 5500K pristine natural daylight, steady symmetrical tracking shot, rational high-tech clarity and timeless civic dignity."
+    },
+    "ui_web": {
+      "aesthetic_direction": "高技派铝石点阵 UI：冷调大理石白底、四角带小银色圆点铆钉（Rivets）的Bento面板、玻璃砖半透卡片与铁路标牌字距",
+      "layout_rules": "清晰严格的工程栅格与卡片接缝，以金属铝点锚定模块，禁用重度模糊深黑投影",
+      "micro_interaction": "道岔咬合般干脆迅捷 cubic-bezier(0.2, 0.8, 0.2, 1)，悬停卡片角落银点微亮",
+      "css_tokens": ":root { --bg-stone: #EAE8E3; --bg-panel: #F7F6F2; --ink-steel: #24282C; --ink-alu: #687078; --accent-silver: #9EA7B0; --accent-verdigris: #4F7463; --accent-gold: #C5A059; --border-slab: 1px solid rgba(36, 40, 44, 0.14); --radius-mod: 4px; --ease-func: cubic-bezier(0.2, 0.8, 0.2, 1); }",
+      "best_for": [
+        "高端金融科技与数字银行官网",
+        "航空航天/精密工程企业站",
+        "现代建筑事务所与智能硬件发布页",
+        "工业级效率软件系统"
+      ]
+    },
+    "poster_brand": {
+      "composition": "工程铭牌级网格分块版式，角落排布规律银色圆点铆钉图腾，结合清晰编号与高对比无衬线标语",
+      "craft_finish": "350g 高白光滑重磅卡纸配银箔圆点阵列烫印，外部套印一层半透明硫酸纸腰封模拟玻璃采光感",
+      "brand_fit": [
+        "精密科技硬件与音频器材",
+        "高端实验室护肤品牌",
+        "现代金融与建筑出版物",
+        "极简精品咖啡容器"
+      ],
+      "brief_template": "以奥托·瓦格纳《现代建筑》实用主义语法设计：全版面采用白大理石冷灰与工业拉丝铝银为主基调，禁止无意义花边；以“规律排列的银色金属圆点铆钉”与半透明玻璃层作为识别核心，点缀极少维也纳铜绿与工程标尺线，呈现洁净理性的现代秩序。"
+    },
+    "ai_image": {
+      "prompt_zh": "奥托·瓦格纳《现代建筑》早期维也纳现代主义空间与工业设计，极其洁净理性的奥地利邮政储蓄银行风格，冷白色薄大理石立面由规律排列的银色金属铝帽铆钉点阵清晰固定，头顶是轻盈弧形玻璃钢架采光天穹，地面铺设发散柔和底光的半透明磨砂玻璃砖，大厅陈列着几尊优雅如雕塑的拉丝银铝圆柱形风道设备，点缀极少量的维也纳铜绿钢架与细微镀金边框，5500K通透明快日光，诚实、实用而高贵的工业现代感。",
+      "prompt_en": "In the style of Otto Wagner, early Viennese modernist architecture (Postsparkasse aesthetic), clean light white marble facade slabs visibly secured by rhythmic geometric grids of brushed aluminum bolt heads, luminous suspended arched steel-and-glass skylight, translucent glowing glass-block floor, sculptural exposed cylindrical brushed aluminum heating blowers, minimal touches of Vienna verdigris green and subtle gold trim, crisp 5500K natural illumination, functional honesty and civic clarity.",
+      "negative_prompt": "heavy baroque stone carvings, fake classical Greek columns, messy chaotic curves, dark muddy dungeon lighting, bright neon rainbow, rusted dirty industrial junk"
+    },
+    "spatial_product": {
+      "form_language": "精工打磨连接节点与金属紧固件并公开暴露其节奏，建筑与器物表面清爽易洁、结构透明",
+      "materials": "白色薄大理石/岩板、CNC精铣拉丝阳极氧化铝材与圆形铝帽紧固件、维也纳铜绿涂装钢架、高透压花玻璃地面",
+      "lighting_atmosphere": "洁净明亮的城市公共殿堂与顶级智能展厅光感，上下空间通过透明玻璃顶棚与地砖全通透对话"
+    }
+  },
+  "anti_patterns": [
+    "误做成生锈肮脏的重工业废墟风（瓦格纳追求极致的现代城市洁净与光亮）",
+    "给结构重新贴上假古典柱头和繁琐石膏卷草",
+    "把暴露铆钉画得杂乱大小不一失去秩序律动"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "勒内·拉利克",
+      "role_split": "瓦格纳控白石铝点阵与钢架结构 70% / 拉利克控磨砂乳白蛋白石玻璃质感 30%",
+      "use_case": "超顶级精密科技硬件与未来金融空间大片"
+    },
+    {
+      "partner": "亨利·凡·德·威尔德",
+      "role_split": "瓦格纳控实用工程骨架与铆钉秩序 70% / 凡·德·威尔德控流线动态曲线 30%",
+      "use_case": "现代高速交通工具、工业产品与旗舰展厅"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "维也纳博物馆卡尔广场奥托·瓦格纳馆",
+      "institution": "Wien Museum",
+      "url": "https://www.wienmuseum.at"
+    },
+    {
+      "title": "维也纳 MAK 应用艺术博物馆瓦格纳档案",
+      "institution": "MAK Vienna",
+      "url": "https://www.mak.at"
+    },
+    {
+      "title": "维也纳官方邮政储蓄银行导览",
+      "institution": "Wien.info",
+      "url": "https://www.wien.info"
+    }
+  ],
+  "char_count": 5872,
+  "markdown_rel_path": "艺术家/03-新艺术运动/奥托·瓦格纳.md"
+}

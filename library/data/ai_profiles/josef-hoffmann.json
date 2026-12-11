@@ -1,0 +1,169 @@
+{
+  "id": "josef-hoffmann",
+  "name": "约瑟夫·霍夫曼",
+  "english_name": "Josef Hoffmann",
+  "aliases": [
+    "霍夫曼",
+    "方形霍夫曼",
+    "Quadratl-Hoffmann",
+    "Josef Hoffmann"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "维也纳分离派 / 维也纳工坊（Wiener Werkstätte）",
+  "era": "1870-1956（巅峰期 1903-1920）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "谨慎衍生（1956年逝世已满70年，平面方形网格、青铜包边建筑语言与穿孔网格语法可自由商用；实体家具开发应基于其模数理念做原创，避免1:1复刻仍在授权销售的Kubus等经典单品外观）。",
+  "one_liner": "被誉为“方形霍夫曼”的维也纳工坊创始人，用1:1正方形网格、黑白棋盘格与青铜包边白大理石方体，把新艺术推向精密奢华的现代几何主义。",
+  "mood_tags": [
+    "精密秩序",
+    "冷峻奢华",
+    "黑白理智",
+    "贵族工艺",
+    "现代前卫"
+  ],
+  "form_tags": [
+    "正方形格网 Gitterwerk",
+    "黑白棋盘方格",
+    "青铜包边大理石方体",
+    "垂直与直角秩序"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "1:1正方形母题宇宙（Quadratl-Hoffmann）：建筑石缝、冲压孔洞到排版单元皆服从严格正方形模数",
+    "极高对比黑白秩序：善用维也纳漆黑与挪威大理石白的黑白棋盘格及平行线阵拉出高冷理智感",
+    "青铜细线棱角包边：在纯白几何体转折棱角镶嵌细氧化青铜条，把极简做成高定珠宝质感",
+    "穿孔金属方格（Gitterwerk）：将实心金属冲压出整齐方孔网眼，令器物轻盈透光并产生几何阴影",
+    "少而精的手工现代主义：严控材质高级感与比例精准度，拒绝无序曲线与廉价圆角"
+  ],
+  "color_palette": [
+    {
+      "name": "维也纳漆黑",
+      "hex": "#141414",
+      "role": "结构骨架黑",
+      "usage": "用于黑乌木家具、棋盘方格、UI线框与锐利正文字墨，占约35%"
+    },
+    {
+      "name": "挪威白大理石",
+      "hex": "#F5F3EE",
+      "role": "大面积极简白",
+      "usage": "用于建筑立面、白漆冲压金属与高呼吸感留白底色，占约35%"
+    },
+    {
+      "name": "氧化青铜线",
+      "hex": "#9A8258",
+      "role": "高定包边金",
+      "usage": "用于白立方体棱角滚边、节点细线与UI边框激活点缀，极其显贵"
+    },
+    {
+      "name": "穿孔纯银灰",
+      "hex": "#B8BEC4",
+      "role": "金属工艺辅色",
+      "usage": "用于银质餐具高光与金属网眼过渡质感"
+    },
+    {
+      "name": "孔雀暗石绿",
+      "hex": "#2B3A35",
+      "role": "珍贵石材重音",
+      "usage": "极克制点缀于局部大理石纹理或织物内衬"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪旗黑",
+      "方正兰亭黑",
+      "横平竖直现代方正黑体"
+    ],
+    "latin": [
+      "Futura",
+      "Montserrat",
+      "Avenir Next"
+    ],
+    "notes": "字形需方正紧凑、直角干脆，常与细小方框边界或等距方格装饰元素对齐排版。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "机械精密级正交匀速平移（Precision Orthogonal Dolly）与90度绝对垂直俯拍方格构图，绝不晃动",
+      "lighting_mood": "5000K 明快干净建筑日光穿过穿孔金属方格网（Gitterwerk），在白大理石面上投射整齐跳跃的正方形光影阵",
+      "motion_texture": "挪威白大理石温润微光、氧化青铜包边金属冷光，以及双层穿孔方格错动产生的光学网格韵律",
+      "pacing": "精密腕表节拍器式卡点节奏（1.5-3秒/镜），适配黑白棋盘格擦除或方框匹配缩放转场",
+      "prompt_zh": "维也纳工坊约瑟夫·霍夫曼“方形现代主义”美学分镜，纯净挪威白色大理石立方体建筑空间，所有方体棱角以极细氧化青铜条精准包边锁定（斯托克莱宫质感），室内呈现严格1:1黑白棋盘格拼花与穿孔白漆金属方格网格（Gitterwerk），5000K明快硬光穿过方格筛网在白石表面投出整齐跳跃的正方形几何光影阵，机械精密级正交匀速推镜，冷峻高奢现代主义贵族气场。",
+      "prompt_en": "Josef Hoffmann Wiener Werkstatte geometric modernism cinematography, pure white Norwegian marble cubic architecture precisely edged with fine oxidized bronze trim (Palais Stoclet aesthetic), crisp black-and-white checkerboard proportions and perforated gitterwerk white metal lattice screens, 5000K crisp architectural daylight casting rhythmic square grid shadows across stone surfaces, precision orthogonal slider dolly shot, austere high-luxury modernism."
+    },
+    "ui_web": {
+      "aesthetic_direction": "高奢方形 Bento 秩序 UI：纯洁大理石白底、严格 0px 直角 1:1 模块栅格、1px 黑线与悬停激活氧化青铜包边",
+      "layout_rules": "全部组件严守 0px 圆角与严格正方形模数比例，用细线网格和微弱方孔点阵取代模糊阴影",
+      "micro_interaction": "无弹性精准阻尼收敛 cubic-bezier(0.16, 1, 0.3, 1)，悬停卡片边框平滑切换为氧化青铜金",
+      "css_tokens": ":root { --bg-marble: #F5F3EE; --bg-pure: #FFFFFF; --ink-lacquer: #141414; --ink-silver: #5C6268; --accent-bronze: #9A8258; --accent-mesh: #B8BEC4; --border-grid: 1px solid #141414; --border-bronze: 1.5px solid #9A8258; --radius-quadratl: 0px; --ease-precision: cubic-bezier(0.16, 1, 0.3, 1); }",
+      "best_for": [
+        "顶级精密腕表与机械硬件官网",
+        "奢华极简建筑与酒店品牌站",
+        "高奢箱包/珠宝 Bento 展陈页",
+        "专业设计系统与作品集"
+      ]
+    },
+    "poster_brand": {
+      "composition": "1:1 正方形绝对模数构图，边缘走极细青铜或黑线边框，局部镶嵌秩序感黑白小棋盘格带，中心极大呼吸留白",
+      "craft_finish": "400g+ 雪花白或漆黑硬卡，核心采用“棱角极细古铜烫金包边 + 局部方形激光穿孔镂空透出内衬色”",
+      "brand_fit": [
+        "精密腕表与高端男士护肤",
+        "高奢建筑香氛与几何餐具",
+        "精品黑巧/咖啡礼盒",
+        "设计双年展主视觉"
+      ],
+      "brief_template": "以方形霍夫曼维也纳工坊美学设计视觉：全屏严守正方形模数与0圆角直角秩序，主色用挪威白、漆黑与氧化青铜细线，局部运用穿孔方格网眼或精细黑白棋盘带作为品牌记忆符号，杜绝弯曲花草，工艺主打盒子棱角古铜包边与方形激光穿孔透层。"
+    },
+    "ai_image": {
+      "prompt_zh": "约瑟夫·霍夫曼维也纳工坊现代主义几何美学设计，严格遵循“方形霍夫曼”1:1正方形模数秩序，纯净挪威白色大理石立方体空间与棱角处极细氧化青铜线包边装饰（斯托克莱宫美学），标志性的黑白棋盘方格纹样与精密穿孔白漆金属方格筛网器皿（Gitterwerk），极简、冷静、绝无植物缠绕曲线，明快建筑自然光穿透方孔格栅投射整齐正方形光影阵，贵族高奢极简质感。",
+      "prompt_en": "In the style of Josef Hoffmann, Wiener Werkstatte geometric modernism, strict Quadratl-Hoffmann 1:1 square grid order, pure white Norwegian marble cubic architecture neatly trimmed with fine oxidized bronze edge bindings (Palais Stoclet aesthetic), crisp black-and-white checkerboard motifs and perforated gitterwerk white metal latticework, austere architectural precision devoid of organic floral curls, crisp daylight casting rhythmic square shadow patterns.",
+      "negative_prompt": "flowing organic vines, baroque scrollwork, round bubbly shapes, messy chaotic brushstrokes, colorful rainbow gradient, cheap distressed rustic wood, soft blurry shadows"
+    },
+    "spatial_product": {
+      "form_language": "正交立方体模块拼接、网格穿孔金属壳体及转角青铜细线包边结构",
+      "materials": "挪威白大理石拼酸化青铜嵌条、高光烤漆乌木、白漆冲压穿孔薄钢/铝板、方形格纹缝线黑牛皮",
+      "lighting_atmosphere": "冷静高贵的美术馆与顶奢旗舰店光影，利用穿孔金属灯罩在白墙投出秩序方格斑影"
+    }
+  },
+  "anti_patterns": [
+    "把黑白棋盘格铺满全屏导致视觉眩晕像快餐店地面（必须控制比例并配白空间与青铜线）",
+    "混入弯曲植物蔓藤或柔和大圆角，彻底破坏“方形霍夫曼”直觉秩序",
+    "省略棱角金属包边导致纯白立方体显得像廉价普通白纸盒"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "古斯塔夫·克里姆特",
+      "role_split": "霍夫曼控1:1黑白方格与白大理石骨架 70% / 克里姆特控局部真金箔饰带爆点 30%",
+      "use_case": "斯托克莱宫式顶奢品牌包装、高定暗黑黄金官网与视频"
+    },
+    {
+      "partner": "阿尔丰斯·穆夏",
+      "role_split": "霍夫曼控现代方格秩序与留白 70% / 穆夏控柔粉曲线与中心柔和插画 30%",
+      "use_case": "既不杂乱老土又极具浪漫诗意的现代国潮/新中式包装"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "维也纳应用艺术博物馆 MAK 霍夫曼特藏",
+      "institution": "MAK Vienna",
+      "url": "https://www.mak.at"
+    },
+    {
+      "title": "MoMA 霍夫曼与维也纳工坊档案",
+      "institution": "MoMA",
+      "url": "https://www.moma.org"
+    },
+    {
+      "title": "UNESCO 布鲁塞尔斯托克莱宫档案",
+      "institution": "UNESCO World Heritage",
+      "url": "https://whc.unesco.org"
+    }
+  ],
+  "char_count": 5635,
+  "markdown_rel_path": "艺术家/03-新艺术运动/约瑟夫·霍夫曼.md"
+}

@@ -1,0 +1,169 @@
+{
+  "id": "victor-papanek",
+  "name": "维克多·帕帕奈克",
+  "english_name": "Victor Papanek",
+  "aliases": [
+    "Victor Joseph Papanek",
+    "《为真实的世界设计》作者",
+    "可持续设计与社会设计鼻祖",
+    "绿色生态设计先驱"
+  ],
+  "tier": "S",
+  "chapter": "第11章 当代与可持续数字设计",
+  "movement": "可持续设计 / 生态设计与仿生学 / 社会负责任设计 (Social Design)",
+  "era": "1923–1998（活跃期 1950–1998）",
+  "copyright_level": "red",
+  "copyright_guardrail": "维克多·帕帕奈克于1998年逝世（保护至2068年），Victor J. Papanek Foundation严格受保护。严禁1:1复刻《为真实的世界设计》《游牧家具》原始插图封面与蜡烛锡罐收音机具体原型，严禁使用基金会商标；仅抽象调用免胶游牧组装逻辑、未漂白再生材料质感、仿生省料结构与环保图解美学。",
+  "one_liner": "痛斥工业“计划报废”与消费主义废品文化，主张用最低耗能再生材质、DIY 开源构架与仿生智慧为真实人类和地球造物。",
+  "mood_tags": [
+    "生态质朴",
+    "人文关怀",
+    "实用真诚",
+    "可循环再生",
+    "粗砺草根"
+  ],
+  "form_tags": [
+    "免胶可拆解组装",
+    "再生牛皮纸与废料再造",
+    "自然仿生轻量化骨骼",
+    "DIY 矢量说明书图解",
+    "极简低耗实用原型"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "反计划报废与零胶粘闭合循环：采用单材质再生纤维与卡扣/木楔互锁结构，杜绝多种难分离塑料胶粘拼死",
+    "为真实多数人与边缘者设计：强调极高辨识度的适老防滑握持形态、无障碍图文标注及低维修门槛",
+    "自然仿生效率与开源图解表达：学习生物省料结构（蜂窝/肋骨），结合诚实透明的零废料嵌套排料与爆炸装配线稿"
+  ],
+  "color_palette": [
+    {
+      "name": "生态循环森林绿",
+      "hex": "#3A5F41",
+      "role": "核心生态主色",
+      "usage": "真实沉稳的叶绿素森林绿，用于主标识与生态责任视觉主体"
+    },
+    {
+      "name": "再生瓦楞原木纸棕",
+      "hex": "#C4A47C",
+      "role": "材质本真基色",
+      "usage": "未漂白牛皮卡纸、菌丝体与天然再生木浆结构主色调"
+    },
+    {
+      "name": "社会设计警示陶橙",
+      "hex": "#D96B27",
+      "role": "修理焦点标识",
+      "usage": "明确标注‘可拆卡扣点、维修入口与防滑操作抓手’的清晰警示橙"
+    },
+    {
+      "name": "再生粗糙新闻纸白",
+      "hex": "#EFECE4",
+      "role": "低能耗阅读底色",
+      "usage": "保留粗糙纸纤维斑点、减少化学漂白的温润低碳白基底"
+    },
+    {
+      "name": "油墨实用深炭灰",
+      "hex": "#2B302C",
+      "role": "环保植物油墨色",
+      "usage": "如大豆油墨印出的高可读暗炭绿灰文字与清晰工程拆解线稿"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Regular/Medium",
+      "阿里巴巴普惠体",
+      "笔画利落便于低视力与长者无障碍阅读"
+    ],
+    "latin": [
+      "Atkinson Hyperlegible（无障碍高识别字形）",
+      "Univers",
+      "IBM Plex Mono"
+    ],
+    "notes": "用透明直观的拆解序号表、材料回收标签及比例尺清晰陈述，杜绝华丽伪修辞"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "干净平铺桌面 90 度俯拍平铺摄影（Flat-lay Knolling）转入顺畅定格免胶卡扣拼装延时",
+      "lighting_mood": "明亮真诚的工作室高窗自然散射日光，呈现未修饰纸木纤维质感的真实纪录片氛围",
+      "motion_texture": "再生卡纸折耳咔哒咬合锁紧、木材卡榫零废料展开套合、双色植物油墨手绘拆解线动态生长",
+      "pacing": "务实明快的四拍工具节奏：拆分 → 互锁 → 修复 → 压平归还循环",
+      "prompt_zh": "可持续生态设计与游牧 DIY 工艺纪录短片，干净的俯拍 90 度工作台平铺定格拼装。未漂白粗糙再生牛皮纸与轻质桦木板裁切件呈零废料嵌套摆放，印有大豆油墨炭灰拆解线与醒目陶橙色卡扣箭头，一双工匠手不用一滴胶水与铁钉，靠精密折耳插槽咔哒咬合组装成一座仿生蜂窝网格小凳又顺畅拆平归位。真实自然窗户日光，4K 写实质感。",
+      "prompt_en": "Sustainable eco-design documentary film, overhead flat-lay knolling into clean stop-motion assembly. Unbleached recycled kraft sheets and birch plywood parts arranged with zero-waste nesting, printed with soy-ink charcoal guidelines and terracotta-orange glue-free tab markers. Hands assemble a lightweight bionic honeycomb stool without nails or glue and fold it flat again under natural workshop window daylight, 4k photorealistic."
+    },
+    "ui_web": {
+      "aesthetic_direction": "绿色低碳低耗能可读网页（Low-Carbon Accessible UI）：精简资源体积与重型耗电脚本，采用超高无障碍识读字体与再生纸色调",
+      "layout_rules": "外露虚线参考栅格、直白开源手册式双栏或模块卡，底部透明展示页面碳排估算与无障碍切换开关",
+      "micro_interaction": "省电克制动效：仅保留清晰折耳卡扣展开切换与高对比度适老视觉辅助一键放大响应",
+      "css_tokens": "--vp-newsprint-white: #EFECE4; --vp-kraft-brown: #C4A47C; --vp-forest-green: #3A5F41; --vp-terracotta-orange: #D96B27; --vp-soy-charcoal: #2B302C; --vp-font-accessible: 'Atkinson Hyperlegible', 'Source Han Sans CN', sans-serif;",
+      "best_for": [
+        "公益社会创新与环保机构网站",
+        "二手循环与自助维修开源社区",
+        "无障碍适老化公共服务界面",
+        "低碳 ESG 可持续消费品牌官网"
+      ]
+    },
+    "poster_brand": {
+      "composition": "把整张海报或外盒设计成可剪裁折成收纳物的‘二次生命展开图’，标注清晰剪裁虚线、比例尺与爆炸组装示图",
+      "craft_finish": "100% 未漂白消费后再生纸/农业秸秆纸板，禁止塑料覆膜、烫金与热熔胶；采用大豆油墨双色（森林绿+陶橙）印刷加异形折耳纯结构自锁",
+      "brand_fit": [
+        "零废弃有机固体洗护",
+        "模块化可自行更换零件日用品",
+        "公平贸易生态食材",
+        "儿童及环保科普出版"
+      ],
+      "brief_template": "为[品牌/产品]创作可持续循环包装（严禁复制《为真实的世界设计》或《游牧家具》原始插画及锡罐收音机外观）：选用 100% 未漂白再生单材质瓦楞纸（零覆膜零胶水），依托折耳互锁结构闭合，仅印制大豆油墨森林绿与陶橙双色免工具维修拆解指南及废弃盒身二次DIY裁剪虚线。"
+    },
+    "ai_image": {
+      "prompt_zh": "可持续生态设计与仿生工程静物摄影，工坊窗边柔和自然散射日光下，一件全新原创设计的模块化可徒手拆修日常助老辅助器具或游牧折纸折叠露营灯，采用原生竹纤维生物塑料与轻量化仿生蜂窝骨架结构搭配未漂白瓦楞再生件，可拆维修部位与大颗粒防滑抓手点缀醒目陶橙警示标注，旁置双色（森林绿+深炭灰）大豆油墨印刷再生纸爆炸装配说明书，真诚质朴写实人文质感 8K。",
+      "prompt_en": "Sustainable eco-design editorial photography under natural workshop window light, an original modular tool-free repairable assistive tool or nomadic collapsible lantern crafted from bamboo bio-composite, lightweight bionic honeycomb truss geometry, and unbleached recycled kraft tabs. Detachable parts and textured ergonomic grips accented in clear terracotta-orange markers with zero chrome or glue, resting beside a two-color soy-ink recycled newsprint assembly schematic in forest green and charcoal, 8k.",
+      "negative_prompt": "Design for the Real World cover, Nomadic Furniture illustrations, tin can radio, Papanek Foundation logo, glossy chrome plating, neon cyberpunk, dark luxury mood, gold foil stamping, wasteful glossy plastic blister pack"
+    },
+    "spatial_product": {
+      "form_language": "摒弃一次性木工特装与建筑垃圾，空间全面采用可重复拆卸再生的标准高强纸管桁架、插接木托盘及麻绳张拉织物；器物主动将可拆卡扣放于正面方便维修",
+      "materials": "100% 消费后再生高强纸管与瓦楞板、本地未重漆实木及 OSB 板、菌丝体缓冲材料、生麻绳与植物基可降解竹纤维复合材料",
+      "lighting_atmosphere": "最大限度借用开窗自然天光与自然通风，仅在核心动手桌面配置高能效局部中性护眼工作照明"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻《为真实的世界设计》《游牧家具》原始手绘线稿封面及 9 美分蜡烛锡罐收音机具体造型",
+    "严禁沦为只换牛皮纸包装、内部依然难以拆修或一次报废的商业“漂绿（Greenwashing）”假环保",
+    "严禁以节能为借口做出结构松垮、粗糙刮手、根本无法耐用满足真实生活需求的劣质残次品",
+    "严禁混用奢华电镀亮铬、塑料覆膜烫金与高耗能暗调霓虹光效"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "柳宗理",
+      "role_split": "帕帕奈克定生态循环单材质与可维修拆解伦理；柳宗理赋予适老防滑把手无比温和顺手的手捏石膏流线触感",
+      "use_case": "普惠适老化日用厨房器具、高耐用度无障碍生活工具系列"
+    },
+    {
+      "partner": "威廉·莫里斯",
+      "role_split": "帕帕奈克提供现代零废料嵌套结构与循环科学；莫里斯注入本地手工艺尊严与朴素植物手工印刷温度",
+      "use_case": "在地生态文旅伴手礼包装、社区生态市集与非遗环保联名展"
+    },
+    {
+      "partner": "唐·诺曼",
+      "role_split": "帕帕奈克负责社会公平与生态零浪费材料骨架；唐·诺曼负责极端清晰零误解的无障碍意符与自然映射交互界面",
+      "use_case": "智慧公益急救装置、全龄段无障碍城市公共设施导视与界面"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Victor J. Papanek Foundation 官方思想与文献档案馆",
+      "institution": "University of Applied Arts Vienna",
+      "url": "https://papanek.org/"
+    },
+    {
+      "title": "MoMA Collection — Ecological & Social Design",
+      "institution": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 5266,
+  "markdown_rel_path": "艺术家/11-当代与可持续数字设计/维克多·帕帕奈克.md"
+}

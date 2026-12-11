@@ -1,0 +1,169 @@
+{
+  "id": "frank-gehry",
+  "name": "弗兰克·盖里",
+  "english_name": "Frank Gehry",
+  "aliases": [
+    "Frank Owen Gehry",
+    "Ephraim Owen Goldberg",
+    "解构主义建筑大师",
+    "揉皱纸片雕塑家"
+  ],
+  "tier": "S",
+  "chapter": "第10章 后现代主义与多元化设计",
+  "movement": "解构主义 / 非线性雕塑建筑 / 数字曲面先锋",
+  "era": "1929–2025（活跃期 1972–2025）",
+  "copyright_level": "red",
+  "copyright_guardrail": "弗兰克·盖里于2025年逝世（保护至2095年），Gehry Partners及Vitra家具版权严格受保护。严禁1:1复刻毕尔巴鄂古根海姆、迪士尼音乐厅、维特拉博物馆、阿布扎比古根海姆或Wiggle椅等既有造型的完整轮廓；仅抽象调用揉皱纸团、风帆金属花瓣碰撞、微皱钛金属光泽与叠加瓦楞纸切面美学。",
+  "one_liner": "以揉皱牛皮纸团、鱼跃动势与航空曲面算法彻底粉碎直角方盒，让钛金属与叠加瓦楞纸如落日船帆般自由翻卷。",
+  "mood_tags": [
+    "狂放动态",
+    "金属流动",
+    "雕塑戏剧",
+    "先锋反叛",
+    "落日流光"
+  ],
+  "form_tags": [
+    "揉皱纸团曲面",
+    "钛金属鱼鳞幕墙",
+    "非正交体块碰撞",
+    "鼓风金属船帆",
+    "叠加瓦楞纸切面"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "反直角非线性碰撞：抛弃水平屋檐与垂直墙面，通过多个斜角、揉皱弧面片层在半空错落挤压产生狂放动势",
+    "鱼鳞钛金属微皱炼金术：0.4mm级微凹凸金属薄片在光照角度变化时，呈现从冷银幻化成落日香槟金的丝缎流光",
+    "手工暖材质对冲冷金属：内部或产品层面引入多层压合瓦楞纸截面与暖色冷杉木曲面，平衡外部钢铁张力"
+  ],
+  "color_palette": [
+    {
+      "name": "毕尔巴鄂钛金银",
+      "hex": "#C5CCD4",
+      "role": "主导基调色",
+      "usage": "钛金属鱼鳞薄板与拉丝不锈钢的冷银质感主基底"
+    },
+    {
+      "name": "落日钛金属香槟金",
+      "hex": "#D8B88C",
+      "role": "情绪光感色",
+      "usage": "斜阳打在弧形金属褶皱上爆发出的丝缎般暖香槟金高光"
+    },
+    {
+      "name": "瓦楞纸板原牛皮",
+      "hex": "#C19A6B",
+      "role": "手工雕塑色",
+      "usage": "草模纸壳、叠层瓦楞家具剖面与道格拉斯冷杉木质感"
+    },
+    {
+      "name": "扭曲阴影深铁灰",
+      "hex": "#2C3238",
+      "role": "体块深壑色",
+      "usage": "金属花瓣折叠夹缝处的锐利深暗投影与线条分隔"
+    },
+    {
+      "name": "洛杉矶碧空晴蓝",
+      "hex": "#6EA6D1",
+      "role": "环境衬托色",
+      "usage": "纯净晴空与斜切采光玻璃上的天色倒影点缀"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪旗黑（65S/85S）",
+      "思源宋体 Heavy",
+      "辅以手写碳素笔草图线条"
+    ],
+    "latin": [
+      "Akzidenz-Grotesk Bold",
+      "Futura Display",
+      "Neue Haas Grotesk"
+    ],
+    "notes": "打破正交排版网格，让字体切片沿着对角线斜插、彼此遮挡边缘或顺随弧面轨迹流动"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "贴着翻卷的金属船帆弧面高速曲线俯冲飞掠（Sweeping Curved Flyby），配合手揉纸团向真金属爆发的视觉匹配转场",
+      "lighting_mood": "延时日光快速扫过起伏曲面，冷钛金属银在数秒内转为闪烁落日余晖的暖香槟金与深邃斜影",
+      "motion_texture": "数万块微皱金属鱼鳞瓦片接力亮起的流光效应，硬纸叠片如折纸花瓣般机械错层展开",
+      "pacing": "快速动态飞行穿插夹缝定格，充满交响乐高潮般的雕塑重力",
+      "prompt_zh": "电影级解构主义视觉奇观，广角动态航拍全新虚构的先锋艺术中心，多片如鼓风船帆与揉皱纸片般翻卷的银色钛金属大弧面高速碰撞交错，零直角边界。微凹凸金属鱼鳞瓦片在斜阳扫过下由冷银渐变为璀璨暖香槟金，在折缝中切出锐利深灰投影，配以蔚蓝晴空倒影，8K 超写实电影质感。",
+      "prompt_en": "Cinematic deconstructivist architectural marvel, sweeping curved aerial flyby over an original sculptural pavilion composed of colliding non-orthogonal glass volumes and crumpled-paper-like billowing titanium metal sails. Subtly rippled titanium shingles shimmer from cool silver to warm champagne gold under golden-hour sun with stark iron-grey folded crevices, 8k photorealistic architectural cinematography."
+    },
+    "ui_web": {
+      "aesthetic_direction": "解构折纸片与液态金属网页：放弃工整方正卡片矩阵，利用对角线切片与各向异性微皱金属流光构建动态 Z 轴景深",
+      "layout_rules": "不对称斜切网格（Diagonal Split Grid）与错层叠压金属卡片，导航节点沿贝塞尔自由流线布置",
+      "micro_interaction": "悬停引发金属片高光角度物理偏移与微倾展开，转场伴有切片层叠弹性滑出效果",
+      "css_tokens": "--fg-titanium-silver: #C5CCD4; --fg-champagne-gold: #D8B88C; --fg-cardboard-kraft: #C19A6B; --fg-crevice-charcoal: #2C3238; --fg-font-display: 'Akzidenz-Grotesk', 'Futura', 'Source Han Sans CN', sans-serif;",
+      "best_for": [
+        "当代数字艺术馆官网",
+        "先锋设计创意工作室作品集",
+        "豪华合成器与音律实验主页",
+        "建筑文化节发布站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "平面版式构成三维揉皱折纸矩阵，拉丝银与香槟金斜切色块互相撕裂交叠，主体文字嵌于折缝阴影之内",
+      "craft_finish": "拉丝银金属卡纸搭配异形多折痕模切，展开呈花瓣交错状，包装切口露出一圈叠层高克重牛皮瓦楞纸断面",
+      "brand_fit": [
+        "先锋限量小众香水",
+        "黑胶交响乐典藏礼盒",
+        "独立设计家具品牌画册",
+        "潮玩雕塑包装"
+      ],
+      "brief_template": "为[品牌/产品]打造抽象解构主义包装（严禁复制任何既有知名地标造型）：采用多面非正交斜折拉丝银与香槟金卡盒，边缘刻意显露密集叠加瓦楞牛皮纸切面纹理，搭配随性手绘自由曲线腰封。"
+    },
+    "ai_image": {
+      "prompt_zh": "解构主义非线性雕塑美学，全新概念艺术场馆，大片自由翻卷如鼓起船帆般的微皱钛金属薄片与斜切玻璃块体剧烈碰撞组合，正午斜阳照射下冷银表皮泛出绚丽香槟金丝缎反光，折缝深邃铁灰，前景摆有数十层密集叠加切割牛皮瓦楞纸工艺构成的流畅流线展台，超高清建筑雕塑摄影 8K。",
+      "prompt_en": "Deconstructivist nonlinear sculptural design, an original contemporary pavilion built from colliding skewed glass prisms and billowing crumpled-paper titanium metal sails. Rippled titanium shingles catch sunset light shifting from cool silver to warm champagne gold with crisp deep iron-grey shadows. Foreground displays an original sculptural bench of densely stacked striated corrugated kraft cardboard layers, photorealistic, 8k.",
+      "negative_prompt": "Guggenheim Bilbao, Walt Disney Concert Hall, Vitra Design Museum, Guggenheim Abu Dhabi, Dancing House, Wiggle Side Chair, symmetrical grid box, cheap glossy foil, rusty scrap, blurry edges"
+    },
+    "spatial_product": {
+      "form_language": "空间由互不平行的悬垂曲线金属网与铝塑帆面斜插围合；家具单品由数十层精切牛皮瓦楞纸或弯曲多层桦木胶合板构筑出波浪状剖面肌理",
+      "materials": "微压纹亚光钛锌/铝单板、叠层牛皮瓦楞纸板、弯曲道格拉斯冷杉吸音板、无框斜撑超白钢化玻璃",
+      "lighting_atmosphere": "由曲片夹缝底部向上投射的强聚光洗墙光，激发出钛金属微皱表面如水波涌动般的渐进漫反射光晕"
+    }
+  },
+  "anti_patterns": [
+    "严禁 1:1 复刻毕尔巴鄂古根海姆、迪士尼音乐厅、维特拉博物馆、阿布扎比古根海姆或 Wiggle Side Chair 轮廓",
+    "严禁画成毫无尺度与结构骨感的揉碎废锡箔纸垃圾球",
+    "严禁使用均匀僵硬的塑料镀铬死镜面，失去了微皱金属特有的丝缎光泽",
+    "严禁在室内与工业品中完全省略木质或叠层纸板的温润手感平衡"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "密斯·凡·德·罗",
+      "role_split": "密斯定冷静通透的深铁灰钢框玻璃基座；盖里在上方冲出非线性爆裂钛金属船帆穹顶",
+      "use_case": "超级科技研发总部、博物馆现代加建扩建视觉设计"
+    },
+    {
+      "partner": "野口勇",
+      "role_split": "盖里定金属波浪动势外壳；野口勇定内部和纸柔光灯、枯山水石景与静谧平衡重力",
+      "use_case": "东方高级禅意现代画廊、高端茶器美学空间与陈列"
+    },
+    {
+      "partner": "维克托·瓦萨雷里",
+      "role_split": "盖里定三维揉皱实体空间折叠；瓦萨雷里定曲片表皮上的几何黑白/冷银视错觉渐变波纹",
+      "use_case": "数字艺术双年展主视觉、电音舞台全景沉浸媒体装置"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "Pritzker Architecture Prize — Frank O. Gehry (1989)",
+      "institution": "The Hyatt Foundation",
+      "url": "https://www.pritzkerprize.com/"
+    },
+    {
+      "title": "MoMA Collection — Frank Gehry Works",
+      "institution": "Museum of Modern Art",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 5089,
+  "markdown_rel_path": "艺术家/10-后现代与多元化设计/弗兰克·盖里.md"
+}

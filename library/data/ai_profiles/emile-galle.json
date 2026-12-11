@@ -1,0 +1,170 @@
+{
+  "id": "emile-galle",
+  "name": "埃米尔·加莱",
+  "english_name": "Émile Gallé",
+  "aliases": [
+    "埃米勒·加雷",
+    "加莱",
+    "加雷",
+    "Emile Galle"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "新艺术运动 · 法国南锡学派（École de Nancy）",
+  "era": "1846-1904（巅峰期 1884-1904）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1904年逝世已逾120年），多层套色玻璃光学语言、自然植物仿生结构与细木镶嵌色彩语法可安全商用再创作。",
+  "one_liner": "法国南锡学派创始人，将植物学微距观察、象征主义诗歌与多层酸蚀套色玻璃工艺熔为一炉，缔造森林秘境般的半透纵深美学。",
+  "mood_tags": [
+    "森林秘境",
+    "幽微神秘",
+    "诗意象征",
+    "东方禅意",
+    "苍翠沉静"
+  ],
+  "form_tags": [
+    "多层半透套色叠层",
+    "有机植物根茎造型",
+    "酸蚀浮雕肌理",
+    "天然木纹拼贴画"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "多层半透纵深：色彩必须模拟3-5层磨砂套色玻璃叠透，严禁单层不透明死板平涂",
+    "背光次表面散射：美感来自光线穿透材质发散的柔和雾光，而非正面刺眼高光",
+    "冷门野生自然母题：专攻兰花、刺蓟、苔藓、蘑菇、飞蛾与深海海藻，告别俗套玫瑰",
+    "会说话的诗性铭文：将象征主义短句或自然哲思有机嵌合入器物或版式边缘",
+    "材料本真作画：善用天然木纹肌理与酸蚀磨砂微凸触感取代人工颜料硬画"
+  ],
+  "color_palette": [
+    {
+      "name": "森林苔藓绿",
+      "hex": "#2D4739",
+      "role": "主表层色",
+      "usage": "用于前景植物浮雕轮廓、深邃背景基底，占约30%"
+    },
+    {
+      "name": "暮霭紫罗兰",
+      "hex": "#6E5271",
+      "role": "招牌过渡色",
+      "usage": "加莱标志性灰紫薄雾中层，营造黄昏神秘感"
+    },
+    {
+      "name": "晚秋琥珀金",
+      "hex": "#D8A45E",
+      "role": "透光暖点",
+      "usage": "用于背光透射内核、虫翼微光与诗句铭文点缀"
+    },
+    {
+      "name": "磨砂乳玉白",
+      "hex": "#E9E3D3",
+      "role": "内发光基胎",
+      "usage": "提供柔和漫反射透光乳白基底，绝不死白"
+    },
+    {
+      "name": "核桃沉木棕",
+      "hex": "#3B2820",
+      "role": "细木结构色",
+      "usage": "用于自然曲线木作框架与根茎结构锚定"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正清刻本悦宋",
+      "汉仪文黑 Light",
+      "秀雅细长楷宋"
+    ],
+    "latin": [
+      "Cormorant Garamond Italic",
+      "EB Garamond",
+      "Botanical Script"
+    ],
+    "notes": "文字体量宜克制纤细，如同诗句铭文般轻巧融入版式叶脉或磨砂边角，切忌粗黑压迫画面。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极微距穿行推镜（Macro Probe Drift），贴近露珠叶脉与半透玻璃浮雕间缓缓穿行，展现微观深度",
+      "lighting_mood": "强背光次表面散射（Backlit SSS），让暖琥珀或晨雾光穿透半透苔藓绿与紫罗兰玻璃层",
+      "motion_texture": "酸蚀磨砂表面质感、湿润水汽微雾粒子与海藻/植物细微呼吸漂浮感",
+      "pacing": "舒缓诗意长镜头（4-6秒），适配焦外植物虚化穿出或材质焦散光斑过渡",
+      "prompt_zh": "法国南锡学派埃米尔·加莱套色酸蚀玻璃美学分镜，极微距浅景深穿行运镜，强烈的背光次表面散射穿透半透明磨砂乳白、暮霭紫罗兰与森林苔藓绿多层套色材质，细腻浮雕感的兰花茎蔓、蜻蜓透明翅脉与湿润苔藓露珠，深邃湿润的晨雾与散焦水汽粒子悬浮，诗意、幽微而具有自然生命哲思的缓慢呼吸感。",
+      "prompt_en": "Emile Galle Ecole de Nancy cameo glass aesthetic cinematography, extreme macro probe drift, luminous backlit subsurface scattering shining through multi-layered frosted translucent glass in moss green, twilight amethyst purple and warm amber, intricate acid-etched botanical relief of wild orchids, dragonfly wings and wet forest moss, soft misty forest bokeh with drifting water vapor motes, poetic melancholic symbolism, slow breathing pace."
+    },
+    "ui_web": {
+      "aesthetic_direction": "深森有机毛玻璃美学：幽暗苔藓绿与暮紫背景上的半透磨砂浮层、细琥珀边框与植物学暗纹",
+      "layout_rules": "通过多层半透明叠层和细腻视差（Parallax）模拟套色玻璃纵深，字距疏朗充满文学策展感",
+      "micro_interaction": "温和植物舒展曲线 cubic-bezier(0.22, 0.61, 0.36, 1)，悬停卡片产生柔和内透光晕唤醒",
+      "css_tokens": ":root { --bg-forest: #1B2B22; --bg-moss: #2D4739; --glass-opal: rgba(233, 227, 211, 0.12); --glass-amethyst: rgba(110, 82, 113, 0.24); --text-jade: #E9E3D3; --accent-amber: #D8A45E; --border-etched: 1px solid rgba(216, 164, 94, 0.35); --backdrop-cameo: blur(16px); --ease-botanical: cubic-bezier(0.22, 0.61, 0.36, 1); }",
+      "best_for": [
+        "高端天然植萃护肤/精油官网",
+        "小众沙龙香氛品牌站",
+        "生态环保与自然数字博物馆",
+        "森林系精品度假村"
+      ]
+    },
+    "poster_brand": {
+      "composition": "多层半透材质遮罩叠印构图，植物轮廓框定视觉重心，诗意短句如铭文般微嵌于留白或底角",
+      "craft_finish": "渐变磨砂套色玻璃瓶身配浮雕压纹；外盒采用含植物纤维特种纸做无墨击凸叶脉与细古铜烫金",
+      "brand_fit": [
+        "高端植萃护肤与精油",
+        "沙龙香氛与护手霜",
+        "高山生态茶与草本酒",
+        "自然主题艺术展"
+      ],
+      "brief_template": "以埃米尔·加莱南锡学派理念主导品牌视觉：色域锁定森林苔藓绿、暮霭紫、暖琥珀与乳玉白半透层，摒弃单层不透明色块，强调磨砂透光的层次纵深与野生冷门植物（蓟草/兰花/蕨类）浮雕，包装主力探索渐变磨砂玻璃与纤维纸无色击凸工艺。"
+    },
+    "ai_image": {
+      "prompt_zh": "埃米尔·加莱南锡学派新艺术风格视觉，多层套色酸蚀浮雕玻璃材质，柔和背光从内部透射出神秘乳玉白与晚秋琥珀微光，表面分层雕琢出半透明森林苔藓绿、暮霭紫罗兰色的野生兰花、刺蓟与蜻蜓薄翅轮廓，细腻磨砂蚀刻肌理叠加自然细木年轮纹暗影，湿润幽微的森林晨雾气氛，象征主义诗意审美。",
+      "prompt_en": "In the style of Emile Galle, Ecole de Nancy Art Nouveau cameo glass masterpiece, multi-layered acid-etched frosted glass with warm internal backlit subsurface scattering, translucent layers of forest moss green, twilight amethyst purple, warm amber and milky opal white, intricate organic botanical relief of wild orchids, thistles and delicate dragonfly wings, subtle marquetry wood grain depth, poetic misty forest atmosphere.",
+      "negative_prompt": "bright neon pop colors, flat opaque cartoon vector, harsh studio flash reflections, sterile glossy white plastic, rigid geometric grid, aggressive thick black lines"
+    },
+    "spatial_product": {
+      "form_language": "有机植物枝干分叉支撑结构，无缝平滑曲面结合珍稀天然木皮拼花图景",
+      "materials": "天然高纹理胡桃木/花梨木细木镶嵌、双层酸蚀磨砂玻璃屏风灯具、做旧铜绿青铜",
+      "lighting_atmosphere": "博物学家森林庇护所质感，暖琥珀背光透亮酸蚀玻璃植物墙，静谧深邃"
+    }
+  },
+  "anti_patterns": [
+    "使用不透明亮面死板平涂色块，丢失加莱独有的酸蚀套色半透雾感",
+    "采用刺眼粉绿配色或廉价透明塑料高光反光",
+    "使用俗套大红玫瑰或呆板对称商业花卉，失去野生植物学的幽微诗意",
+    "字体粗大压迫画面，破坏隐逸自然的散文诗呼吸感"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "勒内·拉利克",
+      "role_split": "加莱控深邃森林色域与多层酸蚀雾感 70% / 拉利克控精灵剔透羽翼与珠宝微光 30%",
+      "use_case": "顶级高奢森林香氛与自然奇幻主题视觉"
+    },
+    {
+      "partner": "阿尔丰斯·穆夏",
+      "role_split": "穆夏控拱门框架构图 70% / 加莱控酸蚀玻璃半透发光与冷门植物肌理 30%",
+      "use_case": "梦幻植物学品牌包装与非俗套新艺术大片"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "法国南锡学派博物馆馆藏",
+      "institution": "Musée de l'École de Nancy",
+      "url": "https://musee-ecole-de-nancy.nancy.fr"
+    },
+    {
+      "title": "巴黎奥赛博物馆加莱特藏",
+      "institution": "Musée d'Orsay",
+      "url": "https://www.musee-orsay.fr"
+    },
+    {
+      "title": "伦敦 V&A 博物馆加莱玻璃与木作库",
+      "institution": "Victoria and Albert Museum",
+      "url": "https://collections.vam.ac.uk"
+    }
+  ],
+  "char_count": 5116,
+  "markdown_rel_path": "艺术家/03-新艺术运动/埃米尔·加莱.md"
+}

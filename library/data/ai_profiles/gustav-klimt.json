@@ -1,0 +1,175 @@
+{
+  "id": "gustav-klimt",
+  "name": "古斯塔夫·克里姆特",
+  "english_name": "Gustav Klimt",
+  "aliases": [
+    "克里木特",
+    "克林姆",
+    "古斯塔夫·克林姆特",
+    "Klimt"
+  ],
+  "tier": "S",
+  "chapter": "第03章 新艺术运动",
+  "movement": "维也纳分离派（Vienna Secession）",
+  "era": "1862-1918（黄金时期 1901-1909）",
+  "copyright_level": "green",
+  "copyright_guardrail": "公有领域（1918年逝世已逾百年），其金箔拼贴语言、几何对冲结构与配色体系可自由商用再创作。",
+  "one_liner": "维也纳分离派精神领袖，用拜占庭真金箔、几何矩形与螺旋符号构造扁平神殿，以二维装饰与三维写实肉体的拼贴对冲缔造奢华张力。",
+  "mood_tags": [
+    "神圣灼热",
+    "奢华暧昧",
+    "心理张力",
+    "神秘感",
+    "纪念碑性"
+  ],
+  "form_tags": [
+    "金箔马赛克平面",
+    "几何方块vs螺旋对冲",
+    "写实肉体与扁平装饰拼贴",
+    "正方形与长卷饰带"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "扁平黄金去透视：彻底抹除自然空气透视，把背景压缩为永恒的金属马赛克平面",
+    "二维装饰×三维肉体撕裂感：面部手足保留写实瓷润体积，衣袍与背景彻底抽象扁平化",
+    "几何矩形（阳刚）与螺旋圆环（阴柔）二元对冲：两类符号必须同屏碰撞，不可只画花纹",
+    "黑托真金铁律：高纯度金箔必须由深曜石黑或深橄榄色托底，才能呈现神圣厚重感",
+    "正方形或长卷饰带构图：强调端庄稳定的展陈级空间结构与呼吸留白休止符"
+  ],
+  "color_palette": [
+    {
+      "name": "拜占庭真金",
+      "hex": "#D4AF37",
+      "role": "主发光色",
+      "usage": "用于马赛克饰带、圆环边框与核心高光区域，占约35%"
+    },
+    {
+      "name": "曜石墨黑",
+      "hex": "#1C1A19",
+      "role": "深渊托底色",
+      "usage": "用于暗夜空间背景、UI底层与矩形几何块对比，占约30%"
+    },
+    {
+      "name": "象牙暖肤",
+      "hex": "#D8C0A8",
+      "role": "写实焦点色",
+      "usage": "专用于中心人物面庞手足或产品主体表面，形成视觉锚点"
+    },
+    {
+      "name": "庞贝朱红",
+      "hex": "#9E2A2B",
+      "role": "情绪点缀色",
+      "usage": "小面积点缀于马赛克花簇与几何格，引爆生命与欲望温度"
+    },
+    {
+      "name": "拉文纳深蓝",
+      "hex": "#2E4057",
+      "role": "冷调平衡色",
+      "usage": "压住金红过暖调性，增加贵族神秘深度"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "汉仪玄宋",
+      "方正风雅宋",
+      "高对比细衬线宋体"
+    ],
+    "latin": [
+      "Cinzel",
+      "Bodoni Moda",
+      "Didot"
+    ],
+    "notes": "字形需与暗黑金箔质感匹配，偏爱高对比度衬线或分离派窄高几何无衬线，字块需留出完整黑色静默区隔离纹样。"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "1:1 方形或超宽长卷饰带（Frieze）缓慢水平横移、贴近局部微推，配合多层平面硬景片错动视差（Parallax）",
+      "lighting_mood": "低照度暗黑环境底（Low-key Void）配一束 3000K 侧逆扫光，擦亮金属箔凹凸面引发微弱呼吸闪烁",
+      "motion_texture": "真实金箔反光扫过、扁平几何马赛克微幅流动切换、极缓慢悬浮的碎金微尘",
+      "pacing": "交响乐式庄严长镜与仪式感节奏（4-6秒），适配金色粒子擦除或缓入叠化",
+      "prompt_zh": "维也纳分离派克里姆特黄金时期美学分镜，横幅长卷饰带构图，深邃曜石黑虚空背景中闪烁灼热拜占庭真金箔与银箔马赛克，写实细腻象牙瓷肤色面部与极端扁平几何矩形、螺旋同心圆织锦的强烈拼贴对比，局部点缀朱红与青金石蓝，3000K侧光扫过凸起金箔产生微弱呼吸闪烁，庄严神秘心理张力，缓慢水平横移镜头。",
+      "prompt_en": "Gustav Klimt Golden Phase Vienna Secession cinematography, wide horizontal frieze parallax composition, luminous Byzantine gold and silver leaf mosaic textures against deep obsidian black void, photorealistic porcelain skin in serene close-up juxtaposed with ultra-flat geometric black-and-white rectangles and golden spiral ornamentation, touches of vermilion and lapis lazuli, 3000K grazing light creating subtle metallic shimmer on relief gold, monumental psychological intensity, slow lateral pan."
+    },
+    "ui_web": {
+      "aesthetic_direction": "暗黑黄金策展风：曜石黑底色、极细黄金直角框线、1:1 正方形展览栅格与静默高奢质感",
+      "layout_rules": "全站采用零圆角直角方格骨架（border-radius: 0px）承载高清摄影，辅以极少数圆形/螺旋金线指示器形成阴阳对冲",
+      "micro_interaction": "悬停触发 1px 黄金边框线性扫光与极克制阻尼平滑响应 cubic-bezier(0.16, 1, 0.3, 1)",
+      "css_tokens": ":root { --bg-obsidian: #1C1A19; --bg-charcoal: #262321; --text-ivory: #EFECE6; --accent-gold: #D4AF37; --accent-vermilion: #9E2A2B; --accent-lapis: #2E4057; --border-gold: 1px solid rgba(212, 175, 55, 0.42); --radius-secession: 0px; --ease-secession: cubic-bezier(0.16, 1, 0.3, 1); }",
+      "best_for": [
+        "高奢珠宝与腕表品牌官网",
+        "美术馆与交响乐团数字展厅",
+        "暗黑艺术策展 Web",
+        "高端烈酒与香氛旗舰站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "1:1 正方形或纵长纪念碑构图，将写实主体抠像后与绝对扁平的金箔几何方格+圆环饰带无缝拼贴",
+      "craft_finish": "≥350g 黑卡特种纸基底，真金亮箔与哑银箔双层烫印叠加厚版浮雕UV凸起触感",
+      "brand_fit": [
+        "高端珠宝包装",
+        "限定版烈酒礼盒",
+        "黑胶与音乐剧海报",
+        "奢侈品年度艺术联名"
+      ],
+      "brief_template": "以维也纳分离派克里姆特风格为蓝本：深黑卡纸为底，正面采用正方形对称与方格边框秩序，将写实产品图嵌于抽象扁平的金箔矩形与同心螺旋圆环锦缎之中，少量朱红点睛，工艺上采用亮金与哑银双色烫印配局部浮雕UV。"
+    },
+    "ai_image": {
+      "prompt_zh": "古斯塔夫·克里姆特维也纳分离派黄金时期油画，1:1正方形神圣构图，写实细腻的象牙白人物面庞与双手从极度扁平的拜占庭真金箔、银箔马赛克装饰长袍中浮现，黑白几何矩形方块与金色螺旋、同心圆、眼状椭圆形符号强烈对冲拼接，深邃曜石黑背景点缀暗朱红与青金石蓝花簇，带有石膏浮雕金箔质感，神圣暧昧而极具纪念碑性。",
+      "prompt_en": "In the style of Gustav Klimt Golden Phase, Vienna Secession masterpiece, square composition, photorealistic serene porcelain face emerging from an ultra-flat Byzantine gold and silver leaf mosaic tapestry, striking geometric juxtaposition of black-and-white rectangles and golden spirals, concentric circles and eye motifs, deep obsidian dark void accented with vermilion and lapis blue gems, impasto metallic gold leaf sheen, sacred sensual symbolism.",
+      "negative_prompt": "modern 3d plastic render, bright cartoon, linear perspective hallway, cheap flat yellow gradient, messy blurry anatomy, neon pink, cyberpunk, watercolor wash"
+    },
+    "spatial_product": {
+      "form_language": "方正简洁建筑结构外壳包裹内部极度繁丽精密的壁画饰带与镶嵌器物",
+      "materials": "真金玻璃马赛克、黑色抛光大理石、镀金黄铜细线与石膏浅浮雕",
+      "lighting_atmosphere": "暗调剧场级美术馆照明，洗墙窄角射灯只负责点亮墙面金箔凹凸质感"
+    }
+  },
+  "anti_patterns": [
+    "没有曜石黑或深色托底，仅用廉价数码黄渐变，画面立刻俗不可耐",
+    "只画螺旋花纹而丢弃硬朗矩形/黑白方格，失去分离派独有的理性与感性撕裂张力",
+    "把人脸或中心主体也画成扁平涂鸦，毁掉“三维肉体×二维黄金”的核心对比机制",
+    "用粗大杂乱字体直接压在金箔密集区，造成视觉窒息"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约瑟夫·霍夫曼",
+      "role_split": "霍夫曼控极端方格结构与留白 70% / 克里姆特控局部真金马赛克爆点 30%",
+      "use_case": "高端暗黑系官网、现代奢华珠宝展陈与包装"
+    },
+    {
+      "partner": "阿尔丰斯·穆夏",
+      "role_split": "穆夏控拱门线描与柔和构图 70% / 克里姆特控金色马赛克与深底冲突 30%",
+      "use_case": "奇幻神明史诗插画、舞台剧盛典海报"
+    },
+    {
+      "partner": "郑曼陀",
+      "role_split": "克里姆特控金箔与几何平面边框 70% / 郑曼陀控柔和东方擦笔仕女肤质 30%",
+      "use_case": "高端东方美妆大片、民国新国潮奢华视觉"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "维也纳分离派展览馆《贝多芬饰带》专题",
+      "institution": "Secession Building Vienna",
+      "url": "https://www.secession.at"
+    },
+    {
+      "title": "维也纳美景宫博物馆克里姆特藏品库",
+      "institution": "Belvedere Museum",
+      "url": "https://www.belvedere.at"
+    },
+    {
+      "title": "纽约新画廊《阿黛尔一号》馆藏页面",
+      "institution": "Neue Galerie New York",
+      "url": "https://www.neuegalerie.org"
+    }
+  ],
+  "char_count": 5342,
+  "markdown_rel_path": "艺术家/03-新艺术运动/古斯塔夫·克里姆特.md"
+}

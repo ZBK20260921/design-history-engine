@@ -1,0 +1,161 @@
+{
+  "id": "herbert-bayer",
+  "name": "赫伯特·拜耶",
+  "english_name": "Herbert Bayer",
+  "aliases": [
+    "拜耶",
+    "赫伯特·拜尔"
+  ],
+  "tier": "S",
+  "chapter": "第06章 包豪斯",
+  "movement": "包豪斯印刷与广告工坊主任 / 现代字体排印与立体展陈大师",
+  "era": "1900-1985（巅峰期 1925-1960）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1985年逝世，70年保护期延至2055年底，其原画、摄影及商业复刻字体软件（如ITC Bauhaus等）受版权及字库授权约束；商业项目须采用正版或开源合规单线几何无衬线字体，严禁复刻原版海报图像，仅可安全提取全小写排版理念、红黑粗杠结构及扩展视觉立体展陈方法论",
+  "one_liner": "25岁执掌包豪斯印刷工坊的平面与导视宗师；以全小写《通用字体》革除冗余字母，并用“扩展视觉”彻底激活现代博物馆360度立体空间展陈",
+  "mood_tags": [
+    "全小写革命",
+    "扩展视觉360度",
+    "红黑排印极简",
+    "现代导视鼻祖",
+    "圆规直尺字体"
+  ],
+  "form_tags": [
+    "圆规几何单线小写体",
+    "红黑粗线条不对称矩阵",
+    "多角度悬吊倾斜展板",
+    "眼球视角信息引导图"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "全小写几何单线哲学（Kleinschreibung）：废除冗余大小写繁琐与传统衬线，追求极简高效的圆弧与直线单线字体",
+    "红×黑粗杠强力视听导航：利用实心浓黑横杠、信号红圆点和引导箭头在0.5秒内打通信息主次",
+    "90度垂直与斜轴动态切分：敢于将年份和辅助标签旋转90度充当视觉边柱，打破死板居中对称",
+    "扩展视觉360度立体展陈（Extended Vision）：突破平墙束缚，让图文呈多仰俯角度与地面脚印动线包围观众视野",
+    "50%胶版暖白负空间托举纯色冲击：严控红黑蓝黄纯色面积，保持清爽锐利的呼吸版心"
+  ],
+  "color_palette": [
+    {
+      "name": "胶版印刷暖白",
+      "hex": "#F3EFE6",
+      "role": "底色",
+      "usage": "占50%，温和优质的印刷暖白纸底与UI高明度呼吸基底"
+    },
+    {
+      "name": "油墨纯黑",
+      "hex": "#141414",
+      "role": "主结构",
+      "usage": "占25%，厚重实色油墨印制的粗分隔杠、几何正文与主标黑"
+    },
+    {
+      "name": "包豪斯排印朱红",
+      "hex": "#D62E24",
+      "role": "信号焦点",
+      "usage": "占15%，核心视觉子弹，用于重点大字、引导箭头与折叠标圆点"
+    },
+    {
+      "name": "几何原蓝",
+      "hex": "#1E56A0",
+      "role": "辅助点缀",
+      "usage": "占5%，多倾角展板逻辑区分或小圆点冷调点睛"
+    },
+    {
+      "name": "精准明黄",
+      "hex": "#EBBF24",
+      "role": "辅助点缀",
+      "usage": "占5%，配合导视动线与包豪斯印刷三原色均衡"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Bold",
+      "思源黑体 Heavy"
+    ],
+    "latin": [
+      "Futura",
+      "Avenir",
+      "Century Gothic"
+    ],
+    "notes": "商业落地务必使用开源或合规授权单线几何无衬线体并善用全小写小写排版（lowercase），避开无授权商业复古字体"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "顺着地面清晰涂装引导线高速滑行推进，仰望并穿梭于呈不同仰俯倾斜角度悬吊在空中的平面信息展板矩阵（Extended Vision）",
+      "lighting_mood": "5400K干净透明的美术馆展陈白光均匀照明，令暖白展板与红黑黄蓝纯色几何色块清晰锐利如刀切",
+      "motion_texture": "粗黑与朱红实心导引横杠如钢尺般飞速拉通贯穿屏幕（Rule Sweep）、90度垂直翻转排版文字机械咔哒落位",
+      "pacing": "爽利现代信息快节奏（1.2-2.5秒/镜），采用粗黑实心横杠划屏遮罩切（Heavy Rule Wipe）",
+      "prompt_zh": "赫伯特·拜耶包豪斯动态字体排印与“扩展视觉”360度沉浸展陈先锋分镜，胶版印刷暖白(#F3EFE6)与纯黑(#141414)构成的立体多倾角展览空间中，数十块呈不同仰俯倾斜角度悬浮在半空的纯平信息展板沿着观众眼球视角环绕展开，画面中以全小写纯几何单线无衬线排版为主角——粗硕锋利的包豪斯朱红(#D62E24)粗横杠、实心原蓝(#1E56A0)圆点与精准明黄(#EBBF24)指示条高速穿过屏幕边缘引导视觉，穿插90度垂直翻转排版快切与地面导视滑轨推进，5400K展厅光效。",
+      "prompt_en": "Herbert Bayer Bauhaus kinetic typography and Extended Vision spatial exhibition cinema, inside a luminous clean modernist gallery of offset cream white #F3EFE6 and jet black #141414, floating graphic display panels tilted at dynamic overhead and downward viewing angles surround the camera path along crisp floor directional stripes, geometric sans-serif lowercase typography colliding with bold vermilion red #D62E24 horizontal rules, primary blue #1E56A0 dots, and sharp yellow #EBBF24 navigational bars, 5400K museum lighting."
+    },
+    "ui_web": {
+      "aesthetic_direction": "全小写几何无衬线排版（Kleinschreibung） × 扩展视觉立体透视展陈 UI",
+      "layout_rules": "全站大标题统一采用 text-transform: lowercase 单线几何字体，配合非对称左对齐网格、4px 粗黑/朱红强引导横杠及微倾透视图片卡片",
+      "micro_interaction": "活字落版锁定曲线 cubic-bezier(0.16, 1, 0.3, 1)，悬停触发包豪斯朱红实心圆点弹出与导引横杠延伸激活",
+      "css_tokens": ":root { --hb-bg: #F3EFE6; --hb-surface: #FFFFFF; --hb-black: #141414; --hb-red: #D62E24; --hb-blue: #1E56A0; --hb-yellow: #EBBF24; --hb-rule: 4px solid #141414; --hb-radius: 0px; }",
+      "best_for": [
+        "数字字体厂牌官网",
+        "品牌全案与数字策展工作室",
+        "在线美术馆与展览导览",
+        "现代数字出版物专题站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "零废话纯排版构图：大小悬殊的全小写几何字母配 90 度竖向侧栏，靠粗黑与朱红横杠、大圆点及箭头强力牵引视线",
+      "craft_finish": "350g吸墨性优异的胶版暖白特种艺术纸，高饱和专色朱红与浓黑平印，粗引导横杠施以局部厚UV或压凹槽打造立体导视触感",
+      "brand_fit": [
+        "现代设计出版物与文创笔记本",
+        "先锋生活方式与极简科技消费品",
+        "城市建筑节与文化机构周边"
+      ],
+      "brief_template": "运用赫伯特·拜耶“全小写排印与扩展视觉导视”系统设计本系列包装（选用合规开源几何字库且严禁抄袭历史原画）：以胶版暖白（#F3EFE6）大留白底配粗黑杠（#141414）与信号红圆点箭头（#D62E24），实现极高清晰度与现代信息美感。"
+    },
+    "ai_image": {
+      "prompt_zh": "赫伯特·拜耶包豪斯现代平面排版与扩展视觉空间展陈概念设计启发（严格禁止直接复制其本人历史海报、画作或商业授权字体字样），胶版印刷暖白#F3EFE6大留白背景配高对比浓墨纯黑#141414结构横杠，极其清晰的包豪斯排印朱红#D62E24粗指示箭条与实心大圆点，点缀极少许几何原蓝#1E56A0与精准明黄#EBBF24几何色块，空间中悬浮着呈多倾角仰俯错落排列的纯平信息展示面板矩阵与清晰地面引导线，5400K洁净美术馆照明，1920年代极简现代主义设计精密感",
+      "prompt_en": "Original modern graphic design and spatial exhibition concept inspired by Herbert Bayer Bauhaus typography and Extended Vision philosophy (strictly NO copied original Bayer paintings or posters), asymmetrical dynamic layout on warm offset print cream paper #F3EFE6 featuring crisp geometric sans-serif lowercase typographic geometry, bold jet black #141414 structural rules, sharp vermilion red #D62E24 directional bars and solid circles, primary blue #1E56A0 and crisp yellow #EBBF24 geometric punctuation, multi-angled floating exhibition panels enveloping the field of view, razor-sharp 1920s offset print clarity, 5400K clean gallery lighting",
+      "negative_prompt": "Gothic blackletter fraktur font, ornate serif calligraphy, symmetrical dull book page, messy chaotic textures, soft watercolor blur, dark gloomy medieval lighting, Victorian floral filigree, copied Kandinsky 60th birthday poster"
+    },
+    "spatial_product": {
+      "form_language": "彻底告别单一水平挂画，运用天花板斜吊仰视展板、低位倾角阅读台面与地面墙面连通的超宽导视带（Extended Vision 360°）",
+      "materials": "哑光烤漆金属斜吊框架、高清晰喷绘层压展示板、无缝暖白环氧树脂地坪嵌入纯黑/朱红导视色带、不锈钢细悬吊索",
+      "lighting_atmosphere": "方向感极其强烈、明朗开放且充满信息发现乐趣的当代互动博物馆与商业快闪体验场"
+    }
+  },
+  "anti_patterns": [
+    "直接调用粗笨畸形的免费山寨“伪包豪斯风缺笔画字体”，丧失圆规直尺纯粹精密几何美感",
+    "忽视隐形网格对齐基线，将图文与倾斜展板排成杂乱无章的街头小广告",
+    "满版堆砌厚重红黄蓝色块，彻底窒息原本应保留50%以上的胶版暖白呼吸负空间",
+    "在商业项目里违规使用受商业授权约束的特定字体软件或直接复制其原版画作/海报图案"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "瓦尔特·格罗皮乌斯",
+      "role_split": "拜耶全小写几何排印与红黑导视动线 65% / 格罗皮乌斯透明白灰玻璃空间秩序 35%",
+      "use_case": "科技总部导视系统、现代美术馆数字化平台与设计系统官网"
+    },
+    {
+      "partner": "拉兹洛·莫霍利-纳吉",
+      "role_split": "拜耶扩展视觉立体展陈与排版骨架 60% / 莫霍利-纳吉高对比黑白光电摄影 40%",
+      "use_case": "视觉设计双年展、高端摄影出版物与品牌旗舰发布会"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 赫伯特·拜耶馆藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "柏林包豪斯档案馆印刷工坊文献",
+      "institution": "Bauhaus-Archiv Berlin",
+      "url": "https://www.bauhaus.de/en/"
+    }
+  ],
+  "char_count": 6241,
+  "markdown_rel_path": "艺术家/06-包豪斯/赫伯特·拜耶.md"
+}

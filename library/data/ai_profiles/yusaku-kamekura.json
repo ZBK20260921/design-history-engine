@@ -1,0 +1,161 @@
+{
+  "id": "yusaku-kamekura",
+  "name": "龟仓雄策",
+  "english_name": "Yusaku Kamekura",
+  "aliases": [
+    "龟仓雄策",
+    "亀倉雄策"
+  ],
+  "tier": "S",
+  "chapter": "第08章 战后各国现代设计与职业化",
+  "movement": "日本现代平面设计教父 / 1964东京奥运会视觉系统总设计师与日本设计中心(NDC)创始人",
+  "era": "1915-1997（巅峰期 1954-1989）",
+  "copyright_level": "yellow",
+  "copyright_guardrail": "1997年逝世（常规保护至2067年底），且1964东京奥运海报涉国际奥委会(IOC)全球专有保护的“奥林匹克五环”及摄影师早崎治独立摄影版权，Nikon/NTT等企业标志受注册商标严密保护；商用与AI生图绝对严禁出现奥运五环、TOKYO 1964字样、复刻1964起跑/游泳原海报及任何企业商标，安全提取“红日正圆图腾留白+红黑白暗金四色庄严秩序+高速定格高对比黑白摄影”进行100%原创",
+  "one_liner": "联合创办日本设计中心(NDC)并操刀1964东京奥运的日本平面教父；凭红日正圆几何、高速定格黑影摄影与45%留白开创现代东方盛典秩序",
+  "mood_tags": [
+    "东方几何庄严",
+    "红日正圆图腾",
+    "瞬间动感抓拍",
+    "现代日本觉醒",
+    "极简力量冲击"
+  ],
+  "form_tags": [
+    "纯正朱红几何满圆",
+    "高速动态黑白人影切",
+    "金属暗金线性环饰",
+    "大面积极净留白中轴"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "单一几何图腾纪念碑霸权：把无杂质的纯正朱红正圆钉在中心轴线，四周大方留出45%-55%极净白底",
+    "高速定格黑白摄影取代手绘插画：用1/1000s强硬追光凝固肌肉爆发水珠飞溅的高对比动态瞬间",
+    "红黑白暗金四色神圣秩序：用极净银白与浓墨黑衬托饱和朱红核，仅用极细哑光暗金标线提升盛典权威",
+    "包豪斯结构×日式庄严中轴/偏轴：拒绝软绵小清新与廉价和风富士山樱花刻板符号堆砌",
+    "严格禁用奥林匹克五环与第三方商标：一切设计坚守纯原创几何符号与独立实拍动态摄影"
+  ],
+  "color_palette": [
+    {
+      "name": "银盐极净白",
+      "hex": "#F6F5F0",
+      "role": "庄严留白画布",
+      "usage": "占40%，如画册白卡般洁净阔达不浑浊的高权威感基础底色"
+    },
+    {
+      "name": "胶片高速墨黑",
+      "hex": "#121316",
+      "role": "暗渊与字碑墨",
+      "usage": "占25%，高对比摄影深渊暗背景与厚重坚定如铭文的无衬线标题墨"
+    },
+    {
+      "name": "东京朝日朱红",
+      "hex": "#D91E2A",
+      "role": "图腾焦点主色",
+      "usage": "占20%，纯正浓烈、聚光如烈日般不可忽视的核心正圆形聚焦主红"
+    },
+    {
+      "name": "荣耀金属暗金",
+      "hex": "#C49A45",
+      "role": "盛典勋章标尺",
+      "usage": "占10%，沉稳典雅、绝不俗气耀眼的极细哑光金属标线与仪礼点缀"
+    },
+    {
+      "name": "赛场冷灰",
+      "hex": "#6E737B",
+      "role": "摄影灰阶过渡",
+      "usage": "占5%，高速黑白抓拍运动瞬间银盐颗粒肌理与汗水高光过渡灰"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "思源黑体 Bold",
+      "汉仪旗黑"
+    ],
+    "latin": [
+      "Futura",
+      "Univers",
+      "Helvetica Bold"
+    ],
+    "notes": "厚实端正庄严的现代黑体，注重中轴对齐或严密横轴碑铭定格感"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "黑渊1000fps高速升格动作定格猛然硬切极净白底朱红正圆平推定场（严禁出现五环、TOKYO 1964字样与1964原摄影海报）",
+      "lighting_mood": "5600K犀利单侧顶光劈进漆黑体育深渊凝固运动轮廓，衔接均质纯粹平面印刷高显色白光",
+      "motion_texture": "暗夜中晶莹水珠汗液粒子悬浮停滞、银盐粗颗粒高速快门呼吸纹理、红圆落定压纸质感",
+      "pacing": "定音鼓落锤般庄严急刹（每镜1.5-3秒），采用黑渊高光人影硬切白底红圆转场",
+      "prompt_zh": "龟仓雄策日本现代平面设计与东方几何庄严秩序美学原创概念分镜（绝对严禁出现奥林匹克五环标志、TOKYO 1964 字样、1964 经典起跑/游泳原海报构图及 Nikon/NTT 等企业商标），先置身漆黑深渊般的胶片高速墨黑(#121316)专业运动暗影场馆之内，一束 5600K 犀利顶侧硬光以 1000fps 超高速升格清晰凝固住一位纯原创现代跑者飞跃冲刺瞬间飞溅的晶莹水滴与肌肉光影轮廓（纯黑白高对比影调配赛场冷灰#6E737B），随后骤然硬切进入银盐极净白(#F6F5F0)极度干净的现代主义平面空间——中央稳镇一轮纯粹饱满、毫无修饰的东京朝日朱红(#D91E2A)几何满圆图腾，下方滑过一条庄严的荣耀金属暗金(#C49A45)极细标线与端正大气的无衬线字标，震撼现代力量。",
+      "prompt_en": "Original Japanese mid-century modern visual emblem and high-speed action cinematography inspired by Yusaku Kamekura philosophy (strictly NO Olympic five rings logo, NO TOKYO 1964 text, NO 1964 runner/swimmer poster replicas and NO corporate logos), opening inside a pitch-black abyss #121316 illuminated by a stark 5600K overhead spotlight freezing an original monochrome sprinter or dancer mid-burst at 1000fps with crisp droplets and high-contrast slate gray #6E737B muscle sculpture, hard-cutting instantaneously onto a pure crisp white paper plane #F6F5F0 anchored by a bold monumental vermilion crimson geometric full circle #D91E2A underlined by one sleek muted metallic gold rule #C49A45 and clean bold sans-serif typography, solemn Eastern modernist grandeur."
+    },
+    "ui_web": {
+      "aesthetic_direction": "阔达银盐极净白留白 × 朱红正圆核聚焦与高速黑白摄影权威 UI",
+      "layout_rules": "以银盐极净白 #F6F5F0 留足45%呼吸空间，关键核心数据与行动按钮凝聚为东京朝日朱红 #D91E2A 纯净圆点，荣耀暗金 #C49A45 作 1px 精密分割标尺，主图文配高对比墨黑 #121316 抓拍影调",
+      "micro_interaction": "机械快门精准落锁 cubic-bezier(0.16, 1, 0.3, 1) (240ms)，悬停黑白摄影微提对比锐度",
+      "css_tokens": ":root { --yk-bg: #F6F5F0; --yk-black: #121316; --yk-red: #D91E2A; --yk-gold: #C49A45; --yk-gray: #6E737B; --yk-font: 'Futura', 'Univers', 'Source Han Sans SC', sans-serif; }",
+      "best_for": [
+        "科技体育装备与智能运动官网",
+        "大型国际文化论坛与设计大展门户",
+        "高端光学影像硬件发布站",
+        "权威集团年度报告网站"
+      ]
+    },
+    "poster_brand": {
+      "composition": "彻底丢弃龙凤樱花和风刻板图腾！在极净白厚卡中央印出一轮饱满大号专色朱红正圆，底端配极细哑光暗金标线与端正黑字，大留白震撼人心（禁五环及原商标）",
+      "craft_finish": "400g博物馆级高白度纯哑光厚特种白卡，采用高饱和朱红专色厚墨丝网叠印配0.4mm不耀眼哑光暗金箔细条烫印与高反差双色调黑白局部印制",
+      "brand_fit": [
+        "高端精密影像与专业体育科技装备礼盒",
+        "国家级文化盛会与大展典藏纪念盒",
+        "极简高端清酒与尊享东方礼"
+      ],
+      "brief_template": "抽象提炼龟仓雄策“红日正圆图腾、四色盛典秩序与高对比动感瞬间”设计本款高端礼盒与主视觉（严禁出现奥运五环、TOKYO 1964 字样、1964经典海报原图及Nikon等企业商标）：采用银盐极净白（#F6F5F0）高挺厚白卡保持50%阔达留白，居中压印极饱满的东京朝日朱红（#D91E2A）正圆核心，底部施以沉稳细腻的荣耀金属暗金（#C49A45）细标尺线及墨黑（#121316）庄严无衬线字体，凸显世界一流东方现代设计气势。"
+    },
+    "ai_image": {
+      "prompt_zh": "龟仓雄策日本现代平面设计哲学与东方几何庄严秩序美学启发（绝对严禁出现奥林匹克五环标志、TOKYO 1964 字样、1964 经典短跑或蝶泳原版海报画面构图，以及 Nikon、NTT 等任何第三方企业商标），纯原创现代东方国际设计大展主海报与视觉排版插画：采用上下清晰严谨的纪念碑式二元构图，大片银盐极净白#F6F5F0高级印刷纸白画布之上，稳稳居正中心悬立着一颗极其纯净、饱和且边缘如刀锋般锐利的东京朝日朱红#D91E2A正圆形几何太阳图腾，圆下方划出一道沉稳考究的荣耀金属暗金#C49A45极细金属标准线并紧贴一组厚重庄严的胶片高速墨黑#121316无衬线排版文字；背景一角或下幅巧妙嵌入一段纯原创 1/1000 秒高速黑胶片抓拍出的高反差黑白运动动态人物侧影碎片与赛场冷灰#6E737B颗粒感",
+      "prompt_en": "Original Japanese mid-century modern graphic poster composition inspired by Yusaku Kamekura monumental simplicity philosophy (strictly NO Olympic five rings logo, NO TOKYO 1964 text, NO 1964 runner/swimmer poster replicas and NO Nikon or corporate logos), clean crisp minimalist gallery paper background #F6F5F0 centered on a stark monumental flat vermilion crimson red geometric full circle #D91E2A balanced gracefully with a razor-thin muted metallic gold accent line #C49A45 and bold geometric sans-serif typography in dense ink black #121316, dynamically contrasted against an original high-speed 1/1000s high-contrast monochrome sports action silhouette photo fragment in cool slate gray #6E737B, solemn timeless Eastern modernism",
+      "negative_prompt": "Olympic rings, five interlocking rings, TOKYO 1964 text, 1964 Olympics runner poster replica, swimmer poster replica, Nikon logo, ukiyo-e samurai, geisha cherry blossoms cliché, messy pastel watercolor doodles, ornate gold baroque curls, cheap shiny 3D glossy bubbles"
+    },
+    "spatial_product": {
+      "form_language": "大尺幅红黑白庄严轴线对称主墙 + 哑光暗金线形标尺 + 1:1比例高速动作黑白背光灯箱走廊（全原创形态）",
+      "materials": "超高白哑光烤漆铝板墙、饱和专色哑光正红圆形立体壁挂、细拉丝香槟暗金铝合金压条与吸光深碳黑钢材框架",
+      "lighting_atmosphere": "清晨朝阳升起前夕般庄严威肃、令人血脉偾张且对东方工艺现代力满怀敬意的竞技殿堂感"
+    }
+  },
+  "anti_patterns": [
+    "在商业项目中违规使用奥林匹克五环标志、TOKYO 1964 字样、1964原版运动海报照片或Nikon等企业注册商标",
+    "堆砌富士山、艺伎、武士或俗套水墨毛笔祥云等东方旅游刻板符号自降格调",
+    "将荣耀暗金滥用为大面积耀眼廉价亮黄土豪金箔破坏四色高雅秩序",
+    "往正圆内部填充渐层高光或破碎线条削弱单一几何图腾的纪念碑霸权力量"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "约瑟夫·米勒-布罗克曼",
+      "role_split": "龟仓雄策红日正圆图腾与高速黑影张力 60% / 米勒-布罗克曼12栏瑞士数学严密网格 40%",
+      "use_case": "大型国际盛会视觉系统、顶级运动科技品牌发布全案与权威影像硬件官网"
+    },
+    {
+      "partner": "阿明·霍夫曼",
+      "role_split": "龟仓雄策红金黑白纪念碑秩序 50% / 霍夫曼巴塞尔极黑极白高颗粒摄影撞竖排字 50%",
+      "use_case": "霍夫曼红区去原型：高端先锋摄影大展、竞技体育文化海报与强视觉张力态度空间"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "MoMA 龟仓雄策馆藏海报检索",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    },
+    {
+      "title": "M+ 视觉文化博物馆 龟仓雄策藏品档案",
+      "institution": "M+",
+      "url": "https://www.mplus.org.hk/en/"
+    }
+  ],
+  "char_count": 7492,
+  "markdown_rel_path": "艺术家/08-战后各国现代设计/龟仓雄策.md"
+}

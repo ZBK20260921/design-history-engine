@@ -1,0 +1,161 @@
+{
+  "id": "isamu-noguchi",
+  "name": "野口勇",
+  "english_name": "Isamu Noguchi",
+  "aliases": [
+    "野口勇",
+    "伊萨姆·野口"
+  ],
+  "tier": "S",
+  "chapter": "第07章 工业设计的兴起与美国流线型",
+  "movement": "有机生物形态雕塑 / 东西方现代主义融合宗师（Biomorphic Modernism）",
+  "era": "1904-1988（巅峰期 1944-1988）",
+  "copyright_level": "red",
+  "copyright_guardrail": "1988年逝世，70年版权保护延至2058年底，野口勇基金会、日本Ozeki（Akari正版授权）与Herman Miller/Vitra对Akari纸灯、三角玻璃茶几及雕塑原作维权极其严厉；商单、软装与AI生图绝对严禁复刻Akari具名灯型、三角玻璃茶几及原雕塑外貌或使用Akari商标，只可安全抽象转译“鹅卵石有机生物曲率+桑皮和纸2700K暖月透光+粗细石面对比与枯山水留白哲学”",
+  "one_liner": "横跨东西方现代主义的雕塑与大地景观巨擘；提出“一切皆雕塑”，用天然鹅卵石弧度与和纸暖月微光为工业现代主义注入东方禅意呼吸",
+  "mood_tags": [
+    "一切皆雕塑",
+    "东方禅意和纸",
+    "生物形态曲线",
+    "粗凿撞温润石",
+    "秋月微光疗愈"
+  ],
+  "form_tags": [
+    "鹅卵石失衡叠加曲率",
+    "手抄桑皮和纸透光膜",
+    "粗砺玄武岩天然凿面",
+    "枯山水雕刻大地景观"
+  ],
+  "media_tags": [
+    "AI 视频",
+    "UI/网页",
+    "平面/包装",
+    "AI 图像",
+    "空间/工业产品"
+  ],
+  "visual_iron_laws": [
+    "自然生物鹅卵石曲率（Biomorphic Pebble）：消除冰冷圆规直角，采用如水流打磨千年的不对称自由饱满有机曲线",
+    "天然粗凿裂纹×丝绒镜面石质对比：同一原石留一半原始劈裂粗痕与一半细磨光滑面，激发生命哲学张力",
+    "手抄桑皮和纸柔化工业电光（Washi Diffused Glow）：将刺眼灯光包裹进含竹肋长纤维的和纸之中，转化为2700K秋月柔光",
+    "枯山水“间（Ma）”大留白与轻盈失衡平衡：空出50%-65%寂静砾石留白，让构件在微小接触点达到静谧均衡",
+    "严守红色版权隔离：绝不复刻Akari灯具原型、三角玻璃茶几及馆藏原雕塑外貌，所有设计均为纯抽象禅境原创"
+  ],
+  "color_palette": [
+    {
+      "name": "和纸暖月白",
+      "hex": "#F5EEDC",
+      "role": "主底色",
+      "usage": "占40%，未漂白桑皮和纸自带植物纤丝的温润暖米白基底"
+    },
+    {
+      "name": "枯山水浅砂米",
+      "hex": "#D8D1C4",
+      "role": "大地缓冲底",
+      "usage": "占25%，被木耙梳出柔和涟漪纹的砾石庭院高级中性灰米"
+    },
+    {
+      "name": "玄武岩炭灰",
+      "hex": "#3B3C3E",
+      "role": "石头灵魂色",
+      "usage": "占20%，粗凿与水磨玄武岩天然深灰重量基石与温和主字墨"
+    },
+    {
+      "name": "岐阜竹篾原木",
+      "hex": "#C4A57B",
+      "role": "自然骨架",
+      "usage": "占10%，透光和纸背后隐现的细竹筋骨与温润天然木支架构色"
+    },
+    {
+      "name": "秋月微光琥珀",
+      "hex": "#E8B872",
+      "role": "暖光点睛",
+      "usage": "占5%，穿透纸膜的2700K如初升秋月般无比温和的发光焦点"
+    }
+  ],
+  "typography_pairing": {
+    "chinese": [
+      "方正清刻本悦宋 Light",
+      "思源宋体 Light"
+    ],
+    "latin": [
+      "Optima",
+      "Garamond Light",
+      "Helvetica Light"
+    ],
+    "notes": "采取极轻字重、极宽疏朗字距配合大片留白（Ma），忌用任何粗笨工业重黑字压迫静谧意境"
+  },
+  "media_specs": {
+    "ai_video": {
+      "camera_motion": "极度缓慢如冥想深呼吸的水平滑轨贴近穿行：先抚过透光手抄和纸弧面建筑隔墙，再缓缓掠过半粗半细玄武岩叠石与枯山水涟漪砂面（禁原灯原几）",
+      "lighting_mood": "2700K手抄桑皮和纸漫反射秋月暖白微光碰撞4800K庭院柔和阴天散射天光，全片零刺眼直射硬眩光",
+      "motion_texture": "和纸背后庭院竹影极其缓慢温柔地摇曳、粗糙石孔细微水汽质感、微尘几乎停滞的绝对静态呼吸感",
+      "pacing": "如茶道般悠长静谧（每镜4-7秒），采用温和纸光漫射淡入淡出（Soft Washi Light Dissolve）",
+      "prompt_zh": "野口勇东西方现代主义禅境与“一切皆雕塑”有机光影美学原创概念分镜（绝对避开 Akari 具名灯型、野口勇三角玻璃茶几及馆藏原雕塑），清晨或暮色极度静谧的当代东方建筑空间内，2700K 如秋月般温和柔软的暖白光透过一面100%原创、带有细密天然长纤维纹理与纤细竹肋剪影的手抄桑皮和纸透光建筑弧形墙膜(#F5EEDC)漫射洒出，温柔抚过一块半面保留粗砺自然凿痕、半面打磨如丝绒般润泽的原创天然深灰玄武岩(#3B3C3E)平衡叠石抽象雕件以及枯山水浅砂米(#D8D1C4)细腻微涟漪地坪，极慢滑轨推镜，绝美东方禅意高定质感。",
+      "prompt_en": "Original serene East-West organic modernist architectural cinema inspired by Isamu Noguchi Everything-is-Sculpture philosophy (strictly NO Akari paper lamp shapes, NO Noguchi glass coffee table, NO museum basalt sculpture replicas), inside a deeply tranquil contemporary gallery space, soft 2700K autumn-moon warm light gently diffused through an expansive original curved translucent handmade mulberry washi paper partition wall #F5EEDC revealing delicate plant fibers and subtle bamboo ribbing #C4A57B, softly grazing an original poised natural river stone and split-face basalt #3B3C3E sculpture balanced lightly over raked dry-garden sand gray #D8D1C4, ultra-slow breathing lateral dolly glide."
+    },
+    "ui_web": {
+      "aesthetic_direction": "天然鹅卵石有机轮廓 × 和纸秋月暖晕光影的东方极简禅境 UI",
+      "layout_rules": "以和纸暖月白 #F5EEDC 保留超55%东方“间”大留白，运用不定形柔和鹅卵石弧角 border-radius: 46% 54% 49% 51% / 52% 45% 55% 48% 装载主视觉与按钮，阴影改用暖琥珀透光柔晕",
+      "micro_interaction": "沉静悠长缓动 cubic-bezier(0.33, 1, 0.68, 1) (450ms)，悬停犹如透光和纸背后悄悄点亮温润秋月，泛起柔美微光晕",
+      "css_tokens": ":root { --in-bg: #F5EEDC; --in-sand: #D8D1C4; --in-basalt: #3B3C3E; --in-bamboo: #C4A57B; --in-amber: #E8B872; --in-glow: 0 12px 36px rgba(232,184,114,0.22); --in-radius-pebble: 46% 54% 49% 51% / 52% 45% 55% 48%; }",
+      "best_for": [
+        "东方高奢茶饮与线香品牌官网",
+        "纯净汉方/植物极简护肤站",
+        "正念冥想与助眠应用",
+        "当代东方建筑美术馆线上空间"
+      ]
+    },
+    "poster_brand": {
+      "composition": "65%以上天然和纸留白充当呼吸空镜，仅于偏心静点安放极简鹅卵石拓印剪影或粗细石面质感标，文字极轻量且疏朗竖排（严禁原灯/茶几图形）",
+      "craft_finish": "含真实桑皮长纤维丝络的日本手抄和纸包裹枯山水浅砂纹再生内盒，施以“半面粗砺凿石深压纹对比半面丝滑磨砂”无墨击凸工艺配炭灰单色印墨",
+      "brand_fit": [
+        "顶级东方高山名茶与线香礼盒",
+        "极简植物护肤与沙龙香氛",
+        "东方建筑美学精装限量画册"
+      ],
+      "brief_template": "抽象提取野口勇“和纸秋月光与粗细石面对比”精神打造原创礼盒（严禁复刻Akari纸灯与玻璃茶几外形及商标）：采用天然植物纤维和纸暖月白（#F5EEDC）特种纸包裹浅砂米（#D8D1C4）内盒，主视觉仅做玄武岩灰（#3B3C3E）无墨半粗半滑岩石感击凸配轻量宋体，传递极致的东方禅境高级感。"
+    },
+    "ai_image": {
+      "prompt_zh": "野口勇东西方现代主义有机雕塑与禅意空间哲学启发（绝对禁止生成 Akari 纸灯笼具名灯型、野口勇三角木架玻璃茶几及博物馆原玄武岩雕件），纯原创当代极简东方冥想茶室或自然大地艺术装置：几块形状如天然流水冲刷鹅卵石的原创深灰玄武岩#3B3C3E抽象平衡雕塑（一半保留粗粝采石斧劈自然肌理，另一半打磨如黑玉丝滑），静静平衡叠立在梳出柔和微涟漪纹的枯山水浅砂米#D8D1C4地坪之上，周围环绕着由天然原木竹骨#C4A57B轻巧撑起的大跨度透光手抄桑皮和纸弧形隔断墙面#F5EEDC，透过极薄植物长纤维纸面漫射出2700K如秋月般无比温和的琥珀柔光#E8B872，极简空灵，超60%静谧留白",
+      "prompt_en": "Original serene East-West organic modernist architectural space and abstract natural sculpture inspired by Isamu Noguchi philosophy (strictly NO Akari paper lamp shapes, NO Noguchi glass coffee table, NO museum basalt sculpture replicas), an original balanced composition of two smooth natural river stones and raw split-face dark basalt #3B3C3E contrastingly rough-chiseled and silk-honed resting lightly in equilibrium on raked dry-garden sand gray #D8D1C4, bathed in soft 2700K autumn-moon glow diffused through a continuous original architectural screen wall crafted of translucent handmade mulberry washi paper #F5EEDC supported by delicate natural bamboo ribs #C4A57B and warm amber illumination #E8B872, tranquil meditative Zen spatial harmony",
+      "negative_prompt": "Akari lamp, Noguchi Akari, Noguchi glass coffee table, triangular glass table, bright harsh clinical LED white light, sharp boxy steel skyscraper, ornate gold lacquer Japanese temple clutter, shiny colorful plastic toys, neon cyberpunk, dark horror cave"
+    },
+    "spatial_product": {
+      "form_language": "有机不定形鹅卵石曲面坐墩与壁龛 + 整片建筑级透光和纸发光天顶/弧墙（替代传统刺眼筒灯） + 岩石与砂面一体化雕刻地景（全原创形态）",
+      "materials": "未漂白桑皮手抄和纸夹绢透光玻璃/张拉膜、粗砺劈裂面与细磨面结合的天然香川玄武岩、枯山水细砾砂石及天然细竹木条",
+      "lighting_atmosphere": "秋月余晖般轻盈温柔包裹全场的极致东方心灵疗愈与茶道冥想空间"
+    }
+  },
+  "anti_patterns": [
+    "把东方禅意侘寂做成了脏乱差、堆积发霉废木烂泥的廉价土坯房",
+    "在商业项目中违规使用、仿冒或生成Akari纸灯笼具名灯型、三角玻璃茶几原型及Akari商标",
+    "安装刺眼冷蓝白光筒灯或堆砌廉价亮金色装饰破坏和纸秋月漫反射柔光",
+    "把自然流动的不对称鹅卵石曲面画成死板正圆或方正砖头"
+  ],
+  "recommended_mixes": [
+    {
+      "partner": "查尔斯·雷尼·麦金托什",
+      "role_split": "野口勇和纸秋月光与有机卵石粗细石质 65% / 麦金托什东方禅意瘦长格栅留白秩序 35%",
+      "use_case": "100%无版权隐患的顶奢茶饮空间、东方植物护肤与高端冥想酒店"
+    },
+    {
+      "partner": "密斯·凡·德·罗",
+      "role_split": "野口勇枯山水60%留白与生物曲率 60% / 密斯少即是多毫米精密石材水景收口 40%",
+      "use_case": "双红纯抽象安全转译：顶级极简私人宅邸与当代东方雕塑美术馆"
+    }
+  ],
+  "museum_links": [
+    {
+      "title": "纽约野口勇花园博物馆官网",
+      "institution": "The Noguchi Museum",
+      "url": "https://www.noguchi.org/"
+    },
+    {
+      "title": "MoMA 野口勇雕塑与设计馆藏",
+      "institution": "MoMA",
+      "url": "https://www.moma.org/collection/"
+    }
+  ],
+  "char_count": 7021,
+  "markdown_rel_path": "艺术家/07-美国工业设计与流线型/野口勇.md"
+}
